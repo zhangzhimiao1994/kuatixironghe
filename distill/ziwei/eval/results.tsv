@@ -1,0 +1,13 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-12-17T18:22:00+08:00	f70eede	ziwei-hub		87.74	baseline	all	dim8 baseline; static by main evaluator	dim8_subagent_sample_2prompts; pair_judges_pending
+2026-12-17T18:22:00+08:00	f70eede	ziwei-tawei-fu		86.58	baseline	all	dim8 baseline; static by main evaluator	dim8_subagent_sample_2prompts; pair_judges_pending
+2026-12-17T18:22:00+08:00	f70eede	ziwei-zhuxing-wendalun		85.65	baseline	all	dim8 baseline; static by main evaluator	dim8_subagent_sample_2prompts; pair_judges_pending
+2026-12-17T18:22:00+08:00	f70eede	ziwei-anming-shiergong		86.58	baseline	all	dim8 baseline; static by main evaluator	dim8_subagent_sample_2prompts; pair_judges_pending
+2026-12-17T18:22:00+08:00	f70eede	ziwei-mingong-zhuxing		85.41	baseline	all	dim8 baseline; static by main evaluator	dim8_subagent_sample_2prompts; pair_judges_pending
+2026-12-17T18:22:00+08:00	f70eede	ziwei-tanxing-daxian-liunian		87.27	baseline	all	dim8 baseline; static by main evaluator	dim8_subagent_sample_2prompts; pair_judges_pending
+2026-12-17T18:25:00+08:00	PENDING	ziwei-hub	87.74	87.74	keep	d8+E2	d8 8.7→8.7	independent-subagent re-eval (same 2 prompts); pair_judges_pending
+2026-12-17T18:25:00+08:00	PENDING	ziwei-tawei-fu	86.58	87.04	keep	d8+E2	d8 8.2→8.4	independent-subagent re-eval (same 2 prompts); pair_judges_pending
+2026-12-17T18:25:00+08:00	PENDING	ziwei-zhuxing-wendalun	85.65	86.81	keep	d8+E2	d8 7.8→8.3	independent-subagent re-eval (same 2 prompts); pair_judges_pending
+2026-12-17T18:25:00+08:00	PENDING	ziwei-anming-shiergong	86.58	88.20	keep	d8+E2	d8 8.2→8.9	independent-subagent re-eval (same 2 prompts); pair_judges_pending
+2026-12-17T18:25:00+08:00	PENDING	ziwei-mingong-zhuxing	85.41	87.04	keep	d8+E2	d8 7.7→8.4	independent-subagent re-eval (same 2 prompts); pair_judges_pending
+2026-12-17T18:25:00+08:00	PENDING	ziwei-tanxing-daxian-liunian	87.27	87.97	keep	d8+E2	d8 8.5→8.8	independent-subagent re-eval (same 2 prompts); pair_judges_pending

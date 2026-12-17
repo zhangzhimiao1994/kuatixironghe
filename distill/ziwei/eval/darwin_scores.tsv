@@ -1,0 +1,21 @@
+commit	skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	eval_mode	notes
+f70eede	ziwei-anming-shiergong	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.2	9.0	85.71	86.58	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.2：安命身步骤/子时边界清楚；R 未收原书闰月条，纯口径题依据断档，收口模板化。
+f70eede	ziwei-anxing-paipan	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-doushu-gusui-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-fugui-pinjian-ju	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-fuxing-wendalun	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-geju-koujue	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-hub	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.7	9.0	86.86	87.74	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.7：闸门/资料核对/读盘顺序清楚；CHECKPOINT 与三要素话术模板感较强，条件展开不够深。
+f70eede	ziwei-jiyi-qianyi-nupu-guandlu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-maode-shideng	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-mingong-fuxing	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-mingong-zhuxing	9.0	9.0	8.5	9.5	8.5	9.5	8.5	7.7	9.0	84.56	85.41	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 7.7：能守边界并列条件；R 缺卯酉宫/破军同度等关键原句，对题证据薄。
+f70eede	ziwei-nvming-gusui-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-shaxing-wendalun	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-tanxing-daxian-liunian	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.5	9.0	86.40	87.27	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.5：大限流年条件与不报具体年份的边界稳；R 缺看命次序首句，理论题依据略薄。
+f70eede	ziwei-tawei-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.2	9.0	85.71	86.58	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.2：太微赋条件清楚；R 仅 3 条且缺「同躔」「空劫」直接释义，纯条件题有误停风险，模板感明显。
+f70eede	ziwei-tianzhai-fude-fumu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-xingxing-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-xingyuan-xinfa	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-xiongdi-caibo	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
+f70eede	ziwei-zhuxing-wendalun	9.0	9.0	8.5	9.5	8.5	9.5	8.5	7.8	9.0	84.79	85.65	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 7.8：条件清单与边界可靠；R 缺武曲入命、紫微在午等对应原句，易退化为通用边界话术。
