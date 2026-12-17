@@ -33,11 +33,13 @@ output_schema:
 1. THe exa& way of judicature in Aftrology is, firft, by being perfeft in the nature of the Planets and Signes. Secondly, by knowing the ftrength, fortitude or debility of the Planets,Significators,and a well poyiing of them and their alpe&s and feverall mixtures, in your judgment.（《Christian Astrology》·尊贵、接纳与象征星）
 2. Reception is when two Planets that are fignificators in any Qjieftion or matter, are in each others dignity 5 as © in V * and cf in SI 5 here is reception of thefe two Planets by Hou¬ les j and certainly this is the ftrongeft and belt of all recepti¬ ons. It may be by triplicity terme or face,or any effentiall digJ（《Christian Astrology》·尊贵、接纳与象征星）
 3. The ufe of this is much * for many times when as the effect¬ ing of a matter is denyed by the APpe&s, or when the fignifi- cators have no Alpeft to each other, or when it feemes very doubtfull what its promiled by □ or cP of the fignificators* yet if mutuall Reception happen betwixt the principall figni¬ ficators, the thing is brought to pafle, and that without any great trouble, and fiiddenly to the content of both parties.（《Christian Astrology》·尊贵、接纳与象征星）
+4. Hoever interrogates, be his Condition what it will be. Kings Noble, Pricft or Layman^ the Afcendant, the Lord thereof and the 2> are his ftgnificators : and（《Christian Astrology》·尊贵、接纳与象征星）
+5. I o Btet in every Dijeafe have care to the place of the 7> , for fife is a general! Significatrix in all things•（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
 1. 本 skill 只读《Christian Astrology》中「尊贵、接纳与象征星」所管的主题：本质/偶然尊贵、接纳、象征星与月亮。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 ## A1：来源应用
