@@ -1,0 +1,7 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-12-17T20:10:00+08:00	cea84b5	qimen-zongfu-qili		86.58	baseline	all	d8 8.2	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	qimen-sishi-ge-ji		86.58	baseline	all	d8 8.2	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	qimen-bamen-jiuxing-fu		86.11	baseline	all	d8 8.0	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	qimen-bingzhan-fangwei		84.25	baseline	all	d8 7.2	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	qimen-xuanji-shang		88.20	baseline	all	d8 8.9	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	qimen-hub		87.27	baseline	all	d8 8.5	dim8 independent-subagent; pair judges pending

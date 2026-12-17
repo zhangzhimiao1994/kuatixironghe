@@ -1,0 +1,7 @@
+commit	skill	d8	raw_99	score_100	eval_mode
+cea84b5	horary-fundamentals	2.6	72.83	73.57	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	horary-dignities-significators	2.8	73.29	74.03	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	horary-judgement-method	3.4	74.67	75.42	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	horary-house-1-life	3.6	75.13	75.89	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	horary-house-2-riches	2.9	73.52	74.26	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	horary-house-3-brethren	3.1	73.98	74.73	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator

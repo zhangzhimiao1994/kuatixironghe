@@ -1,0 +1,7 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-12-17T20:10:00+08:00	cea84b5	occult-picatrix-wisdom-magic		75.42	baseline	all	d8 3.4	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	occult-picatrix-human-macrocosm		76.82	baseline	all	d8 4.0	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	occult-picatrix-talismans		77.28	baseline	all	d8 4.2	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	occult-agrippa-elements		75.42	baseline	all	d8 3.4	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	occult-agrippa-planetary-virtues		78.44	baseline	all	d8 4.7	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	occult-hub		79.61	baseline	all	d8 5.2	dim8 independent-subagent; pair judges pending

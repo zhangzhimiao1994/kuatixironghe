@@ -1,0 +1,7 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-12-17T20:10:00+08:00	cea84b5	liuren-xinyin-shang		83.56	baseline	all	d8 6.9	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	liuren-hub		85.18	baseline	all	d8 7.6	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	liuren-hui-hunyin-yunchan		83.79	baseline	all	d8 7.0	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	liuren-hui-jibing		84.72	baseline	all	d8 7.4	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	liuren-shensha-shi-biane		83.56	baseline	all	d8 6.9	dim8 independent-subagent; pair judges pending
+2026-12-17T20:10:00+08:00	cea84b5	liuren-hui-shihuan		86.81	baseline	all	d8 8.3	dim8 independent-subagent; pair judges pending

@@ -1,0 +1,7 @@
+commit	skill	d8	raw_99	score_100	eval_mode
+cea84b5	occult-picatrix-wisdom-magic	3.4	74.67	75.42	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	occult-picatrix-human-macrocosm	4.0	76.05	76.82	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	occult-picatrix-talismans	4.2	76.51	77.28	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	occult-agrippa-elements	3.4	74.67	75.42	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	occult-agrippa-planetary-virtues	4.7	77.66	78.44	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	occult-hub	5.2	78.81	79.61	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator

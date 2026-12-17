@@ -1,0 +1,7 @@
+commit	skill	d8	raw_99	score_100	eval_mode
+cea84b5	liuren-xinyin-shang	6.9	82.72	83.56	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	liuren-hub	7.6	84.33	85.18	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	liuren-hui-hunyin-yunchan	7.0	82.95	83.79	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	liuren-hui-jibing	7.4	83.87	84.72	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	liuren-shensha-shi-biane	6.9	82.72	83.56	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	liuren-hui-shihuan	8.3	85.94	86.81	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator

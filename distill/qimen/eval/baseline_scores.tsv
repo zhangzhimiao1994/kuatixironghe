@@ -1,0 +1,7 @@
+commit	skill	d8	raw_99	score_100	eval_mode
+cea84b5	qimen-zongfu-qili	8.2	85.71	86.58	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	qimen-sishi-ge-ji	8.2	85.71	86.58	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	qimen-bamen-jiuxing-fu	8.0	85.25	86.11	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	qimen-bingzhan-fangwei	7.2	83.41	84.25	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	qimen-xuanji-shang	8.9	87.32	88.20	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
+cea84b5	qimen-hub	8.5	86.40	87.27	dim8 independent-subagent sample (2 prompts/skill); static by main evaluator
