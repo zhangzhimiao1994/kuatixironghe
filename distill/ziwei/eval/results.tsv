@@ -11,4 +11,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T18:25:00+08:00	c4d0409	ziwei-anming-shiergong	86.58	88.20	keep	d8+E2	d8 8.2→8.9	independent-subagent re-eval (same 2 prompts); pair_judges_pending
 2026-12-17T18:25:00+08:00	c4d0409	ziwei-mingong-zhuxing	85.41	87.04	keep	d8+E2	d8 7.7→8.4	independent-subagent re-eval (same 2 prompts); pair_judges_pending
 2026-12-17T18:25:00+08:00	c4d0409	ziwei-tanxing-daxian-liunian	87.27	87.97	keep	d8+E2	d8 8.5→8.8	independent-subagent re-eval (same 2 prompts); pair_judges_pending
-2026-12-17T19:30:00+08:00	PENDING	ziwei-tawei-fu	87.04	87.27	keep	d8/R证据	d8 8.4→8.5；补R4-R6（禄逢冲破/劫空/主强宾弱）与B表if-then；其余5个抽样未变	independent-subagent re-eval (same 2 prompts); pair_judges_pending
+2026-12-17T19:30:00+08:00	b89308b	ziwei-tawei-fu	87.04	87.27	keep	d8/R证据	d8 8.4→8.5；补R4-R6（禄逢冲破/劫空/主强宾弱）与B表if-then；其余5个抽样未变	independent-subagent re-eval (same 2 prompts); pair_judges_pending
