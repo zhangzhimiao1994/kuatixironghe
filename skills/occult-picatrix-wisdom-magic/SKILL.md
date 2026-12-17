@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. It defines the magician as a practitioner who understands the “chain of being” and the subtle influences that descend from the celestial spheres to the terrestrial realm.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
-2. 16-17: The Latin Picatrix summarizes this as: “from the motion and spirit of the eighth sphere or the celestial signs, and this is because of the powers of the fixed stars.” ...For it will not accept the intended form at all.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
-3. Are not, my brother, the actions of these talismans wonderful if you contemplate them, and the wisdom of the celestial configuration al-hay’ah: refers to the mathematical and spiritual structure of the universe if you consider it?（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
+1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
+2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
+3. Practical magic consists of understanding the three kingdoms of nature84 and the planetary powers dispersed within them. These are referred to as specific properties85 by those who believe in them, though they may not understand their cause or true nature, nor have they a need to uncover the secrets of the ancients.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
 
 ## I：核心解释
 

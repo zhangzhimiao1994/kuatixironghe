@@ -11,3 +11,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T20:15:00+08:00	d91cf49	liuren-hui-jibing	84.72	84.95	keep	d8/R	d8 7.4->7.5	dim8 independent-subagent re-eval; same 6-skill sample
 2026-12-17T20:15:00+08:00	d91cf49	liuren-shensha-shi-biane	83.56	83.56	keep	d8/R	d8 6.9->6.9	dim8 independent-subagent re-eval; same 6-skill sample
 2026-12-17T20:15:00+08:00	d91cf49	liuren-hui-shihuan	86.81	87.04	keep	d8/R	d8 8.3->8.4	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T22:15:00+08:00	PENDING	liuren-hui-hunyin-yunchan	83.79	86.58	keep	R	d8 7.0->8.2	manual source-anchored R fix; same prompts

@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. The eleventh House, and thole Qu esti- o ns properly belonging unto it It is the Houfe ofFriends> Hope, Substance of Kings.（《Christian Astrology》·第二宫：财帛与所有物）
-2. choyce,laying the blame upon their covetous Parents, as having no minde to it themfelves : and if the QJjefiion was aboutTortion or Monies, the querent did its true, recover his Money or Portion promifed, but it coft him more to procure it in fuit of Law, then the debt was worth, &c.（《Christian Astrology》·第二宫：财帛与所有物）
-3. y ate or may be fufpefted, juftly if they are in c/ ^ or Aj not * contenting, if in □ or <P: ever prefer that peregrine Planet for your Significator9 who is neereft to the cufpe of the angle he Money loft, who foie it ?（《Christian Astrology》·第二宫：财帛与所有物）
+1. Herein you muft confider the Planet or Planets promifing Wealth j d in our Scheame being Lord of the* fecond houfe and of ® is the Planet we muft principal ly confider 5 for in the fecond houfe you finde no Planet* as he is Lord of the fecond（《Christian Astrology》·Book II·第二宫）
+2. and placed in the afeendant, he intimates an eftate to be got by the Q uerents owne induftry, and becaufe the Significator of the thing demanded is pofited in the afcestdant, it argues that an eftate or increafe thereof would come fomewhat eafily or with leffe labour then expe&ed（《Christian Astrology》·Book II·第二宫）
+3. nification of the thing demanded* viz. Wealth and Riches.（《Christian Astrology》·Book II·第二宫）
 
 ## I：核心解释
 
