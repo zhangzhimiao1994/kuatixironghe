@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. 1884Alexander the Great, often depicted in medieval Arabic literature as a seeker of wisdom and occult secrets.（《Picatrix／Three Books of Occult Philosophy》·总入口引文）
-2. the wisdom in the splitting of all seeds is that the split is a sign. This is because one side of the split is（《Picatrix／Three Books of Occult Philosophy》·总入口引文）
-3. celestial sphere between it and the soul. Plato1747 defined it as well, saying: “Nature is a natural substance（《Picatrix／Three Books of Occult Philosophy》·总入口引文）
+1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·总入口引文）
+2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships...（《Picatrix》·总入口引文）
+3. The order and procefs of all thefe I (hall endeavor to deliverin thefe three Books : Whereof the firft contains natu- rall Magick, the fecond Celeftiall, and the third Ceremoniall.（《Three Books of Occult Philosophy》·总入口引文）
 
 ## I：核心解释
 
