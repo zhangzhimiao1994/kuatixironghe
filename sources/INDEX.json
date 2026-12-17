@@ -83,6 +83,66 @@
    "source_document": "周易正义_孔颖达.epub",
    "file": "zhouyi-zhengyi.txt",
    "chars": 299553
+  },
+  {
+   "slug": "ziwei-doushu-quanshu",
+   "title": "紫微斗数全书",
+   "edition": "《紫微斗數全書／全覽》，維基文庫全文（行動版列印 PDF，111 頁，2026-12-16 擷取）",
+   "source_document": "紫微斗數全書_全覽 - 维基文库，自由的图书馆_261216230229.pdf（111 頁）",
+   "file": "ziwei-doushu-quanshu.txt",
+   "chars": 80925,
+   "lines": 2458,
+   "sha256": "cffc16fae005d5a2e757526254e00a9b23a50d3b88be585fea129996a8ac2e15"
+  },
+  {
+   "slug": "agrippa-three-books",
+   "title": "Three Books of Occult Philosophy",
+   "edition": "Henry Cornelius Agrippa, Three Books of Occult Philosophy, London 1651（Wellcome Library 藏本；Internet Archive b30335231；612 頁 PDF 文本層，OCR 已清洗）",
+   "source_document": "b30335231 (1).pdf（Internet Archive b30335231；612 頁；OCR 層）",
+   "file": "agrippa-three-books.txt",
+   "chars": 1049390,
+   "lines": 22183,
+   "sha256": "aeb6ac089053907f60642f57a6725e8712ce2dc3b5d2836cee147cb1f7179fba"
+  },
+  {
+   "slug": "liuren-zhinan",
+   "title": "六壬指南（附注解）",
+   "edition": "据殆知阁《六壬指南注解》（张洪注，2000）文本；含原书卷一至卷四内容（卷三合会纂与占验，卷四神煞），含今人注文，须与原文区分；NLC 扫本为五卷本，仅作影像参考",
+   "source_document": "NLC416-12jh005348-45347_六壬指南.pdf（248 页）+ 殆知阁《六壬指南注解》文本",
+   "file": "liuren-zhinan.txt",
+   "chars": 103228,
+   "lines": 2734,
+   "sha256": "cef0628d4fad5353a3bacce824a60fec91a59d9348bb6534c0211b18c355efa0"
+  },
+  {
+   "slug": "qimen-dunjia-tongzong",
+   "title": "奇門遁甲統宗",
+   "edition": "维基文库《奇門遁甲統宗》全文（卷一至卷三、卷十至卷十二的散文与口诀）；卷四至卷九的阳遁/阴遁九局排盘表未见于该数字文本，NLC 扫本仅作影像参考",
+   "source_document": "NLC416-12jh003951-48665_奇門遁甲統宗.pdf（408 页）+ 维基文库《奇門遁甲統宗》",
+   "file": "qimen-dunjia-tongzong.txt",
+   "chars": 47353,
+   "lines": 666,
+   "sha256": "53fdb4495b3287b7dc3cd0c336329356810547e2b5fc759d763ba0e523e6d0d7"
+  },
+  {
+   "slug": "christian-astrology",
+   "title": "Christian Astrology",
+   "edition": "William Lilly, Christian Astrology, London 1647；Internet Archive ca-william-lilly（PDF 877 页；OCR 文本层，已做确定性清噪；保留 OCR 原拼写，非校勘本）",
+   "source_document": "CA_William_Lilly_.pdf（IA ca-william-lilly，877 页）",
+   "file": "christian-astrology.txt",
+   "chars": 1534520,
+   "lines": 30767,
+   "sha256": "b4f7ffa6fac38e83d9ebd8129766c5698ab6bf6a40d8a7644ab8f1313a7ed149"
+  },
+  {
+   "slug": "picatrix",
+   "title": "Picatrix (Ghāyat al-Ḥakīm)",
+   "edition": "Source Library AI-assisted English translation v1.0.0（271 页 PDF，2026-07-20；AI 逐页翻译，未经人工编辑；CC BY-SA 4.0；阿拉伯底本 c. 1000，传为 al-Majriti 所作）",
+   "source_document": "picatrix-ghayat-al-hakim-attrib-scholarly-v1.0.0.pdf（271 页）",
+   "file": "picatrix.txt",
+   "chars": 1150189,
+   "lines": 13333,
+   "sha256": "7473fbad6e2dee50ea4559394fdac3358da8d6c25dd20889204c01e4963ae0de"
   }
  ]
 }

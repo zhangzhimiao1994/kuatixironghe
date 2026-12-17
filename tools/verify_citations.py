@@ -1,7 +1,7 @@
 """引文可信度总核（回书核的扩展版）：
 
 ① 全包：正文里的 `（R编号）` 指回，是否都指得到 R 节里真实存在的锚点（指空＝虚假依据）。
-② 有源书的族（周易／八字）：R 节引文逐字比回 sources/（繁简归一）。
+② 有源书的族（周易／八字／堪舆／紫微斗数／六壬／奇门／卜卦占星／西方秘学）：R 节引文逐字比回 sources/（中文繁简归一；外文去格式、按拉丁字母数字比对）。
 ③ 全包：R 节是否为空、引文条数是否 ≥3。
 
 用法：python3 tools/verify_citations.py
@@ -9,6 +9,7 @@
 """
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,8 +25,12 @@ except Exception:                                                   # noqa: BLE0
 
 
 def norm(s):
-    s = "".join(ch for ch in s if "\u4e00" <= ch <= "\u9fff")
-    return CC.convert(s) if CC else s
+    cjk = "".join(ch for ch in s if "\u4e00" <= ch <= "\u9fff")
+    if cjk:
+        return CC.convert(cjk) if CC else cjk
+    # 外文引文：只留拉丁字母与数字，忽略大小写、空白与标点（长 s / 连字先做 NFKC 折叠）
+    s = unicodedata.normalize("NFKC", s)
+    return "".join(ch for ch in s if ch.isascii() and ch.isalnum()).lower()
 
 
 def rsec(t):
@@ -59,6 +64,16 @@ BS = ["bazi-"]
 
 
 def family(slug):
+    if slug.startswith("ziwei-"):
+        return ["ziwei-doushu-quanshu.txt"]
+    if slug.startswith("liuren-"):
+        return ["liuren-zhinan.txt"]
+    if slug.startswith("qimen-"):
+        return ["qimen-dunjia-tongzong.txt"]
+    if slug.startswith("horary-"):
+        return ["christian-astrology.txt"]
+    if slug.startswith("occult-"):
+        return ["picatrix.txt", "agrippa-three-books.txt"]
     if slug.startswith("bazi-"):
         return ["sanmingtonghui.txt", "ditianxu.txt", "qiongtongbaojian.txt", "zipingzhenquan.txt"]
     if slug.startswith("kanyu-"):

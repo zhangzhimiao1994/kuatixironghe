@@ -175,6 +175,7 @@ IMPORT_NAME = {
     "pyswisseph": "swisseph",
     "pyyaml": "yaml",
     "pillow": "PIL",
+    "opencc-python-reimplemented": "opencc",
     "pyshp": "shapefile",
     "lunar_python": "lunar_python",
     "ephem": "ephem",
