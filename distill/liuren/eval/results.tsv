@@ -14,3 +14,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T22:15:00+08:00	9d0e551	liuren-hui-hunyin-yunchan	83.79	86.58	keep	R	d8 7.0->8.2	manual source-anchored R fix; same prompts
 2026-12-17T23:45:00+08:00	d1b784d	liuren-xinyin-shang	83.79	88.20	keep	R	d8 7.0->8.9	manual source-anchored R fix; same prompts
 2026-12-17T23:45:00+08:00	d1b784d	liuren-shensha-shi-biane	83.56	86.11	keep	R	d8 6.9->8.0	manual source-anchored R fix; same prompts
+2026-12-18T06:00:00+08:00	PENDING	liuren-hui-jibing	84.95	87.04	keep	R	d8 7.5->8.4	manual source-anchored R fix; same prompts
