@@ -18,7 +18,7 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T21:55:00+08:00	7efc912	occult-agrippa-planetary-virtues	79.61	80.30	keep	E/B	d8 5.2->5.5	same sample; round2 E/B selective keep
 2026-12-17T21:55:00+08:00	7efc912	occult-hub	79.61	79.61	tie	E/B	d8 5.2->5.2	same sample; round2 E/B selective keep
 2026-12-17T22:15:00+08:00	9d0e551	occult-picatrix-wisdom-magic	78.68	80.77	keep	R	d8 4.8->5.7	manual source-anchored R fix; same prompts
-2026-12-17T23:30:00+08:00	39f1991	occult-picatrix-talismans	79.14	80.54	keep	R	d8 5.0->5.6	manual R; same prompts
-2026-12-17T23:30:00+08:00	39f1991	occult-agrippa-elements	79.84	79.84	tie	R	d8 5.3->5.3	manual R; same prompts
+2026-12-17T23:30:00+08:00	a521ac8	occult-picatrix-talismans	79.14	80.54	keep	R	d8 5.0->5.6	manual R; same prompts
+2026-12-17T23:30:00+08:00	a521ac8	occult-agrippa-elements	79.84	79.84	tie	R	d8 5.3->5.3	manual R; same prompts
 2026-12-17T23:55:00+08:00	39f1991	occult-agrippa-elements	79.84	80.54	keep	R	d8 5.3->5.6	manual source-anchored R fix; same prompts
 2026-12-17T23:55:00+08:00	39f1991	occult-hub	79.61	80.07	keep	R	d8 5.2->5.4	manual source-anchored R fix; same prompts
