@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Caufi s/Travel u Irft,the caules moving to travell are taken from tfie Planet® who are Significators of Journeys: Secondly, from the fig- nification of the Houfes in which the Planets are pofited : I ac^ quainted you before, the Planets dignified Matters and PerfonSj wherefore if thofe Planets that defign travell are conjoyned to ft , or are in his eflentiall Dignities, or if ft himlelfe be Sig- nificatorfiie Ihewes the caule of Travell to proceed from Matters or men Saturnine, viz.（《Christian Astrology》·尊贵、接纳与象征星）
-2. 2 i If they, viz• the Significatorsy are pofited in angles, they give ample Preferment j in fuccedant, moderate Efteem, off* little Hononr or Dignity.（《Christian Astrology》·尊贵、接纳与象征星）
-3. when you would dig, let not the Infortunes be angular, but if pofiible, the Significators applying by or A to the Lord of the fecond houfe, or the i ftpara- ting from the Significator of the Treafure, and applying to the Lord of your afeendant.（《Christian Astrology》·尊贵、接纳与象征星）
+1. THe exa& way of judicature in Aftrology is, firft, by being perfeft in the nature of the Planets and Signes. Secondly, by knowing the ftrength, fortitude or debility of the Planets,Significators,and a well poyiing of them and their alpe&s and feverall mixtures, in your judgment.（《Christian Astrology》·尊贵、接纳与象征星）
+2. Reception is when two Planets that are fignificators in any Qjieftion or matter, are in each others dignity 5 as © in V * and cf in SI 5 here is reception of thefe two Planets by Hou¬ les j and certainly this is the ftrongeft and belt of all recepti¬ ons. It may be by triplicity terme or face,or any effentiall digJ（《Christian Astrology》·尊贵、接纳与象征星）
+3. The ufe of this is much * for many times when as the effect¬ ing of a matter is denyed by the APpe&s, or when the fignifi- cators have no Alpeft to each other, or when it feemes very doubtfull what its promiled by □ or cP of the fignificators* yet if mutuall Reception happen betwixt the principall figni¬ ficators, the thing is brought to pafle, and that without any great trouble, and fiiddenly to the content of both parties.（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 

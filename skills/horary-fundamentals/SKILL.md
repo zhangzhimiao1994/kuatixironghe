@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Caufi s/Travel u Irft,the caules moving to travell are taken from tfie Planet® who are Significators of Journeys: Secondly, from the fig- nification of the Houfes in which the Planets are pofited : I ac^ quainted you before, the Planets dignified Matters and PerfonSj wherefore if thofe Planets that defign travell are conjoyned to ft , or are in his eflentiall Dignities, or if ft himlelfe be Sig- nificatorfiie Ihewes the caule of Travell to proceed from Matters or men Saturnine, viz.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
-2. it acquaints him how to erect a figure of heaven, bow therein to place the Planets, how to rectifie^ their motions to the hour of his Figure*, it unfolds the nature of the Houfes, of the Planets, of the Signes of the Zodiack, their divifion, and fubdivifton,their feverallproperties,terms of Art, and whatever elfe is fit for the Learner to know before he enter %p on judgment: unto whom and every one that will be ftudioustbis way, I giverheje cautions.1 .（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
-3. The Lord of the feventh in the twelfth* a Stranger, envious a falfe perfon* and inthralled, incumbred or oppreffed with poverty* and hath no riches 5 wherefore he hath vifited many Regions* as fome Enemy or Beggar doth*and he joyeth in it; judge his quality by the Signe and Place* and commix all thefe with the other teftinionies of the Signes and Planets.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+1. aforefaid Meridian and Horizon 5 fo the whole Heaven is di¬ vided into twelve equall parts, which the Aftrologers call Houfes or, Manfions, taking their beginning from the Eaft.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+2. THe whole Zodiack is divided into twelve equal! parts, which we call Signes, and give them the names of living Grea-（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+3. THe Sun is placed in the middle of all the Planets, and is Sol} ' called amongft the Ancients, both Poets and Hiilorians,（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 

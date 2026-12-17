@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. or fhortnefie of the querents life if time give you leave * fee if（《Christian Astrology》·第一宫：问者本人与生命）
-2. bereave the querent of Life ere the Marriage, or the qutfiled hath（《Christian Astrology》·第一宫：问者本人与生命）
-3. the firft doth (ignifie the life and body of the querent, and not（《Christian Astrology》·第一宫：问者本人与生命）
+1. Of the firfl Houfe and its fignification. The fird houfe, which containeth all that part of Heaven' &otn the line where the figure one ftandeth, until! the figure- two, where the fecond houfe bcginneth. >（《Christian Astrology》·第一宫：问者本人与生命）
+2. It hath fignification of the life of man,of the ftature, colour, complexion* forme and fhape of him that propounds the Que- dion, or is borne } in Eclipfes and great Con junctions, and sipon the © his annuall ingreffe into T $ it fignifieth the Com¬ mon people, or generall State of that Kingdome where the Fi~ gure is ere&ed.（《Christian Astrology》·第一宫：问者本人与生命）
+3. And as it is the firfl houfe, it reprefents the head and face of man, fo that if either T? or ^3 be in this houfe, cither at the（《Christian Astrology》·第一宫：问者本人与生命）
 
 ## I：核心解释
 

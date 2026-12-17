@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Herein you muft confider the Planet or Planets promifing Wealth j d in our Scheame being Lord of the* fecond houfe and of ® is the Planet we muft principal ly confider 5 for in the fecond houfe you finde no Planet* as he is Lord of the fecond（《Christian Astrology》·Book II·第二宫）
-2. and placed in the afeendant, he intimates an eftate to be got by the Q uerents owne induftry, and becaufe the Significator of the thing demanded is pofited in the afcestdant, it argues that an eftate or increafe thereof would come fomewhat eafily or with leffe labour then expe&ed（《Christian Astrology》·Book II·第二宫）
-3. nification of the thing demanded* viz. Wealth and Riches.（《Christian Astrology》·Book II·第二宫）
+1. Hoever interrogates, be his Condition what it will be. Kings Noble, Pricft or Layman^ the Afcendant, the Lord thereof and the 2> are his ftgnificators : and（《Christian Astrology》·第二宫：财帛与所有物）
+2. Confider the Signe afcending on the Culp of the feeond Houfe, the Lord thereof, the Planet or Planets therein pofited, or afpe&ing the Lord of that houfe or Gulp thereof; the Part of Fortunes the Signe and place of Heaven where it is placed,（《Christian Astrology》·第二宫：财帛与所有物）
+3. If the Lord of the Afcendant, or the 2> , and Lord of the fe¬ cund houfe, viz. of Subftance, be corporally joyned together*（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
