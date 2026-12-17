@@ -22,4 +22,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T23:30:00+08:00	a521ac8	horary-house-3-brethren	77.28	79.14	keep	R	d8 4.2->5.0	manual R; same prompts
 2026-12-17T23:30:00+08:00	a521ac8	horary-judgement-method	79.14	77.52	revert	R	d8 5.0->4.3	manual R; same prompts
 2026-12-18T07:10:00+08:00	9d10413	horary-dignities-significators	76.82	78.21	keep	R	d8 4.0->4.6	manual source-anchored R fix; same prompts
-2026-12-18T07:20:00+08:00	PENDING	horary-house-2-riches	78.21	78.91	keep	R	d8 4.6->4.9	manual source-anchored R fix; same prompts
+2026-12-18T07:20:00+08:00	399292f	horary-house-2-riches	78.21	78.91	keep	R	d8 4.6->4.9	manual source-anchored R fix; same prompts
