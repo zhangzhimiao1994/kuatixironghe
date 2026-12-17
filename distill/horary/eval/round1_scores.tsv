@@ -1,7 +1,7 @@
 commit	skill	d8_before	d8_after	score_before	score_after	delta	keep
-PENDING	horary-fundamentals	2.6	3.2	73.57	74.96	+1.39	keep
-PENDING	horary-dignities-significators	2.8	2.9	74.03	74.26	+0.23	keep
-PENDING	horary-judgement-method	3.4	4.8	75.42	78.68	+3.25	keep
-PENDING	horary-house-1-life	3.6	3.6	75.89	75.89	+0.00	keep
-PENDING	horary-house-2-riches	2.9	3.2	74.26	74.96	+0.70	keep
-PENDING	horary-house-3-brethren	3.1	4.2	74.73	77.28	+2.56	keep
+d91cf49	horary-fundamentals	2.6	3.2	73.57	74.96	+1.39	keep
+d91cf49	horary-dignities-significators	2.8	2.9	74.03	74.26	+0.23	keep
+d91cf49	horary-judgement-method	3.4	4.8	75.42	78.68	+3.25	keep
+d91cf49	horary-house-1-life	3.6	3.6	75.89	75.89	+0.00	keep
+d91cf49	horary-house-2-riches	2.9	3.2	74.26	74.96	+0.70	keep
+d91cf49	horary-house-3-brethren	3.1	4.2	74.73	77.28	+2.56	keep
