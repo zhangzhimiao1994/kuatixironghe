@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. On the essence of specific properties, the forms of gifts from the planets, and the（《Picatrix》·Picatrix·天体运动、列国分配与行星特性）
-2. 1376In medieval astrology, different planets were thought to oversee different nations; Venus was often linked to the Arabs（《Picatrix》·Picatrix·天体运动、列国分配与行星特性）
-3. regarding the science of talismans, images, occult properties, the actions of the planets, the actions of（《Picatrix》·Picatrix·天体运动、列国分配与行星特性）
+1. 535The five planets known to the ancients: Mercury, Venus, Mars, Jupiter, and Saturn.（《Picatrix》·Picatrix·天体运动、列国分配与行星特性）
+2. They said that the sphere of Saturn is a dusty red, like the color of a ruby; the sphere of Jupiter is a dusty white; the sphere of Mars is yellow, green, and red, like the color of red gold; the sphere of the Sun is a dusty gilded color; the sphere of Venus is a gilded red; the sphere of Mercury is a mixture of all colors; and the sphere of the Moon is green, white, and spotted.（《Picatrix》·Picatrix·天体运动、列国分配与行星特性）
+3. Among its engravings for repelling beetles: carve the image of a beetle on an agate bezel during the hour of the Sun while it is in its exaltation, with Saturn at seventeen degrees of Aquarius, Mercury at twenty-eight degrees of Gemini, the Moon at two degrees of Cancer, and Mars at the last degree of Libra.（《Picatrix》·Picatrix·天体运动、列国分配与行星特性）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·天体运动、列国分配与行星特性」所管的主题：天体运动、国度分配、行星特性与礼物。

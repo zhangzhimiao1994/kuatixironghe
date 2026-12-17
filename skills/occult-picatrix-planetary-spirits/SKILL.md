@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. for the use of animal parts, toxic substances, and invocations to planetary intelligences. These elements（《Picatrix》·Picatrix·行星、灵体与宇宙对应）
-2. precision required to capture planetary “spirits” within physical objects.（《Picatrix》·Picatrix·行星、灵体与宇宙对应）
-3. incense, and speaks this invocation, his planetary spirit1335 shall clothe him, his needs in the world shall（《Picatrix》·Picatrix·行星、灵体与宇宙对应）
+1. 535The five planets known to the ancients: Mercury, Venus, Mars, Jupiter, and Saturn.（《Picatrix》·Picatrix·行星、灵体与宇宙对应）
+2. They said that the sphere of Saturn is a dusty red, like the color of a ruby; the sphere of Jupiter is a dusty white; the sphere of Mars is yellow, green, and red, like the color of red gold; the sphere of the Sun is a dusty gilded color; the sphere of Venus is a gilded red; the sphere of Mercury is a mixture of all colors; and the sphere of the Moon is green, white, and spotted.（《Picatrix》·Picatrix·行星、灵体与宇宙对应）
+3. Among its engravings for repelling beetles: carve the image of a beetle on an agate bezel during the hour of the Sun while it is in its exaltation, with Saturn at seventeen degrees of Aquarius, Mercury at twenty-eight degrees of Gemini, the Moon at two degrees of Cancer, and Mars at the last degree of Libra.（《Picatrix》·Picatrix·行星、灵体与宇宙对应）
 
 ## I：核心解释
 

@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. according to thefe qualities the Elements of Fire and Earth are（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
-2. is accounted watery ) feeing, as if it were Earth, it attractsto.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
-3. the Celeftiall Earth is there without the grof «nefs of. Water :（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
+1. Of the fecond Order are Elements that are compounded, changeable,and impure,yet fuch as may by art be reduced to their pure fimplicity, whofe vertue, when they are thus reduced to their fimplicity, doth above all things perfect all occult, and common operations of nature : and thefe are the foundation of the whole naturall Magick.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
+2. Iis now manifeft that the occult properties in things are not from the nature of the Elements; but infufed from above, hid from our fenfes , and fearce at laft known by our reafon, which indeed come from the Life, and the Spirit of the World, through the rayes of the Stars: and can no otherwife but by-experience, and conjeGture be enquired into by us.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
+3. to have power to be made the Son of God, and to be united to him: but man being united to God, all things which are in man, are united, eipecially his minde, then his fpirits and animal powers, and vegetative fa- culty; and the Elements are to the matter, drawing with it felt even the body, whofe form it hath been, leading it forth into a-better condition, and anheavenly nature, even untill it be glorified into Immortality.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 
 ## I：核心解释
 

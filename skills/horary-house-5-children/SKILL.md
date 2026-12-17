@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Native will dye without having Children, [or if any be borne, . they dye（《Christian Astrology》·第五宫：子女、使者与宴乐）
-2. eighth, or in a bad afield of the In fort urns, fils the Children, &c.（《Christian Astrology》·第五宫：子女、使者与宴乐）
-3. Children male and female. Gifts y curious dpfarell, Banquets, Playes,（《Christian Astrology》·第五宫：子女、使者与宴乐）
+1. Behold alfo the Difpofition or application of that Planet to whom the Part of Children is dire&ed, before the d of the Lord of the fifth with the Lord of the afeendant, in the afeen- dant or in-the fifth houfe, becaufe about that time will be the timeof birth, See aif5 when the Sigvificator of the Qjieftion dotfei doth change his forme, viz.（《Christian Astrology》·第五宫：子女、使者与宴乐）
+2. for llanos s, ml of heaven at time of ere&ing your Scheame, and take any evilL afpeft of the Lord of the fixth, eighth or twelfth, be he what Planet he will., to be an affticfion,if he have- a or eP to the Lord of the ^fifth^ or Lord of the afcendant, or the D .（《Christian Astrology》·第五宫：子女、使者与宴乐）
+3. The Lord of the afcendant^or Lord of the fifth houfe afpe&- i?-ig a Planet in an Angle with reception, and rendring up his vertue unto him ; if the D bein reception with any Planet in an Angle, that is, effentially Fortified,'elie not; for accidental!（《Christian Astrology》·第五宫：子女、使者与宴乐）
 
 ## I：核心解释
 

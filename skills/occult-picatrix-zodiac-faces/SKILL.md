@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. 873The “faces” or decans are 10-degree subdivisions of the zodiac signs, here used as specific windows of planetary power.（《Picatrix》·Picatrix·黄道面与度数图像）
-2. On the images of the degrees13, their effects（《Picatrix》·Picatrix·黄道面与度数图像）
-3. who said: a) In the first face Face: “Wajh,” another term for a decan, the 10-degree subdivision of a sign.（《Picatrix》·Picatrix·黄道面与度数图像）
+1. >857 > ...concerning images belonging to the individual signs of the zodiac, which are constructed against the infirmities > of the individual members of the human body: An image against the infirmities > of the stone858: Hermes Trismegistus said in the book on images for the stone, > where he placed each and every image and property for any member of the > human body, constructed under the faces of the signs.（《Picatrix》·Picatrix·黄道面与度数图像）
+2. These images shift and move from one zodiac sign to another; thus, this characteristic is not inherent to the nature of the sphere, particularly in the Zodiac Belt Zodiac Belt: “mintaqat al-buruj,” the path of the sun and planets., because they move one degree every hundred years.（《Picatrix》·Picatrix·黄道面与度数图像）
+3. Since we have mentioned this, let us connect what we have stated with the “Columns” required for the works of the faces of the signs, according to the correspondence of their images mentioned in the second treatise: The first of these is ❊ Aries ❊.（《Picatrix》·Picatrix·黄道面与度数图像）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·黄道面与度数图像」所管的主题：黄道面、度数图像与印度学派。

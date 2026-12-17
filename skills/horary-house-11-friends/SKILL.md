@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Eleventh Houfe, viz. Houle of Friends, Hope, Subftance of Kings.（《Christian Astrology》·第十一宫：朋友、希望与议会）
-2. bnt indifferency or moderate F riendfhip, or littie hope or ex¬（《Christian Astrology》·第十一宫：朋友、希望与议会）
-3. encreafe of Eftate, new and eminent Friends of great account, of ® .（《Christian Astrology》·第十一宫：朋友、希望与议会）
+1. The eleventh House, and thole Qu esti- o ns properly belonging unto it It is the Houfe ofFriends> Hope, Substance of Kings.（《Christian Astrology》·第十一宫：朋友、希望与议会）
+2. , „ , ,l' When no Planet is converfant in the firft or eleventh, the Lord of the eleventh muft be confidered, whether he be a good Planet,ftrong or weak j whether ill by nature,or but of a mean fignification; according to his nature muft you judge of the na- tureof his Friends.（《Christian Astrology》·第十一宫：朋友、希望与议会）
+3. in the eleventh promijes no faithful!Frlends y ® in the eleventh give* ■ fowerfull Friends y 9 imbe eleventh procures Friends for Womens fakes y 9 in the eleventh notes many Friends > 2> in the eleventh makes the Na-■ five fnowne to.many ^ yet gives few Friends♦.（《Christian Astrology》·第十一宫：朋友、希望与议会）
 
 ## I：核心解释
 

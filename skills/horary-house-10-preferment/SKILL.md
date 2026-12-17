@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. generall Bufineffe, gives Preferment and Honour by Learning,（《Christian Astrology》·第十宫：官禄、名誉与升迁）
-2. profit arifing by Office or Preferment y Hope yCom forty Promotion by com¬（《Christian Astrology》·第十宫：官禄、名誉与升迁）
-3. Of Government, Office, Dignity, Preferment, or any place of Command（《Christian Astrology》·第十宫：官禄、名誉与升迁）
+1. The afeendant and $ are for the querent, the tenth houfe for the Office or place of preferment he expe&s.（《Christian Astrology》·第十宫：官禄、名誉与升迁）
+2. 7 & In the tenth boufe in a noSurnall Geniturty in a mafckline Signe7 in bis owns or X bis boufey maizes dangerous perfonSy oft deceived^ yet notwithstanding they become GovernourSy Lieutenant Sy Cap t cine Sy Go- vernms of Provinces and Cities y~ men terrible in all places where they "h in the tenth, never fuffen the Native to enjoy his Honours longy hut calls him doxvnc headlongy when it*s leaft expelled y and once dejefteit7 the Native riftrno mo re to Prefermenti.（《Christian Astrology》·第十宫：官禄、名誉与升迁）
+3. to V, gives the greateft preferment mortals in this worid cbtaine, it muft afford fome new acqui- finen of repute, honour office, magiftracy, emolument and thriving in Pi okiItjh^ 8tc.（《Christian Astrology》·第十宫：官禄、名誉与升迁）
 
 ## I：核心解释
 

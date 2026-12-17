@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. .. If you find in the fourth houfe the two Infer tunes, very pd- Houfe or land（《Christian Astrology》·第四宫：父母、土地与家宅）
-2. A4'Flatlet in If'both the Lords, viz. of the iiril and feventh, be in the（《Christian Astrology》·第四宫：父母、土地与家宅）
-3. third, from Kinred • in the fourth? from Father? or by Lands, &c. in the（《Christian Astrology》·第四宫：父母、土地与家宅）
+1. © and in cf' in a iBafcnline Signe, few the dignity of the Fither, but ihort life to the Mother, and that before the Father © or the Lord of the fourth being peregrine in the twefth, fewes-a Father of a very low condition :® in cf with t?（《Christian Astrology》·第四宫：父母、土地与家宅）
+2. but if you would goe to fpeak with the Father, you muft take the Lord of the fourth 5 if with the Mother, the Lord of the tenth; if the Father would fpeak with his Child, the Lord of the fifth, and fo in the reft ; vary your rule and it ferves for all.（《Christian Astrology》·第四宫：父母、土地与家宅）
+3. whole Goods, or to whom the thing miffing* or loft* or enquired after, did appertaine ; if the* Goods be the Querents owne Commodity,then fee to the Lord of the ftcond ; if it belong to his Brother or Sifter, then have regard to the Lord of the fourth 5 if to the Father, the Lord of the fifth y if to the Mother, the Lord of the eleventh, &c.（《Christian Astrology》·第四宫：父母、土地与家宅）
 
 ## I：核心解释
 

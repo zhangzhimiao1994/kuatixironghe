@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. to make images.” 12-13 The talisman maker necessarily requires the assistance of the signs. 15-16 Beware with all your effort of（《Picatrix》·Picatrix·护符、图像与魔法操作）
-2. to him, for his desire was a talisman to extract treasures. The figure carried him to a place no one had（《Picatrix》·Picatrix·护符、图像与魔法操作）
-3. The meaning of “talisman” is that it is built upon celestial persons（《Picatrix》·Picatrix·护符、图像与魔法操作）
+1. Among the motivations that moved me to research the secrets of talismans397 is that in the bloom of my youth, I saw the virtuous Ptolemy398 saying in his famous book The Fruit: “The images in the world of composition are submissive to celestial images.”399 The words of the sages testify by consensus that the stars possess powers according to their natural habits.（《Picatrix》·Picatrix·护符、图像与魔法操作）
+2. Note: The Latin Picatrix presents the talismans in a different order, and adds magic figures not found in the Arabic editions.（《Picatrix》·Picatrix·护符、图像与魔法操作）
+3. He is the author of the Book of Research on the Craft of Talismans, the author of the Great Book of Talismans which he organized into fifty treatises, and the author of the *Book of the Key to the Images of the Degrees and Their Astrological Effects, and the author of the Comprehensive Book on the Astrolabe, in Theory and Practice, which contains over a thousand chapters.（《Picatrix》·Picatrix·护符、图像与魔法操作）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·护符、图像与魔法操作」所管的主题：护符、图像、刻象与操作条件。

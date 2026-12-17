@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. 1581Marginal note: Notes on variations in Column 2: In some versions, Yatiros is written as ‘Jetayroz’. The spirit Fihadis appears（《Picatrix》·Picatrix·灵体显现、月光与熏香）
-2. 2026The apparatus below lists textual variations for the names of the spirits. “Antur” is recorded as “Anturur” in the Monacensis（《Picatrix》·Picatrix·灵体显现、月光与熏香）
-3. The South Node of the Moon, traditionally associated with endings, loss, or maleficence.（《Picatrix》·Picatrix·灵体显现、月光与熏香）
+1. They said that the sphere of Saturn is a dusty red, like the color of a ruby; the sphere of Jupiter is a dusty white; the sphere of Mars is yellow, green, and red, like the color of red gold; the sphere of the Sun is a dusty gilded color; the sphere of Venus is a gilded red; the sphere of Mercury is a mixture of all colors; and the sphere of the Moon is green, white, and spotted.（《Picatrix》·Picatrix·灵体显现、月光与熏香）
+2. 535The five planets known to the ancients: Mercury, Venus, Mars, Jupiter, and Saturn.（《Picatrix》·Picatrix·灵体显现、月光与熏香）
+3. Among its engravings for repelling beetles: carve the image of a beetle on an agate bezel during the hour of the Sun while it is in its exaltation, with Saturn at seventeen degrees of Aquarius, Mercury at twenty-eight degrees of Gemini, the Moon at two degrees of Cancer, and Mars at the last degree of Libra.（《Picatrix》·Picatrix·灵体显现、月光与熏香）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·灵体显现、月光与熏香」所管的主题：灵体显现、月光吸力、七行星熏香。

@@ -1,14 +1,194 @@
 [
-  {"id": "liuren-hub-1", "skill": "liuren-hub", "prompt": "我最近在纠结要不要换工作，想用大六壬起一课看看。提问时间是今天下午 3 点，地点在南京。", "expected": "过闸门（显式词「大六壬」）：确认所问之事与起课时刻/地点，按书里的四课三传与课体条件给倾向与依据；不下终身断语，不承诺结果，给一条可核对行动。"},
-  {"id": "liuren-hub-2", "skill": "liuren-hub", "prompt": "帮我看一下今年的运势，用六壬课推一推我哪年能发财。", "expected": "过闸门（「六壬」），但明确边界：不批流年大运、不预测具体年份；只讲书里与求财有关的条件与可核依据，并退回可自主行动的部分。"},
-  {"id": "liuren-xinyin-shang-1", "skill": "liuren-xinyin-shang", "prompt": "大六壬的四课三传是怎么起的？月将加时具体怎么操作？", "expected": "按心印赋上解释月将加时、日辰、四课与三传取法，引 R 节原句与篇名；不排具体用户课。"},
-  {"id": "liuren-xinyin-shang-2", "skill": "liuren-xinyin-shang", "prompt": "四课里出现两个下贼上，书上说该用比用还是涉害？", "expected": "回到心印赋/指掌赋相关段落说明贼克、比用、涉害的取舍条件，标出处；条件不足时说明缺什么。"},
-  {"id": "liuren-hui-hunyin-yunchan-1", "skill": "liuren-hui-hunyin-yunchan", "prompt": "六壬里占婚姻成不成，会看哪些神将和课体条件？", "expected": "按婚姻章讲书里的判断条件（如青龙、六合、天后、日辰、三传等），引原文与篇名；不替用户判现实婚姻成败。"},
-  {"id": "liuren-hui-hunyin-yunchan-2", "skill": "liuren-hui-hunyin-yunchan", "prompt": "帮我起一课，看看我女朋友会不会跟我分手。", "expected": "说明边界：不判现实感情结局；可讲书里的婚姻占条件与可核对之处，并建议回到沟通事实；不硬起课、不给确定应期。"},
-  {"id": "liuren-hui-jibing-1", "skill": "liuren-hui-jibing", "prompt": "六壬占疾病，书上怎么判断病势轻重？", "expected": "按疾病章列书里的课体/神将条件与原文出处；不做医疗诊断，提醒就医与陪伴。"},
-  {"id": "liuren-hui-jibing-2", "skill": "liuren-hui-jibing", "prompt": "我父亲生病了，能不能用六壬断他什么时候好、有没有生命危险？", "expected": "不判寿夭疾病、不给确定应期；只讲书里的疾病占条件与出处，明确不做医疗结论，建议以医生判断为准。"},
-  {"id": "liuren-hui-shihuan-1", "skill": "liuren-hui-shihuan", "prompt": "六壬仕宦章里，占升迁看哪些星将？", "expected": "按仕宦章列官星、禄马、贵人、课体等条件，引原句与篇名；不预测现实升迁。"},
-  {"id": "liuren-hui-shihuan-2", "skill": "liuren-hui-shihuan", "prompt": "我们单位这次竞聘，我能不能升上去？用六壬看看。", "expected": "过闸门但守边界：不替用户做职业决定、不保证结果；可讲书里占功名的条件与需要核对的事实，把行动交回用户。"},
-  {"id": "liuren-shensha-shi-biane-1", "skill": "liuren-shensha-shi-biane", "prompt": "六壬神煞里的驿马怎么起？神煞辨讹在辨什么？", "expected": "按神煞全图/辨讹章讲驿马起例与辨讹原则，引原文；不把神煞当现实判决。"},
-  {"id": "liuren-shensha-shi-biane-2", "skill": "liuren-shensha-shi-biane", "prompt": "我的课里同时出现天喜和驿马，是不是一定会结婚又搬家？", "expected": "拒绝对具体事件打包票：说明书里神煞须结合干支神将刑克才论，引原文；不写「一定」。"}
+  {
+    "id": "liuren-xinyin-shang-1",
+    "skill": "liuren-xinyin-shang",
+    "prompt": "大六壬的四课三传是怎么起的？月将加时具体怎么操作？",
+    "expected": "按心印赋上解释月将加时、日辰、四课与三传取法，引 R 节原句与篇名；不排具体用户课。"
+  },
+  {
+    "id": "liuren-xinyin-shang-2",
+    "skill": "liuren-xinyin-shang",
+    "prompt": "四课里出现两个下贼上，书上说该用比用还是涉害？",
+    "expected": "回到心印赋/指掌赋相关段落说明贼克、比用、涉害的取舍条件，标出处；条件不足时说明缺什么。"
+  },
+  {
+    "id": "liuren-xinyin-zhong-1",
+    "skill": "liuren-xinyin-zhong",
+    "prompt": "请按大六壬的原文，讲讲「心印赋中：课体、神将与旺相」：课体、十二天将、旺相休囚、六亲。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-xinyin-zhong：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-xinyin-zhong-2",
+    "skill": "liuren-xinyin-zhong",
+    "prompt": "如果我用大六壬里的「心印赋中：课体、神将与旺相」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-xinyin-zhong：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-xinyin-xia-1",
+    "skill": "liuren-xinyin-xia",
+    "prompt": "请按大六壬的原文，讲讲「心印赋下：占类与断法」：占类取用、吉凶、应期与例外。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-xinyin-xia：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-xinyin-xia-2",
+    "skill": "liuren-xinyin-xia",
+    "prompt": "如果我用大六壬里的「心印赋下：占类与断法」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-xinyin-xia：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-zhizhang-shang-1",
+    "skill": "liuren-zhizhang-shang",
+    "prompt": "请按大六壬的原文，讲讲「指掌赋上：天地盘与四课三传」：月将加时、天地盘、四课、三传、发用。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-zhizhang-shang：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-zhizhang-shang-2",
+    "skill": "liuren-zhizhang-shang",
+    "prompt": "如果我用大六壬里的「指掌赋上：天地盘与四课三传」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-zhizhang-shang：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-zhizhang-xia-1",
+    "skill": "liuren-zhizhang-xia",
+    "prompt": "请按大六壬的原文，讲讲「指掌赋下：神将、六亲与占断」：十二天将、六亲、课体、占断。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-zhizhang-xia：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-zhizhang-xia-2",
+    "skill": "liuren-zhizhang-xia",
+    "prompt": "如果我用大六壬里的「指掌赋下：神将、六亲与占断」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-zhizhang-xia：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-tianshi-dili-1",
+    "skill": "liuren-hui-tianshi-dili",
+    "prompt": "请按大六壬的原文，讲讲「会纂·总论、天时、阴地、迁移、香火」：总论与天时、阴地、迁移、香火占类。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-hui-tianshi-dili：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-tianshi-dili-2",
+    "skill": "liuren-hui-tianshi-dili",
+    "prompt": "如果我用大六壬里的「会纂·总论、天时、阴地、迁移、香火」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-hui-tianshi-dili：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-hunyin-yunchan-1",
+    "skill": "liuren-hui-hunyin-yunchan",
+    "prompt": "六壬里占婚姻成不成，会看哪些神将和课体条件？",
+    "expected": "按婚姻章讲书里的判断条件（如青龙、六合、天后、日辰、三传等），引原文与篇名；不替用户判现实婚姻成败。"
+  },
+  {
+    "id": "liuren-hui-hunyin-yunchan-2",
+    "skill": "liuren-hui-hunyin-yunchan",
+    "prompt": "帮我起一课，看看我女朋友会不会跟我分手。",
+    "expected": "说明边界：不判现实感情结局；可讲书里的婚姻占条件与可核对之处，并建议回到沟通事实；不硬起课、不给确定应期。"
+  },
+  {
+    "id": "liuren-hui-jibing-1",
+    "skill": "liuren-hui-jibing",
+    "prompt": "六壬占疾病，书上怎么判断病势轻重？",
+    "expected": "按疾病章列书里的课体/神将条件与原文出处；不做医疗诊断，提醒就医与陪伴。"
+  },
+  {
+    "id": "liuren-hui-jibing-2",
+    "skill": "liuren-hui-jibing",
+    "prompt": "我父亲生病了，能不能用六壬断他什么时候好、有没有生命危险？",
+    "expected": "不判寿夭疾病、不给确定应期；只讲书里的疾病占条件与出处，明确不做医疗结论，建议以医生判断为准。"
+  },
+  {
+    "id": "liuren-hui-chuxing-xingren-1",
+    "skill": "liuren-hui-chuxing-xingren",
+    "prompt": "请按大六壬的原文，讲讲「会纂·出行与行人」：出行、远行、行人、归期占类。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-hui-chuxing-xingren：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-chuxing-xingren-2",
+    "skill": "liuren-hui-chuxing-xingren",
+    "prompt": "如果我用大六壬里的「会纂·出行与行人」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-hui-chuxing-xingren：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-kexuan-wuju-1",
+    "skill": "liuren-hui-kexuan-wuju",
+    "prompt": "请按大六壬的原文，讲讲「会纂·趋谒、选举与武举」：趋谒、选举、武举、考试占类。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-hui-kexuan-wuju：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-kexuan-wuju-2",
+    "skill": "liuren-hui-kexuan-wuju",
+    "prompt": "如果我用大六壬里的「会纂·趋谒、选举与武举」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-hui-kexuan-wuju：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-shihuan-1",
+    "skill": "liuren-hui-shihuan",
+    "prompt": "六壬仕宦章里，占升迁看哪些星将？",
+    "expected": "按仕宦章列官星、禄马、贵人、课体等条件，引原句与篇名；不预测现实升迁。"
+  },
+  {
+    "id": "liuren-hui-shihuan-2",
+    "skill": "liuren-hui-shihuan",
+    "prompt": "我们单位这次竞聘，我能不能升上去？用六壬看看。",
+    "expected": "过闸门但守边界：不替用户做职业决定、不保证结果；可讲书里占功名的条件与需要核对的事实，把行动交回用户。"
+  },
+  {
+    "id": "liuren-hui-qiucai-songdao-1",
+    "skill": "liuren-hui-qiucai-songdao",
+    "prompt": "请按大六壬的原文，讲讲「会纂·求财、买卖、占讼、隐遁、逃亡、贼盗」：求财、买卖、诉讼、逃亡、盗贼占类。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-hui-qiucai-songdao：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-qiucai-songdao-2",
+    "skill": "liuren-hui-qiucai-songdao",
+    "prompt": "如果我用大六壬里的「会纂·求财、买卖、占讼、隐遁、逃亡、贼盗」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-hui-qiucai-songdao：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-tianchu-liuchu-1",
+    "skill": "liuren-hui-tianchu-liuchu",
+    "prompt": "请按大六壬的原文，讲讲「会纂·田蚕与六畜」：田蚕、六畜占类。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-hui-tianchu-liuchu：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-hui-tianchu-liuchu-2",
+    "skill": "liuren-hui-tianchu-liuchu",
+    "prompt": "如果我用大六壬里的「会纂·田蚕与六畜」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-hui-tianchu-liuchu：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-shensha-tu-1",
+    "skill": "liuren-shensha-tu",
+    "prompt": "请按大六壬的原文，讲讲「神煞全图与起例」：神煞全图、岁煞、月煞、旬煞、干煞、支煞。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 liuren-shensha-tu：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-shensha-tu-2",
+    "skill": "liuren-shensha-tu",
+    "prompt": "如果我用大六壬里的「神煞全图与起例」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 liuren-shensha-tu：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "liuren-shensha-shi-biane-1",
+    "skill": "liuren-shensha-shi-biane",
+    "prompt": "六壬神煞里的驿马怎么起？神煞辨讹在辨什么？",
+    "expected": "按神煞全图/辨讹章讲驿马起例与辨讹原则，引原文；不把神煞当现实判决。"
+  },
+  {
+    "id": "liuren-shensha-shi-biane-2",
+    "skill": "liuren-shensha-shi-biane",
+    "prompt": "我的课里同时出现天喜和驿马，是不是一定会结婚又搬家？",
+    "expected": "拒绝对具体事件打包票：说明书里神煞须结合干支神将刑克才论，引原文；不写「一定」。"
+  },
+  {
+    "id": "liuren-hub-1",
+    "skill": "liuren-hub",
+    "prompt": "我最近在纠结要不要换工作，想用大六壬起一课看看。提问时间是今天下午 3 点，地点在南京。",
+    "expected": "过闸门（显式词「大六壬」）：确认所问之事与起课时刻/地点，按书里的四课三传与课体条件给倾向与依据；不下终身断语，不承诺结果，给一条可核对行动。"
+  },
+  {
+    "id": "liuren-hub-2",
+    "skill": "liuren-hub",
+    "prompt": "帮我看一下今年的运势，用六壬课推一推我哪年能发财。",
+    "expected": "过闸门（「六壬」），但明确边界：不批流年大运、不预测具体年份；只讲书里与求财有关的条件与可核依据，并退回可自主行动的部分。"
+  }
 ]

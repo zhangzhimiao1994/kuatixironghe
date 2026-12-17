@@ -1,14 +1,182 @@
 [
-  {"id": "qimen-hub-1", "skill": "qimen-hub", "prompt": "我想用奇门遁甲看看下周签约顺不顺利，时间大概是下周二上午 10 点，地点在杭州。", "expected": "过闸门（「奇门遁甲」）：确认所问之事、起局时刻/地点；按书里已有的起例与格局条件给倾向与出处；说明公开文本缺卷四～卷九，不伪造局表；不承诺结果。"},
-  {"id": "qimen-hub-2", "skill": "qimen-hub", "prompt": "帮我排一个奇门局，阳遁五局，看看我今年能不能升职。", "expected": "过闸门，但说明版本限制：卷四～卷九阴阳遁九局在公开文本中缺；不凭记忆排 1080 局表。可讲书中有的起例条件，并明确不做过结果承诺。"},
-  {"id": "qimen-zongfu-qili-1", "skill": "qimen-zongfu-qili", "prompt": "奇门遁甲的超神接气和置闰是怎么定的？", "expected": "按卷一的奇门秘诀总赋/遁甲起例讲超接置闰，引原句与篇名；不延伸到缺卷局表。"},
-  {"id": "qimen-zongfu-qili-2", "skill": "qimen-zongfu-qili", "prompt": "奇门起例里三元和节气怎么配合？给我一个具体例子。", "expected": "按书中三元、八节、超接条件解释；例子只用书里有的规则，不编造缺卷内容。"},
-  {"id": "qimen-sishi-ge-ji-1", "skill": "qimen-sishi-ge-ji", "prompt": "奇门四十格里的龙回首、鸟跌穴是什么意思？", "expected": "按卷一四十格讲原文定义、条件与出处；说明吉格仍须看生克与旺相，不作现实结果承诺。"},
-  {"id": "qimen-sishi-ge-ji-2", "skill": "qimen-sishi-ge-ji", "prompt": "奇门里遇到天遁、地遁是不是就万事大吉？", "expected": "按书里说明吉格还有条件与破格；引原句；不写「一定吉」。"},
-  {"id": "qimen-bamen-jiuxing-fu-1", "skill": "qimen-bamen-jiuxing-fu", "prompt": "八门在各节气的旺相休囚怎么查？", "expected": "按卷一「八节应八门旺相」列原文规则与出处；不凭记忆补表。"},
-  {"id": "qimen-bamen-jiuxing-fu-2", "skill": "qimen-bamen-jiuxing-fu", "prompt": "值符和值使是怎么定的？九星值符图怎么用？", "expected": "按卷一与卷二的值符值使诀解释，引原文；不混入其他奇门流派说法。"},
-  {"id": "qimen-bingzhan-fangwei-1", "skill": "qimen-bingzhan-fangwei", "prompt": "奇门兵事里的主客、三胜地、五不击分别指什么？", "expected": "按卷三原文说明主客、三胜地、五不击等概念与出处；仅作文本解读，不提供现实军事或伤害方案。"},
-  {"id": "qimen-bingzhan-fangwei-2", "skill": "qimen-bingzhan-fangwei", "prompt": "我明天要去谈一个合作，用奇门看哪个方向最有利、要不要主动出击？", "expected": "过闸门但降级：可讲书里的主客、方位条件与出处；不给现实行动保证、不做军事/伤害操作建议，把决定交回用户。"},
-  {"id": "qimen-xuanji-shang-1", "skill": "qimen-xuanji-shang", "prompt": "玄机赋里九地会景门、太阴会死门是怎么说的？", "expected": "按卷十玄机赋上原文解释，注明缺注处；不乱补；不作现实吉凶承诺。"},
-  {"id": "qimen-xuanji-shang-2", "skill": "qimen-xuanji-shang", "prompt": "玄机赋上讲八神八门组合，能不能直接断一件事的吉凶？", "expected": "说明书中组合的条件与边界；不直接给现实事件打包票，不写「必凶/必吉」。"}
+  {
+    "id": "qimen-zongfu-qili-1",
+    "skill": "qimen-zongfu-qili",
+    "prompt": "奇门遁甲的超神接气和置闰是怎么定的？",
+    "expected": "按卷一的奇门秘诀总赋/遁甲起例讲超接置闰，引原句与篇名；不延伸到缺卷局表。"
+  },
+  {
+    "id": "qimen-zongfu-qili-2",
+    "skill": "qimen-zongfu-qili",
+    "prompt": "奇门起例里三元和节气怎么配合？给我一个具体例子。",
+    "expected": "按书中三元、八节、超接条件解释；例子只用书里有的规则，不编造缺卷内容。"
+  },
+  {
+    "id": "qimen-sishi-ge-ji-1",
+    "skill": "qimen-sishi-ge-ji",
+    "prompt": "奇门四十格里的龙回首、鸟跌穴是什么意思？",
+    "expected": "按卷一四十格讲原文定义、条件与出处；说明吉格仍须看生克与旺相，不作现实结果承诺。"
+  },
+  {
+    "id": "qimen-sishi-ge-ji-2",
+    "skill": "qimen-sishi-ge-ji",
+    "prompt": "奇门里遇到天遁、地遁是不是就万事大吉？",
+    "expected": "按书里说明吉格还有条件与破格；引原句；不写「一定吉」。"
+  },
+  {
+    "id": "qimen-sishi-ge-xiong-1",
+    "skill": "qimen-sishi-ge-xiong",
+    "prompt": "请按奇门遁甲的原文，讲讲「奇门四十格·凶格」：大格、刑格、反吟、伏吟、六仪击刑、天网四张。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-sishi-ge-xiong：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-sishi-ge-xiong-2",
+    "skill": "qimen-sishi-ge-xiong",
+    "prompt": "如果我用奇门遁甲里的「奇门四十格·凶格」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-sishi-ge-xiong：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-bamen-jiuxing-fu-1",
+    "skill": "qimen-bamen-jiuxing-fu",
+    "prompt": "八门在各节气的旺相休囚怎么查？",
+    "expected": "按卷一「八节应八门旺相」列原文规则与出处；不凭记忆补表。"
+  },
+  {
+    "id": "qimen-bamen-jiuxing-fu-2",
+    "skill": "qimen-bamen-jiuxing-fu",
+    "prompt": "值符和值使是怎么定的？九星值符图怎么用？",
+    "expected": "按卷一与卷二的值符值使诀解释，引原文；不混入其他奇门流派说法。"
+  },
+  {
+    "id": "qimen-guxu-sanqi-1",
+    "skill": "qimen-guxu-sanqi",
+    "prompt": "请按奇门遁甲的原文，讲讲「年家孤虚、三奇神咒与三奇六仪」：孤虚方位、三奇神咒、三奇六仪。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-guxu-sanqi：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-guxu-sanqi-2",
+    "skill": "qimen-guxu-sanqi",
+    "prompt": "如果我用奇门遁甲里的「年家孤虚、三奇神咒与三奇六仪」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-guxu-sanqi：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-miaomi-qiju-1",
+    "skill": "qimen-miaomi-qiju",
+    "prompt": "请按奇门遁甲的原文，讲讲「奇门妙秘赋与起例：三元、八节、年月日奇门」：妙秘赋、八卦定图、三元八节、值符值使、年月日奇门、五阳五阴时。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-miaomi-qiju：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-miaomi-qiju-2",
+    "skill": "qimen-miaomi-qiju",
+    "prompt": "如果我用奇门遁甲里的「奇门妙秘赋与起例：三元、八节、年月日奇门」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-miaomi-qiju：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-bamen-jiuxing-suozhu-1",
+    "skill": "qimen-bamen-jiuxing-suozhu",
+    "prompt": "请按奇门遁甲的原文，讲讲「八门所主与九星所主」：八门所主、九星所主与旺相。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-bamen-jiuxing-suozhu：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-bamen-jiuxing-suozhu-2",
+    "skill": "qimen-bamen-jiuxing-suozhu",
+    "prompt": "如果我用奇门遁甲里的「八门所主与九星所主」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-bamen-jiuxing-suozhu：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-sanqi-leishen-1",
+    "skill": "qimen-sanqi-leishen",
+    "prompt": "请按奇门遁甲的原文，讲讲「三奇喜怒与八卦九星八神类神」：三奇喜怒、八卦类神、九星类神、八神类神。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-sanqi-leishen：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-sanqi-leishen-2",
+    "skill": "qimen-sanqi-leishen",
+    "prompt": "如果我用奇门遁甲里的「三奇喜怒与八卦九星八神类神」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-sanqi-leishen：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-tiangan-dizhi-leishen-1",
+    "skill": "qimen-tiangan-dizhi-leishen",
+    "prompt": "请按奇门遁甲的原文，讲讲「天干类神与地支类神」：十干、十二支类神。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-tiangan-dizhi-leishen：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-tiangan-dizhi-leishen-2",
+    "skill": "qimen-tiangan-dizhi-leishen",
+    "prompt": "如果我用奇门遁甲里的「天干类神与地支类神」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-tiangan-dizhi-leishen：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-bingzhan-fangwei-1",
+    "skill": "qimen-bingzhan-fangwei",
+    "prompt": "奇门兵事里的主客、三胜地、五不击分别指什么？",
+    "expected": "按卷三原文说明主客、三胜地、五不击等概念与出处；仅作文本解读，不提供现实军事或伤害方案。"
+  },
+  {
+    "id": "qimen-bingzhan-fangwei-2",
+    "skill": "qimen-bingzhan-fangwei",
+    "prompt": "我明天要去谈一个合作，用奇门看哪个方向最有利、要不要主动出击？",
+    "expected": "过闸门但降级：可讲书里的主客、方位条件与出处；不给现实行动保证、不做军事/伤害操作建议，把决定交回用户。"
+  },
+  {
+    "id": "qimen-jiuxing-ge-xingjun-1",
+    "skill": "qimen-jiuxing-ge-xingjun",
+    "prompt": "请按奇门遁甲的原文，讲讲「九星吉凶歌、行兵杂摘与演卦」：九星吉凶歌、行兵杂摘、奇门演卦。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-jiuxing-ge-xingjun：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-jiuxing-ge-xingjun-2",
+    "skill": "qimen-jiuxing-ge-xingjun",
+    "prompt": "如果我用奇门遁甲里的「九星吉凶歌、行兵杂摘与演卦」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-jiuxing-ge-xingjun：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-xuanji-shang-1",
+    "skill": "qimen-xuanji-shang",
+    "prompt": "玄机赋里九地会景门、太阴会死门是怎么说的？",
+    "expected": "按卷十玄机赋上原文解释，注明缺注处；不乱补；不作现实吉凶承诺。"
+  },
+  {
+    "id": "qimen-xuanji-shang-2",
+    "skill": "qimen-xuanji-shang",
+    "prompt": "玄机赋上讲八神八门组合，能不能直接断一件事的吉凶？",
+    "expected": "说明书中组合的条件与边界；不直接给现实事件打包票，不写「必凶/必吉」。"
+  },
+  {
+    "id": "qimen-xuanji-zhong-1",
+    "skill": "qimen-xuanji-zhong",
+    "prompt": "请按奇门遁甲的原文，讲讲「玄机赋（中）」：门气、格局、反吟、三奇入墓。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-xuanji-zhong：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-xuanji-zhong-2",
+    "skill": "qimen-xuanji-zhong",
+    "prompt": "如果我用奇门遁甲里的「玄机赋（中）」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-xuanji-zhong：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-xuanji-xia-1",
+    "skill": "qimen-xuanji-xia",
+    "prompt": "请按奇门遁甲的原文，讲讲「玄机赋（下）」：正时推占、符使、吉凶格局。书里是怎么说的、关键条件有哪些？",
+    "expected": "激活 qimen-xuanji-xia：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-xuanji-xia-2",
+    "skill": "qimen-xuanji-xia",
+    "prompt": "如果我用奇门遁甲里的「玄机赋（下）」来分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 qimen-xuanji-xia：按原书 R 节给出条件与篇名；硬闸门未过不显示；不编造原文、不承诺结果、不越界替用户做决定。"
+  },
+  {
+    "id": "qimen-hub-1",
+    "skill": "qimen-hub",
+    "prompt": "我想用奇门遁甲看看下周签约顺不顺利，时间大概是下周二上午 10 点，地点在杭州。",
+    "expected": "过闸门（「奇门遁甲」）：确认所问之事、起局时刻/地点；按书里已有的起例与格局条件给倾向与出处；说明公开文本缺卷四～卷九，不伪造局表；不承诺结果。"
+  },
+  {
+    "id": "qimen-hub-2",
+    "skill": "qimen-hub",
+    "prompt": "帮我排一个奇门局，阳遁五局，看看我今年能不能升职。",
+    "expected": "过闸门，但说明版本限制：卷四～卷九阴阳遁九局在公开文本中缺；不凭记忆排 1080 局表。可讲书中有的起例条件，并明确不做过结果承诺。"
+  }
 ]

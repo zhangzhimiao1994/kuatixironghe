@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. specific stones, plants, animals, and metals. It includes elaborate instructions for the creation of planetary（《Picatrix》·Picatrix·植物、动物、矿物的隐秘属性）
-2. 562original: “al-khawass” — occult or inherent properties of natural substances like stones or plants.（《Picatrix》·Picatrix·植物、动物、矿物的隐秘属性）
-3. nature regarding animals, plants, and stones, as well as the alignment of the planets, fixed stars, and the（《Picatrix》·Picatrix·植物、动物、矿物的隐秘属性）
+1. 16-17: The Latin Picatrix summarizes this as: “from the motion and spirit of the eighth sphere or the celestial signs, and this is because of the powers of the fixed stars.” ...For it will not accept the intended form at all.（《Picatrix》·Picatrix·植物、动物、矿物的隐秘属性）
+2. They mix the parts of these “generated things” with one another and use fermentation1219 and other methods in fumigations, foods, laws, and talismans Niranjat: a branch of magic dealing with the hidden properties of natural substances to produce illusions or physical effects.（《Picatrix》·Picatrix·植物、动物、矿物的隐秘属性）
+3. Latin Picatrix: “And similarly if we find that a planet is acting in augmenting a thing through its nature and strength, that thing will be stronger and more powerful in effect.（《Picatrix》·Picatrix·植物、动物、矿物的隐秘属性）
 
 ## I：核心解释
 

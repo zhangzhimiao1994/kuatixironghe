@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Death of people, Dowry or Joynture of the Wife, ESiate of Women,（《Christian Astrology》·第八宫：死亡、嫁妆与债务）
-2. afflitted befiaes, &c. (hewes violent death: But if he be not naturally a- ■（《Christian Astrology》·第八宫：死亡、嫁妆与债务）
-3. your Significators, and not pronounce death rafhly. If the 3) be befieged（《Christian Astrology》·第八宫：死亡、嫁妆与债务）
+1. The Moon transferring the light and influence of the Lord of the afcendant to the Lord of the eighth, brings ufiially death : fo alfo when the Lord of the eighth is in the afcendant,the Lord of ^the afcendant and the Moon being both affli&ed: It alfo proves fatal!（《Christian Astrology》·第八宫：死亡、嫁妆与债务）
+2. Whit manner af death the Queretfhall d*yt- In this manner of judgment obferve the Lord of the eighth^ if he be therein pofited, or what Planet is neereft to the cufp of the houfe, and hath Dignities therein * for you muft take fig- nification of the quality of death from either of thefe, or from that Planet who affli&s the Lord of the afcendant, and have D'gnitics in the eighth : If the Planet fignifying death is either $.（《Christian Astrology》·第八宫：死亡、嫁妆与债务）
+3. Secondly* both the Luminaries udfor Mated by h and d fio that the one cf the Bights, and one of the If oh tunes be in a violent Signe, ■ or • with a violent fixed Star, Portend a violent death.;- If loth the Luminaries belaffliffcd onely of one of the Infortunes, the" other Infor time beingimfedi4 edcor pofitted -fa aviolent Signe5 andhaving*: Dignity mtbe eighth ft threatens violent death* * An LtttroduStion to Nativities.（《Christian Astrology》·第八宫：死亡、嫁妆与债务）
 
 ## I：核心解释
 

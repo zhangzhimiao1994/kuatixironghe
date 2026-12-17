@@ -1,0 +1,7 @@
+commit	skill	d8_before	d8_after	score_before	score_after	delta	keep
+PENDING	occult-picatrix-wisdom-magic	3.4	4.4	75.42	77.75	+2.32	keep
+PENDING	occult-picatrix-human-macrocosm	4.0	5.8	76.82	81.00	+4.18	keep
+PENDING	occult-picatrix-talismans	4.2	4.8	77.28	78.68	+1.39	keep
+PENDING	occult-agrippa-elements	3.4	5.0	75.42	79.14	+3.72	keep
+PENDING	occult-agrippa-planetary-virtues	4.7	5.2	78.44	79.61	+1.16	keep
+PENDING	occult-hub	5.2	5.2	79.61	79.61	+0.00	keep

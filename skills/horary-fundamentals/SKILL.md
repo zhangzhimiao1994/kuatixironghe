@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. the bodies or afpeCts of the good or ill Planets, or to their onsmop forc^（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
-2. unfolds the nature of the Houfes, of the Planets, of the Signes of the（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
-3. In the Zodiack he hath two of the twelve Signs for his Hou- zj ur s'（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+1. Caufi s/Travel u Irft,the caules moving to travell are taken from tfie Planet® who are Significators of Journeys: Secondly, from the fig- nification of the Houfes in which the Planets are pofited : I ac^ quainted you before, the Planets dignified Matters and PerfonSj wherefore if thofe Planets that defign travell are conjoyned to ft , or are in his eflentiall Dignities, or if ft himlelfe be Sig- nificatorfiie Ihewes the caule of Travell to proceed from Matters or men Saturnine, viz.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+2. it acquaints him how to erect a figure of heaven, bow therein to place the Planets, how to rectifie^ their motions to the hour of his Figure*, it unfolds the nature of the Houfes, of the Planets, of the Signes of the Zodiack, their divifion, and fubdivifton,their feverallproperties,terms of Art, and whatever elfe is fit for the Learner to know before he enter %p on judgment: unto whom and every one that will be ftudioustbis way, I giverheje cautions.1 .（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+3. The Lord of the feventh in the twelfth* a Stranger, envious a falfe perfon* and inthralled, incumbred or oppreffed with poverty* and hath no riches 5 wherefore he hath vifited many Regions* as fome Enemy or Beggar doth*and he joyeth in it; judge his quality by the Signe and Place* and commix all thefe with the other teftinionies of the Signes and Planets.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 

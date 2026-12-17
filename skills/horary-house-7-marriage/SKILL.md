@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. lord of the feventh houfe. then hath the party Jofl the thing or（《Christian Astrology》·第七宫：婚姻、诉讼与对手）
-2. the feventh houfe generally hath fignification of the Artift.（《Christian Astrology》·第七宫：婚姻、诉讼与对手）
-3. d* in the Signe of the feventh Houfe, (he is newly conceived to other tefii-（《Christian Astrology》·第七宫：婚姻、诉讼与对手）
+1. Seventh Houfe Hath figmficatm in Marriagesff Women, Partmrfbip, Law-faitt, Worraigne affairesy publichJLnemies, tbefts, Rapines, all mannet of Wars,&^Seditms.（《Christian Astrology》·第七宫：婚姻、诉讼与对手）
+2. The Lord of the feventh in the twelfth* a Stranger, envious a falfe perfon* and inthralled, incumbred or oppreffed with poverty* and hath no riches 5 wherefore he hath vifited many Regions* as fome Enemy or Beggar doth*and he joyeth in it; judge his quality by the Signe and Place* and commix all thefe with the other teftinionies of the Signes and Planets.（《Christian Astrology》·第七宫：婚姻、诉讼与对手）
+3. Benefices or Church-livings, no* turall Honefty or Morality• J Noble f mles, bafhfull, humane, Prelates os Churchmen, Biftops, Cardinals, Presbyters^ Lawyers,Judges,Advocates, Noblemen, Rich men, G*vernours of Provinces, Townes or, t Cities, Gentlemen, 'd" fign: fieth In ‘<4 556 An Introdntfim to Nativities.（《Christian Astrology》·第七宫：婚姻、诉讼与对手）
 
 ## I：核心解释
 

@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Of the fixt Houfe, and its queftions, viz. of SicknefTe, Servants^（《Christian Astrology》·第六宫：疾病、仆役与小牲畜）
-2. twelfth her Sickneffe and'Servants, the firft Houfe her Sweet¬（《Christian Astrology》·第六宫：疾病、仆役与小牲畜）
-3. ed Signet, the Natives Servants f tove jfbeeves, unfaithfnlly&c. a for*（《Christian Astrology》·第六宫：疾病、仆役与小牲畜）
+1. The eleventh House, and thole Qu esti- o ns properly belonging unto it It is the Houfe ofFriends> Hope, Substance of Kings.（《Christian Astrology》·第六宫：疾病、仆役与小牲畜）
+2. of ^ for the Cufp of the third houfe 5 fo then your Culps of houses ftand thus: Tenth houfe 28 s.（《Christian Astrology》·第六宫：疾病、仆役与小牲畜）
+3. Ifh bs in the firft degree of and any Planet in the firft degree degree of SI , there being now the diftance of an hundred and twenty degrees, they behold each other with a Irine Afpe& j and this doth denote Unity, Concord and Friendftup.（《Christian Astrology》·第六宫：疾病、仆役与小牲畜）
 
 ## I：核心解释
 

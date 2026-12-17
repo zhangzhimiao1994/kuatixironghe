@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. (٣١) Talismans made with fixed stars are longer-lived than talismans made with wandering planets.（《Picatrix》·Picatrix·范畴、自然等级与恒星合相）
-2. omitted in some versions（《Picatrix》·Picatrix·范畴、自然等级与恒星合相）
-3. minutes and two seconds of it. In it is made the turning of the hearts of kings, nobles, and brothers, and in it are made talismans（《Picatrix》·Picatrix·范畴、自然等级与恒星合相）
+1. Among the motivations that moved me to research the secrets of talismans397 is that in the bloom of my youth, I saw the virtuous Ptolemy398 saying in his famous book The Fruit: “The images in the world of composition are submissive to celestial images.”399 The words of the sages testify by consensus that the stars possess powers according to their natural habits.（《Picatrix》·Picatrix·范畴、自然等级与恒星合相）
+2. These are what you see imagined through the grouping or separation of the fixed stars, such as the images of the zodiac signs themselves, and other figures like the Dog, the Bear, the Eagle, the Hen, and others.（《Picatrix》·Picatrix·范畴、自然等级与恒星合相）
+3. Another group says that the images of the degrees are the very essence of the science of the stars and the cause of all existence...（《Picatrix》·Picatrix·范畴、自然等级与恒星合相）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·范畴、自然等级与恒星合相」所管的主题：范畴、自然等级、恒星合相与图像。

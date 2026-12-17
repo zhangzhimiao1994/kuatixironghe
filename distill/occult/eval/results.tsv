@@ -5,3 +5,9 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T20:10:00+08:00	cea84b5	occult-agrippa-elements		75.42	baseline	all	d8 3.4	dim8 independent-subagent; pair judges pending
 2026-12-17T20:10:00+08:00	cea84b5	occult-agrippa-planetary-virtues		78.44	baseline	all	d8 4.7	dim8 independent-subagent; pair judges pending
 2026-12-17T20:10:00+08:00	cea84b5	occult-hub		79.61	baseline	all	d8 5.2	dim8 independent-subagent; pair judges pending
+2026-12-17T20:15:00+08:00	PENDING	occult-picatrix-wisdom-magic	75.42	77.75	keep	d8/R	d8 3.4->4.4	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	occult-picatrix-human-macrocosm	76.82	81.00	keep	d8/R	d8 4.0->5.8	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	occult-picatrix-talismans	77.28	78.68	keep	d8/R	d8 4.2->4.8	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	occult-agrippa-elements	75.42	79.14	keep	d8/R	d8 3.4->5.0	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	occult-agrippa-planetary-virtues	78.44	79.61	keep	d8/R	d8 4.7->5.2	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	occult-hub	79.61	79.61	keep	d8/R	d8 5.2->5.2	dim8 independent-subagent re-eval; same 6-skill sample

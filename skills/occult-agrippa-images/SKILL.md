@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. . Chap.35.How [ome artificiall things,as Images, Seals,and [uch like,（《Three Books of Occult Philosophy》·Agrippa·图像、护符与天体美德）
-2. blances, Images, and feals, and his prefident intelligences, and（《Three Books of Occult Philosophy》·Agrippa·图像、护符与天体美德）
-3. facred names, figures, Characters, and feals, which contempla-（《Three Books of Occult Philosophy》·Agrippa·图像、护符与天体美德）
+1. Which ancient wife men confidering, fuch as laboured much in the finding out of the occult prcperties of things, did fet down in writing the images of the Stars, their figures, Seals, Marks, Characters, fuch as nature her felf did defcribe by the rayes of the Stars, in thefe infertour bodies, fome in ftones,fome in Plants, and joynts,and knots of boughs, and fome in divers members of Animals.（《Three Books of Occult Philosophy》·Agrippa·图像、护符与天体美德）
+2. Of tbe Images of Jupiter, Rom the operations of Pupirer,they made for prolongation of life, an Image, in the hour of Fupiter, Jnpiter being in his exaltation fortunately afcending,in a clear and white ftone; whofe figure was a man crowned, cloathed with garments of a.（《Three Books of Occult Philosophy》·Agrippa·图像、护符与天体美德）
+3. Buc HN that fach images work nothing, unlefs they be fo vivified that either anaturall, or Celeftiall, or Heroicall, or animáfticall, or lemoniacall, or angelicall vertue be ià them, or affiftant to But who can giveafoul to an image, or make a ftone to live, or mettal, or wood, or wax?（《Three Books of Occult Philosophy》·Agrippa·图像、护符与天体美德）
 
 ## I：核心解释
 

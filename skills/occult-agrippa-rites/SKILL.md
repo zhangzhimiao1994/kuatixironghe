@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. tte on the skins of the facrifices ; of which Ceremony 77767! makes（《Three Books of Occult Philosophy》·Agrippa·仪式、器皿、献祭与净化）
-2. beareth the ingrafted power of God ; & this rite is referred to. ec（《Three Books of Occult Philosophy》·Agrippa·仪式、器皿、献祭与净化）
-3. _ deus teltifies in thefe words; faying, The facrifice being ended,（《Three Books of Occult Philosophy》·Agrippa·仪式、器皿、献祭与净化）
+1. together according to the rules of Naturall Philofophy, and Aftronomy : And AZer- curius Trifmegifius writes,that an Image rightly made of cer- tain proper things, appropriated to any one certain Angel, will prefently be animated by that Angel.（《Three Books of Occult Philosophy》·Agrippa·仪式、器皿、献祭与净化）
+2. And Cicero writes that at 7 Pebars Cocks, by their crowing all night, did prefage that the Baotians would obtain victory againft the Lacedamonians: and the reafon is according to the Avgures interpretations, becaufe that bird when he ts beaten is filent,but when he himfelf hath overcome, crows.（《Three Books of Occult Philosophy》·Agrippa·仪式、器皿、献祭与净化）
+3. Yet thefeare not to be underftood of thofe names, which a difagreeing difference of Nations, and divers rites of Nations according to the caufes of places,or education have put upon men ; but thofe which were infpired into every one at his birth, by the very Heaven with the con- jun&ion of Stars,and thofe which the Hebrew Mecubals, and wife men of £gypt long fince taught to draw from the genera- tion of every one.（《Three Books of Occult Philosophy》·Agrippa·仪式、器皿、献祭与净化）
 
 ## I：核心解释
 

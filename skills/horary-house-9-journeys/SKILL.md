@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Religion,ot Godlineffe, Se3s of Religion, Dreames, long Journeys（《Christian Astrology》·第九宫：长途、宗教与梦）
-2. ' $ in the ninthy converts the Native from one Religion to another.（《Christian Astrology》·第九宫：长途、宗教与梦）
-3. k peregrine or anc^ malice,litt-le caring for theChurch or Religion 5 its a foule（《Christian Astrology》·第九宫：长途、宗教与梦）
+1. If the Lord of the ninth, one or other of the quefilers Kinred or dfFrence in Religion, or fome bufie-headed Pileft, or by reafon of fome long Journey to be undertaken by the^##- rent, &c.（《Christian Astrology》·第九宫：长途、宗教与梦）
+2. But if “IP $ or Q> pofifefle th^ ninth or third, the Native proves a good Ghriftian, and a lover of Religion wherein trained up,.（《Christian Astrology》·第九宫：长途、宗教与梦）
+3. long Journeys, Religion, Dreames^ Of a Voyage by Sea, and fuccefe condition they are, idem thereof, 422 What wind he will have, .（《Christian Astrology》·第九宫：长途、宗教与梦）
 
 ## I：核心解释
 

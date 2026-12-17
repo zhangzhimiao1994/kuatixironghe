@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Of the twelft Houfe, viz. Imprifonment, Great Cattle, Witchery,（《Christian Astrology》·第十二宫：监禁、隐藏敌人与大牲畜）
-2. in the twelfth houfe, the Lord of the feventh in the twelfth, reUraint.（《Christian Astrology》·第十二宫：监禁、隐藏敌人与大牲畜）
-3. will be afflitted with perpetuall Sickneffe or Imprifonment. ^（《Christian Astrology》·第十二宫：监禁、隐藏敌人与大牲畜）
+1. In judging this Qneftion, lee firft whether the Lord of the Afcendant, the J> and Lord of the eight Houfe or Planet in the eight houfe be corporally joyned together; or that the 2> Lord of the Alcendant and Lord of the eight are in oppolition either in the eight and lecond, or twelfth and fixt,for thefe are" arguments the party is deceafed,or fick,and very neer death.（《Christian Astrology》·第十二宫：监禁、隐藏敌人与大牲畜）
+2. for llanos s, ml of heaven at time of ere&ing your Scheame, and take any evilL afpeft of the Lord of the fixth, eighth or twelfth, be he what Planet he will., to be an affticfion,if he have- a or eP to the Lord of the ^fifth^ or Lord of the afcendant, or the D .（《Christian Astrology》·第十二宫：监禁、隐藏敌人与大牲畜）
+3. Many times it happens that in fome Country.townes, peo- pie are afraid of Witches j If the Lord of the twelfth be in the fixt when miftrufi is had byany fiich Querent,it's a ilrong argument the fuppofidon is true, that the party is vexed by an evil!（《Christian Astrology》·第十二宫：监禁、隐藏敌人与大牲畜）
 
 ## I：核心解释
 

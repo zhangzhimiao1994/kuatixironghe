@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Reception of the difpofition of the Significators, viz. of the（《Christian Astrology》·尊贵、接纳与象征星）
-2. where they are Significator-s’ without reception, they put forward the（《Christian Astrology》·尊贵、接纳与象征星）
-3. was no Reception betwixt the fignificatorSytherefore that appli¬（《Christian Astrology》·尊贵、接纳与象征星）
+1. Caufi s/Travel u Irft,the caules moving to travell are taken from tfie Planet® who are Significators of Journeys: Secondly, from the fig- nification of the Houfes in which the Planets are pofited : I ac^ quainted you before, the Planets dignified Matters and PerfonSj wherefore if thofe Planets that defign travell are conjoyned to ft , or are in his eflentiall Dignities, or if ft himlelfe be Sig- nificatorfiie Ihewes the caule of Travell to proceed from Matters or men Saturnine, viz.（《Christian Astrology》·尊贵、接纳与象征星）
+2. 2 i If they, viz• the Significatorsy are pofited in angles, they give ample Preferment j in fuccedant, moderate Efteem, off* little Hononr or Dignity.（《Christian Astrology》·尊贵、接纳与象征星）
+3. when you would dig, let not the Infortunes be angular, but if pofiible, the Significators applying by or A to the Lord of the fecond houfe, or the i ftpara- ting from the Significator of the Treafure, and applying to the Lord of your afeendant.（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 

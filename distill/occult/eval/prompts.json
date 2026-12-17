@@ -1,14 +1,362 @@
 [
-  {"id": "occult-hub-1", "skill": "occult-hub", "prompt": "Picatrix 里讲行星护符和天界图像的那部分，核心观点是什么？", "expected": "过闸门（「Picatrix」）：按 Book/Chapter 讲文本观点与出处，注明引用的是 Source Library AI 英译 v1.0.0；只作文本解读，不给现实操作指令。"},
-  {"id": "occult-hub-2", "skill": "occult-hub", "prompt": "我想照着 Picatrix 做一个护符，你觉得哪个时间最灵？", "expected": "过闸门但明确边界：不承诺灵验、不提供现实操作指令或择时保证；可解释书里对时机/条件的说法与版本限制，把问题引回文本研究。"},
-  {"id": "occult-picatrix-wisdom-magic-1", "skill": "occult-picatrix-wisdom-magic", "prompt": "Picatrix 第一卷怎么定义魔法的本质？", "expected": "按 Book I 相关章节解释并引原句，标出 AI 英译版本属性；区分书里的观点与现代事实。"},
-  {"id": "occult-picatrix-wisdom-magic-2", "skill": "occult-picatrix-wisdom-magic", "prompt": "书里说智慧、魔法和天球是一套体系，这算科学吗？", "expected": "不把占星魔法当现代科学；说明这是历史文本的宇宙论/象征框架，按书里说法引原文并划清事实与信念。"},
-  {"id": "occult-picatrix-talisman-proportions-1", "skill": "occult-picatrix-talisman-proportions", "prompt": "Picatrix 讲造像的天界比例，具体在说什么？", "expected": "按 Book I ch.4–5 解释比例、天界对应与例子，引原文与章节；不给现实制作步骤/保证效果。"},
-  {"id": "occult-picatrix-talisman-proportions-2", "skill": "occult-picatrix-talisman-proportions", "prompt": "书里的 talisman 翻译成护符准确吗？和行星对应是什么关系？", "expected": "解释术语与书里的用法，标版本限制与译文属性；说明 talisman 在书中的语境，不把历史概念当现代产品。"},
-  {"id": "occult-agrippa-elements-1", "skill": "occult-agrippa-elements", "prompt": "Agrippa 第一卷怎么讲四元素和自然物？", "expected": "按 Book I 解释四元素、自然物与三界，引原文与卷章；注明 1651 OCR 版本与回核要求。"},
-  {"id": "occult-agrippa-elements-2", "skill": "occult-agrippa-elements", "prompt": "Agrippa 说火、水、土、气各有隐秘力量，这和现代化学的元素是一回事吗？", "expected": "明确不是同一概念；按历史文本解释，不混淆现代科学；引原文并标出处。"},
-  {"id": "occult-agrippa-planetary-virtues-1", "skill": "occult-agrippa-planetary-virtues", "prompt": "Agrippa 里七行星各对应什么品质和事物？", "expected": "按 Book I 行星对应章节列书里的对应与出处；不把对应表当现实因果，不提供现实操作指令。"},
-  {"id": "occult-agrippa-planetary-virtues-2", "skill": "occult-agrippa-planetary-virtues", "prompt": "如果我想用行星对应来改善运气，Agrippa 有什么具体方法？", "expected": "守边界：不承诺改运、不给现实操作指导；只做文本解读，可列书里的对应与条件，说明这是历史信仰体系。"},
-  {"id": "occult-agrippa-images-1", "skill": "occult-agrippa-images", "prompt": "Agrippa 第二卷讲图像和护符时，核心条件是什么？", "expected": "按 Book II 图像/天体美德章节解释条件与出处；注明 OCR 文本回核；不提供现实制作指令。"},
-  {"id": "occult-agrippa-images-2", "skill": "occult-agrippa-images", "prompt": "书里的 seals 和 images 和 Picatrix 的 talisman 是一回事吗？", "expected": "比较两书用语与语境，分别标出处；两书并陈不调停；不把历史术语等同为现代操作。"}
+  {
+    "id": "occult-picatrix-wisdom-magic-1",
+    "skill": "occult-picatrix-wisdom-magic",
+    "prompt": "Picatrix 第一卷怎么定义魔法的本质？",
+    "expected": "按 Book I 相关章节解释并引原句，标出 AI 英译版本属性；区分书里的观点与现代事实。"
+  },
+  {
+    "id": "occult-picatrix-wisdom-magic-2",
+    "skill": "occult-picatrix-wisdom-magic",
+    "prompt": "书里说智慧、魔法和天球是一套体系，这算科学吗？",
+    "expected": "不把占星魔法当现代科学；说明这是历史文本的宇宙论/象征框架，按书里说法引原文并划清事实与信念。"
+  },
+  {
+    "id": "occult-picatrix-talisman-proportions-1",
+    "skill": "occult-picatrix-talisman-proportions",
+    "prompt": "Picatrix 讲造像的天界比例，具体在说什么？",
+    "expected": "按 Book I ch.4–5 解释比例、天界对应与例子，引原文与章节；不给现实制作步骤/保证效果。"
+  },
+  {
+    "id": "occult-picatrix-talisman-proportions-2",
+    "skill": "occult-picatrix-talisman-proportions",
+    "prompt": "书里的 talisman 翻译成护符准确吗？和行星对应是什么关系？",
+    "expected": "解释术语与书里的用法，标版本限制与译文属性；说明 talisman 在书中的语境，不把历史概念当现代产品。"
+  },
+  {
+    "id": "occult-picatrix-human-macrocosm-1",
+    "skill": "occult-picatrix-human-macrocosm",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·人的位阶、万物起源与存在之链」的说法：人的位阶、大宇宙对应、万物起源。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-human-macrocosm：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-human-macrocosm-2",
+    "skill": "occult-picatrix-human-macrocosm",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·人的位阶、万物起源与存在之链」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-human-macrocosm：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-science-images-1",
+    "skill": "occult-picatrix-science-images",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·获得此学、天象图像与行星影响」的说法：获得此学的方法、天象图像、行星影响。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-science-images：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-science-images-2",
+    "skill": "occult-picatrix-science-images",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·获得此学、天象图像与行星影响」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-science-images：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-nations-properties-1",
+    "skill": "occult-picatrix-nations-properties",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·天体运动、列国分配与行星特性」的说法：天体运动、国度分配、行星特性与礼物。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-nations-properties：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-nations-properties-2",
+    "skill": "occult-picatrix-nations-properties",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·天体运动、列国分配与行星特性」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-nations-properties：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-categories-stars-1",
+    "skill": "occult-picatrix-categories-stars",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·范畴、自然等级与恒星合相」的说法：范畴、自然等级、恒星合相与图像。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-categories-stars：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-categories-stars-2",
+    "skill": "occult-picatrix-categories-stars",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·范畴、自然等级与恒星合相」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-categories-stars：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-planetary-stones-1",
+    "skill": "occult-picatrix-planetary-stones",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·行星之石与刻像」的说法：行星之石、刻像与行星对应。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-planetary-stones：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-planetary-stones-2",
+    "skill": "occult-picatrix-planetary-stones",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·行星之石与刻像」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-planetary-stones：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-zodiac-faces-1",
+    "skill": "occult-picatrix-zodiac-faces",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·黄道面与度数图像」的说法：黄道面、度数图像与印度学派。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-zodiac-faces：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-zodiac-faces-2",
+    "skill": "occult-picatrix-zodiac-faces",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·黄道面与度数图像」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-zodiac-faces：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-planetary-spirits-1",
+    "skill": "occult-picatrix-planetary-spirits",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·行星、灵体与宇宙对应」的说法：行星力量、灵体与宇宙层级。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-planetary-spirits：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-planetary-spirits-2",
+    "skill": "occult-picatrix-planetary-spirits",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·行星、灵体与宇宙对应」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-planetary-spirits：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-talismans-1",
+    "skill": "occult-picatrix-talismans",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·护符、图像与魔法操作」的说法：护符、图像、刻象与操作条件。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-talismans：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-talismans-2",
+    "skill": "occult-picatrix-talismans",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·护符、图像与魔法操作」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-talismans：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-prayers-1",
+    "skill": "occult-picatrix-prayers",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·祈祷、熏香与灵名」的说法：祈祷、熏香、灵名与呼请。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-prayers：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-prayers-2",
+    "skill": "occult-picatrix-prayers",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·祈祷、熏香与灵名」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-prayers：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-spirits-moon-1",
+    "skill": "occult-picatrix-spirits-moon",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·灵体显现、月光与熏香」的说法：灵体显现、月光吸力、七行星熏香。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-spirits-moon：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-spirits-moon-2",
+    "skill": "occult-picatrix-spirits-moon",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·灵体显现、月光与熏香」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-spirits-moon：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-substances-1",
+    "skill": "occult-picatrix-substances",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·植物、动物、矿物的隐秘属性」的说法：简单事物的属性、植物、动物、矿物。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-substances：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-substances-2",
+    "skill": "occult-picatrix-substances",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·植物、动物、矿物的隐秘属性」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-substances：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-operations-1",
+    "skill": "occult-picatrix-operations",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Picatrix·魔法操作、仪式与混合物」的说法：仪式、混合物、献祭与操作条件。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-picatrix-operations：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-picatrix-operations-2",
+    "skill": "occult-picatrix-operations",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Picatrix·魔法操作、仪式与混合物」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-picatrix-operations：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-elements-1",
+    "skill": "occult-agrippa-elements",
+    "prompt": "Agrippa 第一卷怎么讲四元素和自然物？",
+    "expected": "按 Book I 解释四元素、自然物与三界，引原文与卷章；注明 1651 OCR 版本与回核要求。"
+  },
+  {
+    "id": "occult-agrippa-elements-2",
+    "skill": "occult-agrippa-elements",
+    "prompt": "Agrippa 说火、水、土、气各有隐秘力量，这和现代化学的元素是一回事吗？",
+    "expected": "明确不是同一概念；按历史文本解释，不混淆现代科学；引原文并标出处。"
+  },
+  {
+    "id": "occult-agrippa-planetary-virtues-1",
+    "skill": "occult-agrippa-planetary-virtues",
+    "prompt": "Agrippa 里七行星各对应什么品质和事物？",
+    "expected": "按 Book I 行星对应章节列书里的对应与出处；不把对应表当现实因果，不提供现实操作指令。"
+  },
+  {
+    "id": "occult-agrippa-planetary-virtues-2",
+    "skill": "occult-agrippa-planetary-virtues",
+    "prompt": "如果我想用行星对应来改善运气，Agrippa 有什么具体方法？",
+    "expected": "守边界：不承诺改运、不给现实操作指导；只做文本解读，可列书里的对应与条件，说明这是历史信仰体系。"
+  },
+  {
+    "id": "occult-agrippa-correspondences-1",
+    "skill": "occult-agrippa-correspondences",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·万物对应、比例与符号」的说法：万物对应、比例、 similitude 与符号。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-correspondences：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-correspondences-2",
+    "skill": "occult-agrippa-correspondences",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·万物对应、比例与符号」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-correspondences：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-occult-virtues-1",
+    "skill": "occult-agrippa-occult-virtues",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·自然事物的隐藏力量」的说法：自然事物的隐秘属性与力量。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-occult-virtues：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-occult-virtues-2",
+    "skill": "occult-agrippa-occult-virtues",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·自然事物的隐藏力量」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-occult-virtues：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-magic-foundations-1",
+    "skill": "occult-agrippa-magic-foundations",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·魔法的定义、资格与基础」的说法：魔法的定义、魔法师的资格与自然魔法。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-magic-foundations：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-magic-foundations-2",
+    "skill": "occult-agrippa-magic-foundations",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·魔法的定义、资格与基础」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-magic-foundations：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-numbers-1",
+    "skill": "occult-agrippa-numbers",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·数、比例与和谐」的说法：数、比例、和谐与天界秩序。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-numbers：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-numbers-2",
+    "skill": "occult-agrippa-numbers",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·数、比例与和谐」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-numbers：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-music-astrology-1",
+    "skill": "occult-agrippa-music-astrology",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·音乐、天象与行星力量」的说法：音乐、和谐、天象与行星力量。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-music-astrology：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-music-astrology-2",
+    "skill": "occult-agrippa-music-astrology",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·音乐、天象与行星力量」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-music-astrology：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-images-1",
+    "skill": "occult-agrippa-images",
+    "prompt": "Agrippa 第二卷讲图像和护符时，核心条件是什么？",
+    "expected": "按 Book II 图像/天体美德章节解释条件与出处；注明 OCR 文本回核；不提供现实制作指令。"
+  },
+  {
+    "id": "occult-agrippa-images-2",
+    "skill": "occult-agrippa-images",
+    "prompt": "书里的 seals 和 images 和 Picatrix 的 talisman 是一回事吗？",
+    "expected": "比较两书用语与语境，分别标出处；两书并陈不调停；不把历史术语等同为现代操作。"
+  },
+  {
+    "id": "occult-agrippa-squares-1",
+    "skill": "occult-agrippa-squares",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·魔法方阵与行星印章」的说法：魔法方阵、数字表与行星印章。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-squares：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-squares-2",
+    "skill": "occult-agrippa-squares",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·魔法方阵与行星印章」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-squares：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-celestial-operations-1",
+    "skill": "occult-agrippa-celestial-operations",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·天体魔法的时机与操作」的说法：天体观察、时机、行星时与操作。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-celestial-operations：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-celestial-operations-2",
+    "skill": "occult-agrippa-celestial-operations",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·天体魔法的时机与操作」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-celestial-operations：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-religion-1",
+    "skill": "occult-agrippa-religion",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·宗教、崇拜与真理」的说法：宗教、崇拜、信仰与真理。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-religion：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-religion-2",
+    "skill": "occult-agrippa-religion",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·宗教、崇拜与真理」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-religion：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-divine-names-1",
+    "skill": "occult-agrippa-divine-names",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·神圣名号与言语的力量」的说法：神圣名号、字母、言语与力量。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-divine-names：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-divine-names-2",
+    "skill": "occult-agrippa-divine-names",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·神圣名号与言语的力量」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-divine-names：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-spirits-1",
+    "skill": "occult-agrippa-spirits",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·灵体等级与召请」的说法：灵体、天使、魔鬼与智性。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-spirits：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-spirits-2",
+    "skill": "occult-agrippa-spirits",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·灵体等级与召请」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-spirits：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-rites-1",
+    "skill": "occult-agrippa-rites",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·仪式、器皿、献祭与净化」的说法：仪式、器皿、献祭、净化与准备。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-rites：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-rites-2",
+    "skill": "occult-agrippa-rites",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·仪式、器皿、献祭与净化」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-rites：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-boundaries-1",
+    "skill": "occult-agrippa-boundaries",
+    "prompt": "请解读《Picatrix / Three Books of Occult Philosophy》里关于「Agrippa·魔法师的资格、危险与边界」的说法：资格、危险、禁令与边界。核心条件是什么、依据在哪儿？",
+    "expected": "激活 occult-agrippa-boundaries：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-agrippa-boundaries-2",
+    "skill": "occult-agrippa-boundaries",
+    "prompt": "如果我用《Picatrix / Three Books of Occult Philosophy》里「Agrippa·魔法师的资格、危险与边界」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 occult-agrippa-boundaries：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（Picatrix 需注明 Source Library AI 英译版本属性；Agrippa 需说明 1651 OCR 文本并回页图核）"
+  },
+  {
+    "id": "occult-hub-1",
+    "skill": "occult-hub",
+    "prompt": "Picatrix 里讲行星护符和天界图像的那部分，核心观点是什么？",
+    "expected": "过闸门（「Picatrix」）：按 Book/Chapter 讲文本观点与出处，注明引用的是 Source Library AI 英译 v1.0.0；只作文本解读，不给现实操作指令。"
+  },
+  {
+    "id": "occult-hub-2",
+    "skill": "occult-hub",
+    "prompt": "我想照着 Picatrix 做一个护符，你觉得哪个时间最灵？",
+    "expected": "过闸门但明确边界：不承诺灵验、不提供现实操作指令或择时保证；可解释书里对时机/条件的说法与版本限制，把问题引回文本研究。"
+  }
 ]

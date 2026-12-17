@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. vet not an eft tte 3 give freely to the poor both money and judgment. kt no worldly（《Christian Astrology》·第二宫：财帛与所有物）
-2. pdy concerns- nor m the fecond houfe, the. thing loft or miicarricd fhalJ not（《Christian Astrology》·第二宫：财帛与所有物）
-3. of money,'if they are ill dignified,8cc. and fo doc in. all the refh, *（《Christian Astrology》·第二宫：财帛与所有物）
+1. The eleventh House, and thole Qu esti- o ns properly belonging unto it It is the Houfe ofFriends> Hope, Substance of Kings.（《Christian Astrology》·第二宫：财帛与所有物）
+2. choyce,laying the blame upon their covetous Parents, as having no minde to it themfelves : and if the QJjefiion was aboutTortion or Monies, the querent did its true, recover his Money or Portion promifed, but it coft him more to procure it in fuit of Law, then the debt was worth, &c.（《Christian Astrology》·第二宫：财帛与所有物）
+3. y ate or may be fufpefted, juftly if they are in c/ ^ or Aj not * contenting, if in □ or <P: ever prefer that peregrine Planet for your Significator9 who is neereft to the cufpe of the angle he Money loft, who foie it ?（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 

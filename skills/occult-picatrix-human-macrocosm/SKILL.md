@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. On existing things and their origins, including（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
-2. of the Macrocosm and its copy, gathering its meanings within his own creation and composition. While（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
-3. the tyrannical and murderous king. Kinas crafted talismans composed between the Macrocosm1552 and（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+1. So come and listen, and be guided: First is the Principle, then the Element, then the Simple Element Istiqlas: from the Greek “stoicheion,” meaning a fundamental component or primary element, then the Matter Hyle: the formless “stuff” of the universe, then the Form, then the Nature, then the Body, then the Growing Thing, then the Animal, then the Human, then the Man, then Zayd the Clothed, then **Zayd the Known**.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+2. Likewise, human wills and desires are connected to the First Wills and Desires, and the effects of the cosmos flow through them, even if this is not apparent to the “partial”384 human.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+3. Thus, he is the Microcosm contained within the Macrocosm, harmonizing with it because his form is connected to its forms, and all things within the universe are present within him.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·人的位阶、万物起源与存在之链」所管的主题：人的位阶、大宇宙对应、万物起源。

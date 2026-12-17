@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. the stones and engraved images belonging to the planets（《Picatrix》·Picatrix·行星之石与刻像）
-2. drink, clothing, incense, timing, craft, ink, invocation, sacrifice, engraved stones or talismans, niranj986,（《Picatrix》·Picatrix·行星之石与刻像）
-3. irrigation canals. Among gems, it rules engraved stones and peridot. Among minerals, it rules everything（《Picatrix》·Picatrix·行星之石与刻像）
+1. 535The five planets known to the ancients: Mercury, Venus, Mars, Jupiter, and Saturn.（《Picatrix》·Picatrix·行星之石与刻像）
+2. They said that the sphere of Saturn is a dusty red, like the color of a ruby; the sphere of Jupiter is a dusty white; the sphere of Mars is yellow, green, and red, like the color of red gold; the sphere of the Sun is a dusty gilded color; the sphere of Venus is a gilded red; the sphere of Mercury is a mixture of all colors; and the sphere of the Moon is green, white, and spotted.（《Picatrix》·Picatrix·行星之石与刻像）
+3. Among its engravings for repelling beetles: carve the image of a beetle on an agate bezel during the hour of the Sun while it is in its exaltation, with Saturn at seventeen degrees of Aquarius, Mercury at twenty-eight degrees of Gemini, the Moon at two degrees of Cancer, and Mars at the last degree of Libra.（《Picatrix》·Picatrix·行星之石与刻像）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·行星之石与刻像」所管的主题：行星之石、刻像与行星对应。

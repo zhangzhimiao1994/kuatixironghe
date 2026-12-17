@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. 1608original: “بايألوس سواتليس ديواس” - These are magical names（《Picatrix》·Picatrix·祈祷、熏香与灵名）
-2. 1574Critical Apparatus for page 252: This apparatus records textual variations for the magical names in this section. For instance,（《Picatrix》·Picatrix·祈祷、熏香与灵名）
-3. “with it wood.” 15. Manuscript L reads “and esparto” instead of “oakmoss.” Fil. adds the definite article to the following names.（《Picatrix》·Picatrix·祈祷、熏香与灵名）
+1. Complete peace be upon you from the Lord of the Worlds, and His prayers, mercy, and blessings be upon you until the end of time and for all eternity.（《Picatrix》·Picatrix·祈祷、熏香与灵名）
+2. 935original: croceum cum rubo mixtum from the Latin Picatrix; a saffron-red blend 936Manuscript variation: houses and places of prayer in high mountains Among tastes, it rules saltiness.（《Picatrix》·Picatrix·祈祷、熏香与灵名）
+3. Their prayers to him are more frequent, and they prefer him over other planets, believing this to be the most correct path.（《Picatrix》·Picatrix·祈祷、熏香与灵名）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·祈祷、熏香与灵名」所管的主题：祈祷、熏香、灵名与呼请。

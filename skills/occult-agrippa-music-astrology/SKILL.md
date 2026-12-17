@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. any fongs, founds, or .muficatl inftruments more powerfull in（《Three Books of Occult Philosophy》·Agrippa·音乐、天象与行星力量）
-2. knew thefe Harmontcall myfteries, finging and Mufical founds（《Three Books of Occult Philosophy》·Agrippa·音乐、天象与行星力量）
-3. and minutes. Moreover, there is a certain Nerve found by the - Bos:（《Three Books of Occult Philosophy》·Agrippa·音乐、天象与行星力量）
+1. the Sua; but Maftick is alfo under the Heart of the Lyon, and Mint under the Goat-ftar: Hellebor is dedicated to Mars, iit and the Head of Algol, Moffe, and Sanders, to the Sum, and t€ Venus : Coriander to F'eazus, and Saturne, Amongft Animals, the Sea Calf isunder the Suz, and Jupiter ; The Fox, and Ape m5 under Saturne, and Mercury ; and Domefticall Dogs under hüj- Afercury, and the c/Mcez.（《Three Books of Occult Philosophy》·Agrippa·音乐、天象与行星力量）
+2. over Saturn is fet an intelligence called Oriphiel; over Jupiter Zachariel; over Mars Zamael ; over the Sun Michael; over Venus Anael.; over Mercury Raphael ; over the Moon Gabriel.（《Three Books of Occult Philosophy》·Agrippa·音乐、天象与行星力量）
+3. that which is compounded of the feven Aromaticks, according to the powers of the feven Planets, for it receives from Saturne, Pepper-wort, from 7upiter, Nutmeg, from AZars, Lignum- aloes, from the Sun, Maltick, from Venus Saffron, from Mercury, Cinnamon , and from the AZoon, the Myrtle...（《Three Books of Occult Philosophy》·Agrippa·音乐、天象与行星力量）
 
 ## I：核心解释
 

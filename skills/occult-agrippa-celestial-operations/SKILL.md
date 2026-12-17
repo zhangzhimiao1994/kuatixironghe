@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Of certain Celeftial obfervations and the prattife of, ome Images. M ado（《Three Books of Occult Philosophy》·Agrippa·天体魔法的时机与操作）
-2. Chap.50. Of certainCeleftial obfervations, and the prattife of. fome（《Three Books of Occult Philosophy》·Agrippa·天体魔法的时机与操作）
-3. ^ obfervations of Celeftiall conftellations, to a matter fit fora（《Three Books of Occult Philosophy》·Agrippa·天体魔法的时机与操作）
+1. the Sua; but Maftick is alfo under the Heart of the Lyon, and Mint under the Goat-ftar: Hellebor is dedicated to Mars, iit and the Head of Algol, Moffe, and Sanders, to the Sum, and t€ Venus : Coriander to F'eazus, and Saturne, Amongft Animals, the Sea Calf isunder the Suz, and Jupiter ; The Fox, and Ape m5 under Saturne, and Mercury ; and Domefticall Dogs under hüj- Afercury, and the c/Mcez.（《Three Books of Occult Philosophy》·Agrippa·天体魔法的时机与操作）
+2. over Saturn is fet an intelligence called Oriphiel; over Jupiter Zachariel; over Mars Zamael ; over the Sun Michael; over Venus Anael.; over Mercury Raphael ; over the Moon Gabriel.（《Three Books of Occult Philosophy》·Agrippa·天体魔法的时机与操作）
+3. Satarn, or from cAMar:, the Magicians command that he mutt not forthwith Ay to fupiter, ox Venus, but.to Saturn or Mars themfelves.（《Three Books of Occult Philosophy》·Agrippa·天体魔法的时机与操作）
 
 ## I：核心解释
 

@@ -69,5 +69,5 @@
 1. 16 个 skill 的 `SKILL.md` + `test-prompts.json` 写完；硬闸门落点写全。
 2. 注册表 `| 顺序 | 大六壬 | 象征 | `liuren-*` | … | … | 来源 | 16 |`；hub 概览计数、H 节分组计数与名单 = 16；hub STEP 4 互译表补行；README/AGENTS 同步。
 3. `python tools/install_deps.py` → `python tools/dim_check.py`（0 错）→ `$env:STRICT_SKELETON="1"; python tools/dim_check.py` → `python tools/verify_citations.py`（三项全 0）。
-4. 建 `distill/liuren/eval/prompts.json`（≥6 个 skill × 2 新题），跑 Darwin 基线与 99→100 归一评分；批均分目标 **≥95**；每轮按 `docs/Darwin95分验收细则-v3.md` 模板汇报。
+4. `distill/liuren/eval/prompts.json` 已备全量 **16 skill × 2 题 = 32 条**；全维完成后跑 Darwin 全量基线与 99→100 归一评分；批均分目标 **≥95**；每轮按 `docs/Darwin95分验收细则-v3.md` 模板汇报。
 5. 通过 G0–G5 后提交；未过 95 不收口。

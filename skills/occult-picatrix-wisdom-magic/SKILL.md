@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. 1884Alexander the Great, often depicted in medieval Arabic literature as a seeker of wisdom and occult secrets.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
-2. the wisdom in the splitting of all seeds is that the split is a sign. This is because one side of the split is（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
-3. celestial sphere between it and the soul. Plato1747 defined it as well, saying: “Nature is a natural substance（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
+1. It defines the magician as a practitioner who understands the “chain of being” and the subtle influences that descend from the celestial spheres to the terrestrial realm.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
+2. 16-17: The Latin Picatrix summarizes this as: “from the motion and spirit of the eighth sphere or the celestial signs, and this is because of the powers of the fixed stars.” ...For it will not accept the intended form at all.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
+3. Are not, my brother, the actions of these talismans wonderful if you contemplate them, and the wisdom of the celestial configuration al-hay’ah: refers to the mathematical and spiritual structure of the universe if you consider it?（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
 
 ## I：核心解释
 

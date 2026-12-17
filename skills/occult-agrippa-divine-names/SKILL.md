@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Chap. 12. Of the influence of the divine names through all ibe mid-（《Three Books of Occult Philosophy》·Agrippa·神圣名号与言语的力量）
-2. what Divine names, Intelligences, and Spirits are fet over them.（《Three Books of Occult Philosophy》·Agrippa·神圣名号与言语的力量）
-3. M. § divine omnipotency is called upon with five letters. Forin（《Three Books of Occult Philosophy》·Agrippa·神圣名号与言语的力量）
+1. Hence the Hebrew AZecubals think, together with CMagicians, that itis in the power of man to impofe names upon Spirits, but of fuch a man only whois dignified, and elevated to this vertue by fome divine gift, or facred authori- ty: but becaufe a name that may exprefsthe nature of divini- ty, or the whole vertue of angelical effences cannot be made.（《Three Books of Occult Philosophy》·Agrippa·神圣名号与言语的力量）
+2. The number three, then into the number ten, as into ten Jdea’s, and meafures of making all numbers, and all things, which the Hebrews call ten Attributes, and account ten divine names; For which _caufe there cannot be a further number.（《Three Books of Occult Philosophy》·Agrippa·神圣名号与言语的力量）
+3. Enfoph in the Cabala;0zphens calleth Might;and T yphon is the ttl, 4 fame with Orp/ews,as Zamael inthe Cabala; but the CVecu- bales of the Hebrews, the moft learned in Divine things, have received the ten principal names of God, as certain.（《Three Books of Occult Philosophy》·Agrippa·神圣名号与言语的力量）
 
 ## I：核心解释
 

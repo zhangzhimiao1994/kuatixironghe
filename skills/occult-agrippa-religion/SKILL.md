@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Scythians did worfhip onely one God, facrificing an. horfe to（《Three Books of Occult Philosophy》·Agrippa·宗教、崇拜与真理）
-2. done Without offence tà God, or injury to Religion, becanfe they（《Three Books of Occult Philosophy》·Agrippa·宗教、崇拜与真理）
-3. perfect in the facred underftanding of Religion,and pioufly and J jj;（《Three Books of Occult Philosophy》·Agrippa·宗教、崇拜与真理）
+1. Religion therefore can only cure it; bur the fenütivenefs of the foulás in fate , above nature, which isin'a , Cextain manner the knot of ‘the body and foul;and under fate, ‘above the body ; therefore itis changed by the influences of.（《Three Books of Occult Philosophy》·Agrippa·宗教、崇拜与真理）
+2. this his credulity, unrill it be affimilated to thofe fpirits who are the chief leaders of that Religion, may work thofe things which nature and reafon difcern not; but incredulity and dif.（《Three Books of Occult Philosophy》·Agrippa·宗教、崇拜与真理）
+3. It wasalfo impreffed on the Pi&ure of Serapis, and-was had in Breat veneration amongft the Greeks, But what here belongs to Religion we fhall difcufselfewhere, This is to be obferved, whatfoever wonderfull thing figures work when we write them in Papers, Plates, or Images, they do not do it butby the vertue acquired from fublimer figures, by a certain affe@ti~ on which a natural apitude or refemblance.（《Three Books of Occult Philosophy》·Agrippa·宗教、崇拜与真理）
 
 ## I：核心解释
 

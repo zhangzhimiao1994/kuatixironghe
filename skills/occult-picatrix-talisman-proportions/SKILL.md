@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. ### Regarding examples of celestial proportions in the making of talismans. Among them:（《Picatrix》·Picatrix·造像的比例与天界主题）
-2. celestial proportions, the nature of celestial ratios used when constructing talismans, and how the planets（《Picatrix》·Picatrix·造像的比例与天界主题）
-3. (4) On universal proportions and celestial subjects for the construction of talismans talismans: objects（《Picatrix》·Picatrix·造像的比例与天界主题）
+1. Among the motivations that moved me to research the secrets of talismans397 is that in the bloom of my youth, I saw the virtuous Ptolemy398 saying in his famous book The Fruit: “The images in the world of composition are submissive to celestial images.”399 The words of the sages testify by consensus that the stars possess powers according to their natural habits.（《Picatrix》·Picatrix·造像的比例与天界主题）
+2. Note: The Latin Picatrix presents the talismans in a different order, and adds magic figures not found in the Arabic editions.（《Picatrix》·Picatrix·造像的比例与天界主题）
+3. Know this and realize what “Thabit ibn Qurra”321 set forth in his “Treatise on Talismans”: “The most sublime science of the stars is the science of talismans.” He claimed that there is no life in a body without a soul, meaning by this talismans made without the intended proportions, which are therefore unable to receive the spiritual emanations of the planets; thus, they are like dead bodies with no soul.（《Picatrix》·Picatrix·造像的比例与天界主题）
 
 ## I：核心解释
 

@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. Of the third houfe3 viz. of Brethren3Sifters3Kinred3fliort Journeys.（《Christian Astrology》·第三宫：兄弟、短途与消息）
-2. third houfe, . In thefeventh little column over againft the former number（《Christian Astrology》·第三宫：兄弟、短途与消息）
-3. not help full, rather enemies: SI. or zs in the firft, the Brethren（《Christian Astrology》·第三宫：兄弟、短途与消息）
+1. NAturally there fhould not be many Brethren, if we ftri&ly adhere to Ptolomzy, by reafon the Signe of the third, and the Lord of the third,and Signe he is pohted in, are all barren; yet becaufe % doch irradiate the cufp of the third, and that is In ^ finifter with three Planets in a Signe of fecundity, viz.（《Christian Astrology》·第三宫：兄弟、短途与消息）
+2. is Lord of the third and tenth, and befide, naturally fignifieth Kinred, advifeth the Native by no meanes to meddle with his Brothers or owne confanguinity in matters of Money, Sureti- fhip, or the like, and to beware of committing any Money or Ggggg 2 matter The Effe&s ofDireUimf.（《Christian Astrology》·第三宫：兄弟、短途与消息）
+3. The ill pofiture of h or cf out of their effchtiall Dignities in the third,or therfin,is a ftrong argument of untoward and c.ofie Brethren,Sifters oi Kinred,and of no unity betwixt them* but concinuail difeord, wrangling and jangling, &c.（《Christian Astrology》·第三宫：兄弟、短途与消息）
 
 ## I：核心解释
 

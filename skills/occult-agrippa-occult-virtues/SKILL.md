@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. with ftonesby a certain occult vertue of nature, and there have（《Three Books of Occult Philosophy》·Agrippa·自然事物的隐藏力量）
-2. occult, we fhallfar more eafily enquire into the nature of our（《Three Books of Occult Philosophy》·Agrippa·自然事物的隐藏力量）
-3. UU. 3. Chap. 13. Whence tbe Occult Fertues of things proceed. — pag.29（《Three Books of Occult Philosophy》·Agrippa·自然事物的隐藏力量）
+1. d the Ivers d mined To the Moft Renowned and IL luftrious Prince, Hermannus of Wyda, Prince "Elector, Duke of Weffpbalia, and Angaria, Lord Arch-Bifhop of Colonia, and Paderborae, his moft gracious Lord, Henry Cornelius Agrippa of Nette/- beum.（《Three Books of Occult Philosophy》·Agrippa·自然事物的隐藏力量）
+2. prelate of Colonia, and Pader- Lorgia,his moft gracious Mafter Henry Cor- velis Agrippa of Nettef- beym witheth health.（《Three Books of Occult Philosophy》·Agrippa·自然事物的隐藏力量）
+3. Of the fecond Order are Elements that are compounded, changeable,and impure,yet fuch as may by art be reduced to their pure fimplicity, whofe vertue, when they are thus reduced to their fimplicity, doth above all things perfect all occult, and common operations of nature : and thefe are the foundation of the whole naturall Magick.（《Three Books of Occult Philosophy》·Agrippa·自然事物的隐藏力量）
 
 ## I：核心解释
 

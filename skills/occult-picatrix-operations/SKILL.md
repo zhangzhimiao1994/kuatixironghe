@@ -30,9 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
-1. Among these are magical operations for enmity using food, incense, and perfume, following the previously（《Picatrix》·Picatrix·魔法操作、仪式与混合物）
-2. refers to magical operations, often involving talismans, illusions, or complex chemical recipes.（《Picatrix》·Picatrix·魔法操作、仪式与混合物）
-3. with it. The third face: its ink is red. These inks are an absolute necessity in the operations of magic and（《Picatrix》·Picatrix·魔法操作、仪式与混合物）
+1. I will now begin what I promised you regarding the attraction of spirituality1235 and the mixing of generated things1236 to establish the laws al-nawamis: the hidden laws of nature and magic and the work of fumigations and feeding in the art of talismans al-nairanj: a term for magical operations or illusions.（《Picatrix》·Picatrix·魔法操作、仪式与混合物）
+2. These inks are an absolute necessity in the operations of magic and talismans985, as is everything we mentioned before regarding the classification of existing things according to the planets.（《Picatrix》·Picatrix·魔法操作、仪式与混合物）
+3. It defines the magician as a practitioner who understands the “chain of being” and the subtle influences that descend from the celestial spheres to the terrestrial realm.（《Picatrix》·Picatrix·魔法操作、仪式与混合物）
+
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·魔法操作、仪式与混合物」所管的主题：仪式、混合物、献祭与操作条件。

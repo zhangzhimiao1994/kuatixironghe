@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. receive a certain qualification from the Stars; fo the Magicians（《Three Books of Occult Philosophy》·Agrippa·魔法师的资格、危险与边界）
-2. an affiftant whileft it works thefe thin gs. For Magicians,as the（《Three Books of Occult Philosophy》·Agrippa·魔法师的资格、危险与边界）
-3. of Magicians; But let us haften to explain the tables Ícverally;（《Three Books of Occult Philosophy》·Agrippa·魔法师的资格、危险与边界）
+1. Cats alfo are Lunary, whofe eyes become greater or lefs, ac- cording to the courfe of the Moon: and thofe things which areof like nature, as Menftruous blood, of which are made wonderfull firange things by Magicians; The Civet-Cat alfo changing her fex, being obnoxious to divers Sorceries, and all Animals that live in water as well as on land: as Otters, and fuch as prey upon fith.（《Three Books of Occult Philosophy》·Agrippa·魔法师的资格、危险与边界）
+2. Hence the Hebrew AZecubals think, together with CMagicians, that itis in the power of man to impofe names upon Spirits, but of fuch a man only whois dignified, and elevated to this vertue by fome divine gift, or facred authori- ty: but becaufe a name that may exprefsthe nature of divini- ty, or the whole vertue of angelical effences cannot be made.（《Three Books of Occult Philosophy》·Agrippa·魔法师的资格、危险与边界）
+3. Moreover, this I wonld have you know,that thefe Magicians do not fearch into naturall things only, but alfo thofe things which do accom- pany nature, and aftera manner put it off, as motions, num- bers, figures, founds, voyces, concents, lights, affections of the mind,& words So the P/ylli,and called together fer- pents , and others by other things depreffing them, put them to flight.（《Three Books of Occult Philosophy》·Agrippa·魔法师的资格、危险与边界）
 
 ## I：核心解释
 

@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. ubl numbers. meafures, proportions, and Harmonies were invent-（《Three Books of Occult Philosophy》·Agrippa·数、比例与和谐）
-2. . Chap. 16. Of tbe notes of numbers, placed in certain gefturings.（《Three Books of Occult Philosophy》·Agrippa·数、比例与和谐）
-3. numbers. À circle is calicd an infinite line in which there is no（《Three Books of Occult Philosophy》·Agrippa·数、比例与和谐）
+1. by vilifying, and difpraifing thofe things which it is wont to deftroy , and hinder, and by fapplicating , and begging for that.which we defire to get, and by condemning,and detefting that which we would have deftroyed, & hindred-and after the fame manner to make anelegant oration, and duly diftin&t by Articles, with competent numbers,and proportions.（《Three Books of Occult Philosophy》·Agrippa·数、比例与和谐）
+2. Harmony alfo, and voices have their power by, and confift of numbers, and their proportions, and the proportion a- rifing from numbers, do by lines, and” points make Char- ra&ers, and figures: And thefe are proper to Magicall ope- rations, the middle which is betwixt both being appropriated by declining co the extreamis,as in the ufe of letters.（《Three Books of Occult Philosophy》·Agrippa·数、比例与和谐）
+3. Everinus Boethius faith, that all things which were firft made by the nature of things in its firt Age, feem to be formed by the proportion of numbers, for this was the princi: pall pattern in the mind of the Creator.（《Three Books of Occult Philosophy》·Agrippa·数、比例与和谐）
 
 ## I：核心解释
 

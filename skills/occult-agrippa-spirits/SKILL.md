@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. as Angels,and fpirits of deep pits,and profound places,appara-'（《Three Books of Occult Philosophy》·Agrippa·灵体等级与召请）
-2. and the nature of all intelligencies, fpirits:and Angels is the（《Three Books of Occult Philosophy》·Agrippa·灵体等级与召请）
-3. 3321 Schedbar(chemoth Schartathan, the fpirit of the fpirits of the Moon.（《Three Books of Occult Philosophy》·Agrippa·灵体等级与召请）
+1. Hence the Hebrew AZecubals think, together with CMagicians, that itis in the power of man to impofe names upon Spirits, but of fuch a man only whois dignified, and elevated to this vertue by fome divine gift, or facred authori- ty: but becaufe a name that may exprefsthe nature of divini- ty, or the whole vertue of angelical effences cannot be made.（《Three Books of Occult Philosophy》·Agrippa·灵体等级与召请）
+2. his face, and back-parts, alfo two Teftaments, two commands of Love, two firft dignities, two firlt people, two kinds of Spirits, good, and bad, two in- tellectuall creatures, an Angell, and foul, two great lights, two Solftitia, two equinoctials, two poles, two Elements, producing a living foul,vix.（《Three Books of Occult Philosophy》·Agrippa·灵体等级与召请）
+3. Now every one of thefe Spirits isa great Prince, and hath much power and freedome inthe dominion of his own planets, and figns, and in their times, years, months, daies, and hours, and in their Elements, and parts of = xsthe ateallo grinds, Gabriel Uniljs Jemen - OF Occult Pbilofophy.（《Three Books of Occult Philosophy》·Agrippa·灵体等级与召请）
 
 ## I：核心解释
 

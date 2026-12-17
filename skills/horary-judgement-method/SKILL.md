@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. man. The querent is ftill fignified by the Lord of the afcendant（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
-2. IT’* firft tiecefTary for more exa& judgement in this queftion,（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
-3. venth be in the afcendant, tlie querent is Thief; this will hold J father and（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+1. And if the or the Degree afeending be in thofe degrees - we call Voyd, be the Native or Querent faire or foule, his un- deritanding will be fmall, and his judgement lefle then the world fuppofeth, and the more thou conferred with him, the grener defe& fhalt thoirfindein him.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+2. matter at that not concerning the feventh houfe, but belonging to any other houfe, it's an argument the judgment of theAftrologer will give fmall content, or any thing pleafe the Querent 5 for the feventh houfe generally hath fignification of the Artift.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+3. I2 In the feventh either corrupts the judgement of tlie Atfro- legery or is a Signe the matter propounded will come from one misfortune to another* If the Lord of the Afcendant be ComBuft, neither queftion propounded will take, or the Querent be regulated.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 
 ## I：核心解释
 

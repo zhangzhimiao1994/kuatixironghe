@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. his left a pipe, and they are the fignifications of forgetfulnefs,（《Three Books of Occult Philosophy》·Agrippa·万物对应、比例与符号）
-2. Celeftiall myfteries, as by their figure, form, and fignification,（《Three Books of Occult Philosophy》·Agrippa·万物对应、比例与符号）
-3. ius M Heaven. Neither (halt. thou cxpeé& the fignification of the（《Three Books of Occult Philosophy》·Agrippa·万物对应、比例与符号）
+1. To fuch a height of madnefs fome of them are srown, that from divers conftellations of the Stars, through FP eervals of times, and acertain rule of proportions being obferved , think that an image of the gods can with a beck receive the fpirit of life, and intellect ; and fo give an aníwer co them that ask counfell of it, and reveal the fecrets of occult xmuh.（《Three Books of Occult Philosophy》·Agrippa·万物对应、比例与符号）
+2. by vilifying, and difpraifing thofe things which it is wont to deftroy , and hinder, and by fapplicating , and begging for that.which we defire to get, and by condemning,and detefting that which we would have deftroyed, & hindred-and after the fame manner to make anelegant oration, and duly diftin&t by Articles, with competent numbers,and proportions.（《Three Books of Occult Philosophy》·Agrippa·万物对应、比例与符号）
+3. Harmony alfo, and voices have their power by, and confift of numbers, and their proportions, and the proportion a- rifing from numbers, do by lines, and” points make Char- ra&ers, and figures: And thefe are proper to Magicall ope- rations, the middle which is betwixt both being appropriated by declining co the extreamis,as in the ufe of letters.（《Three Books of Occult Philosophy》·Agrippa·万物对应、比例与符号）
 
 ## I：核心解释
 

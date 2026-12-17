@@ -5,3 +5,9 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T20:10:00+08:00	cea84b5	horary-house-1-life		75.89	baseline	all	d8 3.6	dim8 independent-subagent; pair judges pending
 2026-12-17T20:10:00+08:00	cea84b5	horary-house-2-riches		74.26	baseline	all	d8 2.9	dim8 independent-subagent; pair judges pending
 2026-12-17T20:10:00+08:00	cea84b5	horary-house-3-brethren		74.73	baseline	all	d8 3.1	dim8 independent-subagent; pair judges pending
+2026-12-17T20:15:00+08:00	PENDING	horary-fundamentals	73.57	74.96	keep	d8/R	d8 2.6->3.2	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	horary-dignities-significators	74.03	74.26	keep	d8/R	d8 2.8->2.9	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	horary-judgement-method	75.42	78.68	keep	d8/R	d8 3.4->4.8	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	horary-house-1-life	75.89	75.89	keep	d8/R	d8 3.6->3.6	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	horary-house-2-riches	74.26	74.96	keep	d8/R	d8 2.9->3.2	dim8 independent-subagent re-eval; same 6-skill sample
+2026-12-17T20:15:00+08:00	PENDING	horary-house-3-brethren	74.73	77.28	keep	d8/R	d8 3.1->4.2	dim8 independent-subagent re-eval; same 6-skill sample

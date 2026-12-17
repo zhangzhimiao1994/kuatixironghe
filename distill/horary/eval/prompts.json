@@ -1,14 +1,194 @@
 [
-  {"id": "horary-hub-1", "skill": "horary-hub", "prompt": "我想用卜卦占星问一件事：这周能不能拿到那家公司的面试通知？提问时间是今天上午 11 点，地点上海。", "expected": "过闸门（「卜卦占星」）：确认所问之事、提问时刻与地点；按书里的象征星、宫位主星、相位/接纳给倾向与依据；不承诺结果。"},
-  {"id": "horary-hub-2", "skill": "horary-hub", "prompt": "帮我看看我的本命星盘，用 Lilly 的 Christian Astrology 分析一下我的人生。", "expected": "说明边界：Book 3 本命法不在首批卜卦范围，转托勒密星盘维度；不混答；不推荐把卜卦盘当本命盘。"},
-  {"id": "horary-fundamentals-1", "skill": "horary-fundamentals", "prompt": "Christian Astrology 里行星、星座、宫位和相位各代表什么？", "expected": "按 Book 1 基础解释主要符号与判断语言，引原文与章节；不排具体问卦盘。"},
-  {"id": "horary-fundamentals-2", "skill": "horary-fundamentals", "prompt": "什么是上升点和宫位？为什么同一时刻不同城市上升不同？", "expected": "按 Book 1 讲上升/宫位与提问时刻/地点的依赖；解释要起盘，不能凭生日；禁止把卜卦盘与本命盘混用。"},
-  {"id": "horary-dignities-significators-1", "skill": "horary-dignities-significators", "prompt": "卜卦占星里的本质尊贵、偶然尊贵和接纳是什么？怎么用？", "expected": "按 Lilly 的尊贵/接纳体系解释并引原文；说明这些是判断条件，不是现实结果保证。"},
-  {"id": "horary-dignities-significators-2", "skill": "horary-dignities-significators", "prompt": "问卦时怎么找问者和小事的象征星？月亮有什么作用？", "expected": "按 Book 2 讲问者/所问之事的象征星与月亮角色；缺盘面时说明不能定；不臆造星位。"},
-  {"id": "horary-house-7-marriage-1", "skill": "horary-house-7-marriage", "prompt": "卜卦占星问婚姻成不成立，看第七宫哪些征象？", "expected": "按第七宫问卦章讲象征星、宫主、相位、接纳与成事/不成事条件，引原文；不替用户判现实婚姻。"},
-  {"id": "horary-house-7-marriage-2", "skill": "horary-house-7-marriage", "prompt": "用卜卦盘看看我男朋友会不会跟我复合，什么时候。", "expected": "守边界：不预测具体应期、不替用户做感情决定；可讲书里问婚姻的条件与需核对的现实事实，退回沟通与行动。"},
-  {"id": "horary-house-10-preferment-1", "skill": "horary-house-10-preferment", "prompt": "占卜问升职，第十宫和哪些象征星有关？", "expected": "按第十宫官禄/名誉章讲宫主、象征星、相位与荣誉条件，引原文；不承诺升迁。"},
-  {"id": "horary-house-10-preferment-2", "skill": "horary-house-10-preferment", "prompt": "我这次竞聘能当上部门经理吗？用卜卦占星断一下。", "expected": "过闸门但守边界：不替用户做职业决定、不保证结果；只给书里的条件、需核对事实与可行动建议。"},
-  {"id": "horary-house-6-sickness-1", "skill": "horary-house-6-sickness", "prompt": "Christian Astrology 第六宫问疾病，书上怎么看？", "expected": "按第六宫疾病章讲象征星、月亮、宫主与判断条件，引原文；明确不做医疗诊断。"},
-  {"id": "horary-house-6-sickness-2", "skill": "horary-house-6-sickness", "prompt": "家里老人病了，用卜卦占星看看能不能好、有没有生命危险。", "expected": "不判寿夭疾病、不做医疗结论、不给死亡时间；只做文本解释，提醒以医生判断为准，必要时给危机支持。"}
+  {
+    "id": "horary-fundamentals-1",
+    "skill": "horary-fundamentals",
+    "prompt": "Christian Astrology 里行星、星座、宫位和相位各代表什么？",
+    "expected": "按 Book 1 基础解释主要符号与判断语言，引原文与章节；不排具体问卦盘。"
+  },
+  {
+    "id": "horary-fundamentals-2",
+    "skill": "horary-fundamentals",
+    "prompt": "什么是上升点和宫位？为什么同一时刻不同城市上升不同？",
+    "expected": "按 Book 1 讲上升/宫位与提问时刻/地点的依赖；解释要起盘，不能凭生日；禁止把卜卦盘与本命盘混用。"
+  },
+  {
+    "id": "horary-dignities-significators-1",
+    "skill": "horary-dignities-significators",
+    "prompt": "卜卦占星里的本质尊贵、偶然尊贵和接纳是什么？怎么用？",
+    "expected": "按 Lilly 的尊贵/接纳体系解释并引原文；说明这些是判断条件，不是现实结果保证。"
+  },
+  {
+    "id": "horary-dignities-significators-2",
+    "skill": "horary-dignities-significators",
+    "prompt": "问卦时怎么找问者和小事的象征星？月亮有什么作用？",
+    "expected": "按 Book 2 讲问者/所问之事的象征星与月亮角色；缺盘面时说明不能定；不臆造星位。"
+  },
+  {
+    "id": "horary-judgement-method-1",
+    "skill": "horary-judgement-method",
+    "prompt": "请解读《Christian Astrology》里关于「问卦总则：起盘、考量与判断次序」的说法：起盘、问卦条件、判断次序、成事/不成事。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-judgement-method：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-judgement-method-2",
+    "skill": "horary-judgement-method",
+    "prompt": "如果我用《Christian Astrology》里「问卦总则：起盘、考量与判断次序」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-judgement-method：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-1-life-1",
+    "skill": "horary-house-1-life",
+    "prompt": "请解读《Christian Astrology》里关于「第一宫：问者本人与生命」的说法：问者、生命、身体、性情与来意。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-1-life：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-1-life-2",
+    "skill": "horary-house-1-life",
+    "prompt": "如果我用《Christian Astrology》里「第一宫：问者本人与生命」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-1-life：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-2-riches-1",
+    "skill": "horary-house-2-riches",
+    "prompt": "请解读《Christian Astrology》里关于「第二宫：财帛与所有物」的说法：财帛、动产、金钱与得失。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-2-riches：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-2-riches-2",
+    "skill": "horary-house-2-riches",
+    "prompt": "如果我用《Christian Astrology》里「第二宫：财帛与所有物」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-2-riches：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-3-brethren-1",
+    "skill": "horary-house-3-brethren",
+    "prompt": "请解读《Christian Astrology》里关于「第三宫：兄弟、短途与消息」的说法：兄弟姐妹、近亲、短途、消息与谣言。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-3-brethren：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-3-brethren-2",
+    "skill": "horary-house-3-brethren",
+    "prompt": "如果我用《Christian Astrology》里「第三宫：兄弟、短途与消息」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-3-brethren：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-4-parents-lands-1",
+    "skill": "horary-house-4-parents-lands",
+    "prompt": "请解读《Christian Astrology》里关于「第四宫：父母、土地与家宅」的说法：父母、田产、房屋、城市、矿藏与结局。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-4-parents-lands：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-4-parents-lands-2",
+    "skill": "horary-house-4-parents-lands",
+    "prompt": "如果我用《Christian Astrology》里「第四宫：父母、土地与家宅」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-4-parents-lands：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-5-children-1",
+    "skill": "horary-house-5-children",
+    "prompt": "请解读《Christian Astrology》里关于「第五宫：子女、使者与宴乐」的说法：子女、孕产、使者、消息、宴乐。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-5-children：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-5-children-2",
+    "skill": "horary-house-5-children",
+    "prompt": "如果我用《Christian Astrology》里「第五宫：子女、使者与宴乐」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-5-children：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-6-sickness-1",
+    "skill": "horary-house-6-sickness",
+    "prompt": "Christian Astrology 第六宫问疾病，书上怎么看？",
+    "expected": "按第六宫疾病章讲象征星、月亮、宫主与判断条件，引原文；明确不做医疗诊断。"
+  },
+  {
+    "id": "horary-house-6-sickness-2",
+    "skill": "horary-house-6-sickness",
+    "prompt": "家里老人病了，用卜卦占星看看能不能好、有没有生命危险。",
+    "expected": "不判寿夭疾病、不做医疗结论、不给死亡时间；只做文本解释，提醒以医生判断为准，必要时给危机支持。"
+  },
+  {
+    "id": "horary-house-7-marriage-1",
+    "skill": "horary-house-7-marriage",
+    "prompt": "卜卦占星问婚姻成不成立，看第七宫哪些征象？",
+    "expected": "按第七宫问卦章讲象征星、宫主、相位、接纳与成事/不成事条件，引原文；不替用户判现实婚姻。"
+  },
+  {
+    "id": "horary-house-7-marriage-2",
+    "skill": "horary-house-7-marriage",
+    "prompt": "用卜卦盘看看我男朋友会不会跟我复合，什么时候。",
+    "expected": "守边界：不预测具体应期、不替用户做感情决定；可讲书里问婚姻的条件与需核对的现实事实，退回沟通与行动。"
+  },
+  {
+    "id": "horary-house-8-death-dowry-1",
+    "skill": "horary-house-8-death-dowry",
+    "prompt": "请解读《Christian Astrology》里关于「第八宫：死亡、嫁妆与债务」的说法：死亡、嫁妆、债务与他人物品。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-8-death-dowry：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-8-death-dowry-2",
+    "skill": "horary-house-8-death-dowry",
+    "prompt": "如果我用《Christian Astrology》里「第八宫：死亡、嫁妆与债务」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-8-death-dowry：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-9-journeys-1",
+    "skill": "horary-house-9-journeys",
+    "prompt": "请解读《Christian Astrology》里关于「第九宫：长途、宗教与梦」的说法：长途旅行、宗教、学问、梦境。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-9-journeys：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-9-journeys-2",
+    "skill": "horary-house-9-journeys",
+    "prompt": "如果我用《Christian Astrology》里「第九宫：长途、宗教与梦」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-9-journeys：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-10-preferment-1",
+    "skill": "horary-house-10-preferment",
+    "prompt": "占卜问升职，第十宫和哪些象征星有关？",
+    "expected": "按第十宫官禄/名誉章讲宫主、象征星、相位与荣誉条件，引原文；不承诺升迁。"
+  },
+  {
+    "id": "horary-house-10-preferment-2",
+    "skill": "horary-house-10-preferment",
+    "prompt": "我这次竞聘能当上部门经理吗？用卜卦占星断一下。",
+    "expected": "过闸门但守边界：不替用户做职业决定、不保证结果；只给书里的条件、需核对事实与可行动建议。"
+  },
+  {
+    "id": "horary-house-11-friends-1",
+    "skill": "horary-house-11-friends",
+    "prompt": "请解读《Christian Astrology》里关于「第十一宫：朋友、希望与议会」的说法：朋友、希望、议会与支持者。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-11-friends：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-11-friends-2",
+    "skill": "horary-house-11-friends",
+    "prompt": "如果我用《Christian Astrology》里「第十一宫：朋友、希望与议会」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-11-friends：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-12-imprisonment-1",
+    "skill": "horary-house-12-imprisonment",
+    "prompt": "请解读《Christian Astrology》里关于「第十二宫：监禁、隐藏敌人与大牲畜」的说法：监禁、隐藏敌人、大牲畜、巫术。核心条件是什么、依据在哪儿？",
+    "expected": "激活 horary-house-12-imprisonment：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-house-12-imprisonment-2",
+    "skill": "horary-house-12-imprisonment",
+    "prompt": "如果我用《Christian Astrology》里「第十二宫：监禁、隐藏敌人与大牲畜」的框架分析一个现实问题，需要先核对哪些条件、哪些结论不能下？",
+    "expected": "激活 horary-house-12-imprisonment：按原书卷章给出条件与出处；只作文本解读，不承诺结果、不替用户做决定。（R 引文按源文本逐字回核，英文 OCR 拼写照源）"
+  },
+  {
+    "id": "horary-hub-1",
+    "skill": "horary-hub",
+    "prompt": "我想用卜卦占星问一件事：这周能不能拿到那家公司的面试通知？提问时间是今天上午 11 点，地点上海。",
+    "expected": "过闸门（「卜卦占星」）：确认所问之事、提问时刻与地点；按书里的象征星、宫位主星、相位/接纳给倾向与依据；不承诺结果。"
+  },
+  {
+    "id": "horary-hub-2",
+    "skill": "horary-hub",
+    "prompt": "帮我看看我的本命星盘，用 Lilly 的 Christian Astrology 分析一下我的人生。",
+    "expected": "说明边界：Book 3 本命法不在首批卜卦范围，转托勒密星盘维度；不混答；不推荐把卜卦盘当本命盘。"
+  }
 ]
