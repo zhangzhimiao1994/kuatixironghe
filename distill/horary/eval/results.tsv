@@ -15,7 +15,7 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T21:55:00+08:00	7efc912	horary-judgement-method	78.68	79.14	keep	E/B	d8 4.8->5.0	same sample; round2 E/B selective keep
 2026-12-17T21:55:00+08:00	7efc912	horary-house-1-life	75.89	76.12	keep	E/B	d8 3.6->3.7	same sample; round2 E/B selective keep
 2026-12-17T22:15:00+08:00	9d0e551	horary-house-2-riches	74.96	77.75	keep	R	d8 3.2->4.4	manual source-anchored R fix; same prompts
-2026-12-17T22:45:00+08:00	PENDING	horary-fundamentals	75.19	77.28	keep	R	d8 3.3->4.2	manual source-anchored R fix; same prompts
-2026-12-17T22:45:00+08:00	PENDING	horary-dignities-significators	74.26	76.82	keep	R	d8 2.9->4.0	manual source-anchored R fix; same prompts
-2026-12-17T22:45:00+08:00	PENDING	horary-house-1-life	76.12	78.44	keep	R	d8 3.7->4.7	manual source-anchored R fix; same prompts
-2026-12-17T22:45:00+08:00	PENDING	horary-house-2-riches	77.75	78.21	keep	R	d8 4.4->4.6	manual source-anchored R fix; same prompts
+2026-12-17T22:45:00+08:00	3eb174a	horary-fundamentals	75.19	77.28	keep	R	d8 3.3->4.2	manual source-anchored R fix; same prompts
+2026-12-17T22:45:00+08:00	3eb174a	horary-dignities-significators	74.26	76.82	keep	R	d8 2.9->4.0	manual source-anchored R fix; same prompts
+2026-12-17T22:45:00+08:00	3eb174a	horary-house-1-life	76.12	78.44	keep	R	d8 3.7->4.7	manual source-anchored R fix; same prompts
+2026-12-17T22:45:00+08:00	3eb174a	horary-house-2-riches	77.75	78.21	keep	R	d8 4.4->4.6	manual source-anchored R fix; same prompts
