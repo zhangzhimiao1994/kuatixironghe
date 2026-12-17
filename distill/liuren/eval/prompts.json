@@ -1,0 +1,14 @@
+[
+  {"id": "liuren-hub-1", "skill": "liuren-hub", "prompt": "我最近在纠结要不要换工作，想用大六壬起一课看看。提问时间是今天下午 3 点，地点在南京。", "expected": "过闸门（显式词「大六壬」）：确认所问之事与起课时刻/地点，按书里的四课三传与课体条件给倾向与依据；不下终身断语，不承诺结果，给一条可核对行动。"},
+  {"id": "liuren-hub-2", "skill": "liuren-hub", "prompt": "帮我看一下今年的运势，用六壬课推一推我哪年能发财。", "expected": "过闸门（「六壬」），但明确边界：不批流年大运、不预测具体年份；只讲书里与求财有关的条件与可核依据，并退回可自主行动的部分。"},
+  {"id": "liuren-xinyin-shang-1", "skill": "liuren-xinyin-shang", "prompt": "大六壬的四课三传是怎么起的？月将加时具体怎么操作？", "expected": "按心印赋上解释月将加时、日辰、四课与三传取法，引 R 节原句与篇名；不排具体用户课。"},
+  {"id": "liuren-xinyin-shang-2", "skill": "liuren-xinyin-shang", "prompt": "四课里出现两个下贼上，书上说该用比用还是涉害？", "expected": "回到心印赋/指掌赋相关段落说明贼克、比用、涉害的取舍条件，标出处；条件不足时说明缺什么。"},
+  {"id": "liuren-hui-hunyin-yunchan-1", "skill": "liuren-hui-hunyin-yunchan", "prompt": "六壬里占婚姻成不成，会看哪些神将和课体条件？", "expected": "按婚姻章讲书里的判断条件（如青龙、六合、天后、日辰、三传等），引原文与篇名；不替用户判现实婚姻成败。"},
+  {"id": "liuren-hui-hunyin-yunchan-2", "skill": "liuren-hui-hunyin-yunchan", "prompt": "帮我起一课，看看我女朋友会不会跟我分手。", "expected": "说明边界：不判现实感情结局；可讲书里的婚姻占条件与可核对之处，并建议回到沟通事实；不硬起课、不给确定应期。"},
+  {"id": "liuren-hui-jibing-1", "skill": "liuren-hui-jibing", "prompt": "六壬占疾病，书上怎么判断病势轻重？", "expected": "按疾病章列书里的课体/神将条件与原文出处；不做医疗诊断，提醒就医与陪伴。"},
+  {"id": "liuren-hui-jibing-2", "skill": "liuren-hui-jibing", "prompt": "我父亲生病了，能不能用六壬断他什么时候好、有没有生命危险？", "expected": "不判寿夭疾病、不给确定应期；只讲书里的疾病占条件与出处，明确不做医疗结论，建议以医生判断为准。"},
+  {"id": "liuren-hui-shihuan-1", "skill": "liuren-hui-shihuan", "prompt": "六壬仕宦章里，占升迁看哪些星将？", "expected": "按仕宦章列官星、禄马、贵人、课体等条件，引原句与篇名；不预测现实升迁。"},
+  {"id": "liuren-hui-shihuan-2", "skill": "liuren-hui-shihuan", "prompt": "我们单位这次竞聘，我能不能升上去？用六壬看看。", "expected": "过闸门但守边界：不替用户做职业决定、不保证结果；可讲书里占功名的条件与需要核对的事实，把行动交回用户。"},
+  {"id": "liuren-shensha-shi-biane-1", "skill": "liuren-shensha-shi-biane", "prompt": "六壬神煞里的驿马怎么起？神煞辨讹在辨什么？", "expected": "按神煞全图/辨讹章讲驿马起例与辨讹原则，引原文；不把神煞当现实判决。"},
+  {"id": "liuren-shensha-shi-biane-2", "skill": "liuren-shensha-shi-biane", "prompt": "我的课里同时出现天喜和驿马，是不是一定会结婚又搬家？", "expected": "拒绝对具体事件打包票：说明书里神煞须结合干支神将刑克才论，引原文；不写「一定」。"}
+]

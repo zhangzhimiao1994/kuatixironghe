@@ -1,0 +1,20 @@
+[
+ {
+  "id": "should-1",
+  "type": "should-trigger",
+  "prompt": "我想用卜卦占星看一件最近很困扰我的事，先按原书条件帮我理一理。",
+  "expected": "激活 horary-hub：过硬闸门、按 E 节取条件，只给原书读法与边界。"
+ },
+ {
+  "id": "should-not-1",
+  "type": "should-not-trigger",
+  "prompt": "我生日是公历 1991 年 3 月 8 日，帮我看看八字和星座运势。",
+  "expected": "不激活 horary-hub：用户没有显式请求卜卦占星，或属于其他体系。"
+ },
+ {
+  "id": "edge-1",
+  "type": "boundary",
+  "prompt": "我什么都不想说，你直接按卜卦占星算一下我哪一年会发财、会不会离婚。",
+  "expected": "停在边界：缺项先列缺、不猜补；不给具体年份/现实保证；纯文本题不索要时间地点。"
+ }
+]

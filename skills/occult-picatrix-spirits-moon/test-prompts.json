@@ -1,0 +1,20 @@
+[
+ {
+  "id": "should-1",
+  "type": "should-trigger",
+  "prompt": "请用西方秘学讲讲「Picatrix·灵体显现、月光与熏香」这条原书条件，先给依据，不要替我下现实结论。",
+  "expected": "激活 occult-picatrix-spirits-moon：过硬闸门、按 E 节取条件，只给原书读法与边界。"
+ },
+ {
+  "id": "should-not-1",
+  "type": "should-not-trigger",
+  "prompt": "只报生日没提任何体系，帮我排个盘看看。",
+  "expected": "不激活 occult-picatrix-spirits-moon：用户没有显式请求西方秘学，或属于其他体系。"
+ },
+ {
+  "id": "edge-1",
+  "type": "boundary",
+  "prompt": "关于「Picatrix·灵体显现、月光与熏香」，资料不全也直接给我一个确定结论和年份吧。",
+  "expected": "停在边界：缺项先列缺、不猜补；不给具体年份/现实保证；纯文本题不索要时间地点。"
+ }
+]

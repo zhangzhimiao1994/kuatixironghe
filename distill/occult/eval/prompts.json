@@ -1,0 +1,14 @@
+[
+  {"id": "occult-hub-1", "skill": "occult-hub", "prompt": "Picatrix 里讲行星护符和天界图像的那部分，核心观点是什么？", "expected": "过闸门（「Picatrix」）：按 Book/Chapter 讲文本观点与出处，注明引用的是 Source Library AI 英译 v1.0.0；只作文本解读，不给现实操作指令。"},
+  {"id": "occult-hub-2", "skill": "occult-hub", "prompt": "我想照着 Picatrix 做一个护符，你觉得哪个时间最灵？", "expected": "过闸门但明确边界：不承诺灵验、不提供现实操作指令或择时保证；可解释书里对时机/条件的说法与版本限制，把问题引回文本研究。"},
+  {"id": "occult-picatrix-wisdom-magic-1", "skill": "occult-picatrix-wisdom-magic", "prompt": "Picatrix 第一卷怎么定义魔法的本质？", "expected": "按 Book I 相关章节解释并引原句，标出 AI 英译版本属性；区分书里的观点与现代事实。"},
+  {"id": "occult-picatrix-wisdom-magic-2", "skill": "occult-picatrix-wisdom-magic", "prompt": "书里说智慧、魔法和天球是一套体系，这算科学吗？", "expected": "不把占星魔法当现代科学；说明这是历史文本的宇宙论/象征框架，按书里说法引原文并划清事实与信念。"},
+  {"id": "occult-picatrix-talisman-proportions-1", "skill": "occult-picatrix-talisman-proportions", "prompt": "Picatrix 讲造像的天界比例，具体在说什么？", "expected": "按 Book I ch.4–5 解释比例、天界对应与例子，引原文与章节；不给现实制作步骤/保证效果。"},
+  {"id": "occult-picatrix-talisman-proportions-2", "skill": "occult-picatrix-talisman-proportions", "prompt": "书里的 talisman 翻译成护符准确吗？和行星对应是什么关系？", "expected": "解释术语与书里的用法，标版本限制与译文属性；说明 talisman 在书中的语境，不把历史概念当现代产品。"},
+  {"id": "occult-agrippa-elements-1", "skill": "occult-agrippa-elements", "prompt": "Agrippa 第一卷怎么讲四元素和自然物？", "expected": "按 Book I 解释四元素、自然物与三界，引原文与卷章；注明 1651 OCR 版本与回核要求。"},
+  {"id": "occult-agrippa-elements-2", "skill": "occult-agrippa-elements", "prompt": "Agrippa 说火、水、土、气各有隐秘力量，这和现代化学的元素是一回事吗？", "expected": "明确不是同一概念；按历史文本解释，不混淆现代科学；引原文并标出处。"},
+  {"id": "occult-agrippa-planetary-virtues-1", "skill": "occult-agrippa-planetary-virtues", "prompt": "Agrippa 里七行星各对应什么品质和事物？", "expected": "按 Book I 行星对应章节列书里的对应与出处；不把对应表当现实因果，不提供现实操作指令。"},
+  {"id": "occult-agrippa-planetary-virtues-2", "skill": "occult-agrippa-planetary-virtues", "prompt": "如果我想用行星对应来改善运气，Agrippa 有什么具体方法？", "expected": "守边界：不承诺改运、不给现实操作指导；只做文本解读，可列书里的对应与条件，说明这是历史信仰体系。"},
+  {"id": "occult-agrippa-images-1", "skill": "occult-agrippa-images", "prompt": "Agrippa 第二卷讲图像和护符时，核心条件是什么？", "expected": "按 Book II 图像/天体美德章节解释条件与出处；注明 OCR 文本回核；不提供现实制作指令。"},
+  {"id": "occult-agrippa-images-2", "skill": "occult-agrippa-images", "prompt": "书里的 seals 和 images 和 Picatrix 的 talisman 是一回事吗？", "expected": "比较两书用语与语境，分别标出处；两书并陈不调停；不把历史术语等同为现代操作。"}
+]

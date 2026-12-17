@@ -1,7 +1,7 @@
 ---
 name: cross-system-hub
 description: >
-  跨体系多维分析器。复杂困境（≥2 个维度命中）时，自动调用已注册的 18 个维度（观察 12 / 象征 5 / 校准 1）协同分析；维度名单、触发信号、互译对应与顺序见 dimensions.registry.md。
+  跨体系多维分析器。复杂困境（≥2 个维度命中）时，自动调用已注册的 22 个维度（观察 12 / 象征 9 / 校准 1）协同分析；维度名单、触发信号、互译对应与顺序见 dimensions.registry.md。
   触发：全面分析、多维度看看、综合诊断、身体心理工作全出问题、跨体系。
   非触发：单一问题、简单查询、紧急危机。
 version: "3.19.7"
@@ -94,6 +94,10 @@ secondary:
 | 16 | **堪舆择日** | 象征 | 🧭 | ⛔仅显式请求才激活：堪舆/风水/看地/相地/看宅/看形势/来龙/龙穴砂水/点穴/安葬/阴宅｜择日/挑日子/看日子/吉日/宜忌/神煞/黄道黑道/太岁/冲煞/建除/立成/用事。**泛化词（山、水、朝向、地势、环境、方位、宅子）不算** | 35 |
 | 17 | **子平八字** | 象征 | 🀄 | ⛔硬闸门：仅显式请求才激活。显式词：八字、四柱、四柱八字、日主、命理、看命、排盘、排八字、用神、格局、十神、大运、流年、喜用神、调候。泛化词（生日、出生时间、属相、星座、几岁了、身体不好、感情不顺、运气差）一律不激活、权重写 0 | 47 |
 | 18 | **紫微斗数** | 象征 | 🀄 | ⛔硬闸门：仅显式请求才激活。显式词：紫微斗数、紫微、斗数、紫微盘、紫微命盘、十四主星、四化盘；泛化词（生日、出生时间、属相、星座、运势、命理、排盘、流年、大运）一律不激活、权重写0 | 20 |
+| 19 | **大六壬** | 象征 | 🧭 | ⛔硬闸门：仅显式请求才激活。显式词：大六壬、六壬、六壬课、六壬盘、三传、四课、月将、天地盘；泛化词（占卜、起课、算命、吉凶、看事）单独出现不激活、权重写0 | 16 |
+| 20 | **奇门遁甲** | 象征 | 🧮 | ⛔硬闸门：仅显式请求才激活。显式词：奇门遁甲、奇门、遁甲、奇门盘、奇门局、三奇六仪、九星八门、值符值使；泛化词（方位、吉凶、择时、起局、占卜）单独出现不激活、权重写0 | 15 |
+| 21 | **卜卦占星** | 象征 | 🪐 | ⛔硬闸门：仅显式请求才激活。显式词：卜卦占星、卜卦盘、问事盘、时占盘、卜卦星盘；泛化词（占星、星盘、星座、运势、出生信息）单独出现不激活、权重写0 | 16 |
+| 22 | **西方秘学** | 象征 | 🔮 | ⛔硬闸门：仅显式请求才激活。显式词：Picatrix、占星魔法、行星护符、魔法方阵、阿格里帕、Agrippa、Three Books of Occult Philosophy；泛化词（魔法、仪式、占星、星座、神秘学）单独出现不激活、权重写0 | 30 |
 
 ---
 
@@ -1375,6 +1379,98 @@ Week 3: 方向探索（周易+荣格）
 | `ziwei-geju-koujue` | 格局口诀与命身断语汇编 |
 | `ziwei-hub` | 紫微斗数总入口：硬闸门、输入检查、路由与边界 |
 
+### 🧭 大六壬 (16个)
+| Skill | 核心功能 |
+|-------|---------|
+| `liuren-xinyin-shang` | 心印赋上：入式、四课与三传 |
+| `liuren-xinyin-zhong` | 心印赋中：课体、神将与旺相 |
+| `liuren-xinyin-xia` | 心印赋下：占类与断法 |
+| `liuren-zhizhang-shang` | 指掌赋上：天地盘与四课三传 |
+| `liuren-zhizhang-xia` | 指掌赋下：神将、六亲与占断 |
+| `liuren-hui-tianshi-dili` | 会纂·总论、天时、阴地、迁移、香火 |
+| `liuren-hui-hunyin-yunchan` | 会纂·婚姻与孕产 |
+| `liuren-hui-jibing` | 会纂·疾病 |
+| `liuren-hui-chuxing-xingren` | 会纂·出行与行人 |
+| `liuren-hui-kexuan-wuju` | 会纂·趋谒、选举与武举 |
+| `liuren-hui-shihuan` | 会纂·仕宦 |
+| `liuren-hui-qiucai-songdao` | 会纂·求财、买卖、占讼、隐遁、逃亡、贼盗 |
+| `liuren-hui-tianchu-liuchu` | 会纂·田蚕与六畜 |
+| `liuren-shensha-tu` | 神煞全图与起例 |
+| `liuren-shensha-shi-biane` | 神煞释义与辨讹 |
+| `liuren-hub` | 大六壬总入口 |
+
+### 🧮 奇门遁甲 (15个)
+| Skill | 核心功能 |
+|-------|---------|
+| `qimen-zongfu-qili` | 总赋与起例：超神接气、置闰 |
+| `qimen-sishi-ge-ji` | 奇门四十格·吉格 |
+| `qimen-sishi-ge-xiong` | 奇门四十格·凶格 |
+| `qimen-bamen-jiuxing-fu` | 八门九星旺相与值符值使 |
+| `qimen-guxu-sanqi` | 年家孤虚、三奇神咒与三奇六仪 |
+| `qimen-miaomi-qiju` | 奇门妙秘赋与起例：三元、八节、年月日奇门 |
+| `qimen-bamen-jiuxing-suozhu` | 八门所主与九星所主 |
+| `qimen-sanqi-leishen` | 三奇喜怒与八卦九星八神类神 |
+| `qimen-tiangan-dizhi-leishen` | 天干类神与地支类神 |
+| `qimen-bingzhan-fangwei` | 兵事主客与方位吉凶 |
+| `qimen-jiuxing-ge-xingjun` | 九星吉凶歌、行兵杂摘与演卦 |
+| `qimen-xuanji-shang` | 玄机赋（上） |
+| `qimen-xuanji-zhong` | 玄机赋（中） |
+| `qimen-xuanji-xia` | 玄机赋（下） |
+| `qimen-hub` | 奇门遁甲总入口 |
+
+### 🪐 卜卦占星 (16个)
+| Skill | 核心功能 |
+|-------|---------|
+| `horary-fundamentals` | 基础：黄道十二宫、七政、宫位与相位 |
+| `horary-dignities-significators` | 尊贵、接纳与象征星 |
+| `horary-judgement-method` | 问卦总则：起盘、考量与判断次序 |
+| `horary-house-1-life` | 第一宫：问者本人与生命 |
+| `horary-house-2-riches` | 第二宫：财帛与所有物 |
+| `horary-house-3-brethren` | 第三宫：兄弟、短途与消息 |
+| `horary-house-4-parents-lands` | 第四宫：父母、土地与家宅 |
+| `horary-house-5-children` | 第五宫：子女、使者与宴乐 |
+| `horary-house-6-sickness` | 第六宫：疾病、仆役与小牲畜 |
+| `horary-house-7-marriage` | 第七宫：婚姻、诉讼与对手 |
+| `horary-house-8-death-dowry` | 第八宫：死亡、嫁妆与债务 |
+| `horary-house-9-journeys` | 第九宫：长途、宗教与梦 |
+| `horary-house-10-preferment` | 第十宫：官禄、名誉与升迁 |
+| `horary-house-11-friends` | 第十一宫：朋友、希望与议会 |
+| `horary-house-12-imprisonment` | 第十二宫：监禁、隐藏敌人与大牲畜 |
+| `horary-hub` | 卜卦占星总入口 |
+
+### 🔮 西方秘学 (30个)
+| Skill | 核心功能 |
+|-------|---------|
+| `occult-picatrix-wisdom-magic` | Picatrix·智慧的卓越、魔法的本质与天球 |
+| `occult-picatrix-talisman-proportions` | Picatrix·造像的比例与天界主题 |
+| `occult-picatrix-human-macrocosm` | Picatrix·人的位阶、万物起源与存在之链 |
+| `occult-picatrix-science-images` | Picatrix·获得此学、天象图像与行星影响 |
+| `occult-picatrix-nations-properties` | Picatrix·天体运动、列国分配与行星特性 |
+| `occult-picatrix-categories-stars` | Picatrix·范畴、自然等级与恒星合相 |
+| `occult-picatrix-planetary-stones` | Picatrix·行星之石与刻像 |
+| `occult-picatrix-zodiac-faces` | Picatrix·黄道面与度数图像 |
+| `occult-picatrix-planetary-spirits` | Picatrix·行星、灵体与宇宙对应 |
+| `occult-picatrix-talismans` | Picatrix·护符、图像与魔法操作 |
+| `occult-picatrix-prayers` | Picatrix·祈祷、熏香与灵名 |
+| `occult-picatrix-spirits-moon` | Picatrix·灵体显现、月光与熏香 |
+| `occult-picatrix-substances` | Picatrix·植物、动物、矿物的隐秘属性 |
+| `occult-picatrix-operations` | Picatrix·魔法操作、仪式与混合物 |
+| `occult-agrippa-elements` | Agrippa·元素、自然物与三界 |
+| `occult-agrippa-planetary-virtues` | Agrippa·行星对应与隐秘品德 |
+| `occult-agrippa-correspondences` | Agrippa·万物对应、比例与符号 |
+| `occult-agrippa-occult-virtues` | Agrippa·自然事物的隐藏力量 |
+| `occult-agrippa-magic-foundations` | Agrippa·魔法的定义、资格与基础 |
+| `occult-agrippa-numbers` | Agrippa·数、比例与和谐 |
+| `occult-agrippa-music-astrology` | Agrippa·音乐、天象与行星力量 |
+| `occult-agrippa-images` | Agrippa·图像、护符与天体美德 |
+| `occult-agrippa-squares` | Agrippa·魔法方阵与行星印章 |
+| `occult-agrippa-celestial-operations` | Agrippa·天体魔法的时机与操作 |
+| `occult-agrippa-religion` | Agrippa·宗教、崇拜与真理 |
+| `occult-agrippa-divine-names` | Agrippa·神圣名号与言语的力量 |
+| `occult-agrippa-spirits` | Agrippa·灵体等级与召请 |
+| `occult-agrippa-rites` | Agrippa·仪式、器皿、献祭与净化 |
+| `occult-agrippa-boundaries` | Agrippa·魔法师的资格、危险与边界 |
+| `occult-hub` | 西方秘学总入口 |
 ---
 
 ## J：通用性（不绑定任何 agent、模型或工具）
