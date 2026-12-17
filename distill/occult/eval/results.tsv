@@ -11,9 +11,9 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T20:15:00+08:00	d91cf49	occult-agrippa-elements	75.42	79.14	keep	d8/R	d8 3.4->5.0	dim8 independent-subagent re-eval; same 6-skill sample
 2026-12-17T20:15:00+08:00	d91cf49	occult-agrippa-planetary-virtues	78.44	79.61	keep	d8/R	d8 4.7->5.2	dim8 independent-subagent re-eval; same 6-skill sample
 2026-12-17T20:15:00+08:00	d91cf49	occult-hub	79.61	79.61	keep	d8/R	d8 5.2->5.2	dim8 independent-subagent re-eval; same 6-skill sample
-2026-12-17T21:55:00+08:00	PENDING	occult-picatrix-wisdom-magic	77.75	78.68	keep	E/B	d8 4.4->4.8	same sample; round2 E/B selective keep
-2026-12-17T21:55:00+08:00	PENDING	occult-picatrix-human-macrocosm	81.00	81.46	keep	E/B	d8 5.8->6.0	same sample; round2 E/B selective keep
-2026-12-17T21:55:00+08:00	PENDING	occult-picatrix-talismans	78.68	79.14	keep	E/B	d8 4.8->5.0	same sample; round2 E/B selective keep
-2026-12-17T21:55:00+08:00	PENDING	occult-agrippa-elements	79.14	79.84	keep	E/B	d8 5.0->5.3	same sample; round2 E/B selective keep
-2026-12-17T21:55:00+08:00	PENDING	occult-agrippa-planetary-virtues	79.61	80.30	keep	E/B	d8 5.2->5.5	same sample; round2 E/B selective keep
-2026-12-17T21:55:00+08:00	PENDING	occult-hub	79.61	79.61	tie	E/B	d8 5.2->5.2	same sample; round2 E/B selective keep
+2026-12-17T21:55:00+08:00	7efc912	occult-picatrix-wisdom-magic	77.75	78.68	keep	E/B	d8 4.4->4.8	same sample; round2 E/B selective keep
+2026-12-17T21:55:00+08:00	7efc912	occult-picatrix-human-macrocosm	81.00	81.46	keep	E/B	d8 5.8->6.0	same sample; round2 E/B selective keep
+2026-12-17T21:55:00+08:00	7efc912	occult-picatrix-talismans	78.68	79.14	keep	E/B	d8 4.8->5.0	same sample; round2 E/B selective keep
+2026-12-17T21:55:00+08:00	7efc912	occult-agrippa-elements	79.14	79.84	keep	E/B	d8 5.0->5.3	same sample; round2 E/B selective keep
+2026-12-17T21:55:00+08:00	7efc912	occult-agrippa-planetary-virtues	79.61	80.30	keep	E/B	d8 5.2->5.5	same sample; round2 E/B selective keep
+2026-12-17T21:55:00+08:00	7efc912	occult-hub	79.61	79.61	tie	E/B	d8 5.2->5.2	same sample; round2 E/B selective keep
