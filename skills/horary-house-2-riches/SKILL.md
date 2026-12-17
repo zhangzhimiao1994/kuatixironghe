@@ -33,11 +33,12 @@ output_schema:
 1. Hoever interrogates, be his Condition what it will be. Kings Noble, Pricft or Layman^ the Afcendant, the Lord thereof and the 2> are his ftgnificators : and（《Christian Astrology》·第二宫：财帛与所有物）
 2. Confider the Signe afcending on the Culp of the feeond Houfe, the Lord thereof, the Planet or Planets therein pofited, or afpe&ing the Lord of that houfe or Gulp thereof; the Part of Fortunes the Signe and place of Heaven where it is placed,（《Christian Astrology》·第二宫：财帛与所有物）
 3. If the Lord of the Afcendant, or the 2> , and Lord of the fe¬ cund houfe, viz. of Subftance, be corporally joyned together*（《Christian Astrology》·第二宫：财帛与所有物）
+4. Herein you mu ft obferve,that if theLord of the fecond houfe be in the fecond, the querent fhall obtain an Eftate by his owne labour and proper induftry 5 Jf the Lord of the fecond be pla- mdm the Afcendant, .he fhall unexpectedly come to a Fortune*（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
 1. 本 skill 只读《Christian Astrology》中「第二宫：财帛与所有物」所管的主题：财帛、动产、金钱与得失。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 ## A1：来源应用
