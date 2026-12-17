@@ -30,9 +30,9 @@ output_schema:
 
 ## R：原文锚点
 
-1. NAturally there fhould not be many Brethren, if we ftri&ly adhere to Ptolomzy, by reafon the Signe of the third, and the Lord of the third,and Signe he is pohted in, are all barren; yet becaufe % doch irradiate the cufp of the third, and that is In ^ finifter with three Planets in a Signe of fecundity, viz.（《Christian Astrology》·第三宫：兄弟、短途与消息）
-2. is Lord of the third and tenth, and befide, naturally fignifieth Kinred, advifeth the Native by no meanes to meddle with his Brothers or owne confanguinity in matters of Money, Sureti- fhip, or the like, and to beware of committing any Money or Ggggg 2 matter The Effe&s ofDireUimf.（《Christian Astrology》·第三宫：兄弟、短途与消息）
-3. The ill pofiture of h or cf out of their effchtiall Dignities in the third,or therfin,is a ftrong argument of untoward and c.ofie Brethren,Sifters oi Kinred,and of no unity betwixt them* but concinuail difeord, wrangling and jangling, &c.（《Christian Astrology》·第三宫：兄弟、短途与消息）
+1. ©f the third House, viz. OfBrethren^Sifers^ Kinred\ f ort Journeys. MA.ny are the Demands which may be made concerning Queftions appertaining to this Houfe ; but iii efredfc, the moft principal! and material!'' of them, and which naturally doe arife from hence, concern e the Querents Brethren,"Sifters, Kinred, or whether there is like ro be Unity and-Concord be¬ twixt the Querent and them, vea or ro ; or if the Que¬ rent (hall live in peace with his Neighbours,or what are their condition good or bad ^ or of alhort Journey ^whe¬ ther profperous, yea OMiot.（《Christian Astrology》·第三宫：兄弟、短途与消息）
+2. If the Querent and hit Bmher,Neighbour or Sifter pall agree or love each other. THe Lord of the Attendant is for him that asks the Queftt- on, the Lord of the third for the Brother, Siller or Neigh- bonr quel!ted after* &（《Christian Astrology》·第三宫：兄弟、短途与消息）
+3. it the Lord of the third be a Benevolent 'Planet^ or if he be in the Aiccndantj oi if a foitunatc Planet be in the thirds or if the * Lord of the third and Lord of the Afcendant be in * or a . alpeft within the orbs of either Planet, or if they be in mutual!* reception,, or if the Lord of the third caft his * or A to the cufp of the Afcendant, or Lord of the Afcendant call his ^ or（《Christian Astrology》·第三宫：兄弟、短途与消息）
 
 ## I：核心解释
 
