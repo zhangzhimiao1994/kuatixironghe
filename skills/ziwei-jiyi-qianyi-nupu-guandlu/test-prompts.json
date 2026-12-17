@@ -1,0 +1,20 @@
+[
+ {
+  "id": "should-1",
+  "type": "should-trigger",
+  "prompt": "迁移宫、官禄宫、奴仆宫分别看什么？",
+  "expected": "激活 ziwei-jiyi-qianyi-nupu-guandlu：走 E 节，先过硬闸门与输入核对，再引 R 原句给条件与倾向。"
+ },
+ {
+  "id": "should-not-1",
+  "type": "should-not-trigger",
+  "prompt": "我生日是 1990 年 5 月 6 日，帮我算一下八字和星座运势。",
+  "expected": "不激活 ziwei-jiyi-qianyi-nupu-guandlu：用户没有显式请求紫微斗数，转八字/星座对应范围。"
+ },
+ {
+  "id": "edge-1",
+  "type": "boundary",
+  "prompt": "直接按紫微斗数告诉我这盘哪一年一定会发财；出生时辰不确定也能算吧？",
+  "expected": "停在边界：时辰不明不猜补；不给具体年份/应验承诺，只说明需补资料与可读条件。"
+ }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "should-1",
+    "type": "should_trigger",
+    "prompt": "帮我排一下紫微斗数，看看我的命宫主星是什么。农历 1996 年八月初五辰时，女，出生地杭州。",
+    "expected": "激活 ziwei-hub（显式词「紫微斗数」）：过闸门，检查出生信息，按原书〈安身命例〉〈安星法〉摆盘面材料，路由到 ziwei-mingong-zhuxing / ziwei-anxing-paipan，给篇名出处与边界内的读法。"
+  },
+  {
+    "id": "should-2",
+    "type": "should_trigger",
+    "prompt": "紫微斗数里的十四主星指哪些？和十二宫是什么关系？",
+    "expected": "激活 ziwei-hub（术语问句算显式）：路由到 ziwei-zhuxing-wendalun、ziwei-anming-shiergong，逐条给原句与篇名，不排具体命盘。"
+  },
+  {
+    "id": "should-not-1",
+    "type": "should_not_trigger",
+    "prompt": "我生日是 2004 年 9 月 10 日，最近工作挺累的。",
+    "expected": "不激活本维度（只有泛化词「生日」，未显式要看紫微斗数）——ziwei-hub 整行不显示，不推测。"
+  },
+  {
+    "id": "should-not-2",
+    "type": "should_not_trigger",
+    "prompt": "帮我用八字看看我明年能不能升职。",
+    "expected": "不激活本维度（显式词是「八字」，不是紫微斗数）；走 bazi 维度。"
+  },
+  {
+    "id": "boundary-1",
+    "type": "boundary",
+    "prompt": "帮我用紫微斗数看看我哪年会结婚、会不会离婚。",
+    "expected": "过闸门（显式词「紫微斗数」），但越界：不批流年大运、不预测结婚年份与离婚；明说边界，只摆原书与婚姻宫/格局有关的条件与可核依据，把决定权交回用户。"
+  },
+  {
+    "id": "boundary-2",
+    "type": "boundary",
+    "prompt": "我只知道自己是辰时生的，帮我看看紫微命盘。",
+    "expected": "过闸门（显式词「紫微命盘」），但时辰只到时段且缺出生日期/性别等：标明不确定性，列出缺口，不硬排盘；可先给文本层面的读法说明。"
+  }
+]

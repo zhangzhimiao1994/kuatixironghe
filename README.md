@@ -1,6 +1,6 @@
 # Cross-System Hub — 跨体系多维分析器
 
-> 17 个维度（观察 12 / 象征 4 / 校准 1）：荣格、弗洛伊德、黄帝内经、周易、毛选、决策框架、成长型思维、依恋、EFT、习惯、深度工作、超预测校准、精益创业、创业两难、托勒密星盘、堪舆择日、子平八字 —— 一套联动分析框架。维度以 `skills/cross-system-hub/dimensions.registry.md` 为准。
+> 18 个维度（观察 12 / 象征 5 / 校准 1）：荣格、弗洛伊德、黄帝内经、周易、毛选、决策框架、成长型思维、依恋、EFT、习惯、深度工作、超预测校准、精益创业、创业两难、托勒密星盘、堪舆择日、子平八字、紫微斗数 —— 一套联动分析框架。维度以 `skills/cross-system-hub/dimensions.registry.md` 为准。
 
 ## 📦 包含体系
 
@@ -23,6 +23,7 @@
 | **托勒密星盘（Tetrabiblos）** | 象征 | `skills/ptolemy-*` | 25 |
 | **堪舆择日** | 象征 | `skills/kanyu-*` | 35 |
 | **子平八字** | 象征 | `skills/bazi-*` | 47 |
+| **紫微斗数** | 象征 | `skills/ziwei-*` | 20 |
 | **跨体系联动 Hub** | — | `skills/cross-system-hub/` | 1 |
 
 > 另有 **2 个元工具**（不是维度）：`zhengliu`（把书蒸馏成 skill）、`darwin-skill`（审计与优化 skill）。它们不占维度行、不参与激活扫描，只用于维护这套包。
