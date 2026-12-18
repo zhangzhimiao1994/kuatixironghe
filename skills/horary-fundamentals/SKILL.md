@@ -33,11 +33,14 @@ output_schema:
 1. aforefaid Meridian and Horizon 5 fo the whole Heaven is di¬ vided into twelve equall parts, which the Aftrologers call Houfes or, Manfions, taking their beginning from the Eaft.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 2. THe whole Zodiack is divided into twelve equal! parts, which we call Signes, and give them the names of living Grea-（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 3. THe Sun is placed in the middle of all the Planets, and is Sol} ' called amongft the Ancients, both Poets and Hiilorians,（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+4. hSextil afpeft is the diftance of one Planet from another by the fixt part of the Zodiack or Circle ; for fix times fixty degr. doe make 3 60. degr. this afpeft you fhall find called fometimes a Sexangular afpeft, or an Hexagon.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+5. The Trine afped confifts of no degrees, or by a third part of the Circle^ for three times an hundred and twenty degrees make the whole Circle^ or 360 degrees i It’S called a triangular（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+6. ^ An OVPofitian or Diametrall Radiation is, when two Planets are equally diftant 180 degrees, or halfe the Circle from each（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
 1. 本 skill 只读《Christian Astrology》中「基础：黄道十二宫、七政、宫位与相位」所管的主题：星座、行星、宫位、相位与基础判断语言。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 4. 版本边界：Christian Astrology 只取 Book I 基础与 Book II 问卦；Book III 本命法不在本 skill 范围内。

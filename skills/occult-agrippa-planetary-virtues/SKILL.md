@@ -33,11 +33,14 @@ output_schema:
 1. the Sua; but Maftick is alfo under the Heart of the Lyon, and Mint under the Goat-ftar: Hellebor is dedicated to Mars, iit and the Head of Algol, Moffe, and Sanders, to the Sum, and t€ Venus : Coriander to F'eazus, and Saturne, Amongft Animals, the Sea Calf isunder the Suz, and Jupiter ; The Fox, and Ape m5 under Saturne, and Mercury ; and Domefticall Dogs under hüj- Afercury, and the c/Mcez.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 2. over Saturn is fet an intelligence called Oriphiel; over Jupiter Zachariel; over Mars Zamael ; over the Sun Michael; over Venus Anael.; over Mercury Raphael ; over the Moon Gabriel.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 3. that which is compounded of the feven Aromaticks, according to the powers of the feven Planets, for it receives from Saturne, Pepper-wort, from 7upiter, Nutmeg, from AZars, Lignum- aloes, from the Sun, Maltick, from Venus Saffron, from Mercury, Cinnamon , and from the AZoon, the Myrtle...（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
+4. What things are Saturnine,or under the power of Saturne. d things, amongft Elements, are Earth , and’ alfo , J Water: amongft humors, black Choller that is moiít, as well natural,as adventitious,adultCholler is excepted. Amongft tafts, foure, tart, and dead. Amongít Metals, Lcad, and Gold, by reafon of its weight, and the golden Marcafite.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
+5. what things are under the power of Jupiter, aud are called jovial. Ree under 7upiter, amongft Elements, are the Aire : a- mongft humors, blood, and the fpirit of life, alfo aH things which refpect the encreafe, nourifhment, and vegetati- on of the life. Amongft tafts fuch as are fweet, and pleafant. Amoneft Metals, Tin, Silver, and Gold, by reafon of their temperatenefs:（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
+6. bat thin £5 are under tbe power of Mars,and ave called Martial, Hefe things are Martiall, amongft Elements, Fire, toge- ther with all aduft, and fharp things ; Amongft humours! Choller; alfo bitter tafts, tart, and burning the tongue; and caufing tears : Amongft Metals, Iron, and red Brafs; and all fiery, red, and fülphureous things : Amongít Stones the Dia-（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 
 ## I：核心解释
 
 1. 本 skill 只读《Three Books of Occult Philosophy》中「Agrippa·行星对应与隐秘品德」所管的主题：七行星对应、行星品德与属性。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 4. 版本边界：Picatrix 用 Source Library AI 英译 v1.0.0（未经审校）；Agrippa 用 1651 年 OCR 文本；两书并陈，说法不同各标出处。
