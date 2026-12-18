@@ -32,7 +32,8 @@ output_schema:
 
 1. Of the firfl Houfe and its fignification. The fird houfe, which containeth all that part of Heaven' &otn the line where the figure one ftandeth, until! the figure- two, where the fecond houfe bcginneth. >（《Christian Astrology》·第一宫：问者本人与生命）
 2. It hath fignification of the life of man,of the ftature, colour, complexion* forme and fhape of him that propounds the Que- dion, or is borne } in Eclipfes and great Con junctions, and sipon the © his annuall ingreffe into T $ it fignifieth the Com¬ mon people, or generall State of that Kingdome where the Fi~ gure is ere&ed.（《Christian Astrology》·第一宫：问者本人与生命）
-3. And as it is the firfl houfe, it reprefents the head and face of man, fo that if either T? or ^3 be in this houfe, cither at the（《Christian Astrology》·第一宫：问者本人与生命）
+3. And as it is the firfl houfe, it reprefents the head and face of man（《Christian Astrology》·第一宫：问者本人与生命）
+4. The Confignificators of this houfe are T and T?; for as this houfe is the firft houfe, fo is T the firft Signe, and h the firft oi ‘the Planets,and therfore when h is but moderately well fortifi- ed,in this houfe,andin anybeneuolent afpeft of^ $ ®or 2> ,tt promifeth a good fober conftitution of body, and dually long life * 5 doth alfo joy in this houfe, becaufe it reprefents the Head, and he the Tongue, Fancy and Memory: when he is well dignified and pofited in this houfe, he produced! good Orators : it is called the Afcendant, becaufe when the © com- meth to the cufp of this houie* he alcends, or then aiifeth, and is vifible in our Horizon.（《Christian Astrology》·第一宫：问者本人与生命）
 
 ## I：核心解释
 
