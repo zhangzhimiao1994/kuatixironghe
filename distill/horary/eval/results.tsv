@@ -24,4 +24,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-18T07:10:00+08:00	9d10413	horary-dignities-significators	76.82	78.21	keep	R	d8 4.0->4.6	manual source-anchored R fix; same prompts
 2026-12-18T07:20:00+08:00	399292f	horary-house-2-riches	78.21	78.91	keep	R	d8 4.6->4.9	manual source-anchored R fix; same prompts
 2026-12-18T08:50:00+08:00	09ba177	horary-fundamentals	77.28	77.98	keep	R	d8 4.2->4.5	manual source-anchored R fix; same prompts
-2026-12-18T09:00:00+08:00	PENDING	horary-dignities-significators	78.21	79.14	keep	R	d8 4.6->5.0	manual source-anchored R fix; same prompts
+2026-12-18T09:00:00+08:00	4b173d4	horary-dignities-significators	78.21	79.14	keep	R	d8 4.6->5.0	manual source-anchored R fix; same prompts

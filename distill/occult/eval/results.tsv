@@ -23,4 +23,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-17T23:55:00+08:00	39f1991	occult-agrippa-elements	79.84	80.54	keep	R	d8 5.3->5.6	manual source-anchored R fix; same prompts
 2026-12-17T23:55:00+08:00	39f1991	occult-hub	79.61	80.07	keep	R	d8 5.2->5.4	manual source-anchored R fix; same prompts
 2026-12-18T08:50:00+08:00	09ba177	occult-agrippa-planetary-virtues	80.30	80.77	keep	R	d8 5.5->5.7	manual source-anchored R fix; same prompts
-2026-12-18T09:00:00+08:00	PENDING	occult-hub	80.07	81.23	keep	R	d8 5.4->5.9	manual source-anchored R fix; same prompts
+2026-12-18T09:00:00+08:00	4b173d4	occult-hub	80.07	81.23	keep	R	d8 5.4->5.9	manual source-anchored R fix; same prompts
