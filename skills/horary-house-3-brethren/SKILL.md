@@ -33,11 +33,12 @@ output_schema:
 1. ©f the third House, viz. OfBrethren^Sifers^ Kinred\ f ort Journeys. MA.ny are the Demands which may be made concerning Queftions appertaining to this Houfe ; but iii efredfc, the moft principal! and material!'' of them, and which naturally doe arife from hence, concern e the Querents Brethren,"Sifters, Kinred, or whether there is like ro be Unity and-Concord be¬ twixt the Querent and them, vea or ro ; or if the Que¬ rent (hall live in peace with his Neighbours,or what are their condition good or bad ^ or of alhort Journey ^whe¬ ther profperous, yea OMiot.（《Christian Astrology》·第三宫：兄弟、短途与消息）
 2. If the Querent and hit Bmher,Neighbour or Sifter pall agree or love each other. THe Lord of the Attendant is for him that asks the Queftt- on, the Lord of the third for the Brother, Siller or Neigh- bonr quel!ted after* &（《Christian Astrology》·第三宫：兄弟、短途与消息）
 3. it the Lord of the third be a Benevolent 'Planet^ or if he be in the Aiccndantj oi if a foitunatc Planet be in the thirds or if the * Lord of the third and Lord of the Afcendant be in * or a . alpeft within the orbs of either Planet, or if they be in mutual!* reception,, or if the Lord of the third caft his * or A to the cufp of the Afcendant, or Lord of the Afcendant call his ^ or（《Christian Astrology》·第三宫：兄弟、短途与消息）
+4. A to the third houfe 3 theres then no doubt but unity and con¬ cord will be betwixt the Qjierent and Brother, Sifter, Neigh¬ bour or Kinfman quefited after 3 if a Fortune be in theAfcendant or the Lord of the Afcendant behold the cufp of the third, and the Lord of the third doe not alpeft either the Afcendant, or be in a (pea with the Lord thereof, you may judge the Querent to be ot good condition, and that there will be no default in > him, but that the defed will be in the Brother, Sifter, Neigh¬ bour, or Kinfman quefited after 3 when either 7? or & or are locally placed in the Afcendant, it ftiewes the Querent to be evill conditioned,. and the fault in him, but if you find either b c? or *3 in the third, unleffe in their owne effentiall Digni¬ ties, it’s an allured evidence the 0,-ierent (hall expeft little good from his Brethren, Sifter, Kinred or Neighbour, and leffe if they are Peregrine, Retrograde or Combuft, or in any male¬ volent configuration with any other Planet3 for though at the ofthe quefiion, there is apparence of unity, yet whx it not continue, but ufiially mortall hatred or untoward grumbling doth afterward arife*（《Christian Astrology》·第三宫：兄弟、短途与消息）
 
 ## I：核心解释
 
 1. 本 skill 只读《Christian Astrology》中「第三宫：兄弟、短途与消息」所管的主题：兄弟姐妹、近亲、短途、消息与谣言。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 ## A1：来源应用

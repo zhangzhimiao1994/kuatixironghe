@@ -36,6 +36,7 @@ output_schema:
 4. Hoever interrogates, be his Condition what it will be. Kings Noble, Pricft or Layman^ the Afcendant, the Lord thereof and the 2> are his ftgnificators : and（《Christian Astrology》·尊贵、接纳与象征星）
 5. I o Btet in every Dijeafe have care to the place of the 7> , for fife is a general! Significatrix in all things•（《Christian Astrology》·尊贵、接纳与象征星）
 6. A Planet is then faid to be really ftrong tvhen he hath many Eflential dignities, which are knownc, by his being either in his Houfe5ExaItation,Triplicuy,Terme or Face,at time of ere¬ cting the Figure. As for Example :（《Christian Astrology》·尊贵、接纳与象征星）
+7. for accidental! dignities in this manner of judgement, giveth hopes, but not real! afluranee.（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
