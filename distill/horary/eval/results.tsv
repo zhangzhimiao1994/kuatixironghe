@@ -38,4 +38,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-19T21:25:00+08:00	b9ed571	horary-fundamentals	79.14	79.61	keep	R	d8 5.0->5.2	manual source-anchored R fix; same prompts
 2026-12-19T21:55:00+08:00	d66d751	horary-fundamentals	79.61	79.84	keep	R	d8 5.2->5.3	manual source-anchored R fix; same prompts
 2026-12-19T21:55:00+08:00	d66d751	horary-house-1-life	79.61	79.84	keep	R	d8 5.2->5.3	manual source-anchored R fix; same prompts
-2026-12-19T22:25:00+08:00	PENDING	horary-judgement-method	80.30	81.23	keep	R	d8 5.5->5.9	manual source-anchored R fix; same prompts
+2026-12-19T22:25:00+08:00	04479d5	horary-judgement-method	80.30	81.23	keep	R	d8 5.5->5.9	manual source-anchored R fix; same prompts
