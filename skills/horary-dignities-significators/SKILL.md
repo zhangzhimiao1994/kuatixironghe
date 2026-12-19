@@ -56,6 +56,7 @@ output_schema:
 24. h V and c? ,are Orientall of the © ,from the time of their cf with him, untill they ome to his cP* from whence untill againe they come to d , they are faid to be Occidental!; to be Orientall is no other thing then to rile before the ® : to be Occidental! is to be feen above the Horiron, or to fet after the ■- © isdowne: 2 and 2 can make no G A or cP <0 the（《Christian Astrology》·尊贵、接纳与象征星）
 25. Befieging is, when any Planet is placed betwixt the bodies of the two Malevolent Planets 7?: and v as Tj in 15. Vy ; cf in 10. of T, 2 in 13 V : here Venw is befieged by the two - in fortunes, and it represents in queftions, a Man going out of Gods bleiling into the warme Sunne \ I mean if 2 be a fignifi- catrix that time in the figure*（《Christian Astrology》·尊贵、接纳与象征星）
 26. When a Planet moveth forward in the Signe, as going out of 3 3«degr. into 14. and fo along* W hen a Planet goeth backward, as out of 10c degr. into 9, When he moves not at all, as the (uperiours doc not 2,3, or 4, dayes before Retrogradation..（《Christian Astrology》·尊贵、接纳与象征星）
+27. A ready T able whereby to examine the Fortitudes and Debilities of the Planets. Effentiall Dignities. A Planet in bis own: boufe9 or intnu- Uial reception with another Planet by' houfe, pad have Dignities In bis exaltationy or reception by ex¬ altation In bis owne Tr/plicity In bis owne Derm: Decanate or Face Debilities. In bis Detriment 5 ; In bis Fall（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
