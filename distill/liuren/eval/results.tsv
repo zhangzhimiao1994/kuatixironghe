@@ -19,5 +19,5 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-19T21:35:00+08:00	ac29609	liuren-hui-shihuan	87.04	87.97	keep	R	d8 8.4->8.8	manual source-anchored R fix; same prompts
 2026-12-19T22:05:00+08:00	e815d4d	liuren-hub	85.88	86.34	keep	R	d8 7.9->8.1	manual source-anchored R fix; same prompts
 2026-12-19T22:15:00+08:00	f82b4a0	liuren-hui-hunyin-yunchan	86.58	86.81	keep	R	d8 8.2->8.3	manual source-anchored R fix; same prompts
-2026-12-20T00:35:00+08:00	PENDING	liuren-shensha-shi-biane	86.11	86.58	keep	E/B	d8 8.0->8.2	skill-specific E/B rewrite; same prompts
+2026-12-20T00:35:00+08:00	c71f16e	liuren-shensha-shi-biane	86.11	86.58	keep	E/B	d8 8.0->8.2	skill-specific E/B rewrite; same prompts
 2026-12-20T00:35:00+08:00	HEAD	liuren-hub	87.16	87.08	revert	E/B	d8 8.1->8.0 decrease; dropped routing/self-check	no-op check
