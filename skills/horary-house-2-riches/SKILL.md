@@ -35,6 +35,7 @@ output_schema:
 3. If the Lord of the Afcendant, or the 2> , and Lord of the fe¬ cund houfe, viz. of Subftance, be corporally joyned together*（《Christian Astrology》·第二宫：财帛与所有物）
 4. Herein you mu ft obferve,that if theLord of the fecond houfe be in the fecond, the querent fhall obtain an Eftate by his owne labour and proper induftry 5 Jf the Lord of the fecond be pla- mdm the Afcendant, .he fhall unexpectedly come to a Fortune*（《Christian Astrology》·第二宫：财帛与所有物）
 5. If that the Lord of the fe cond or the }> doe promile fubilance by any afpeft they have to .each other3 you mufl confider from what Houle the afped is, or of what Houle the ]) is Lady of, or if neither of thele pro¬ mile Jubilance; fee to the® what houfe it is in,and what Houle of Heaven the Viftofer is Lord of.（《Christian Astrology》·第二宫：财帛与所有物）
+6. From this houfe is required judgment concerning the eftate or fortune of him that asks the Qjjeftion, of his Wealth or Poverty, of all moveabk Goods, Money lent, of Profit or gaine, Ioffe or damage;（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
