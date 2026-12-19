@@ -1,7 +1,7 @@
 skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
-qimen-zongfu-qili	9.0	9.0	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.15	89.04	static d3 updated after explicit X-failure->Y fallbacks; d8 sampled
-qimen-sishi-ge-ji	9.0	9.0	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.15	89.04	static d3 updated after explicit X-failure->Y fallbacks; d8 sampled
-qimen-bamen-jiuxing-fu	9.0	9.0	9.0	9.5	8.5	9.5	8.5	9.2	9.0	88.61	89.51	static d3 updated after explicit X-failure->Y fallbacks; d8 sampled
-qimen-bingzhan-fangwei	9.0	9.0	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.15	89.04	static d3 updated after explicit X-failure->Y fallbacks; d8 sampled
-qimen-xuanji-shang	9.0	9.0	9.0	9.5	8.5	9.5	8.5	9.1	9.0	88.38	89.27	static d3 updated after explicit X-failure->Y fallbacks; d8 sampled
-qimen-hub	9.0	9.0	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.15	89.04	static d3 updated after explicit X-failure->Y fallbacks; d8 sampled
+qimen-zongfu-qili	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.75	89.65	d2=9.5 where E steps explicitly state input/output; d8 sampled; static from AR/AS/AU
+qimen-sishi-ge-ji	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.75	89.65	d2=9.5 where E steps explicitly state input/output; d8 sampled; static from AR/AS/AU
+qimen-bamen-jiuxing-fu	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.2	9.0	89.21	90.11	d2=9.5 where E steps explicitly state input/output; d8 sampled; static from AR/AS/AU
+qimen-bingzhan-fangwei	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.75	89.65	d2=9.5 where E steps explicitly state input/output; d8 sampled; static from AR/AS/AU
+qimen-xuanji-shang	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.1	9.0	88.98	89.88	d2=9.5 where E steps explicitly state input/output; d8 sampled; static from AR/AS/AU
+qimen-hub	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.0	9.0	88.75	89.65	d2=9.5 where E steps explicitly state input/output; d8 sampled; static from AR/AS/AU
