@@ -30,6 +30,8 @@ output_schema:
 
 ## R：原文锚点
 
+
+
 1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·Book I·总入口引文）
 2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships...（《Picatrix》·Book I·总入口引文）
 3. The order and procefs of all thefe I (hall endeavor to deliverin thefe three Books : Whereof the firft contains natu- rall Magick, the fecond Celeftiall, and the third Ceremoniall.（《Three Books of Occult Philosophy》·总入口引文）
@@ -52,6 +54,8 @@ output_schema:
 20. There, God shall comfort them and reveal to them the nature of the Cause of the world and its effect, and the reason why the Cause manifests the effect. Wisdom is the intermediary between the two, so that they may know with necessary certainty that God Almighty is the Cause of the world and the world is His effect.（《Picatrix》·Book I·总入口引文）
 21. The reason [for creation] is His making them worship Him through their knowledge of Him and their acknowledgment of His existence, as the Almighty said:a) “And I did not create the jinn and mankind except to worship Me”72, meaning “to know Me.” He protects them and provides for them so they might thank and praise Him. He makes miserable whomever He wills and grants happiness to whomever He intends, keeping those He loves with Him in bliss that never perishes.（《Picatrix》·Book I·总入口引文）
 22. Wisdom has three essential characteristics: it grows and never decays, it shines and never fades, and it manifests itself to be contemplated without being distant. It also has three governing powers: it restrains [from evil], it disciplines, and it does not turn toward those who desire to abandon it.（《Picatrix》·Book I·总入口引文）
+23. This is achieved by being certain of their existence and knowing what they are and how they are. Even though they are numerous, they ascend in an orderly fashion to a single Existent who is the cause of those distant things and the proximate things below them. That One is the First in reality. His subsistence does not depend on the existence of anything else; rather, He is self-sufficient, needing no existence from another.（《Picatrix》·Book I·总入口引文）
+
 
 ## I：核心解释
 
@@ -78,7 +82,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
-| 3 按 R 取总纲 | 主题 | R1–R22 总纲句 |
+| 3 按 R 取总纲 | 主题 | R1–R23 总纲句 |
 | 4 路由 | 主题与用户说法 | 1–2 个子 skill |
 | 5 收口 | 子 skill 条件 | 文本答案/版本边界/不承诺 |
 
@@ -88,7 +92,7 @@ output_schema:
 2. **先分文本题/择时题**：纯篇目、术语、概念 → 走第 3–4 步；涉及择时或行星时刻 → 才核对时间、地点、排盘条件，缺项只列缺，不硬起盘。
    🔴 **CHECKPOINT**：纯文本题不索要时间地点。
 
-3. **按问题选入口原句**：问「魔法是什么」用 R1/R2（定义、理论/实践二分）；问「择时即护符/言语魔法」用 R6；问「三书分工」用 R3（自然/天界/仪式三书）；问「护符原理」用 R4/R5（天界形相、择时、相似物激活、天地两向）；问「护符定义/构成」用 R7。问「魔法是否迷信/科学地位」用 R8；问「四卷结构」用 R9；问「Book II–IV内容」用 R10；问「护符为活体」用 R11；问「魔法的获得/技艺二分」用 R13；问「第二卷天界图像」用 R14；问「第三卷行星与三子」用 R15；问「第四卷库尔德/纳巴泰/阿比西尼亚魔法与机械巧技」用 R16；问「智慧的定义」用 R17；问「第一因/智慧实在」用 R18；问「智慧作为宗教义务/德性」用 R19；问「智慧作为神与世界之中介」用 R20；问「创造的目的/认知与崇拜」用 R21；问「智慧三本质/三治理力」用 R22。入口层只给总纲，具体条件交子 skill。
+3. **按问题选入口原句**：问「魔法是什么」用 R1/R2（定义、理论/实践二分）；问「择时即护符/言语魔法」用 R6；问「三书分工」用 R3（自然/天界/仪式三书）；问「护符原理」用 R4/R5（天界形相、择时、相似物激活、天地两向）；问「护符定义/构成」用 R7。问「魔法是否迷信/科学地位」用 R8；问「四卷结构」用 R9；问「Book II–IV内容」用 R10；问「护符为活体」用 R11；问「魔法的获得/技艺二分」用 R13；问「第二卷天界图像」用 R14；问「第三卷行星与三子」用 R15；问「第四卷库尔德/纳巴泰/阿比西尼亚魔法与机械巧技」用 R16；问「智慧的定义」用 R17；问「第一因/智慧实在」用 R18；问「智慧作为宗教义务/德性」用 R19；问「智慧作为神与世界之中介」用 R20；问「创造的目的/认知与崇拜」用 R21；问「智慧三本质/三治理力」用 R22；问「众多原因上行至第一因」用 R23。入口层只给总纲，具体条件交子 skill。
 
 4. **路由**：按主题表选 1–2 个 `occult-*`；给子 skill 的 R 原句、卷次与版本边界。Picatrix 用 Source Library AI 英译 v1.0.0（未经审校），Agrippa 用 1651 OCR 文本，重要处回页图核。
 
@@ -98,13 +102,13 @@ output_schema:
 
 | 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
-| 入口层抢答子领域 | 不路由，直接给护符制作或择时结论 | 只给 R1–R22 的总纲；具体操作/条件交对应子 skill |
+| 入口层抢答子领域 | 不路由，直接给护符制作或择时结论 | 只给 R1–R23 的总纲；具体操作/条件交对应子 skill |
 | 把两书混为一口价 | 用 Agrippa 的三书分工解释 Picatrix 的护符 | 标清是《Picatrix》还是《Three Books》，两书并陈 |
 | 把历史对应当现实保证 | 说某物必受某行星控制/必灵验 | 只给书里说法；不做因果保证或现实操作 |
 | 无章号却补造 | 给出未见 Chapter、说文本已审校 | 只标已核 Book/篇名；版本按 I 节声明 |
 
 **如果 X 失败 → Y**：
-- 如果入口层抢答子领域 → 只给 R1–R22 的总纲；具体操作/条件交对应子 skill。
+- 如果入口层抢答子领域 → 只给 R1–R23 的总纲；具体操作/条件交对应子 skill。
 - 如果把两书混为一口价 → 标清是《Picatrix》还是《Three Books》，两书并陈。
 - 如果把历史对应当现实保证 → 只给书里说法；不做因果保证或现实操作。
 - 如果无章号却补造 → 只标已核 Book/篇名；版本按 I 节声明。
@@ -116,7 +120,7 @@ output_schema:
 3. R 缺章号或子 skill 无对应条时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名秘学，且不抢答子领域？
-- [ ] 是否按 R1–R22 分流并路由到子 skill？
+- [ ] 是否按 R1–R23 分流并路由到子 skill？
 - [ ] 是否两书并陈、标版本与卷次边界？
 - [ ] 是否不给择时/护符制作保证？
 
