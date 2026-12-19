@@ -49,6 +49,7 @@ output_schema:
 17. that in what Houle you find Cauda DtacojUs^ it prenotes detri¬ ment and inpediment in fuch things as are fignified by that houfe, as if he be in thefecond, he denotes confumpticm of Eftate by the Qjereux's owne folly or not thriving, by his owne proper negiefifc : in the third, hinderance by evil!, beggarly or（《Christian Astrology》·第二宫：财帛与所有物）
 18. Sor if TTi r 3t if th£ L°rd of 1(16 Tecond houfe/or Di” ^fitor of ® be Infortunes, yet if rih y have Effentiall Digni- !vfcl!l!,re C tey T3 rr afPe,5s t0 Sood Planets, or be placed in benevolent hands as I formerly mentioned, they may be Significa* Slgnificators of Acquisition of Subftance; and in like nature（《Christian Astrology》·第二宫：财帛与所有物）
 19. Slgnificators of Acquisition of Subftance; and in like nature both V and 9 being afHi&ed or impedited, or Signilicators, as aforefaid, nuy be the Planets obftru&ing as well as any other, for every Planet muft doe the work for which he is by（《Christian Astrology》·第二宫：财帛与所有物）
+20. The Lord of the Alcendant and the D are his Signilicators, the Lord of the fecond of his Subftance. The leventh Houle, and the Lord thereof fignifie him or her of whom he intends todemand or borrow Money : In proceed¬（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
@@ -86,7 +87,7 @@ output_schema:
 
 3. **定位第二宫**：按 R6 列第二宫主题（财产、动产、借贷、盈亏）；按 R2 取第二宫宫头星座、宫主、宫内行星、相位与福点；按 R1 取问者象征星（上升主星/月亮）。
 
-4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）、R11（八宫主助财：遗产/嫁妆/迁居致富）、R12（十宫主助财：公职/雇用）、R13（十一宫朋友/商人/朝臣引荐助财）、R14（吉星在十二宫：大牲畜/赛马/监禁相关）、R15（带接纳的刑冲也能致富，虽多劳多阻）、R16（阻碍二宫主/福点的行星：缺钱/雇用不足/亲邻阻碍）、R17（Cauda Draconis 落二宫：自身愚昧/不勤俭耗财）、R18（二宫主/福点主为凶星但有本质尊贵/吉相位/落吉星手仍可示获财）、R19（吉星受制也可阻碍）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
+4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）、R11（八宫主助财：遗产/嫁妆/迁居致富）、R12（十宫主助财：公职/雇用）、R13（十一宫朋友/商人/朝臣引荐助财）、R14（吉星在十二宫：大牲畜/赛马/监禁相关）、R15（带接纳的刑冲也能致富，虽多劳多阻）、R16（阻碍二宫主/福点的行星：缺钱/雇用不足/亲邻阻碍）、R17（Cauda Draconis 落二宫：自身愚昧/不勤俭耗财）、R18（二宫主/福点主为凶星但有本质尊贵/吉相位/落吉星手仍可示获财）、R19（吉星受制也可阻碍）、R20（借/索款时问者/月亮/二宫主与七宫主象征）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
 
 5. **收口**：输出「二宫主/宫内行星/相位/福点 + 条件是否足 + 风险」；不承诺一定得财，不给现实投资建议。
 
