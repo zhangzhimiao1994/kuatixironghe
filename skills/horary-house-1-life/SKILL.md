@@ -34,11 +34,12 @@ output_schema:
 2. It hath fignification of the life of man,of the ftature, colour, complexion* forme and fhape of him that propounds the Que- dion, or is borne } in Eclipfes and great Con junctions, and sipon the © his annuall ingreffe into T $ it fignifieth the Com¬ mon people, or generall State of that Kingdome where the Fi~ gure is ere&ed.（《Christian Astrology》·第一宫：问者本人与生命）
 3. And as it is the firfl houfe, it reprefents the head and face of man（《Christian Astrology》·第一宫：问者本人与生命）
 4. The Confignificators of this houfe are T and T?; for as this houfe is the firft houfe, fo is T the firft Signe, and h the firft oi ‘the Planets,and therfore when h is but moderately well fortifi- ed,in this houfe,andin anybeneuolent afpeft of^ $ ®or 2> ,tt promifeth a good fober conftitution of body, and dually long life * 5 doth alfo joy in this houfe, becaufe it reprefents the Head, and he the Tongue, Fancy and Memory: when he is well dignified and pofited in this houfe, he produced! good Orators : it is called the Afcendant, becaufe when the © com- meth to the cufp of this houie* he alcends, or then aiifeth, and is vifible in our Horizon.（《Christian Astrology》·第一宫：问者本人与生命）
+5. Of colours, it hath the White ; that is, if a Planet be in^ this houfe that hath fignification of white, the complexion of the Party is more pale, white or wan j or if you enquii e after the colour of the cloaths of any man, if his fignificatcr be ill the firft houfe, and in a Signe correfponding, the parties appa¬ rel! is white or gray, or fomewhat neer that colour, fo alio if the Qjefiion be for Cattle, when their Significators are found in this houfe, it denotes them to be of that colour or neer it:（《Christian Astrology》·第一宫：问者本人与生命）
 
 ## I：核心解释
 
 1. 本 skill 只读《Christian Astrology》中「第一宫：问者本人与生命」所管的主题：问者、生命、身体、性情与来意。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 4. 版本边界：Christian Astrology 只取 Book I 基础与 Book II 问卦；Book III 本命法不在本 skill 范围内。
