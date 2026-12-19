@@ -36,6 +36,7 @@ output_schema:
 2. Likewise, human wills and desires are connected to the First Wills and Desires, and the effects of the cosmos flow through them, even if this is not apparent to the “partial”384 human.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 3. Thus, he is the Microcosm contained within the Macrocosm, harmonizing with it because his form is connected to its forms, and all things within the universe are present within him.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 4. God has made him the treasurer of His wisdom, the interpreter of His own self and of all His creations, the recipient of His revelation, the vessel of His sciences, and the one who delivers His message. He is the offspring of the Macrocosm and its copy, gathering its meanings within his own creation and composition. While other creatures are scattered, he unites them, but they do not unite him. He subjects them to his will, but they do not subject him. He mimics their sounds and represents their forms with his hand, describes them with his tongue, and reports on their natures. No other animal is able to change or depart from its natural creation, nor can it mimic the voice of another; thus, the rooster does not go beyond its crowing, nor the dog its barking, nor the lion its roaring. Yet man, despite this, can change his voice and his character, manifesting as whatever he wishes and governing himself and others.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+5. Wisdom consists of levels, some of which serve as a ladder to others. The perfect human is the one who encompasses the fruits of wisdom by acquiring it, for he is the one who loves its acquisition. They defined Philosophy351 rightly when they gave it various definitions, the most noble of which is that it is the preference for wisdom.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 
 
 ## I：核心解释
@@ -64,7 +65,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/操作题 | 问题与已有材料 | 文本题/择时题与缺项 |
-| 3 按原句分层 | 人的位阶问题 | R1–R4 的层级与对应 |
+| 3 按原句分层 | 人的位阶问题 | R1–R5 的层级与对应 |
 | 4 区分文本与现实 | 层级结果 | 文本宇宙论/现代分界/缺项 |
 | 5 收口 | 条件与边界 | 定义/层级/篇名/不作现实指令 |
 
@@ -74,7 +75,7 @@ output_schema:
 2. **分词题与操作题**：只在问「人的位阶、万物起源、小宇宙/大宇宙对应」的文本含义 → 直接走第 3 步；若涉及择时/行星时刻，才补收时间、地点与盘面，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要生日、时间、坐标。
 
-3. **按原句分层**：先引 R1 的「Principle→Element→…→Body」存在之链，再引 R2 的人之意志与宇宙第一意志的连结，R3 的「人是小宇宙、含大宇宙」；R4 可补充智慧库藏、大宇宙副本细节；没有对应 R 句时明说缺依据。
+3. **按原句分层**：先引 R1 的「Principle→Element→…→Body」存在之链，再引 R2 的人之意志与宇宙第一意志的连结，R3 的「人是小宇宙、含大宇宙」；R4 可补充智慧库藏、大宇宙副本细节；R5 说明智慧有阶、完美的人以智慧为爱；没有对应 R 句时明说缺依据。
 
 4. **区分文本与现实**：说明这些是 Picatrix 的宇宙论与人类学陈述，不把「大宇宙影响人」当作现代科学事实；涉及历史文本时标明 Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。R 缺 Book/Chapter 时给 Book I 与篇名，不补造章号。
 
@@ -102,7 +103,7 @@ output_schema:
 3. R 节缺 Book/Chapter、缺章号时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1–R3 分层（存在之链、意志、小宇宙）并以 R4 补充？
+- [ ] 是否按 R1–R3 分层（存在之链、意志、小宇宙），并以 R4/R5 补充？
 - [ ] 是否把文本宇宙论与现代科学分开？
 - [ ] 是否标缺细节、不补造章号？
 
