@@ -46,6 +46,7 @@ output_schema:
 14. Houfe, the next his fecond Houfe, and To continuing round a- bout the whole Heavens or twelve Houfes. If a queftion be made of a King, the tenth is his firft houfe, the eleventh his fecond, and fo orderly : but in Nativities, the Afcendant ever fignifieth the party borne, whether King or Beggar: Thefe things preceding being wel underftood,you may（《Christian Astrology》·卜卦判断法）
 15. not that it is neceflary you have all that is wrote,in your memoryexattly,but thatuyou be able to know when you are in an errour, when not; when to judge a que- ftion$ when not: I (hould alfo have (hewed how to take the（《Christian Astrology》·卜卦判断法）
 16. if a King propound an A^rohgicall Queffion^ the Afcendant is for him, as well as for any meaner party; and all the houfes in order, as for any vulgar perfon: For Kings are earth, and no more then（《Christian Astrology》·卜卦判断法）
+17. If the Significator of the Querent, or the Mfon5 and Signified- ten* of the thing looked after, be joyned to any Planet who col¬ lets the light of both Planets, be he an Infortune or inform-1 irate, hedeflroyes the matter, and permits it not to be accom- pliflied, unleffe himfelfe receive both the Significator s 5 if he re¬ ceive one ondy of them, it matters not, the matter will not be- performed.（《Christian Astrology》·判断法）
 
 ## I：核心解释
 
@@ -85,7 +86,7 @@ output_schema:
 
 3. **先过考量关**：按 R1-R3 先看 Void 度数、第七宫受制或主星逆行、Asc 主星 Combust 等考量；逐条标「有/无/缺资料」。考量未过，不进入成事判断。
 
-4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事按其宫位取宫主星（按 R12 的十二宫定位；问七宫所指之人按 R13 转宫法，并以 R14 核对循环、国王示例与本命例外、以 R16 区分国王自问（仍以上升为本人），按 R15 知道何时判断、何时不判断），月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
+4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事按其宫位取宫主星（按 R12 的十二宫定位；问七宫所指之人按 R13 转宫法，并以 R14 核对循环、国王示例与本命例外、以 R16 区分国王自问（仍以上升为本人），按 R15 知道何时判断、何时不判断），月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）、并按 R17 核对集中光中介星不接纳时破坏成事；逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
 
 5. **收口**：具体问题给倾向 + 关键条件 + 边界；纯文本题给判断次序与篇名；不承诺结果、不给应期、不替用户做决定。
 
