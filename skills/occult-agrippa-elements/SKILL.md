@@ -32,14 +32,12 @@ output_schema:
 
 
 
-
-
 1. FT Hereare four Elements, and original! grounds of alfcor- À poreall things, Fire, Earth, V Vater, Aire, of which all clementated inferiour bodies are compounded ; not by way of heaping them up cogether,but by tranfmutation,and union ; and when they are deftroyed, they are refolved into Elements.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 2. For there is none of the fenfible Elements that is pure,but they are more orlefsmixed, and apt to be changed one into the other: Even as Earth becoming dirty, and being diffolved, becomes Water, and the fame being made thick and hard, be- come Earth again ; but being evaporated through héat,paffeth into Aire, and that being kindled, paffethinto Fire , and this being extinguifhed , returns back again into Aire, but being cooled again after its burning, becomes Earth, or Stone, ot Sulphur, and this is manifefted by Lightening（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 3. Now every one of the Elements hath two fpecificall qualities, the former whereof it retainsas proper to it felf, in the other, as a mean, it agrees with-that which comes next afterit. For Fire is hot and dry, . the Earth dry and cold, the V Vater cold and moift, the Aire moift and hot.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 4. And fo after this manner the Elements,according to two contrary qualities, are contrary one to the other, as Fire to V Vater, and Earth to Aire. Moreover,the Elements are upon another account oppofite one to the other : For fome are heavy, as Earth and V Vater, and others are light, as Aire and Fire. VVherefore the Stoicks called the former paffives , but the latter actives.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 5. Of the fecond Order are Elements that are compounded, changeable,and impure,yet fuch as may by art be reduced to their pure fimplicity, whofe vertue, when they are thus reduced to their fimplicity, doth above all things perfect all occult, and common operations of nature : and thefe are the foundation of the whole naturall Magick.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
-
+6. The properties of the Fire that is above, are heat, making all things Fruit- full, and light, giving life to. all things. The properties of the infernall Fire are a parching heat, confuming all things, and darknefs, making all things barren.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 
 
 ## I：核心解释
@@ -67,7 +65,7 @@ output_schema:
 | 步骤 | 输入 | 输出 |
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
-| 2 做文本解读 | 元素/性质问题 | R1–R5 对应与四元素性质 |
+| 2 做文本解读 | 元素/性质问题 | R1–R6 对应与四元素性质 |
 | 3 逐条对照 | 用户所问的物 | 对应关系或「R 无」 |
 | 4 引用层级 | R 句 | 篇名/1651 OCR 边界/原文形态 |
 | 5 收口 | 对照结果 | 原句/关系/缺项/不操作 |
@@ -75,7 +73,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词（元素、自然、魔法）单独出现不激活。
 
-2. **只做文本解读**：用户问四元素、性质、混合或对立时，按 R1 列「Fire/Earth/Water/Air」为万物原始元素，按 R2 说明元素不纯、可相互转变，按 R3 列各元素一对性质（Fire hot/dry、Earth dry/cold、Water cold/moist、Air moist/hot），按 R4 列相反性质与重/轻（Earth/Water 重、Air/Fire 轻）。 R5 说明复合元素可作为自然魔法的基础。
+2. **只做文本解读**：用户问四元素、性质、混合或对立时，按 R1 列「Fire/Earth/Water/Air」为万物原始元素，按 R2 说明元素不纯、可相互转变，按 R3 列各元素一对性质（Fire hot/dry、Earth dry/cold、Water cold/moist、Air moist/hot），按 R4 列相反性质与重/轻（Earth/Water 重、Air/Fire 轻）。 R5 说明复合元素可作为自然魔法的基础；R6 说明天上火与地狱火的性质差异。
    🔴 **CHECKPOINT**：不把古代元素论当成现代化学事实。
 
 3. **逐条对照**：把用户问题映射到一条 R 句；用户问「某物属哪元素」时，只引 R 中的对应关系或说明 R 节没有该物，不凭现代常识补表。
@@ -106,7 +104,7 @@ output_schema:
 3. R 节无 Book/Chapter 或现代对应时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Agrippa/西方秘学？
-- [ ] 是否按 R1–R5 列四元素、性质、相反、轻重？
+- [ ] 是否按 R1–R6 列四元素、性质、相反、轻重？
 - [ ] 是否不把古代元素论当现代化学？
 - [ ] 是否不给炼金/仪式操作？
 
