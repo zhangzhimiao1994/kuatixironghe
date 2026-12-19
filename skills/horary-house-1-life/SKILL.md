@@ -39,6 +39,7 @@ output_schema:
 7. fome blemilh in the face, or in that member appropriate to the Signe that then is upon the culp of the houle ; as if T be in the Afcendant, the mark, mole, or fcarre is without fade in the head or face * and if few degrees of the Signe afeend, the mark is in the upper part of the head ; if the middle of the Sign be on the cufp, the mole, mark or fear is in the middle of the face,or neeritj if the later degrees afeend, the face is blemifhed neec the chin,towards the neck: This I have found true in hundreds of examples.（《Christian Astrology》·第一宫：问者本人与生命）
 8. The houfe is Mafculine,（《Christian Astrology》·第一宫：问者本人与生命）
 9. four or five hours after; that very hour and minute of hour when I,break it open, and perceive the intention oftht Querent* is the time to which I ought to erect my Figure, and-from thence to draw mine Attrologicall Judgment: This way and man¬ ner have I pradifed, and found fucceffe aniwerable: And（《Christian Astrology》·第一宫：问者本人与生命）
+10. and after it a Table of Houfes for the latitude of 52. degrees, which will ferve in a manner, all the Kingdome of England on this fide Newark^ upon 7>e«f, without fenfible errour ; and this（《Christian Astrology》·第一宫：问者本人与生命）
 
 ## I：核心解释
 
@@ -101,11 +102,11 @@ output_schema:
 **边界规则**：
 1. 只给原书条件与倾向，不写「一定/必然/注定」，不给具体应期、终身断语或现实保证。
 2. 不替用户做医疗、法律、投资、婚育或职业决定；不做改运/化解/超自然效果承诺。
-3. R 节缺「来意」与同刻不同城市上升差异的原句时，明说缺依据，不补造。
+3. R 节缺「来意」原句、而同刻不同城市上升差异仅有 R10 纬度表线索（完整机制未载）时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 文本题是否不索要时间地点？盘题是否收齐提问时刻、地点或盘面，并按 R9 核对信函受问时？
 - [ ] 是否核对上升/宫主/宫内行星/共象征星，并按 R8 注明第一宫为阳宫？
-- [ ] 是否标出 R 缺「来意」与城市差异原句？
+- [ ] 是否标出 R 缺「来意」原句、城市差异仅有 R10 纬度表线索？
 - [ ] 是否不做健康/寿命诊断？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
