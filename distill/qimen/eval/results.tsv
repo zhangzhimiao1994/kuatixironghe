@@ -16,4 +16,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-18T06:00:00+08:00	91d6513	qimen-zongfu-qili	87.27	88.43	keep	R	d8 8.5->9.0	manual source-anchored R fix; same prompts
 2026-12-18T07:20:00+08:00	399292f	qimen-bamen-jiuxing-fu	87.27	87.97	keep	R	d8 8.5->8.8	manual source-anchored R fix; same prompts
 2026-12-19T21:45:00+08:00	d17a779	qimen-hub	87.27	88.43	keep	R	d8 8.5->9.0	manual source-anchored R fix; same prompts
-2026-12-19T22:05:00+08:00	PENDING	qimen-sishi-ge-ji	87.51	88.43	keep	R	d8 8.6->9.0	manual source-anchored R fix; same prompts
+2026-12-19T22:05:00+08:00	e815d4d	qimen-sishi-ge-ji	87.51	88.43	keep	R	d8 8.6->9.0	manual source-anchored R fix; same prompts
