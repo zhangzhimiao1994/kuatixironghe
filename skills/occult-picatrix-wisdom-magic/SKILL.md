@@ -44,6 +44,7 @@ output_schema:
 10. Whoever falls short of this rank is not truly counted as a human, even if he is human in form, for he does not look into the reality of his own existence—that he is a Microcosm352 corresponding to the Macrocosm353.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 11. Thus, he is the Microcosm contained within the Macrocosm, harmonizing with it because his form is connected to its forms, and all things within the universe are present within him.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 12. His reality is that he is a complete part possessing a rational, vegetative, and animal soul. He is unique in possessing all three, whereas other animals lack the Rational Soul354.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
+13. He shares traits with all animals but differs from them through sciences and clever stratagems.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 
 
 ## I：核心解释
@@ -72,7 +73,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与已有材料 | 文本题/择时题与缺项 |
-| 3 取原句 | 用户所问 | 对应 R1–R12 句与条件 |
+| 3 取原句 | 用户所问 | 对应 R1–R13 句与条件 |
 | 4 标版本 | R 句 | Book I/版本边界/缺章提示 |
 | 5 收口 | 条件与边界 | 定义/二分/三界/不操作边界 |
 
@@ -82,7 +83,7 @@ output_schema:
 2. **分词题与择时题**：问魔法本质、理论/实践二分、三界对应、言语或择时即护符 → 直接走第 3 步；涉及具体行星时刻时才要时间、地点与盘面，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要出生信息。
 
-3. **按 R 逐条回答**：R1 给魔法的「原因隐微、难以推演」定义；R2 分理论（恒星位置、射线、相位关系）与实践（三界、行星力、具体属性）；R3 补实践的范围；R4 说择时即造护符、言语亦为魔法；R5 说万物令人惊异而原因隐微，是隐微感知之学；R6 说魔法有“获得”与“技艺”之分；R7 说掌握魔法效果知识者比只掌握工艺知识者更有力量；R8 说智慧高贵、有层级、完美人以获取为爱；R9 说哲学最高定义是对智慧的偏好；R10 说不究自身存在者形似人而非真人；R11 说人是小宇宙、万物在于人；R12 说人有理性/植物/动物三魂，唯人具三。用户问哪一句就只展开哪一句，不把十二条混成一条。
+3. **按 R 逐条回答**：R1 给魔法的「原因隐微、难以推演」定义；R2 分理论（恒星位置、射线、相位关系）与实践（三界、行星力、具体属性）；R3 补实践的范围；R4 说择时即造护符、言语亦为魔法；R5 说万物令人惊异而原因隐微，是隐微感知之学；R6 说魔法有“获得”与“技艺”之分；R7 说掌握魔法效果知识者比只掌握工艺知识者更有力量；R8 说智慧高贵、有层级、完美人以获取为爱；R9 说哲学最高定义是对智慧的偏好；R10 说不究自身存在者形似人而非真人；R11 说人是小宇宙、万物在于人；R12 说人有理性/植物/动物三魂，唯人具三；R13 说人以科学/谋略区别于动物。用户问哪一句就只展开哪一句，不把十三条混成一条。
 
 4. **标明版本与卷次**：R 标注已核 Book I 的段落，E 不补造章号；Picatrix 用 Source Library AI 英译 v1.0.0（未经审校）。缺章号时明说缺依据。
 
@@ -112,7 +113,7 @@ output_schema:
 3. R 缺 Chapter 或细节时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1–R12 分别给定义、理论/实践、三界、择时？
+- [ ] 是否按 R1–R13 分别给定义、理论/实践、三界、择时？
 - [ ] 是否标明 Book I 无章号与版本属性？
 - [ ] 是否不提供护符制作或现实择时？
 
