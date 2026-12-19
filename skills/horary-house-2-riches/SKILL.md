@@ -52,6 +52,7 @@ output_schema:
 20. The Lord of the Alcendant and the D are his Signilicators, the Lord of the fecond of his Subftance. The leventh Houle, and the Lord thereof fignifie him or her of whom he intends todemand or borrow Money : In proceed¬（《Christian Astrology》·第二宫：财帛与所有物）
 21. See if the Lord of the Alcendant or the J be joyned to the Lord of the eighth, who is Lord of the Subftance of the party quefited after, or fee if either of them be joyned*, or in afpett to a Planet polked in the eighth, if the Planet in the eighth be a Fortune, or the afpe& it felte fortunate, he lhall obtaine the mo¬ ney delired j or if he would borrow the money required will be lent him 5 if he have depofited any Pledge, it will be refto- red, whether the fortunate Planet in the eighth be received or（《Christian Astrology》·第二宫：财帛与所有物）
 22. not: yea, if an infortunate Planet be in the eighth, or Lord of the eighth, and receive either the Lord of the Afcendant or the j thc Querent lhall obtaine his defire : but if no reception beT he will hardly or ever procure his demands, and if ever, with fo much difficulty and labours he would rather wilh the thing.（《Christian Astrology》·第二宫：财帛与所有物）
+23. in like manner, if tbe Lord of the eighth be in tne ftrft, or -17 ° - T^he Resolution of in the fecond, and the Lord of the fecond receive him, it's pro bable the bufinefTe will be effefted s but if the Lord of the fe- yenth, or of the eighth be in the firft or fecond, and neither have reception of the Lord of the firft or fecond houfe, or of the J , it’s an argument he (hallnot have his defire accomplifh- ed, but (hall receive a deniall or more prejudice in the thins de¬（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
@@ -89,7 +90,7 @@ output_schema:
 
 3. **定位第二宫**：按 R6 列第二宫主题（财产、动产、借贷、盈亏）；按 R2 取第二宫宫头星座、宫主、宫内行星、相位与福点；按 R1 取问者象征星（上升主星/月亮）。
 
-4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）、R11（八宫主助财：遗产/嫁妆/迁居致富）、R12（十宫主助财：公职/雇用）、R13（十一宫朋友/商人/朝臣引荐助财）、R14（吉星在十二宫：大牲畜/赛马/监禁相关）、R15（带接纳的刑冲也能致富，虽多劳多阻）、R16（阻碍二宫主/福点的行星：缺钱/雇用不足/亲邻阻碍）、R17（Cauda Draconis 落二宫：自身愚昧/不勤俭耗财）、R18（二宫主/福点主为凶星但有本质尊贵/吉相位/落吉星手仍可示获财）、R19（吉星受制也可阻碍）、R20（借/索款时问者/月亮/二宫主与七宫主象征）、R21（借/索款得成的八宫吉星/吉相条件）、R22（凶星在八宫但接纳问者仍可得）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
+4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）、R11（八宫主助财：遗产/嫁妆/迁居致富）、R12（十宫主助财：公职/雇用）、R13（十一宫朋友/商人/朝臣引荐助财）、R14（吉星在十二宫：大牲畜/赛马/监禁相关）、R15（带接纳的刑冲也能致富，虽多劳多阻）、R16（阻碍二宫主/福点的行星：缺钱/雇用不足/亲邻阻碍）、R17（Cauda Draconis 落二宫：自身愚昧/不勤俭耗财）、R18（二宫主/福点主为凶星但有本质尊贵/吉相位/落吉星手仍可示获财）、R19（吉星受制也可阻碍）、R20（借/索款时问者/月亮/二宫主与七宫主象征）、R21（借/索款得成的八宫吉星/吉相条件）、R22（凶星在八宫但接纳问者仍可得）、R23（八/七宫主入一二宫且有接纳则成、无接纳则被拒/受损）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
 
 5. **收口**：输出「二宫主/宫内行星/相位/福点 + 条件是否足 + 风险」；不承诺一定得财，不给现实投资建议。
 
