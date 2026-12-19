@@ -44,6 +44,7 @@ output_schema:
 12. A s the Afeendant reprefents the perfon of the Querent, and the lecond his Eftate, the third his Kinred, the fourth his Father, the fifth his Children, the fixth his Servant or Si ck- neffe, the feventh his Wife, the eight the manner of his Death, the ninth his Religion or journeys, the tenth his Eftimation or hnour, the eleventh his Friends, the twelfth his iecret E- ne So you muft alfo underftand, that when one askes concer¬（《Christian Astrology》·卜卦判断法）
 13. you muft alfo underftand, that when one askes concer¬ ning a Woman or any party fignified by the feventh Houfe and the Lord thereof, that then the 7* Houfe fhall be her Afeen¬ dant and fignifie her perfon, the eight Houfe (hall fignifie her Kftate and be her fecond, the ninth Houfe (hall fignifie her Brethren and Kindred, the tenth (hall reprefent her Father^ eleventh her Children or whether apt to have Children, the twelfth her Sickneffe and'Servants, the firft Houfe her Sweet¬ heart, the fecond Houfe her Death, the third her Journey, the fourth her Mother, the fifth her Friends, the fixth her forrow,（《Christian Astrology》·卜卦判断法）
 14. Houfe, the next his fecond Houfe, and To continuing round a- bout the whole Heavens or twelve Houfes. If a queftion be made of a King, the tenth is his firft houfe, the eleventh his fecond, and fo orderly : but in Nativities, the Afcendant ever fignifieth the party borne, whether King or Beggar: Thefe things preceding being wel underftood,you may（《Christian Astrology》·卜卦判断法）
+15. not that it is neceflary you have all that is wrote,in your memoryexattly,but thatuyou be able to know when you are in an errour, when not; when to judge a que- ftion$ when not: I (hould alfo have (hewed how to take the（《Christian Astrology》·卜卦判断法）
 
 ## I：核心解释
 
@@ -83,7 +84,7 @@ output_schema:
 
 3. **先过考量关**：按 R1-R3 先看 Void 度数、第七宫受制或主星逆行、Asc 主星 Combust 等考量；逐条标「有/无/缺资料」。考量未过，不进入成事判断。
 
-4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事按其宫位取宫主星（按 R12 的十二宫定位；问七宫所指之人按 R13 转宫法，并以 R14 核对循环、国王示例与本命例外），月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
+4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事按其宫位取宫主星（按 R12 的十二宫定位；问七宫所指之人按 R13 转宫法，并以 R14 核对循环、国王示例与本命例外，按 R15 知道何时判断、何时不判断），月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
 
 5. **收口**：具体问题给倾向 + 关键条件 + 边界；纯文本题给判断次序与篇名；不承诺结果、不给应期、不替用户做决定。
 
@@ -110,7 +111,7 @@ output_schema:
 **自查清单**：
 - [ ] 是否先过 Void/受制/Combust 考量？
 - [ ] 是否定象征星并说明判断次序？
-- [ ] 是否按 R 节列成事法（含 R10 光转移、R11 中介星说明、R12 宫位定位、R13 转宫法、R14 转宫示例/本命例外），并标出缺起盘、六合、三合？
+- [ ] 是否按 R 节列成事法（含 R10 光转移、R11 中介星说明、R12 宫位定位、R13 转宫法、R14 转宫示例/本命例外、R15 何时判断/不判断），并标出缺起盘、六合、三合？
 - [ ] 是否不给应期、不替用户决策？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
