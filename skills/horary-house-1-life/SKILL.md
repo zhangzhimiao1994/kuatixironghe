@@ -38,6 +38,7 @@ output_schema:
 6. And as it is the firfl houfe, it reprefents the head and face of man, fo that if either T? or ^3 be in this houfe, cither at the time of a Q^iedion, or at the time of birth, you (hall obferve（《Christian Astrology》·第一宫：问者本人与生命）
 7. fome blemilh in the face, or in that member appropriate to the Signe that then is upon the culp of the houle ; as if T be in the Afcendant, the mark, mole, or fcarre is without fade in the head or face * and if few degrees of the Signe afeend, the mark is in the upper part of the head ; if the middle of the Sign be on the cufp, the mole, mark or fear is in the middle of the face,or neeritj if the later degrees afeend, the face is blemifhed neec the chin,towards the neck: This I have found true in hundreds of examples.（《Christian Astrology》·第一宫：问者本人与生命）
 8. The houfe is Mafculine,（《Christian Astrology》·第一宫：问者本人与生命）
+9. four or five hours after; that very hour and minute of hour when I,break it open, and perceive the intention oftht Querent* is the time to which I ought to erect my Figure, and-from thence to draw mine Attrologicall Judgment: This way and man¬ ner have I pradifed, and found fucceffe aniwerable: And（《Christian Astrology》·第一宫：问者本人与生命）
 
 ## I：核心解释
 
@@ -73,7 +74,7 @@ output_schema:
    🔴 **CHECKPOINT**：泛化词单独出现不激活。
 
 2. **收齐问题与盘面**：所问之事、提问时刻（公历/农历+时区）、地点、已有星盘（上升、宫位、行星位置）。只问第一宫含义的文本题直接走第 4 步；缺盘只做文本读法，不硬起盘。
-   🔴 **CHECKPOINT**：缺时刻或地点时不给上升与宫位结论。
+   🔴 **CHECKPOINT**：缺时刻或地点时不给上升与宫位结论；题涉信函来往时，按 R9 以拆信并领会问者来意之刻核对受问时间。
 
 3. **定位第一宫**：列上升星座与度数、第一宫主星及其落宫/落座、第一宫内行星、与上升或主星成相位的行星；按 R1/R2 取第一宫主题（生命、身体、外貌、性情），并以 R5 十二宫总纲说明宫位分工，按 R6/R4 取头面/肤色条件，按 R3 看上升共象征星（木星/土星；水星只是喜居第一宫）与上升命名，按 R8 看第一宫为阳宫。
 
