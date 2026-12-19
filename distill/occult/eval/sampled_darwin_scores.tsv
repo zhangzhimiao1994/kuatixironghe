@@ -1,6 +1,6 @@
 skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
 occult-picatrix-wisdom-magic	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.6	9.0	85.28	86.14	d8 updated after modern-science failure row and gray-zone cleanup; static from AR/AS/AU/AZ
-occult-picatrix-human-macrocosm	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.5	9.0	85.05	85.91	d8 updated after adding R4 and aligning E/table/self-check; static from AR/AS/AU/AZ
+occult-picatrix-human-macrocosm	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.7	9.0	85.51	86.37	d8 updated after completing R4 (L1757-1766); static from AR/AS/AU/AZ
 occult-picatrix-talismans	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.7	9.0	85.51	86.37	d8 updated after R2/R3 completion and stale truncation-note fix; static from AR/AS/AU/AZ
 occult-agrippa-elements	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.6	9.0	85.28	86.14	d2=9.5 after explicit step/input/output table; d8 from AU/AW/AZ; static from AR/AS/AU
 occult-agrippa-planetary-virtues	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.9	9.0	85.97	86.84	d2=9.5 after explicit step/input/output table; d8 from AU/AW/AZ; static from AR/AS/AU

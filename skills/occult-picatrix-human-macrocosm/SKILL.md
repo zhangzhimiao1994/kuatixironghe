@@ -30,10 +30,13 @@ output_schema:
 
 ## R：原文锚点
 
+
+
 1. So come and listen, and be guided: First is the Principle, then the Element, then the Simple Element Istiqlas: from the Greek “stoicheion,” meaning a fundamental component or primary element, then the Matter Hyle: the formless “stuff” of the universe, then the Form, then the Nature, then the Body, then the Growing Thing, then the Animal, then the Human, then the Man, then Zayd the Clothed, then **Zayd the Known**.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 2. Likewise, human wills and desires are connected to the First Wills and Desires, and the effects of the cosmos flow through them, even if this is not apparent to the “partial”384 human.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 3. Thus, he is the Microcosm contained within the Macrocosm, harmonizing with it because his form is connected to its forms, and all things within the universe are present within him.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
-4. God has made him the treasurer of His wisdom, the interpreter of His own self and of all His creations, the recipient of His revelation, the vessel of His sciences, and the one who delivers His message. He is the offspring of the Macrocosm and its copy, gathering its meanings within his own creation and composition. While（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+4. God has made him the treasurer of His wisdom, the interpreter of His own self and of all His creations, the recipient of His revelation, the vessel of His sciences, and the one who delivers His message. He is the offspring of the Macrocosm and its copy, gathering its meanings within his own creation and composition. While other creatures are scattered, he unites them, but they do not unite him. He subjects them to his will, but they do not subject him. He mimics their sounds and represents their forms with his hand, describes them with his tongue, and reports on their natures. No other animal is able to change or depart from its natural creation, nor can it mimic the voice of another; thus, the rooster does not go beyond its crowing, nor the dog its barking, nor the lion its roaring. Yet man, despite this, can change his voice and his character, manifesting as whatever he wishes and governing himself and others.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+
 
 ## I：核心解释
 
