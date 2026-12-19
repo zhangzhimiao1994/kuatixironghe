@@ -42,6 +42,7 @@ output_schema:
 10. These qualities are specific to the planets and the zodiac signs, and the need for this knowledge is urgent.（《Picatrix》·护符、图像与魔法操作）
 11. Are these not celestial talismans whose causes are spiritual?（《Picatrix》·护符、图像与魔法操作）
 12. Therefore, the maker of the talisman has a necessary need to know the crooked, the straight, the fixed, the tropical213, the bicorporeal214, the diurnal, and the nocturnal signs. He must recognize the benefic and malefic planets, the purity of the Moon from the “accidents” that afflict it, and know which work of talismans each planet and each sign is suited for. He also has a dire need to watch for the lunar eclipse.（《Picatrix》·护符、图像与魔法操作）
+13. As for our previous statement that the maker of talismans206 needs to be precisely timed regarding the soundness of what he performs, this refers to the readiness of the practitioner. It is the preparation to receive the governed effects that are desired to occur. This kind of preparation exists only within the human character.（《Picatrix》·护符、图像与魔法操作）
 
 ## I：核心解释
 
@@ -69,7 +70,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
-| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性/R11 精神原因/R12 星座吉凶月蚀 |
+| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性/R11 精神原因/R12 星座吉凶月蚀/R13 择时准备 |
 | 4 标版本/缺章 | R 句 | Book/篇名/章号缺项提示 |
 | 5 收口 | 条件与图像 | 定义/条件/不作制作与择时 |
 
@@ -79,7 +80,7 @@ output_schema:
 2. **分词题与择时题**：问答护符条件、天界形相、择时条件、行星图像 → 直接走第 3 步；涉及具体择时或制作时才补收时间、地点与材料，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要时间地点，也不主动给操作流程。
 
-3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因；R12 说明制造者须识星座/吉凶/月相/月蚀。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
+3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因；R12 说明制造者须识星座/吉凶/月相/月蚀；R13 说明制造者须精确择时、准备接受治理效果。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
 
 4. **标注版本与卷次**：只标已核的 Book/篇名；R1 保留源文省略号，不补写未见句子或章号；Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。
 
