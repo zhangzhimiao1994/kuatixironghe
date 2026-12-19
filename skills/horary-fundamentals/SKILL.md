@@ -64,6 +64,7 @@ output_schema:
 32. Offecret Enemies, not named* ' F a Qneftion be asked, , concerning Enemies, and none na« ■ med, fee to the Lord of the twelft; but if any be named, Jl then to the feventh houfeand the Lord thereof ; diligently confidering their applications to and with the Lord of the afeendant, and by what afpeft, and out of what houfes ; for if the Lord of the twelfth behold the Lord of the afeendant with □ or tf, out of the eighth, fixt or twelft,or out of thofe houfes which have a □ afpeft to the afeendant, or no afpeft at all, then there is feme that privately and fecretly wiih him ill, and doe him tnifehiefe, or is a fecret enemy unto him.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 33. Of the firfl Houfe and its fignification. The fird houfe, which containeth all that part of Heaven' &otn the line where the figure one ftandeth, until! the figure- two, where the fecond houfe bcginneth. > It hath fignification of the life of man,of the ftature, colour, complexion* forme and fhape of him that propounds the Que- dion, or is borne } in Eclipfes and great Con junctions, and sipon the © his annuall ingreffe into T $ it fignifieth the Com¬ mon people, or generall State of that Kingdome where the Fi~ gure is ere&ed.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 34. A s the Afeendant reprefents the perfon of the Querent, and the lecond his Eftate, the third his Kinred, the fourth his Father, the fifth his Children, the fixth his Servant or Si ck- neffe, the feventh his Wife, the eight the manner of his Death, the ninth his Religion or journeys, the tenth his Eftimation or hnour, the eleventh his Friends, the twelfth his iecret E-（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+35. cepted : for let us fuppofe a Letter is fent or delivered unto me, wherein I am defired to refolve fome doubts j perhaps I receive the Letter into my hands at three of clock in any day of the week, but in regard of fome occafions, doe not read it untill four or five hours after; that very hour and minute of hour when I,break it open, and perceive the intention oftht Querent* is the time to which I ought to erect my Figure, and-from thence to draw mine Attrologicall Judgment: This way and man¬ ner have I pradifed, and found fucceffe aniwerable: And（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
@@ -98,7 +99,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名卜卦占星/卜卦盘/问事盘/时占盘/卜卦星盘；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词单独出现不激活。
 
-2. **分词题与盘题**：只问十二宫、七政、相位等术语/句义 → 直接走第 4 步；要起盘 → 收齐所问之事、提问时刻（公历/农历+时区）、地点、已有星盘（上升、宫位、行星位置），缺项只列缺，不硬起盘。需要报具体盘面时，先运行 `python tools/horary.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --json`，读取返回的 `result`（整宫制：上升/中天、七政、十二宫、相位）；命令失败、缺经纬度或工具未接入时，只做文本读法，不报配置。
+2. **分词题与盘题**：只问十二宫、七政、相位等术语/句义 → 直接走第 4 步；要起盘 → 收齐所问之事、提问时刻（公历/农历+时区）、地点、已有星盘（上升、宫位、行星位置），缺项只列缺，不硬起盘。按 R35 的受问时例（信函以拆信见来意之刻）核对问时；需要报具体盘面时，先运行 `python tools/horary.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --json`，读取返回的 `result`（整宫制：上升/中天、七政、十二宫、相位）；命令失败、缺经纬度或工具未接入时，只做文本读法，不报配置。
    🔴 **CHECKPOINT**：缺时刻或地点时不给上升与宫位结论。
 
 3. **读盘字段**：按 R 节列出上升星座与宫头、十二宫位置、七政落宫/落座、五类相位（合相、六合、三合、刑相、对分）。R 对行星象征意义的原句不全，遇到「金星代表什么」等超出 R 的问题，明说本 skill 的 R 节缺该义项。
