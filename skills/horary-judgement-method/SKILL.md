@@ -41,6 +41,7 @@ output_schema:
 9. Laftly, things are fometimes perfected by the dwelling of Planets in houfes,z>i&.when the Significator of the thing deman¬ ded is,cafpally pofited in the Afcendant; as if one demand if he fhall obtaine fuch a Place or Dignity, if then the Lord of the tenth be placed in the Afcendant, he fhall obtaine the Benefit, Office, Place or Honour defired ; This rule of the An¬ cients holds not true, or is confentanious to reafon: except they will admit, that when the 1 , befides this dwelling in houfe, doth transferre the light of the Signified or of the thing defired, to the Lord of the Afeendant; for it was well cbferved that the applictaion of the Sigmficators (hew inclination of the parties, but reparation ufually privation ; that is, in more plaine termes, when you fee the principall Significators of the. Querent, and thing or party qnefited after feperated,there's then little hopes of the effeftingor perfe&ing what is deilred, ('not- withftanding this dwelling in houfesj but if there be applica¬ tion the parties feeme willing, and the matter is y et kept on foot, and there is great probability of perfetting it, or that things will come to a further treaty.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 10. When the Significator* both of Querent and Quefited are fepa- rated from d or ^ or A afpeCts of each other, and fome one Planet or other doth feparate himfelfe from one of the Signifi- cators, of whom he is received either by Houfe, Triplicityor Terme, and then this Planet doth apply to the other Signified.- tor by d or afpeCt, before he meeteth with the cf orafpeCfc of any other Planet, he then tran dates the force, influence and vertue of the firft Significator to the other, and then this inter¬（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 11. Confider what houfe the Planet interpofing or tranflating the nature and light of the two Planets is Lord of,and deferibe him or her, and fay to the party, that fuch a party fhall doe good in the bufinefie of, &c. viz. if Lord of the fecond, a good Purfe effeCts the matter j if Lord of the third, aKinfmanor Neighbour; and fo of all the reft of the Houfes: of which more fhall be faid in the following Judgments.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+12. A s the Afeendant reprefents the perfon of the Querent, and the lecond his Eftate, the third his Kinred, the fourth his Father, the fifth his Children, the fixth his Servant or Si ck- neffe, the feventh his Wife, the eight the manner of his Death, the ninth his Religion or journeys, the tenth his Eftimation or hnour, the eleventh his Friends, the twelfth his iecret E- ne So you muft alfo underftand, that when one askes concer¬（《Christian Astrology》·卜卦判断法）
 
 ## I：核心解释
 
@@ -80,7 +81,7 @@ output_schema:
 
 3. **先过考量关**：按 R1-R3 先看 Void 度数、第七宫受制或主星逆行、Asc 主星 Combust 等考量；逐条标「有/无/缺资料」。考量未过，不进入成事判断。
 
-4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事取其宫主星，月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
+4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事按其宫位取宫主星（按 R12 的十二宫定位），月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
 
 5. **收口**：具体问题给倾向 + 关键条件 + 边界；纯文本题给判断次序与篇名；不承诺结果、不给应期、不替用户做决定。
 
@@ -107,7 +108,7 @@ output_schema:
 **自查清单**：
 - [ ] 是否先过 Void/受制/Combust 考量？
 - [ ] 是否定象征星并说明判断次序？
-- [ ] 是否按 R 节列成事法（含 R10 光转移、R11 中介星说明），并标出缺起盘、六合、三合？
+- [ ] 是否按 R 节列成事法（含 R10 光转移、R11 中介星说明、R12 宫位定位），并标出缺起盘、六合、三合？
 - [ ] 是否不给应期、不替用户决策？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
