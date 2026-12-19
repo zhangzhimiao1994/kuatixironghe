@@ -95,7 +95,7 @@ output_schema:
 3. **定象征星**：问者取 Asc 星座主星（R4），所问之事取其对应宫头星座主星（R8），月亮为共象征星（R5）；若问者/所事另有与主星成相位的行星，按 R10 记为共同象征星（co-significator）。另可按 R9 查该宫宫头星座中尊贵最多的行星（Almuten）。
    🔴 **CHECKPOINT**：宫主、Almuten、共同象征星三者不混写；各自标明取法。
 
-4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R2/R3/R15 查接纳（含三分性/界例证）；按 R16 查 Peregrine 例；按 R17 查 Peregrine 识别盗贼；按 R18 查 Void of course；按 R19 查 Frustration 受阻；按 R20 查 Combust 燃烧；按 R21 查 Hayz；按 R22 查 Combust 对问者的意义/Under beams；按 R23 查 Cazimi；按 R24 查 Oriental/Occidental；按 R25 查 Besiegement；按 R26 查顺行/逆行/留的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13/R14 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫、被凶星围困、与 Algol 相合等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
+4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R27 强弱表列本宫/互容/擢升接纳/三分/界/面与 Detriment/Fall；按 R2/R3/R15 查接纳（含三分性/界例证）；按 R16 查 Peregrine 例；按 R17 查 Peregrine 识别盗贼；按 R18 查 Void of course；按 R19 查 Frustration 受阻；按 R20 查 Combust 燃烧；按 R21 查 Hayz；按 R22 查 Combust 对问者的意义/Under beams；按 R23 查 Cazimi；按 R24 查 Oriental/Occidental；按 R25 查 Besiegement；按 R26 查顺行/逆行/留的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13/R14 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫、被凶星围困、与 Algol 相合等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
 
 5. **收口**：输出「象征星表 + 尊贵/接纳依据 + 条件是否足」；纯文本题给定义与条件；不把一本古籍的断语当现实结论。
 
