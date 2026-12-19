@@ -30,6 +30,8 @@ output_schema:
 
 ## R：原文锚点
 
+
+
 1. And if the or the Degree afeending be in thofe degrees - we call Voyd, be the Native or Querent faire or foule, his un- deritanding will be fmall, and his judgement lefle then the world fuppofeth, and the more thou conferred with him, the grener defe& fhalt thoirfindein him.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 2. matter at that not concerning the feventh houfe, but belonging to any other houfe, it's an argument the judgment of theAftrologer will give fmall content, or any thing pleafe the Querent 5 for the feventh houfe generally hath fignification of the Artift.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 3. I2 In the feventh either corrupts the judgement of tlie Atfro- legery or is a Signe the matter propounded will come from one misfortune to another* If the Lord of the Afcendant be ComBuft, neither queftion propounded will take, or the Querent be regulated.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
@@ -39,6 +41,8 @@ output_schema:
 7. Things are alfo produced to perfe&ion, when the Signifi- ^ cators apply by □ afpeft, provided each Planet have dignity ar^ <P • in the Degrees wherein they arc, and apply out of proper and good Houfes, otherwife not. Sometimes it happens, that a（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 8. Matters are alfo brought to perfection, when as the two principall Significators doe not behold one another, but both caft their feverallAfpeCts to a more weighty Planet then them-* felves, and they both receive him in fome of their effentiall dignities ; then fhall that Planet who thus collects both their Lights, bring the thing demanded to perfection: which fig-（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 9. Laftly, things are fometimes perfected by the dwelling of Planets in houfes,z>i&.when the Significator of the thing deman¬ ded is,cafpally pofited in the Afcendant; as if one demand if he fhall obtaine fuch a Place or Dignity, if then the Lord of the tenth be placed in the Afcendant, he fhall obtaine the Benefit, Office, Place or Honour defired ; This rule of the An¬（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+10. When the Significator* both of Querent and Quefited are fepa- rated from d or ^ or A afpeCts of each other, and fome one Planet or other doth feparate himfelfe from one of the Signifi- cators, of whom he is received either by Houfe, Triplicityor Terme, and then this Planet doth apply to the other Signified.- tor by d or afpeCt, before he meeteth with the cf orafpeCfc of any other Planet, he then tran dates the force, influence and vertue of the firft Significator to the other, and then this inter¬（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+
 
 ## I：核心解释
 
@@ -78,7 +82,7 @@ output_schema:
 
 3. **先过考量关**：按 R1-R3 先看 Void 度数、第七宫受制或主星逆行、Asc 主星 Combust 等考量；逐条标「有/无/缺资料」。考量未过，不进入成事判断。
 
-4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事取其宫主星，月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R9 的成事法（合相、刑相、集中光、驻留等）逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
+4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事取其宫主星，月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R10 的成事法（合相、刑相、集中光、驻留、光转移等）逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
 
 5. **收口**：具体问题给倾向 + 关键条件 + 边界；纯文本题给判断次序与篇名；不承诺结果、不给应期、不替用户做决定。
 
@@ -105,7 +109,7 @@ output_schema:
 **自查清单**：
 - [ ] 是否先过 Void/受制/Combust 考量？
 - [ ] 是否定象征星并说明判断次序？
-- [ ] 是否按 R 节列成事法，并标出缺起盘、六合、三合、光转移？
+- [ ] 是否按 R 节列成事法（含 R10 光转移），并标出缺起盘、六合、三合？
 - [ ] 是否不给应期、不替用户决策？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
