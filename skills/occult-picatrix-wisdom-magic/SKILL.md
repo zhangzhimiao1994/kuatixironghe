@@ -30,12 +30,16 @@ output_schema:
 
 ## R：原文锚点
 
+
+
 1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 3. Practical magic consists of understanding the three kingdoms of nature84 and the planetary powers dispersed within them. These are referred to as specific properties85 by those who believe in them, though they may not understand their cause or true nature, nor have they a need to uncover the secrets of the ancients.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 4. Know that whoever makes a choice of timing has effectively created a talisman; this is an essential principle. The finest type of common magic is speech and similar gestures, as indicated by the Prophetic saying83: “Truly, some speech is magic.” Included in this is the statement of Al-Mu’ayyad citing “Plato” in the Book of Chapters: “Just as a friend may become an enemy to you through foul speech, so an enemy is turned into a friend through kind speech.” Is this not a form of magic?（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 5. Everything that has bewitched the intellects and to which souls have submitted—including all speech and actions—carries the sense of wonder, submission, listening, and approval. It is something difficult for the mind to perceive, and its causes are hidden from the misguided. This is because it is a divine power using preceding causes established for its perception; it is a science of obscure perception.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 6. Know, my brother, that some magic is attained89 and some is based on artifice.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
+7. for one who encompasses knowledge of magical results is more powerful and possesses a more necessary influence over the world than one who only encompasses the knowledge of industrial or artisanal results.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
+
 
 ## I：核心解释
 
@@ -63,7 +67,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与已有材料 | 文本题/择时题与缺项 |
-| 3 取原句 | 用户所问 | 对应 R1–R6 句与条件 |
+| 3 取原句 | 用户所问 | 对应 R1–R7 句与条件 |
 | 4 标版本 | R 句 | Book I/版本边界/缺章提示 |
 | 5 收口 | 条件与边界 | 定义/二分/三界/不操作边界 |
 
@@ -73,7 +77,7 @@ output_schema:
 2. **分词题与择时题**：问魔法本质、理论/实践二分、三界对应、言语或择时即护符 → 直接走第 3 步；涉及具体行星时刻时才要时间、地点与盘面，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要出生信息。
 
-3. **按 R 逐条回答**：R1 给魔法的「原因隐微、难以推演」定义；R2 分理论（恒星位置、射线、相位关系）与实践（三界、行星力、具体属性）；R3 补实践的范围；R4 说择时即造护符、言语亦为魔法；R5 说万物令人惊异而原因隐微，是隐微感知之学；R6 说魔法有“获得”与“技艺”之分。用户问哪一句就只展开哪一句，不把六条混成一条。
+3. **按 R 逐条回答**：R1 给魔法的「原因隐微、难以推演」定义；R2 分理论（恒星位置、射线、相位关系）与实践（三界、行星力、具体属性）；R3 补实践的范围；R4 说择时即造护符、言语亦为魔法；R5 说万物令人惊异而原因隐微，是隐微感知之学；R6 说魔法有“获得”与“技艺”之分；R7 说掌握魔法效果知识者比只掌握工艺知识者更有力量。用户问哪一句就只展开哪一句，不把七条混成一条。
 
 4. **标明版本与卷次**：R 标注已核 Book I 的段落，E 不补造章号；Picatrix 用 Source Library AI 英译 v1.0.0（未经审校）。缺章号时明说缺依据。
 
@@ -103,7 +107,7 @@ output_schema:
 3. R 缺 Chapter 或细节时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1–R6 分别给定义、理论/实践、三界、择时？
+- [ ] 是否按 R1–R7 分别给定义、理论/实践、三界、择时？
 - [ ] 是否标明 Book I 无章号与版本属性？
 - [ ] 是否不提供护符制作或现实择时？
 
