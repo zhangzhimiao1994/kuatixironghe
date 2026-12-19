@@ -43,6 +43,7 @@ output_schema:
 11. M Oreoverwhatfoever is found in the whofe world 1s made À according to the governments of the Planets , and ac- cordingly receives its vertue. So in Fire the enlivening hight thereof is under the government of the Sun,the heat of it under Mars, in the Earth, the various fuperficies thereof under the Moon, and Mercury, andthe {tarry Heaven, the whole mafs of it under Saturne, but inthe middle Elements, Aire is under Jupiter, and Water the 74202, but being mixed are under Mercury, and Venus. In like manner naturall active caufes obferve the Sun, the matter the Moon, the fruitfulnefs of a&ive caufes Pupiter, the fruitfullnefs of the matter, Venus,the fudden effecting of any thing, 74275, and adLer- cury, that for his vehemency, this for his dexterity, and mani- fold yertue: But the permanent continuation of all things is afcribed to Saturne.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 12. Alfo amoneft Vegetables, every thing that bears fruit is from 7zpiter,and every thing that bears Flowers is from Venusall Seed,andBark is from Adercury,and all roots from Saturne, and all Wood from Z4zrs, and leaves from the Moon.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 13. Al beauty is from Vexus,. all ftrength from ars, and every. Planet rules, aud. difpofeth that which is like to it. Alfo in ftones,their weight; lamminefs, Slipticknefs is of Saturae; their ufe, and temperament of 7xpi- ter, their hardnefs from ars, their life fromthe Sum, their beauty and fairnefs from Venus, their occult vertue-from AZer- cury, their common ufe from the Loon.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
+14. Oreover the whole Orb of-the Earth is diftributed by M Kingdoms, and Provinces to the Planets, and Signes:（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 
 ## I：核心解释
 
@@ -77,7 +78,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词（行星、魔法、占星）单独出现不激活。
 
-2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属。
+2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属、按 R14 说明地界也分属行星/星座。
    🔴 **CHECKPOINT**：不能把行星对应写成现代因果或医疗建议。
 
 3. **区分性质与意义**：R 给出的是古代自然哲学中的对应与品质；用户问「土星代表什么」时，只列 R 里的 Saturnine 事物与品质，不扩展到 R 没有的心理/命运结论。
