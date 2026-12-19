@@ -40,6 +40,7 @@ output_schema:
 6. ...the flesh of his body is like the earth, his bones like mountains, his hair like plants, his veins like valleys, and his internal organs like minerals.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 7. His body is composed of nine substances built upon nine circles, one inside the other, with the encompassing sphere surrounding them. These are: flesh, bones, muscle, nerve, marrow, skin, hair, and nails. Thus, the marrow is inside the bones, and its function is to preserve strength and to soften the dryness of the bones. The function of the bones is to hold the flesh and provide it stability. The function of the muscles is to bind the joints and move the limbs. The function of the flesh is to fill the gaps of the body and protect the bones so they do not separate or break. The function of the veins is to collect blood and facilitate its flow to the extremities of the body. The function of the blood is to hold heat, regulate life, balance the temperament357, and generate movement. The function of the skin is to encompass the entire body and its contents like a wall around it. The function of the nails is to support the tips of the limbs, clutching and binding them so they do not fray or break.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 8. Within the structure of the body are twelve openings358, corresponding to the twelve signs of the Zodiac. Just as six of the signs are southern and six are northern, there are six openings on the left side of a human and six on the right side, corresponding exactly in quantity and quality. Furthermore, just as there are seven wandering planets in the heavens by which the decrees of the spheres and all created things are governed—and through which the order of all existences is maintained—so too are there seven active forces in the human body, emanating from the human soul, through which the well-being of the body is achieved. Since these planets possess souls, bodies, actions, and spiritualities359 that act upon the manifest world of minerals, animals, and plants, there are likewise found in the human body physical forces that act upon the body to ensure its survival and well-being through the materials of seven other psychic powers: the Retentive, the Attractive, the Digestive, the Expulsive, and the Nutritive360.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+9. His reality is that he is a complete part possessing a rational, vegetative, and animal soul. He is unique in possessing all three, whereas other animals lack the Rational Soul354. The meaning of “rational” here is the “discerning” faculty, because it is the power that causes the development of crafts, brings the absent to mind through thought, composes images, and envisions what has not been seen. It brings existing things and distant lands into the mind and links what is heard to its own powers and essence. Through it, a person sees in his sleep what will happen in his day.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 
 
 ## I：核心解释
@@ -68,7 +69,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/操作题 | 问题与已有材料 | 文本题/择时题与缺项 |
-| 3 按原句分层 | 人的位阶问题 | R1–R8 的层级与对应 |
+| 3 按原句分层 | 人的位阶问题 | R1–R9 的层级与对应 |
 | 4 区分文本与现实 | 层级结果 | 文本宇宙论/现代分界/缺项 |
 | 5 收口 | 条件与边界 | 定义/层级/篇名/不作现实指令 |
 
@@ -78,7 +79,7 @@ output_schema:
 2. **分词题与操作题**：只在问「人的位阶、万物起源、小宇宙/大宇宙对应」的文本含义 → 直接走第 3 步；若涉及择时/行星时刻，才补收时间、地点与盘面，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要生日、时间、坐标。
 
-3. **按原句分层**：先引 R1 的「Principle→Element→…→Body」存在之链，再引 R2 的人之意志与宇宙第一意志的连结，R3 的「人是小宇宙、含大宇宙」；R4 可补充智慧库藏、大宇宙副本细节；R5 说明智慧有阶、完美的人以智慧为爱；R6 说明人身各部分对应大地、山岳、草木、河谷与矿物；R7 说明身体九物质/九圈与各组织功能；R8 说明十二孔对应黄道、七力行对应七行星；没有对应 R 句时明说缺依据。
+3. **按原句分层**：先引 R1 的「Principle→Element→…→Body」存在之链，再引 R2 的人之意志与宇宙第一意志的连结，R3 的「人是小宇宙、含大宇宙」；R4 可补充智慧库藏、大宇宙副本细节；R5 说明智慧有阶、完美的人以智慧为爱；R6 说明人身各部分对应大地、山岳、草木、河谷与矿物；R7 说明身体九物质/九圈与各组织功能；R8 说明十二孔对应黄道、七力行对应七行星；R9 说明人具理性/植物/动物三重灵魂及梦中预见；没有对应 R 句时明说缺依据。
 
 4. **区分文本与现实**：说明这些是 Picatrix 的宇宙论与人类学陈述，不把「大宇宙影响人」当作现代科学事实；涉及历史文本时标明 Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。R 缺 Book/Chapter 时给 Book I 与篇名，不补造章号。
 
@@ -106,7 +107,7 @@ output_schema:
 3. R 节缺 Book/Chapter、缺章号时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1–R3 分层（存在之链、意志、小宇宙），并以 R4/R5/R6/R7/R8 补充？
+- [ ] 是否按 R1–R3 分层（存在之链、意志、小宇宙），并以 R4/R5/R6/R7/R8/R9 补充？
 - [ ] 是否把文本宇宙论与现代科学分开？
 - [ ] 是否标缺细节、不补造章号？
 
