@@ -34,6 +34,7 @@ output_schema:
 2. If the Querent and hit Bmher,Neighbour or Sifter pall agree or love each other. THe Lord of the Attendant is for him that asks the Queftt- on, the Lord of the third for the Brother, Siller or Neigh- bonr quel!ted after* &（《Christian Astrology》·第三宫：兄弟、短途与消息）
 3. it the Lord of the third be a Benevolent 'Planet^ or if he be in the Aiccndantj oi if a foitunatc Planet be in the thirds or if the * Lord of the third and Lord of the Afcendant be in * or a . alpeft within the orbs of either Planet, or if they be in mutual!* reception,, or if the Lord of the third caft his * or A to the cufp of the Afcendant, or Lord of the Afcendant call his ^ or（《Christian Astrology》·第三宫：兄弟、短途与消息）
 4. A to the third houfe 3 theres then no doubt but unity and con¬ cord will be betwixt the Qjierent and Brother, Sifter, Neigh¬ bour or Kinfman quefited after 3 if a Fortune be in theAfcendant or the Lord of the Afcendant behold the cufp of the third, and the Lord of the third doe not alpeft either the Afcendant, or be in a (pea with the Lord thereof, you may judge the Querent to be ot good condition, and that there will be no default in > him, but that the defed will be in the Brother, Sifter, Neigh¬ bour, or Kinfman quefited after 3 when either 7? or & or are locally placed in the Afcendant, it ftiewes the Querent to be evill conditioned,. and the fault in him, but if you find either b c? or *3 in the third, unleffe in their owne effentiall Digni¬ ties, it’s an allured evidence the 0,-ierent (hall expeft little good from his Brethren, Sifter, Kinred or Neighbour, and leffe if they are Peregrine, Retrograde or Combuft, or in any male¬ volent configuration with any other Planet3 for though at the ofthe quefiion, there is apparence of unity, yet whx it not continue, but ufiially mortall hatred or untoward grumbling doth afterward arife*（《Christian Astrology》·第三宫：兄弟、短途与消息）
+5. Of a fhort Journey, if good to goe, yea or no $ which way intended. By a {hort Journey I intend, twenty, thirty or forty miles, or fo farre from ones home, as he may goe and come in a day, or at left on the next i now if you would know whether it will be beft for you to goe, yea or not i herein cofilider the Load of the Afcendant at the time of propounding the Queftion, and The lutton feeif he b* fwifi: or fb w in motion, or in any of the Dignities of the Lord of the third, or placed in the third, or in ^ A or d either with the Lord of the third, or with a Benevolent Pla¬ net polited in the third, or if the j) apply to the Lord of the third, or to any Planet policed in the third, or be in the third,' or caft her ^ afpeft to the Signe afcendlng* or her □ in Signs offhort afcenlions, in any houfe whatfoever, or if {he be fwife in motion, ally or any of thefe are arguments, that the party ftuligoe his ftiort Journey, and with good fucceflfe; and if you would know to what part of Heaven the place lyeth whether he would goe , confider the Signe of the third houfe, the Signe wherein the Lord of thethird is* and wherein the D is, and judge by which of them is ftrongeft in eflentiall Dignities where he is j if the principal! Significator be in aNoithernc Signe, then his Journey is intended North ^ and fo of the reft, with their due limitations, - -（《Christian Astrology》·第三宫：兄弟、短途与消息）
 
 ## I：核心解释
 
@@ -69,9 +70,9 @@ output_schema:
 2. **收齐问题与盘面**：所问之事、提问时刻（公历/农历+时区）、地点、已有星盘（上升、宫位、行星位置）。只问第三宫含义的文本题直接走第 4 步；缺盘只做文本读法，不硬起盘。
    🔴 **CHECKPOINT**：缺时刻或地点时不给上升与宫位结论。
 
-3. **定位第三宫**：列上升主星与第三宫主星、第三宫内行星、与上升/三宫主成相位的行星；按 R1/R2 取第三宫主题（兄弟、姐妹、邻里、短途），按 R3/R4 查和合与失和、过错归属、土火水落三宫的失尊/逆行/燃烧条件。
+3. **定位第三宫**：列上升主星与第三宫主星、第三宫内行星、与上升/三宫主成相位的行星；按 R1/R2 取第三宫主题（兄弟、姐妹、邻里、短途），按 R3/R4 查和合与失和、过错归属、土火水落三宫的失尊/逆行/燃烧条件；按 R5 核对短途成行与方向。
 
-4. **核对和合条件**：按 R3/R4 看「上升主与三宫主相照或互容」是否成立；再按 R4 看吉星落上升或照三宫、土火落上升等过错条件。短途吉凶、消息/谣言没有对应 R 句时明说缺依据。
+4. **核对和合条件**：按 R3/R4 看「上升主与三宫主相照或互容」是否成立；再按 R4 看吉星落上升或照三宫、土火落上升等过错条件。按 R5 核对短途成行与方向；消息、谣言没有对应 R 句时明说缺依据。
 
 5. **收口**：输出「上升/三宫主/宫内行星 + 和合或失和条件 + 缺哪条 R」；不替用户处理现实亲属纠纷，不承诺关系一定如何。
 
@@ -80,13 +81,13 @@ output_schema:
 | 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
 | 把第三宫当兄弟关系必然 | 见土火落三宫就断兄弟必害 | 按 R4 先核失尊/逆行/燃烧等条件，缺项写条件不足 |
-| 补造短途/消息规则 | 没有 R 句却给出行程或谣言判断 | 明说 R 节缺短途、消息原句；只作主题说明 |
+| 补造消息/谣言规则 | 没有 R 句却给消息/谣言判断 | 短途按 R5；消息/谣言明说 R 缺原句 |
 | 只取吉星不看过错 | 见吉星落上升就断对方全错 | 按 R4 同时看 R3 的互容与过错规则 |
 | 缺盘硬排 | 缺时刻地点仍给上升与宫位 | 列缺项；只做第三宫文本读法 |
 
 **如果 X 失败 → Y**：
 - 如果把第三宫当兄弟关系必然 → 按 R4 先核失尊/逆行/燃烧等条件，缺项写条件不足。
-- 如果补造短途/消息规则 → 明说 R 节缺短途、消息原句；只作主题说明。
+- 如果补造消息/谣言规则 → 短途按 R5；消息/谣言明说 R 缺原句。
 - 如果只取吉星不看过错 → 按 R4 同时看 R3 的互容与过错规则。
 - 如果缺盘硬排 → 列缺项；只做第三宫文本读法。
 
@@ -94,11 +95,11 @@ output_schema:
 **边界规则**：
 1. 只给原书条件与倾向，不写「一定/必然/注定」，不给具体应期、终身断语或现实保证。
 2. 不替用户做医疗、法律、投资、婚育或职业决定；不做改运/化解/超自然效果承诺。
-3. R 节缺短途、消息原句时，明说缺依据，不补造。
+3. R 节缺消息/谣言原句时，明说缺依据，不补造；短途按 R5。
 **自查清单**：
 - [ ] 是否定位第三宫与上升主/三宫主？
 - [ ] 是否按 R3/R4 核对和合、失和与过错归属？
-- [ ] 是否标出 R 缺短途、消息原句？
+- [ ] 是否按 R5 核对短途、并标出 R 缺消息/谣言原句？
 - [ ] 是否不替用户处理现实亲属纠纷？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
