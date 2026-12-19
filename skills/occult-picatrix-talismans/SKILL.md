@@ -31,8 +31,8 @@ output_schema:
 ## R：原文锚点
 
 1. We have already described to you, O observer, in the preceding treatise regarding the actions of talismans and images, their influences, their proportions, and their pairings, as much as we were able to bestow upon you. We noted that everything formed in the belly of the earth, upon its surface, and in the air above and beyond it, has a form in the celestial sphere904 that resembles its own form, a shape that corresponds to it, and a counterpart that is its likeness. For whenever the Sun reaches a position in the sphere through its perpetual motion, it performs an action different from the one before it; thus its actions are diverse and perpetual. This is due to the changing positions of the wandering planets905 and the fixed stars in their dwellings. Therefore, whenever there is a need to set something in motion...（《Picatrix》·护符、图像与魔法操作）
-2. ...one observes the proper time for it. When its form moves within the celestial sphere907 and aligns with the place where the action is intended to occur, we activate its nature by incorporating something terrestrial or aerial that resembles both natures. From this, a great spiritual movement occurs within the terrestrial object according to the intended purpose. For talismans act through two directions: one is celestial and the other is terrestrial. This is what I have deposited in this treatise regarding the types（《Picatrix》·护符、图像与魔法操作）
-3. Aristotle described, in his book titled The Book of Lamps and Banners, the images of the planets for Alexander when he imparted to him the subtle points of this science. He depicted them as follows: The image of Saturn is that of a black man wrapped in a green cloak with his head covered, holding a sickle in his hand. Jupiter is the image of a man wearing fine garments, seated upon a throne956. Mars is the image of a man riding a lion, holding a long spear in his hand. The Sun is the image of a beardless, handsome youth with a crown on his head and a spear in his hand. Beside him is a figure with a human head and hands—its arms and hands raised—but its body is（《Picatrix》·护符、图像与魔法操作）
+2. ...one observes the proper time for it. When its form moves within the celestial sphere907 and aligns with the place where the action is intended to occur, we activate its nature by incorporating something terrestrial or aerial that resembles both natures. From this, a great spiritual movement occurs within the terrestrial object according to the intended purpose. For talismans act through two directions: one is celestial and the other is terrestrial. This is what I have deposited in this treatise regarding the types of magic related to the science of talismans908 in its high and noble status.（《Picatrix》·护符、图像与魔法操作）
+3. Aristotle described, in his book titled The Book of Lamps and Banners, the images of the planets for Alexander when he imparted to him the subtle points of this science. He depicted them as follows: The image of Saturn is that of a black man wrapped in a green cloak with his head covered, holding a sickle in his hand. Jupiter is the image of a man wearing fine garments, seated upon a throne956. Mars is the image of a man riding a lion, holding a long spear in his hand. The Sun is the image of a beardless, handsome youth with a crown on his head and a spear in his hand. Beside him is a figure with a human head and hands—its arms and hands raised—but its body is like that of a horse with four legs957.（《Picatrix》·护符、图像与魔法操作）
 4. Venus is the image of a young woman; in her right hand is a comb and in the other an apple, and her hair is let down loose. Mercury is the image of a naked man riding an eagle, and he is writing. The Moon is the image of a knight riding a rabbit.（《Picatrix》·护符、图像与魔法操作）
 
 ## I：核心解释
@@ -62,7 +62,7 @@ output_schema:
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
 | 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3 图像 |
-| 4 标版本/截断 | R 句 | Book/篇名/截断与缺章提示 |
+| 4 标版本/缺章 | R 句 | Book/篇名/章号缺项提示 |
 | 5 收口 | 条件与图像 | 定义/条件/不作制作与择时 |
 
 1. **过闸门**：用户是否显式点名 Picatrix/占星魔法/行星护符/魔法方阵/阿格里帕/Agrippa/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
@@ -73,7 +73,7 @@ output_schema:
 
 3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3 给行星图像的传统描述。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向，不能只讲时间或只讲图像。
 
-4. **标注版本与卷次**：只标已核的 Book/篇名；R2/R3 有截断时明说「引文截断」，不补写未见的句子或章号；Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。
+4. **标注版本与卷次**：只标已核的 Book/篇名；R1 保留源文省略号，不补写未见句子或章号；Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。
 
 5. **收口**：文本题给定义、条件、图像与版本边界；不提供制作、择时、召唤或超自然效果承诺。
 
@@ -84,23 +84,23 @@ output_schema:
 | 把护符当科学技术 | 由 R2 推导可验证的物理效果 | 只作文本条件与历史描述；不作现实保证 |
 | 只讲时间不讲两向 | 只给择时表，不说天界形相与地面相似物 | 按 R2 同时列天界/地面两向；缺一就写条件不足 |
 | 把图像当操作指令 | 给用户照图像制作/开光步骤 | 只给 R3 的历史图像描述；不提供现实操作 |
-| 补造未见的句子/章号 | R2/R3 截断处自行补全 | 明说引文截断与缺章号；只引已有原句 |
+| 补造未见的句子/章号 | R 缺章号/未见句处自行补全 | 明说无章号或未见句；只引已有原句 |
 
 **如果 X 失败 → Y**：
 - 如果把护符当科学技术 → 只作文本条件与历史描述；不作现实保证。
 - 如果只讲时间不讲两向 → 按 R2 同时列天界/地面两向；缺一就写条件不足。
 - 如果把图像当操作指令 → 只给 R3 的历史图像描述；不提供现实操作。
-- 如果补造未见的句子/章号 → 明说引文截断与缺章号；只引已有原句。
+- 如果补造未见的句子/章号 → 明说无章号或未见句；只引已有原句。
 
 
 **边界规则**：
 1. 只给文本条件与历史读法，不写「一定/必然/注定」，不承诺超自然效果。
 2. 不替用户做医疗、法律、投资或职业决定；不把配方当现实指令。
-3. R 缺章号或截断时，明说缺依据，不补造。
+3. R 缺章号时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
 - [ ] 是否按 R1 通则、R2 条件、R3 图像分工？
-- [ ] 是否标出 R2/R3 截断与无章号？
+- [ ] 是否标出 R1 省略号与无章号？
 - [ ] 是否不提供制作/择时操作？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
