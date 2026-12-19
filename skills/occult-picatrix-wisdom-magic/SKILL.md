@@ -30,21 +30,21 @@ output_schema:
 
 ## R：原文锚点
 
-1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
-2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
-3. Practical magic consists of understanding the three kingdoms of nature84 and the planetary powers dispersed within them. These are referred to as specific properties85 by those who believe in them, though they may not understand their cause or true nature, nor have they a need to uncover the secrets of the ancients.（《Picatrix》·Picatrix·智慧的卓越、魔法的本质与天球）
+1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
+2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
+3. Practical magic consists of understanding the three kingdoms of nature84 and the planetary powers dispersed within them. These are referred to as specific properties85 by those who believe in them, though they may not understand their cause or true nature, nor have they a need to uncover the secrets of the ancients.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 
 ## I：核心解释
 
 1. 本 skill 只读《Picatrix》中「Picatrix·智慧的卓越、魔法的本质与天球」所管的主题：智慧、魔法本质、天球与宇宙结构。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是文本陈述或条件：先说明书中在讲什么、适用条件是什么，再谈倾向；不要把每句都读成条件句，也不把文本陈述升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 4. 版本边界：Picatrix 用 Source Library AI 英译 v1.0.0（未经审校）；Agrippa 用 1651 年 OCR 文本；两书并陈，说法不同各标出处。
 
 ## A1：来源应用
 
-- 先把用户问题拆成「对应哪一条 R 原句、需要哪些盘面/材料字段」，再逐条核对；缺项如实标缺。
+- 先把用户问题拆成「对应哪一条 R 原句、需要哪些文本/材料字段」，再逐条核对；缺项如实标缺。
 - 只把原书条件与读法作为输出；不补写原书没有的改运/化解/超自然操作。
 
 ## A2：典型触发场景

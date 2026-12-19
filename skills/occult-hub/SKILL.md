@@ -30,17 +30,18 @@ output_schema:
 
 ## R：原文锚点
 
-1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·总入口引文）
-2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships...（《Picatrix》·总入口引文）
+1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·Book I·总入口引文）
+2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships...（《Picatrix》·Book I·总入口引文）
 3. The order and procefs of all thefe I (hall endeavor to deliverin thefe three Books : Whereof the firft contains natu- rall Magick, the fecond Celeftiall, and the third Ceremoniall.（《Three Books of Occult Philosophy》·总入口引文）
-4. We have already described to you, O observer, in the preceding treatise regarding the actions of talismans and images, their influences, their proportions, and their pairings, as much as we were able to bestow upon you. We noted that everything formed in the belly of the earth, upon its surface, and in the air above and beyond it, has a form in the celestial sphere904 that resembles its own form, a shape that corresponds to it, and a counterpart that is its likeness. For whenever the Sun reaches a position in the sphere through its perpetual motion, it performs an action different from the one before it; thus its actions are diverse and perpetual. This is due to the changing positions of the wandering planets905 and the fixed stars in their dwellings. Therefore, whenever there is a need to set something in motion...（《Picatrix》·总入口引文）
-5. ...one observes the proper time for it. When its form moves within the celestial sphere907 and aligns with the place where the action is intended to occur, we activate its nature by incorporating something terrestrial or aerial that resembles both natures. From this, a great spiritual movement occurs within the terrestrial object according to the intended purpose. For talismans act through two directions: one is celestial and the other is terrestrial. This is what I have deposited in this treatise regarding the types（《Picatrix》·总入口引文）
+4. We have already described to you, O observer, in the preceding treatise regarding the actions of talismans and images, their influences, their proportions, and their pairings, as much as we were able to bestow upon you. We noted that everything formed in the belly of the earth, upon its surface, and in the air above and beyond it, has a form in the celestial sphere904 that resembles its own form, a shape that corresponds to it, and a counterpart that is its likeness. For whenever the Sun reaches a position in the sphere through its perpetual motion, it performs an action different from the one before it; thus its actions are diverse and perpetual. This is due to the changing positions of the wandering planets905 and the fixed stars in their dwellings. Therefore, whenever there is a need to set something in motion...（《Picatrix》·Book III·总入口引文）
+5. ...one observes the proper time for it. When its form moves within the celestial sphere907 and aligns with the place where the action is intended to occur, we activate its nature by incorporating something terrestrial or aerial that resembles both natures. From this, a great spiritual movement occurs within the terrestrial object according to the intended purpose. For talismans act through two directions: one is celestial and the other is terrestrial. This is what I have deposited in this treatise regarding the types（《Picatrix》·Book III·总入口引文）
 
 ## I：核心解释
 
 1. 本入口只做一件事：先过硬闸门，再按问题路由到对应子 skill；不在入口层抢答子领域的结论。
 2. 原书条件与边界由子 skill 的 R 节展开；入口引文用于总纲，不代替分题核对。
 3. 缺输入先列缺、说明影响；不猜盘、不硬起盘。
+4. 版本边界：Picatrix 用 Source Library AI 英译 v1.0.0（未经审校）；Agrippa 用 1651 年 OCR 文本，重要断句回页图核；两书并陈，说法不同各标出处。
 
 ## A1：来源应用
 
@@ -55,54 +56,13 @@ output_schema:
 
 ## E：执行步骤
 
-1. **过硬闸门**：检查用户是否显式点名西方秘学；未过则整行不出现。
+1. **过硬闸门**：检查用户是否显式点名 Picatrix/占星魔法/行星护符/魔法方阵/阿格里帕/Agrippa/Three Books of Occult Philosophy；未过则整行不出现，连「本轮不激活」都不写。
    🔴 **CHECKPOINT**：泛化词单独出现不激活。
-2. **分流问题类型**：纯篇目/术语问题直接走文本读法；具体盘面问题才核对所需时间、地点与已有材料，缺项只问必要信息。
-   🔴 **CHECKPOINT**：缺项不猜补；不把纯文本题卡在要生日上。
+2. **分流文本题与择时题**：纯篇目/术语问题直接走文本读法；涉及择时或行星时刻时才核对时间、地点与排盘条件；缺项只列缺。
+   🔴 **CHECKPOINT**：纯文本题不索要时间地点，也不套出生资料。
 3. **按路由表选子 skill**：用户说法 → 对应 `occult-*`；只选最相关的一到两个。
-4. **把条件交回子 skill**：给出子 skill 的 R 原句、条件对照与边界；不在入口层堆结论。
-5. **按问题类型收口**：具体问题给 perspective/insight/action；纯文本题给句义、条件与篇名；不替用户做重大决定。
-
-**入口设计**：
-- **硬闸门**：只在用户显式要「Picatrix、占星魔法、行星护符、魔法方阵、阿格里帕、Agrippa、Three Books of Occult Philosophy」时进入；术语问句算显式。泛化词（魔法、仪式、占星、星座、神秘学）单独出现不算；闸门没过整行不显示。
-- **双来源**：Picatrix（`sources/picatrix.txt`，Source Library AI 英译 v1.0.0，R 节须注明版本属性）与 Agrippa《Three Books of Occult Philosophy》（`sources/agrippa-three-books.txt`，1651 年 OCR 文本，R 引文回页图核）。两书并陈；同一问题说法不同时各标出处，不替它们调停。
-- **输入**：所问的具体问题与文本范围；涉及择时/行星时刻的，须给时间与地点，并说明是否具备排盘条件。
-- **输出**：文本解读、概念说明、书里的对应表/条件与出处；不承诺超自然效果，不把书里的配方当作现实操作指令。
-
-**路由表**：
-| # | 主题 | 子 skill |
-|---:|---|---|
-| 1 | Picatrix·智慧的卓越、魔法的本质与天球 | `occult-picatrix-wisdom-magic` |
-| 2 | Picatrix·造像的比例与天界主题 | `occult-picatrix-talisman-proportions` |
-| 3 | Picatrix·人的位阶、万物起源与存在之链 | `occult-picatrix-human-macrocosm` |
-| 4 | Picatrix·获得此学、天象图像与行星影响 | `occult-picatrix-science-images` |
-| 5 | Picatrix·天体运动、列国分配与行星特性 | `occult-picatrix-nations-properties` |
-| 6 | Picatrix·范畴、自然等级与恒星合相 | `occult-picatrix-categories-stars` |
-| 7 | Picatrix·行星之石与刻像 | `occult-picatrix-planetary-stones` |
-| 8 | Picatrix·黄道面与度数图像 | `occult-picatrix-zodiac-faces` |
-| 9 | Picatrix·行星、灵体与宇宙对应 | `occult-picatrix-planetary-spirits` |
-| 10 | Picatrix·护符、图像与魔法操作 | `occult-picatrix-talismans` |
-| 11 | Picatrix·祈祷、熏香与灵名 | `occult-picatrix-prayers` |
-| 12 | Picatrix·灵体显现、月光与熏香 | `occult-picatrix-spirits-moon` |
-| 13 | Picatrix·植物、动物、矿物的隐秘属性 | `occult-picatrix-substances` |
-| 14 | Picatrix·魔法操作、仪式与混合物 | `occult-picatrix-operations` |
-| 15 | Agrippa·元素、自然物与三界 | `occult-agrippa-elements` |
-| 16 | Agrippa·行星对应与隐秘品德 | `occult-agrippa-planetary-virtues` |
-| 17 | Agrippa·万物对应、比例与符号 | `occult-agrippa-correspondences` |
-| 18 | Agrippa·自然事物的隐藏力量 | `occult-agrippa-occult-virtues` |
-| 19 | Agrippa·魔法的定义、资格与基础 | `occult-agrippa-magic-foundations` |
-| 20 | Agrippa·数、比例与和谐 | `occult-agrippa-numbers` |
-| 21 | Agrippa·音乐、天象与行星力量 | `occult-agrippa-music-astrology` |
-| 22 | Agrippa·图像、护符与天体美德 | `occult-agrippa-images` |
-| 23 | Agrippa·魔法方阵与行星印章 | `occult-agrippa-squares` |
-| 24 | Agrippa·天体魔法的时机与操作 | `occult-agrippa-celestial-operations` |
-| 25 | Agrippa·宗教、崇拜与真理 | `occult-agrippa-religion` |
-| 26 | Agrippa·神圣名号与言语的力量 | `occult-agrippa-divine-names` |
-| 27 | Agrippa·灵体等级与召请 | `occult-agrippa-spirits` |
-| 28 | Agrippa·仪式、器皿、献祭与净化 | `occult-agrippa-rites` |
-| 29 | Agrippa·魔法师的资格、危险与边界 | `occult-agrippa-boundaries` |
-
-> **输出纪律**：先给 2–3 句结论速览，再给「条件 → 原书依据 → 边界 → 可核对动作」；不给具体应期/诊断/现实保证。
+4. **交回文本条件**：给出子 skill 的 R 原句、文本定义/条件与版本边界；两书并陈，不替它们调停；不在入口层抢答结论。
+5. **按题型收口**：文本题给定义/条件/卷名 + 版本边界；只有用户明确要落到现实行动且属安全可核对范围时才给一项核对动作。
 
 ## B：边界与失败模式
 
