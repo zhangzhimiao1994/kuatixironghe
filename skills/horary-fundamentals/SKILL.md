@@ -36,6 +36,7 @@ output_schema:
 4. hSextil afpeft is the diftance of one Planet from another by the fixt part of the Zodiack or Circle ; for fix times fixty degr. doe make 3 60. degr. this afpeft you fhall find called fometimes a Sexangular afpeft, or an Hexagon.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 5. The Trine afped confifts of no degrees, or by a third part of the Circle^ for three times an hundred and twenty degrees make the whole Circle^ or 360 degrees i It’S called a triangular（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 6. ^ An OVPofitian or Diametrall Radiation is, when two Planets are equally diftant 180 degrees, or halfe the Circle from each（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+7. A Quadrate afpeft, or Quadrangular, orT’etragovall3 is the di¬ ftance of two Points, or two Planets by a fourth part of the Circle, for four times ninety doe containe three hundred and fixty degrees.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
