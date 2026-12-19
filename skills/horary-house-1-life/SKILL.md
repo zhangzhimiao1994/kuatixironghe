@@ -34,13 +34,15 @@ output_schema:
 
 
 
+
+
 1. Of the firfl Houfe and its fignification. The fird houfe, which containeth all that part of Heaven' &otn the line where the figure one ftandeth, until! the figure- two, where the fecond houfe bcginneth. >（《Christian Astrology》·第一宫：问者本人与生命）
 2. It hath fignification of the life of man,of the ftature, colour, complexion* forme and fhape of him that propounds the Que- dion, or is borne } in Eclipfes and great Con junctions, and sipon the © his annuall ingreffe into T $ it fignifieth the Com¬ mon people, or generall State of that Kingdome where the Fi~ gure is ere&ed.（《Christian Astrology》·第一宫：问者本人与生命）
 4. The Confignificators of this houfe are T and T?; for as this houfe is the firft houfe, fo is T the firft Signe, and h the firft oi ‘the Planets,and therfore when h is but moderately well fortifi- ed,in this houfe,andin anybeneuolent afpeft of^ $ ®or 2> ,tt promifeth a good fober conftitution of body, and dually long life * 5 doth alfo joy in this houfe, becaufe it reprefents the Head, and he the Tongue, Fancy and Memory: when he is well dignified and pofited in this houfe, he produced! good Orators : it is called the Afcendant, becaufe when the © com- meth to the cufp of this houie* he alcends, or then aiifeth, and is vifible in our Horizon.（《Christian Astrology》·第一宫：问者本人与生命）
 5. Of colours, it hath the White ; that is, if a Planet be in^ this houfe that hath fignification of white, the complexion of the Party is more pale, white or wan j or if you enquii e after the colour of the cloaths of any man, if his fignificatcr be ill the firft houfe, and in a Signe correfponding, the parties appa¬ rel! is white or gray, or fomewhat neer that colour, fo alio if the Qjefiion be for Cattle, when their Significators are found in this houfe, it denotes them to be of that colour or neer it:（《Christian Astrology》·第一宫：问者本人与生命）
-6. fome blemilh in the face, or in that member appropriate to the Signe that then is upon the culp of the houle ; as if T be in the Afcendant, the mark, mole, or fcarre is without fade in the head or face * and if few degrees of the Signe afeend, the mark is in the upper part of the head ; if the middle of the Sign be on the cufp, the mole, mark or fear is in the middle of the face,or neeritj if the later degrees afeend, the face is blemifhed neec the chin,towards the neck: This I have found true in hundreds of examples.（《Christian Astrology》·第一宫：问者本人与生命）
 7. There is nothing appertaining to the life of man in this worlds which in one way or other hath not relation to one of the twelve Houfes of Heaven, and as the twelve Signes are ap¬ propriate to the particular members of mans body * fo allb doe the twelve houfes reprefent not onely the feverall parts of man, but his a&ions,quality of life and livings and the curiofity and judgment of our Fore-fathers in Aftrology, was fuch, as they have alotted to every houfe a particular iignification5 and fa diftinguifhccl humane accidents throughout the whole twelve houfes, as he that uuderftands the Queftions appertaining to each of them,{hal not want fufficient grounds wheron to judge or give a rationall anfwer upon any contingent accident, and（《Christian Astrology》·第一宫：问者本人与生命）
 8. And as it is the firfl houfe, it reprefents the head and face of man, fo that if either T? or ^3 be in this houfe, cither at the time of a Q^iedion, or at the time of birth, you (hall obferve fome An IntroduSlioti to Ajtr logic. ^ i fome blemilh in the face, or in that member appropriate to the Signe that then is upon the culp of the houle ; as if T be in the Afcendant, the mark, mole, or fcarre is without fade in the head or face * and if few degrees of the Signe afeend, the mark is in the upper part of the head ; if the middle of the Sign be on the cufp, the mole, mark or fear is in the middle of the face,or neeritj if the later degrees afeend, the face is blemifhed neec the chin,towards the neck: This I have found true in hundreds of examples.（《Christian Astrology》·第一宫：问者本人与生命）
+
 
 
 
@@ -82,7 +84,7 @@ output_schema:
 
 3. **定位第一宫**：列上升星座与度数、第一宫主星及其落宫/落座、第一宫内行星、与上升或主星成相位的行星；按 R1/R2 取第一宫主题（生命、身体、外貌、性情），并以 R7 十二宫总纲说明宫位分工，按 R8/R5 取头面/肤色条件，按 R4 看上升共象征星（木星/土星；水星只是喜居第一宫）与上升命名。
 
-4. **逐项核对**：身体/生命看第一宫与主星强弱；头面痣痕看 R8 的完整段（触发、结果与度数定位），R6 为拆句可合看；肤色/衣色看 R5；问者「来意」没有对应 R 句时明说缺依据，不把上升星座直接当来意。
+4. **逐项核对**：身体/生命看第一宫与主星强弱；头面痣痕看 R8 的完整段（触发、结果与度数定位）；肤色/衣色看 R5；问者「来意」没有对应 R 句时明说缺依据，不把上升星座直接当来意。
 
 5. **收口**：输出「上升/宫主/宫内行星 + 对应 R 条件 + 哪些缺依据」；不承诺健康、寿命或现实结果，不替用户做医疗决定。
 
@@ -92,7 +94,7 @@ output_schema:
 |---|---|---|
 | 把上升星座当「来意」 | 只说「上升白羊所以想问新事」 | 「来意」没有 R 句就标缺；只用 R 的第一宫主题（生命/身体/外貌/性情） |
 | 健康/寿命断语 | 由第一宫得吉就断长寿，或得凶就断重病 | 只列 R 条件与倾向，不给寿命/诊断；医疗问题交专业意见 |
-| 痣痕当必然 | 见 R6 度数段就断言某人有痣 | 先核 R8 完整段（土/火落第一宫触发 + 头面痣痕 + 度数定位），资料不足只写条件 |
+| 痣痕当必然 | 见 R8 度数段就断言某人有痣 | 先核 R8 完整段（土/火落第一宫触发 + 头面痣痕 + 度数定位），资料不足只写条件 |
 | 缺盘硬排 | 缺时刻地点仍给上升与宫位 | 列缺项；只做第一宫文本读法 |
 
 **如果 X 失败 → Y**：
