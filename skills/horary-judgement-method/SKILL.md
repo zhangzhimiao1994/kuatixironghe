@@ -33,11 +33,14 @@ output_schema:
 1. And if the or the Degree afeending be in thofe degrees - we call Voyd, be the Native or Querent faire or foule, his un- deritanding will be fmall, and his judgement lefle then the world fuppofeth, and the more thou conferred with him, the grener defe& fhalt thoirfindein him.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 2. matter at that not concerning the feventh houfe, but belonging to any other houfe, it's an argument the judgment of theAftrologer will give fmall content, or any thing pleafe the Querent 5 for the feventh houfe generally hath fignification of the Artift.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 3. I2 In the feventh either corrupts the judgement of tlie Atfro- legery or is a Signe the matter propounded will come from one misfortune to another* If the Lord of the Afcendant be ComBuft, neither queftion propounded will take, or the Querent be regulated.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+4. . Having .well confidefed the leverall applications and fepara- tio»s of the Lords of thofe houfes fignifying your queftion, as alfo the }) ,the Scite of Heaven and quality of the afpeft the 2> , . and each Significant hath to other, you may begin to judge and ? confider whether thething demanded wil come to paflevea or n° 5-ii\What5 °r w^°^e nieanes, the time when, and whether ^Dwillbegoodforthequerent to proceed further in his de¬ mands yea or no.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+5. ¥0 know whether d thing demanded will be brought to perfection H E * Ancients have delivered unto us, that there are four iWayes or meanes, which difeover whether ones queftion An IntroduStion to Ajlrologic. 125 or the thing demanded fhall be accomplifhed yea or nof.（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
+6. Firft, by Conjunction when as therefore you find the Lord of cinjunSioru the Afcendant,and Lord of that honfe which fignifies the thing demanded, haftening to a d, and in the firft ho life, or in any Angle, and the ffgnifoaters meet with no prohibition or rcfrena- t forty before they come to perfeft d ; you may then judge, that the thing fought after, (hall be brougnt to paffe without any manner of let or impediment, the foOner, if the Significators be（《Christian Astrology》·问卦总则：起盘、考量与判断次序）
 
 ## I：核心解释
 
 1. 本 skill 只读《Christian Astrology》中「问卦总则：起盘、考量与判断次序」所管的主题：起盘、问卦条件、判断次序、成事/不成事。
-2. R 节的三条原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
+2. R 节的原句是条件句：先说明每句在什么条件下说，再谈倾向；条件不齐时不把原文句子升级为现实结论。
 3. 原书没写到的条件就写缺依据；古书中的评价语/断语标明是「书里这一类说法」，不落到具体人身上。
 
 4. 版本边界：Christian Astrology 只取 Book I 基础与 Book II 问卦；Book III 本命法不在本 skill 范围内。
