@@ -40,6 +40,8 @@ output_schema:
 8. ^ ,or be in cf with. <8> ,or if the Lord of the fecond be in the Af¬ cendant, or the .}) , or. Lord of the Afcendant in the fecond, or ?fany Planet transfer the light and vertue of the Lord of die fecond to the Lord of the Afcendant, or if benevolent Planets caft their ^ or A to the Cufpe of the Afcendant or @ , or any .lissdStarre of the nature of If and 9 , doe afeend with the cufpe of the fecond or ® be in with or neerto fuch a fix d Starre; or if If who is natural! fignificator of fubftance,or 9 ] who is naturally a fortune or Q> be in the fecond, and no in¬ fortune caft his afpeft unto them, or if you finde all the Pla* nets dire$ and fwift in motion/viz*') if their daily motion be more then what is affigned for their meane or middle motion,（《Christian Astrology》·第二宫：财帛与所有物）
 9. If the Planets be in good houfes^ direft, and but moderate^ , 163 T/jf K efolutionof ly dignified in cflentiall Dignities, it’s an hopefull argument of an Eftate : Thofe Rules are general!.（《Christian Astrology》·第二宫：财帛与所有物）
 10. If the Lord of the feventh houfe fortunate the Lord of the fecond, or the Gufp-of the houfe, or the ® y or that Planet which is pofited in the fecond3 let the Querent expe& Gods blefting, by meanes of a rich and good Wife, or the afliftance of Lome loving Woman : As alfo, if a Gentleman propound the（《Christian Astrology》·第二宫：财帛与所有物）
+11. If the Lord of the eighth be that Planet who fortunates the Significators above named, the Qjterent fhall either have feme* Legacy bequeathed him by Teftament of a deceafed party, or a further encreafe of his Wives Portion, little by him expe&ed*' at time of his Queftion, or fhall goe uncompelled, and refide in Lome Country, where encreafe of fubftance fhall happen unto* him, viz, he fhall unexpectedly fettle himfelfe where formerly1 he had no intention, and there fhall thrive and grow rich,（《Christian Astrology》·第二宫：财帛与所有物）
+12. If the Lord of the fecond be fortunate in the tenth houfe, or the Lord of the tenth and fecond be in reception, or the Lord ofthe tenth doe behold the Lord of the fecond or Cufpe of the fecond houfe, or a Planet therein,or the © with any benevo¬ lent configuration ; let the Querent endevour the lervice or im- ploymenc of lonie King, Prince, Nobleman, Gentleman, Ma- ,fter, or the like, and thereby he lhall augment his eftate orget（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
@@ -77,7 +79,7 @@ output_schema:
 
 3. **定位第二宫**：按 R6 列第二宫主题（财产、动产、借贷、盈亏）；按 R2 取第二宫宫头星座、宫主、宫内行星、相位与福点；按 R1 取问者象征星（上升主星/月亮）。
 
-4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
+4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）、R11（八宫主助财：遗产/嫁妆/迁居致富）、R12（十宫主助财：公职/雇用）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
 
 5. **收口**：输出「二宫主/宫内行星/相位/福点 + 条件是否足 + 风险」；不承诺一定得财，不给现实投资建议。
 
@@ -103,7 +105,7 @@ output_schema:
 3. R 节对某些结果句或条件缺原文时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否定位第二宫主题与宫主？
-- [ ] 是否按 R2/R4/R5/R7/R8/R9/R10 核对条件、按 R6 看主题范围？
+- [ ] 是否按 R2/R4/R5/R7/R8/R9/R10/R11/R12 核对条件、按 R6 看主题范围？
 - [ ] 是否标出 R3 缺结果句？
 - [ ] 是否不给投资/财务保证？
 
