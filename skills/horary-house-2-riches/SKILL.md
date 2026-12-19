@@ -44,6 +44,7 @@ output_schema:
 12. If the Lord of the fecond be fortunate in the tenth houfe, or the Lord of the tenth and fecond be in reception, or the Lord ofthe tenth doe behold the Lord of the fecond or Cufpe of the fecond houfe, or a Planet therein,or the © with any benevo¬ lent configuration ; let the Querent endevour the lervice or im- ploymenc of lonie King, Prince, Nobleman, Gentleman, Ma- ,fter, or the like, and thereby he lhall augment his eftate orget（《Christian Astrology》·第二宫：财帛与所有物）
 13. ^IftheXord of the eleventh be that benevolent Planet who is li<mificator in the premifes, viz. the Planet fortunating, then fome /riend (lull commend the party inquiring to accept nf fome imployment very advantagious, or fome Merchant, Courtier, orfervantof a Nobleman, King, or great perfon ftall be the meanes of railing the to a Fortun-, and then things lhall unexpeftedly happen unto the querent which i.„ n’ver thought of.: and this for good.（《Christian Astrology》·第二宫：财帛与所有物）
 14. h If the Fortunate Planet, who calls his Afpeft as aforelaid,be in the twelfth, the querent (hall advance his Fortune by great Cattle Horfe-raceSj by imprifonments, or men lmpriioned^it（《Christian Astrology》·第二宫：财帛与所有物）
+15. fourth or eleventh; but if they be not in « ,. then that they ap¬ ply by * or A u-nh mutual reception: nay,although they apply by □ or o', yet if it be with reception, the party will thrive- or have an eftate, though with much labour, and many inter- raimg d mculu s> yet will he ever more abound then wan%（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
@@ -81,7 +82,7 @@ output_schema:
 
 3. **定位第二宫**：按 R6 列第二宫主题（财产、动产、借贷、盈亏）；按 R2 取第二宫宫头星座、宫主、宫内行星、相位与福点；按 R1 取问者象征星（上升主星/月亮）。
 
-4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）、R11（八宫主助财：遗产/嫁妆/迁居致富）、R12（十宫主助财：公职/雇用）、R13（十一宫朋友/商人/朝臣引荐助财）、R14（吉星在十二宫：大牲畜/赛马/监禁相关）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
+4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）、R9（行星在吉宫、顺行、适度本质尊贵的通则）、R10（七宫主照二宫主/二宫头/月亮/二宫内行星，得贤妻或女性之助）、R11（八宫主助财：遗产/嫁妆/迁居致富）、R12（十宫主助财：公职/雇用）、R13（十一宫朋友/商人/朝臣引荐助财）、R14（吉星在十二宫：大牲畜/赛马/监禁相关）、R15（带接纳的刑冲也能致富，虽多劳多阻）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
 
 5. **收口**：输出「二宫主/宫内行星/相位/福点 + 条件是否足 + 风险」；不承诺一定得财，不给现实投资建议。
 
@@ -107,7 +108,7 @@ output_schema:
 3. R 节对某些结果句或条件缺原文时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否定位第二宫主题与宫主？
-- [ ] 是否按 R2/R4/R5/R7/R8/R9/R10/R11/R12/R13/R14 核对条件、按 R6 看主题范围？
+- [ ] 是否按 R2/R4/R5/R7/R8/R9/R10/R11/R12/R13/R14/R15 核对条件、按 R6 看主题范围？
 - [ ] 是否标出 R3 缺结果句？
 - [ ] 是否不给投资/财务保证？
 
