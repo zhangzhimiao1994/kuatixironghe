@@ -1,0 +1,3 @@
+skill	d8_before	d8_after	decision
+liuren-shensha-shi-biane	8.0	8.2	keep
+liuren-hub	8.1	8.0	revert
