@@ -37,6 +37,7 @@ output_schema:
 5. If that the Lord of the fe cond or the }> doe promile fubilance by any afpeft they have to .each other3 you mufl confider from what Houle the afped is, or of what Houle the ]) is Lady of, or if neither of thele pro¬ mile Jubilance; fee to the® what houfe it is in,and what Houle of Heaven the Viftofer is Lord of.（《Christian Astrology》·第二宫：财帛与所有物）
 6. From this houfe is required judgment concerning the eftate or fortune of him that asks the Qjjeftion, of his Wealth or Poverty, of all moveabk Goods, Money lent, of Profit or gaine, Ioffe or damage;（《Christian Astrology》·第二宫：财帛与所有物）
 7. Firft, if you find the Planets all angular, ifs one good Signe of Subftance; if they be in fuccedant houfes, direft and fwift in> motion, it’s a good figne.-（《Christian Astrology》·第二宫：财帛与所有物）
+8. ^ ,or be in cf with. <8> ,or if the Lord of the fecond be in the Af¬ cendant, or the .}) , or. Lord of the Afcendant in the fecond, or ?fany Planet transfer the light and vertue of the Lord of die fecond to the Lord of the Afcendant, or if benevolent Planets caft their ^ or A to the Cufpe of the Afcendant or @ , or any .lissdStarre of the nature of If and 9 , doe afeend with the cufpe of the fecond or ® be in with or neerto fuch a fix d Starre; or if If who is natural! fignificator of fubftance,or 9 ] who is naturally a fortune or Q> be in the fecond, and no in¬ fortune caft his afpeft unto them, or if you finde all the Pla* nets dire$ and fwift in motion/viz*') if their daily motion be more then what is affigned for their meane or middle motion,（《Christian Astrology》·第二宫：财帛与所有物）
 
 ## I：核心解释
 
@@ -74,7 +75,7 @@ output_schema:
 
 3. **定位第二宫**：按 R6 列第二宫主题（财产、动产、借贷、盈亏）；按 R2 取第二宫宫头星座、宫主、宫内行星、相位与福点；按 R1 取问者象征星（上升主星/月亮）。
 
-4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
+4. **查得财条件**：按 R4（二宫主落二宫/上升）、R5（二宫主或月亮以相位许诺财物时看相位来源与宫主；否则看太阳所在宫与宫主）与 R7（七政全在角宫/续宫顺行疾行）、R8（二宫主落上升、吉星照上升/二宫、木金日入二宫无凶星、七政顺行疾行等多元好兆）逐条核对；R3 只给「上升主或月亮与二宫主相合」的开头，缺结果句时明说缺依据。
 
 5. **收口**：输出「二宫主/宫内行星/相位/福点 + 条件是否足 + 风险」；不承诺一定得财，不给现实投资建议。
 
@@ -100,7 +101,7 @@ output_schema:
 3. R 节对某些结果句或条件缺原文时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否定位第二宫主题与宫主？
-- [ ] 是否按 R2/R4/R5/R7 核对条件、按 R6 看主题范围？
+- [ ] 是否按 R2/R4/R5/R7/R8 核对条件、按 R6 看主题范围？
 - [ ] 是否标出 R3 缺结果句？
 - [ ] 是否不给投资/财务保证？
 
