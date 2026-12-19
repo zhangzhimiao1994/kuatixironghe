@@ -30,6 +30,10 @@ output_schema:
 
 ## R：原文锚点
 
+
+
+
+
 1. the Sua; but Maftick is alfo under the Heart of the Lyon, and Mint under the Goat-ftar: Hellebor is dedicated to Mars, iit and the Head of Algol, Moffe, and Sanders, to the Sum, and t€ Venus : Coriander to F'eazus, and Saturne, Amongft Animals, the Sea Calf isunder the Suz, and Jupiter ; The Fox, and Ape m5 under Saturne, and Mercury ; and Domefticall Dogs under hüj- Afercury, and the c/Mcez.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 2. over Saturn is fet an intelligence called Oriphiel; over Jupiter Zachariel; over Mars Zamael ; over the Sun Michael; over Venus Anael.; over Mercury Raphael ; over the Moon Gabriel.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 3. that which is compounded of the feven Aromaticks, according to the powers of the feven Planets, for it receives from Saturne, Pepper-wort, from 7upiter, Nutmeg, from AZars, Lignum- aloes, from the Sun, Maltick, from Venus Saffron, from Mercury, Cinnamon , and from the AZoon, the Myrtle...（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
@@ -48,6 +52,9 @@ output_schema:
 16. The Sau with Leo.go- verns Italy, Apulia, Sicilia,Phenicia,;Chaldea,& the Orchenians, Venus with Taurus governs the fles Cyclades,che Seas. of litfe Afia, Cyprus, Parthia, Media; Perfia : but with Libra fhe com- mands the people of the Ifland Dractia, of ‘Cafpia, of Seres, of Thebais, of Oafis, andof Troglodys. Mercury. with Gemini, rüles:Hircania, Armenia, Mantiana , Cyrertaica.,..Marmarica, and the lower Egypt : but with Virgo, Greece, Achaia, Creta, Babylon, Mefopotamia, Affyria, and Ela, whence they of that placeare in Scripture called Elamites.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 17. The AZoon with (ancer governs Bithivia, Phrygia,Colchica, Numidia A- frica, Carthage, and all Carchedonta.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 18. But he which knows howto compare -thefe divifi- ons of Provinces according to the divi(ions of the Stars, with the Miniftery of che ruliag Intelligencies, anc bleffings of the Tribes of Ifrael, che lotsofthe Apoftles, and eypicallfeales of the facred Scripture,(hall be able to obtain great and prophe- ticall oraclés concerning every Region, of things to come.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
+19. He like.confideration is to be had in all things concern- ing the figures of the fixed Stars: fo they will have the Terreftiall Ram to be under the rule of the Celeftiall Aries: and the Terreftiall Bull, and Ox to be under the Celeftiall Taurus. So alfo that Cancer (hould rule over Crabs, and Leo - over Lyons : Virgo over Virgins, and Scorpio over Scorpions. Capricorn over Goats, Sagittarius over Horfes, and Pifces over Fifhes. Alfo the Celeftiall 77/2 over Bears, Hydra over Serpents, and the Dog-{tar over Dogs, and fo of the ret.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
+
+
 
 ## I：核心解释
 
@@ -82,7 +89,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词（行星、魔法、占星）单独出现不激活。
 
-2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属、按 R14 说明地界也分属行星/星座，并按 R15 查具体地域例，按 R16 查太阳/金星/水星地域，按 R17 查月亮/巨蟹地域，按 R18 说明比较行省/星象可获预言性神谕。
+2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属、按 R14 说明地界也分属行星/星座，并按 R15 查具体地域例，按 R16 查太阳/金星/水星地域，按 R17 查月亮/巨蟹地域，按 R18 说明比较行省/星象可获预言性神谕；按 R19 说明地上动物属天星/星座管辖。
    🔴 **CHECKPOINT**：不能把行星对应写成现代因果或医疗建议。
 
 3. **区分性质与意义**：R 给出的是古代自然哲学中的对应与品质；用户问「土星代表什么」时，只列 R 里的 Saturnine 事物与品质，不扩展到 R 没有的心理/命运结论。
