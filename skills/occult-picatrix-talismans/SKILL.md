@@ -52,6 +52,8 @@ output_schema:
 20. (11) ۞ Talisman to hinder a man who seeks to marry a woman [against her will or as a second wife] ۞ Fashion one talisman under the Ascendant of Leo and the hour of the Sun, and another under the Ascendant of Cancer and the hour of the Moon, while the Moon is increasing in light, fast in motion, and in aspect. Then, join them and bury them during the hour of Venus; for he shall never marry her.（《Picatrix》·护符、图像与魔法操作）
 21. You shall fashion it during the hour of the Moon258 while she is increasing in light259, free from the influence of the malefics260, and is “void of course”261. You shall bury it in the Tenth House of the city’s Ascendant262, and the face of the image should be directed toward the residence of the leader263.（《Picatrix》·护符、图像与魔法操作）
 22. (12) ❊ Talisman for Releasing a Prisoner ❊（《Picatrix》·护符、图像与魔法操作）
+23. (14) ❊ Talisman for a Governor Whose Subjects Have Rebelled, to Reconcile Them to Him ❊ You shall fashion two talismans: the first during the hour of Jupiter while the Moon is connected to the Sun by a favorable and healthy aspect, free from the malefics. Place the Head of the Dragon267 in the Ascendant or having it “aspect”268 the Ascendant. The second talisman is fashioned during the Ascendant of the fifth house from the first, and during the hour of Venus. Let Venus be with the Head of the Dragon or aspecting it, and the Moon must be free from the malefics. Then, bury them both during a “fixed” Ascendant269 and the hour of Saturn. Indeed, the subjects shall return to him entirely and will love him with the utmost affection.（《Picatrix》·护符、图像与魔法操作）
+24. (15) ❊ Talisman to Keep Someone You Desire in Their Town ❊ You shall fashion a talisman during the Ascendant of his question270, ensuring that Saturn and the North Node are in one of the cardines271 of the Ascendant. Bury it in the center of the city upside down, while the Ascendant is a fixed sign. He shall not leave that city so long as the talisman remains buried.（《Picatrix》·护符、图像与魔法操作）
 
 ## I：核心解释
 
@@ -79,7 +81,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
-| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性/R11 精神原因/R12 星座吉凶月蚀/R13 择时准备/R14 月蚀禁忌/R15 求爱例/R16 财富例/R17 高官例/R18 仆从例/R19 婚姻例/R20 阻碍例/R21–R22 释放囚犯例 |
+| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性/R11 精神原因/R12 星座吉凶月蚀/R13 择时准备/R14 月蚀禁忌/R15 求爱例/R16 财富例/R17 高官例/R18 仆从例/R19 婚姻例/R20 阻碍例/R21–R22 释放囚犯例/R23 总督平叛例/R24 留人于城例 |
 | 4 标版本/缺章 | R 句 | Book/篇名/章号缺项提示 |
 | 5 收口 | 条件与图像 | 定义/条件/不作制作与择时 |
 
@@ -89,7 +91,7 @@ output_schema:
 2. **分词题与择时题**：问答护符条件、天界形相、择时条件、行星图像 → 直接走第 3 步；涉及具体择时或制作时才补收时间、地点与材料，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要时间地点，也不主动给操作流程。
 
-3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因；R12 说明制造者须识星座/吉凶/月相/月蚀；R13 说明制造者须精确择时、准备接受治理效果；R14 说明避开月蚀与月亮在日光下；R15 给求爱/复合护符操作例；R16 给财富/贸易护符操作例；R17 给求高官护符操作例；R18 给仆从取悦主人操作例；R19 给婚姻受阻操作例；R20 给阻碍婚姻操作例；R21–R22 给释放囚犯操作例与标题。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
+3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因；R12 说明制造者须识星座/吉凶/月相/月蚀；R13 说明制造者须精确择时、准备接受治理效果；R14 说明避开月蚀与月亮在日光下；R15 给求爱/复合护符操作例；R16 给财富/贸易护符操作例；R17 给求高官护符操作例；R18 给仆从取悦主人操作例；R19 给婚姻受阻操作例；R20 给阻碍婚姻操作例；R21–R22 给释放囚犯操作例与标题；R23 给总督平叛归附护符标题、两枚护符制作/埋葬条件与归附结果；R24 给留人于城护符的条件与埋藏。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
 
 4. **标注版本与卷次**：只标已核的 Book/篇名；R1 保留源文省略号，不补写未见句子或章号；Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。
 
@@ -117,7 +119,7 @@ output_schema:
 3. R 缺章号时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1 通则、R2 条件、R3–R4 图像、R5 缺一失效、R6 定义、R7 择物材/上升七宫、R8 颜色布料、R9 对应项、R10 必要性、R11 精神原因、R12 制造者知识、R13 择时准备、R14 月蚀禁忌、R15 求爱操作例、R16 财富操作例、R17 高官操作例、R18 仆从取悦操作例、R19 婚姻受阻操作例、R20 阻碍婚姻操作例、R21–R22 释放囚犯操作例分工？
+- [ ] 是否按 R1 通则、R2 条件、R3–R4 图像、R5 缺一失效、R6 定义、R7 择物材/上升七宫、R8 颜色布料、R9 对应项、R10 必要性、R11 精神原因、R12 制造者知识、R13 择时准备、R14 月蚀禁忌、R15 求爱操作例、R16 财富操作例、R17 高官操作例、R18 仆从取悦操作例、R19 婚姻受阻操作例、R20 阻碍婚姻操作例、R21–R22 释放囚犯操作例、R23 总督平叛操作例、R24 留人于城操作例分工？
 - [ ] 是否标出 R1 省略号与无章号？
 - [ ] 是否不提供制作/择时操作？
 
