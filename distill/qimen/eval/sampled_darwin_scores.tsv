@@ -1,7 +1,7 @@
 skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
 qimen-zongfu-qili	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated after R9 Kangxi 56-58 run/闰 worked examples; static from AR/AS/AU/AZ
 qimen-sishi-ge-ji	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated after sishi E/B specialization and R6/R7 source-label correction to 卷首凡例; static from AR/AS/AU/AZ
-qimen-bamen-jiuxing-fu	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated after bamen R1-R5 source labels to original section names; static from AR/AS/AU/AZ
+qimen-bamen-jiuxing-fu	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R5 label handling, original section labels and dedicated selfcheck; d8 fixed 9.5
 qimen-bingzhan-fangwei	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated after bingzhan E/B specialization, R6 source label correction, R7 wording fix; static from AR/AS/AU/AZ
 qimen-xuanji-shang	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated after xuanji E/B combo-specific cleanup, four-combo selfcheck and E2 grammar fix; static from AR/AS/AU/AZ
 qimen-hub	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.4	9.0	91.72	92.65	static d3/d5/d7 upgraded after route/source/selcheck revisions; d8 fixed 9.4
