@@ -32,8 +32,6 @@ output_schema:
 
 
 
-
-
 1. FT Hereare four Elements, and original! grounds of alfcor- À poreall things, Fire, Earth, V Vater, Aire, of which all clementated inferiour bodies are compounded ; not by way of heaping them up cogether,but by tranfmutation,and union ; and when they are deftroyed, they are refolved into Elements.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 2. For there is none of the fenfible Elements that is pure,but they are more orlefsmixed, and apt to be changed one into the other: Even as Earth becoming dirty, and being diffolved, becomes Water, and the fame being made thick and hard, be- come Earth again ; but being evaporated through héat,paffeth into Aire, and that being kindled, paffethinto Fire , and this being extinguifhed , returns back again into Aire, but being cooled again after its burning, becomes Earth, or Stone, ot Sulphur, and this is manifefted by Lightening（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 3. Now every one of the Elements hath two fpecificall qualities, the former whereof it retainsas proper to it felf, in the other, as a mean, it agrees with-that which comes next afterit. For Fire is hot and dry, . the Earth dry and cold, the V Vater cold and moift, the Aire moift and hot.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
@@ -47,7 +45,7 @@ output_schema:
 11. Take as much of it as you pleafe, feperated, wafhed, depurated, fubtilized, if you let it lye inthe open Aire a little while, ic will, being full, and a- bounding with Heavenly vertues, of it felf bring forth Plants, Worms, and other living things, alfo Stones, and bright {parks of Metals.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 12. Water, and Aire are not lefs efficaciousthen the former ; neither is nature want- ing to work wonderfull things in them. There is fo great a neceffity of Water, that without it no living thing can live. No Hearb, nor Plant whatfoever, without the moiftening of Water can branch forth.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 13. In i£ is the Seminary vertue of all things, efpecially of Animals, whofe feed is manifeftly wate- The feeds alfo of Trees, and Plants, although they are earthy, müft notwithftanding of neceffity be rotted in Water, before tfiey-can be fruitfull ; whether they be imbibed with the iffoifture of che Earth, or with Dew, or Rain, or any other W ater that is on purpofe put to them.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
-
+14. For Zofes writes,that only Earth, and Water bring forth a living foul. But he af- cribesa twofold production of thingsto Water,vis. of things fwimming inthe V Vaters, and of things flying in the es above（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 
 
 ## I：核心解释
@@ -75,7 +73,7 @@ output_schema:
 | 步骤 | 输入 | 输出 |
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
-| 2 做文本解读 | 元素/性质问题 | R1–R13 对应与四元素性质 |
+| 2 做文本解读 | 元素/性质问题 | R1–R14 对应与四元素性质 |
 | 3 逐条对照 | 用户所问的物 | 对应关系或「R 无」 |
 | 4 引用层级 | R 句 | 篇名/1651 OCR 边界/原文形态 |
 | 5 收口 | 对照结果 | 原句/关系/缺项/不操作 |
@@ -83,7 +81,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词（元素、自然、魔法）单独出现不激活。
 
-2. **只做文本解读**：用户问四元素、性质、混合或对立时，按 R1 列「Fire/Earth/Water/Air」为万物原始元素，按 R2 说明元素不纯、可相互转变，按 R3 列各元素一对性质（Fire hot/dry、Earth dry/cold、Water cold/moist、Air moist/hot），按 R4 列相反性质与重/轻（Earth/Water 重、Air/Fire 轻）。 R5 说明复合元素可作为自然魔法的基础；R6 说明天上火与地狱火的性质差异；R7 说明火土足以行奇事、火主动土被动；R8 说明光/火与灵性力量的关系；R9 说明古代圣贤以点烛/火炬行祈祷与崇拜；R10 说明土为元素根基/万物母体；R11 说明取土得天德可自生植物虫石金属；R12 说明水/气同样有效，水为生命与植物必需；R13 说明水中含万物种子之德、种子需水腐熟。
+2. **只做文本解读**：用户问四元素、性质、混合或对立时，按 R1 列「Fire/Earth/Water/Air」为万物原始元素，按 R2 说明元素不纯、可相互转变，按 R3 列各元素一对性质（Fire hot/dry、Earth dry/cold、Water cold/moist、Air moist/hot），按 R4 列相反性质与重/轻（Earth/Water 重、Air/Fire 轻）。 R5 说明复合元素可作为自然魔法的基础；R6 说明天上火与地狱火的性质差异；R7 说明火土足以行奇事、火主动土被动；R8 说明光/火与灵性力量的关系；R9 说明古代圣贤以点烛/火炬行祈祷与崇拜；R10 说明土为元素根基/万物母体；R11 说明取土得天德可自生植物虫石金属；R12 说明水/气同样有效，水为生命与植物必需；R13 说明水中含万物种子之德、种子需水腐熟；R14 说明土水带出活魂、水有两重产物。
    🔴 **CHECKPOINT**：不把古代元素论当成现代化学事实。
 
 3. **逐条对照**：把用户问题映射到一条 R 句；用户问「某物属哪元素」时，只引 R 中的对应关系或说明 R 节没有该物，不凭现代常识补表。
@@ -114,7 +112,7 @@ output_schema:
 3. R 节无 Book/Chapter 或现代对应时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Agrippa/西方秘学？
-- [ ] 是否按 R1–R13 列四元素、性质、相反、轻重？
+- [ ] 是否按 R1–R14 列四元素、性质、相反、轻重？
 - [ ] 是否不把古代元素论当现代化学？
 - [ ] 是否不给炼金/仪式操作？
 
