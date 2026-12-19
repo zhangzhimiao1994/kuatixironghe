@@ -48,6 +48,7 @@ output_schema:
 16. So the © in any part of s is Peregrine, having no manner of dignity in that Signe. This is very much materiall in all Qneftions to know the Peregrine Planet,iefpecially in queftions of Theft 5 for euer al-（《Christian Astrology》·尊贵、接纳与象征星）
 17. Peregrine Planet,iefpecially in queftions of Theft 5 for euer al- moft the fignificator of the Theefe is known by the Peregrine Planet pofited in an Angle, or the Pecond HouPe.（《Christian Astrology》·尊贵、接纳与象征星）
 18. Vojd of cours A Planet is voyd of courfe,when he is Peperated from a Pla¬ net, nor doth forthwith, during his being in that Signe, ap¬ ply to any other: This is molt ufually in the 3); in judges ments doe you carefully oblerve whether {he be voyd of courle yea or no; you (hall Peldome lee a bufinefle goe handfomely forward when fhe is Po.（《Christian Astrology》·尊贵、接纳与象征星）
+19. F ruff rat ion* F ruftration is, when a Pwift Planet would corporally joyne with a more ponderous, but before they can come to cP * the more weighty Planet is/oyned to another, and fo the cP of the An IntroduStion to AUrologte. iI3 the firft is frti ft rated, as 5 in ten degrees of V , d twelve, V in thirteen of V i here y ftrives to come to d with d , but d firft gets to d with ¥ > whereby y is fruftrated or the d ofcf :inQue- ftions it fignifies as much as our common Proverb, Two Voggef qmrrell, a third gets the Bone,（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
@@ -86,7 +87,7 @@ output_schema:
 3. **定象征星**：问者取 Asc 星座主星（R4），所问之事取其对应宫头星座主星（R8），月亮为共象征星（R5）；若问者/所事另有与主星成相位的行星，按 R10 记为共同象征星（co-significator）。另可按 R9 查该宫宫头星座中尊贵最多的行星（Almuten）。
    🔴 **CHECKPOINT**：宫主、Almuten、共同象征星三者不混写；各自标明取法。
 
-4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R2/R3/R15 查接纳（含三分性/界例证）；按 R16 查 Peregrine 例；按 R17 查 Peregrine 识别盗贼；按 R18 查 Void of course的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13/R14 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫、被凶星围困、与 Algol 相合等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
+4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R2/R3/R15 查接纳（含三分性/界例证）；按 R16 查 Peregrine 例；按 R17 查 Peregrine 识别盗贼；按 R18 查 Void of course；按 R19 查 Frustration 受阻的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13/R14 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫、被凶星围困、与 Algol 相合等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
 
 5. **收口**：输出「象征星表 + 尊贵/接纳依据 + 条件是否足」；纯文本题给定义与条件；不把一本古籍的断语当现实结论。
 
