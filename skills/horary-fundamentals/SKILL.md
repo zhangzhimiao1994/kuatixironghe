@@ -58,6 +58,7 @@ output_schema:
 26. Tins is the Houfe of Parents, of Lands,Tenements, He¬ reditaments, Cities, Towns, Villages, Farmes, Man- nours, Caflles, Treafure-trove, or of any thing hid* in the ground, See. •（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 27. Of the fixt House, and its Viz. Sicknejje^ Servants^ j'mall Cattle. j（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 28. Of the fifth House, and its Questions. Chap. XXXIX. If one fhallbave Children,yea or no .?（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+29. The ninth House, and thole Qu estio properly belonging unto it. Long Journeys, Religion, Pilgrimage, Dre antes, &>c.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
