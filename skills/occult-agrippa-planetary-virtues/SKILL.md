@@ -30,8 +30,6 @@ output_schema:
 
 ## R：原文锚点
 
-
-
 1. the Sua; but Maftick is alfo under the Heart of the Lyon, and Mint under the Goat-ftar: Hellebor is dedicated to Mars, iit and the Head of Algol, Moffe, and Sanders, to the Sum, and t€ Venus : Coriander to F'eazus, and Saturne, Amongft Animals, the Sea Calf isunder the Suz, and Jupiter ; The Fox, and Ape m5 under Saturne, and Mercury ; and Domefticall Dogs under hüj- Afercury, and the c/Mcez.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 2. over Saturn is fet an intelligence called Oriphiel; over Jupiter Zachariel; over Mars Zamael ; over the Sun Michael; over Venus Anael.; over Mercury Raphael ; over the Moon Gabriel.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 3. that which is compounded of the feven Aromaticks, according to the powers of the feven Planets, for it receives from Saturne, Pepper-wort, from 7upiter, Nutmeg, from AZars, Lignum- aloes, from the Sun, Maltick, from Venus Saffron, from Mercury, Cinnamon , and from the AZoon, the Myrtle...（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
@@ -44,7 +42,7 @@ output_schema:
 10. What things are under the power of Mercury,and are called Mer- curia. TT Binge under AZercury are thefe;amongft Elements, Wa- tet, although it movesall things indiftin@ly ; amongft humors, thofe efpecially which are mixed, as alfo the Animall fpirit; among(t taíts thofe that are various, ftrange; and mix- ed: amongft Metals, Quick. filver, Tin, the Silver Marcafite; amongft tones, che Emrald, Achates, red Marble, Topaze.and thofe which are-of divers colours,and ‘various figures naturally, & thofe that are artificiall,as glaís,& thofe which have a colour mixed with yellow, and green, Amongft Plants,and Trees,the Hazle; Five-leaved-grafs, the Hearb Mercury, Fumitary, Pimpernell ; Majoram, Parfly, and fach as have (horter and lefs leaves, being compounded of mixed natures, and divers . colours. Animals alfo, that are of quick fence, ingenious, ftrong, inconftant, fwift, and fuch as become eafily acquain- ted with men, as Dogs, Apes, Foxes, Weefels, the Hart, and Mule ; and all Animals that are of both fexes, and thofe which can change their Sex, as the Hare, Civet- Cat, and füch like. Amongft birds,thofe which are naturally witty,melodious, and inconftant, as the Linet, Nightingale, Blackbird, Thruth, Lark, the Gnat- fapper, the bird Calandra, the Parret, the Pie, the Bird Ibis, the bird Porphyrio, the black Betle with one horn. And amongft fifh;che fith called Troch us, which goes into himfelf, alfo Pourcontrell for deceitfulnefs, and Changeable- nefs, and the Fork fith for its induftry ; the Mullet alfo that (hakes off the bait on the hook with his raíle,（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 11. M Oreoverwhatfoever is found in the whofe world 1s made À according to the governments of the Planets , and ac- cordingly receives its vertue. So in Fire the enlivening hight thereof is under the government of the Sun,the heat of it under Mars, in the Earth, the various fuperficies thereof under the Moon, and Mercury, andthe {tarry Heaven, the whole mafs of it under Saturne, but inthe middle Elements, Aire is under Jupiter, and Water the 74202, but being mixed are under Mercury, and Venus. In like manner naturall active caufes obferve the Sun, the matter the Moon, the fruitfulnefs of a&ive caufes Pupiter, the fruitfullnefs of the matter, Venus,the fudden effecting of any thing, 74275, and adLer- cury, that for his vehemency, this for his dexterity, and mani- fold yertue: But the permanent continuation of all things is afcribed to Saturne.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 12. Alfo amoneft Vegetables, every thing that bears fruit is from 7zpiter,and every thing that bears Flowers is from Venusall Seed,andBark is from Adercury,and all roots from Saturne, and all Wood from Z4zrs, and leaves from the Moon.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
-
+13. Al beauty is from Vexus,. all ftrength from ars, and every. Planet rules, aud. difpofeth that which is like to it. Alfo in ftones,their weight; lamminefs, Slipticknefs is of Saturae; their ufe, and temperament of 7xpi- ter, their hardnefs from ars, their life fromthe Sum, their beauty and fairnefs from Venus, their occult vertue-from AZer- cury, their common ufe from the Loon.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 
 ## I：核心解释
 
@@ -79,7 +77,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词（行星、魔法、占星）单独出现不激活。
 
-2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属。
+2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属。
    🔴 **CHECKPOINT**：不能把行星对应写成现代因果或医疗建议。
 
 3. **区分性质与意义**：R 给出的是古代自然哲学中的对应与品质；用户问「土星代表什么」时，只列 R 里的 Saturnine 事物与品质，不扩展到 R 没有的心理/命运结论。
