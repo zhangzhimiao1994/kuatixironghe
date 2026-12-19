@@ -1,0 +1,7 @@
+skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
+occult-picatrix-wisdom-magic	9.0	9.0	9.0	9.5	9.0	9.5	9.0	6.2	9.0	83.16	84.00	static d3/d5/d7=9.0 after skill-specific E/B; d8 sampled
+occult-picatrix-human-macrocosm	9.0	9.0	9.0	9.5	9.0	9.5	9.0	6.2	9.0	83.16	84.00	static d3/d5/d7=9.0 after skill-specific E/B; d8 sampled
+occult-picatrix-talismans	9.0	9.0	9.0	9.5	9.0	9.5	9.0	6.4	9.0	83.62	84.46	static d3/d5/d7=9.0 after skill-specific E/B; d8 sampled
+occult-agrippa-elements	9.0	9.0	9.0	9.5	9.0	9.5	9.0	6.4	9.0	83.62	84.46	static d3/d5/d7=9.0 after skill-specific E/B; d8 sampled
+occult-agrippa-planetary-virtues	9.0	9.0	9.0	9.5	9.0	9.5	9.0	6.6	9.0	84.08	84.93	static d3/d5/d7=9.0 after skill-specific E/B; d8 sampled
+occult-hub	9.0	9.0	9.0	9.5	9.0	9.5	9.0	6.5	9.0	83.85	84.70	static d3/d5/d7=9.0 after skill-specific E/B; d8 sampled
