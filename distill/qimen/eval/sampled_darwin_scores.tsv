@@ -4,4 +4,4 @@ qimen-sishi-ge-ji	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated aft
 qimen-bamen-jiuxing-fu	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.4	9.0	89.67	90.58	d8 updated after bamen E/B specialization, R5 label-mismatch note, and dedicated selfcheck; static from AR/AS/AU/AZ
 qimen-bingzhan-fangwei	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated after bingzhan E/B specialization, R6 source label correction, R7 wording fix; static from AR/AS/AU/AZ
 qimen-xuanji-shang	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.5	9.0	89.90	90.81	d8 updated after xuanji E/B combo-specific cleanup, four-combo selfcheck and E2 grammar fix; static from AR/AS/AU/AZ
-qimen-hub	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.3	9.0	89.44	90.34	d8 updated after qimen-hub E1/E2/B entry specialization and route examples; static from AR/AS/AU/AZ
+qimen-hub	9.0	9.5	9.0	9.5	8.5	9.5	8.5	9.4	9.0	89.67	90.58	d8 updated after qimen-hub B generic rows specialized to signing/promotion cases; static from AR/AS/AU/AZ
