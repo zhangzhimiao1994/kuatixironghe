@@ -32,3 +32,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-19T21:15:00+08:00	02485f0	occult-hub	81.23	81.93	keep	R/I/E	d8 5.9->6.2	manual R/book label + text-flow fix; same prompts
 2026-12-19T21:25:00+08:00	HEAD	occult-picatrix-human-macrocosm	81.74	81.74	revert	R/I/E	d8 6.0->6.0 no gain; reverted	no-op check
 2026-12-19T22:15:00+08:00	f82b4a0	occult-picatrix-wisdom-magic	81.46	81.70	keep	R	d8 6.0->6.1	manual source-anchored R fix; same prompts
+2026-12-19T22:35:00+08:00	HEAD	occult-picatrix-human-macrocosm			revert	R	d8 6.0->5.9 decrease; reverted	no-op check

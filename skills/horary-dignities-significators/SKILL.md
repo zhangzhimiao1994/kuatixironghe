@@ -38,6 +38,7 @@ output_schema:
 6. A Planet is then faid to be really ftrong tvhen he hath many Eflential dignities, which are knownc, by his being either in his Houfe5ExaItation,Triplicuy,Terme or Face,at time of ere¬ cting the Figure. As for Example :（《Christian Astrology》·尊贵、接纳与象征星）
 7. for accidental! dignities in this manner of judgement, giveth hopes, but not real! afluranee.（《Christian Astrology》·尊贵、接纳与象征星）
 8. of the Querent, or thing quefted ; we meane no other thing then that Planet who is Lord of that Signe w hxh afcends, or Lord of that Signe from which houfe the thing demanded is re¬ quired » as if from the feventh houfe, the Lord of that Signs defcending on theCiifp is Significator, and fo in the reft: but of this in the enfuing judgments.（《Christian Astrology》·尊贵、接纳与象征星）
+9. Aknuten, of any houfe is that Planet who hath moft dignities in the Signe afcending or defcending upon the Cufp of any houle5whereon or from whence you require your judgment.（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
