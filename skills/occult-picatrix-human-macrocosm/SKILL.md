@@ -30,6 +30,8 @@ output_schema:
 
 ## R：原文锚点
 
+
+
 1. So come and listen, and be guided: First is the Principle, then the Element, then the Simple Element Istiqlas: from the Greek “stoicheion,” meaning a fundamental component or primary element, then the Matter Hyle: the formless “stuff” of the universe, then the Form, then the Nature, then the Body, then the Growing Thing, then the Animal, then the Human, then the Man, then Zayd the Clothed, then **Zayd the Known**.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 2. Likewise, human wills and desires are connected to the First Wills and Desires, and the effects of the cosmos flow through them, even if this is not apparent to the “partial”384 human.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 3. Thus, he is the Microcosm contained within the Macrocosm, harmonizing with it because his form is connected to its forms, and all things within the universe are present within him.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
@@ -47,6 +49,8 @@ output_schema:
 15. The meaning of “rational” here is the “discerning” faculty, because it is the power that causes the development of crafts, brings the absent to mind through thought, composes images, and envisions what has not been seen. It brings existing things and distant lands into the mind and links what is heard to its own powers and essence. Through it, a person sees in his sleep what will happen in his day.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 16. He feels shame at what is foul, endures, acts as he wishes, and feels regret. He is composed of both subtle and gross substances（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
 17. Therefore, he has become balanced through movement, which is the spirit of life. He recognizes the heat of fire through the potential fire within him, and he recognizes the coldness of water through the coldness within him, and likewise for the other elements（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+18. Furthermore, his head is like the celestial sphere in its form, its roundness, and the gathering of subtle lights within it: sight, hearing, smell, taste, and speech. His two eyes are like the two luminaries363, his nostrils are like the two winds, and his ears are like the East and the West. His front is like the day, his back is like the night, his walking is like the movement of the stars, his sitting is like their stationary positions, his retreating is like their descent, and his death is like their combustion.（《Picatrix》·Picatrix·人的位阶、万物起源与存在之链）
+
 
 ## I：核心解释
 
@@ -74,7 +78,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/操作题 | 问题与已有材料 | 文本题/择时题与缺项 |
-| 3 按原句分层 | 人的位阶问题 | R1–R17 的层级与对应 |
+| 3 按原句分层 | 人的位阶问题 | R1–R18 的层级与对应 |
 | 4 区分文本与现实 | 层级结果 | 文本宇宙论/现代分界/缺项 |
 | 5 收口 | 条件与边界 | 定义/层级/篇名/不作现实指令 |
 
@@ -84,7 +88,7 @@ output_schema:
 2. **分词题与操作题**：只在问「人的位阶、万物起源、小宇宙/大宇宙对应」的文本含义 → 直接走第 3 步；若涉及择时/行星时刻，才补收时间、地点与盘面，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要生日、时间、坐标。
 
-3. **按原句分层**：先引 R1 的「Principle→Element→…→Body」存在之链，再引 R2 的人之意志与宇宙第一意志的连结，R3 的「人是小宇宙、含大宇宙」；R4 可补充智慧库藏、大宇宙副本细节；R5 说明智慧有阶、完美的人以智慧为爱；R6 说明人身各部分对应大地、山岳、草木、河谷与矿物；R7 说明身体九物质/九圈与各组织功能；R8 说明十二孔对应黄道、七力行对应七行星；R9 说明人具理性/植物/动物三重灵魂及梦中预见；R10 说明人与动物共有的特征、科学与技艺、哭笑等；R11 说明人内有神力与治理能力；R12 说明人保存科学之形、超越感官；R13 说明身体如像、灵魂居之、能辨利害并有理智节制；R14 说明人身/灵、生/死、动/静、昼/夜、明/暗、显/隐的对半；R15 说明理性/技艺/梦预知之能；R16 说明羞耻/忍耐/随心/后悔与粗细物质构成；R17 说明运动是生命之灵、人体能识火热水冷。没有对应 R 句时明说缺依据。
+3. **按原句分层**：先引 R1 的「Principle→Element→…→Body」存在之链，再引 R2 的人之意志与宇宙第一意志的连结，R3 的「人是小宇宙、含大宇宙」；R4 可补充智慧库藏、大宇宙副本细节；R5 说明智慧有阶、完美的人以智慧为爱；R6 说明人身各部分对应大地、山岳、草木、河谷与矿物；R7 说明身体九物质/九圈与各组织功能；R8 说明十二孔对应黄道、七力行对应七行星；R9 说明人具理性/植物/动物三重灵魂及梦中预见；R10 说明人与动物共有的特征、科学与技艺、哭笑等；R11 说明人内有神力与治理能力；R12 说明人保存科学之形、超越感官；R13 说明身体如像、灵魂居之、能辨利害并有理智节制；R14 说明人身/灵、生/死、动/静、昼/夜、明/暗、显/隐的对半；R15 说明理性/技艺/梦预知之能；R16 说明羞耻/忍耐/随心/后悔与粗细物质构成；R17 说明运动是生命之灵、人体能识火热水冷；R18 说明头如天球、眼如日月、耳如东西等。没有对应 R 句时明说缺依据。
 
 4. **区分文本与现实**：说明这些是 Picatrix 的宇宙论与人类学陈述，不把「大宇宙影响人」当作现代科学事实；涉及历史文本时标明 Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。R 缺 Book/Chapter 时给 Book I 与篇名，不补造章号。
 
@@ -112,7 +116,7 @@ output_schema:
 3. R 节缺 Book/Chapter、缺章号时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1–R3 分层（存在之链、意志、小宇宙），并以 R4/R5/R6/R7/R8/R9/R10/R11/R12/R13/R14/R15/R16/R17 补充？
+- [ ] 是否按 R1–R3 分层（存在之链、意志、小宇宙），并以 R4/R5/R6/R7/R8/R9/R10/R11/R12/R13/R14/R15/R16/R17/R18 补充？
 - [ ] 是否把文本宇宙论与现代科学分开？
 - [ ] 是否标缺细节、不补造章号？
 
