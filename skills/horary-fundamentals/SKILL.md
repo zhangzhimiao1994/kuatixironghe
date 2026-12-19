@@ -53,6 +53,7 @@ output_schema:
 21. In generallhe fignilieth Husbandmen, Clownes, Beggars, Quality of Day-labourers, Old men, Father?, Grandfathers, Monks, Je- men. fuits, Se&arifts. * • Curriers, Night-farmers, Miners underground. Tinners, Frofcjfion* Potters, Biooin-men, Plummers, Brick-makers, Malfters, Chimney-fweepers,Scxtons of Churchts,Bearers of dead corps. Scavengers, Hoftlers, Colliers, Carters, Gardiners, Ditchers, Chandlers, Diers of black Cloth, an Kerdfman, Shepheard or Cow-keeper. ( ;（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 22. the twelve Houfes of Heaven, and as the twelve Signes are ap¬ propriate to the particular members of mans body * fo allb doe the twelve houfes reprefent not onely the feverall parts of man, but his a&ions,quality of life and livings and the curiofity and judgment of our Fore-fathers in Aftrology, was fuch, as they have alotted to every houfe a particular iignification5 and fa diftinguifhccl humane accidents throughout the whole twelve houfes, as he that uuderftands the Queftions appertaining to each of them,{hal not want fufficient grounds wheron to judge or give a rationall anfwer upon any contingent accident, and fuccefle thereof.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 23. A Conjunction, Coition, Sjmd or Congreffe（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+24. From this houfe is required judgment concerning the eftate or fortune of him that asks the Qjjeftion, of his Wealth or Poverty, of all moveabk Goods, Money lent, of Profit or gaine, Ioffe or damage;（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
