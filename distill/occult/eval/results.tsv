@@ -28,5 +28,5 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-19T12:25:00+08:00	d8b0bf6	occult-agrippa-planetary-virtues	80.75	81.95	keep	R	d8 5.9->6.3	manual source-anchored R fix; same prompts
 2026-12-19T20:25:00+08:00	5e6a131	occult-picatrix-talismans	80.54	81.93	keep	R	d8 5.6->6.2	manual source-anchored R fix; same prompts
 2026-12-19T20:35:00+08:00	663865d	occult-agrippa-elements	80.54	81.46	keep	R	d8 5.6->6.0	manual source-anchored R fix; same prompts
-2026-12-19T21:15:00+08:00	PENDING	occult-picatrix-wisdom-magic	80.77	81.46	keep	R/I/E	d8 5.7->6.0	manual R/book label + text-flow fix; same prompts
-2026-12-19T21:15:00+08:00	PENDING	occult-hub	81.23	81.93	keep	R/I/E	d8 5.9->6.2	manual R/book label + text-flow fix; same prompts
+2026-12-19T21:15:00+08:00	02485f0	occult-picatrix-wisdom-magic	80.77	81.46	keep	R/I/E	d8 5.7->6.0	manual R/book label + text-flow fix; same prompts
+2026-12-19T21:15:00+08:00	02485f0	occult-hub	81.23	81.93	keep	R/I/E	d8 5.9->6.2	manual R/book label + text-flow fix; same prompts
