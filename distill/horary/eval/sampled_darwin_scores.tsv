@@ -1,7 +1,7 @@
 skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
-horary-fundamentals	9.0	9.0	9.5	9.5	9.0	9.5	9.0	5.7	9.0	82.61	83.44	d8 updated after self-check/safety additions; static from AR/AS
-horary-dignities-significators	9.0	9.0	9.5	9.5	9.0	9.5	9.0	6.5	9.0	84.45	85.30	d8 updated after self-check/safety additions; static from AR/AS
-horary-judgement-method	9.0	9.0	9.5	9.5	9.0	9.5	9.0	6.4	9.0	84.22	85.07	d8 updated after self-check/safety additions; static from AR/AS
-horary-house-1-life	9.0	9.0	9.5	9.5	9.0	9.5	9.0	6.1	9.0	83.53	84.37	d8 updated after self-check/safety additions; static from AR/AS
-horary-house-2-riches	9.0	9.0	9.5	9.5	9.0	9.5	9.0	6.2	9.0	83.76	84.61	d8 updated after self-check/safety additions; static from AR/AS
-horary-house-3-brethren	9.0	9.0	9.5	9.5	9.0	9.5	9.0	6.2	9.0	83.76	84.61	d8 updated after self-check/safety additions; static from AR/AS
+horary-fundamentals	9.0	9.5	9.5	9.5	9.0	9.5	9.0	5.7	9.0	83.21	84.05	d2=9.5 after explicit step/input/output table; d8 from AU; static from AR/AS/AU
+horary-dignities-significators	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.5	9.0	85.05	85.91	d2=9.5 after explicit step/input/output table; d8 from AU; static from AR/AS/AU
+horary-judgement-method	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.4	9.0	84.82	85.68	d2=9.5 after explicit step/input/output table; d8 from AU; static from AR/AS/AU
+horary-house-1-life	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.1	9.0	84.13	84.98	d2=9.5 after explicit step/input/output table; d8 from AU; static from AR/AS/AU
+horary-house-2-riches	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.2	9.0	84.36	85.21	d2=9.5 after explicit step/input/output table; d8 from AU; static from AR/AS/AU
+horary-house-3-brethren	9.0	9.5	9.5	9.5	9.0	9.5	9.0	6.2	9.0	84.36	85.21	d2=9.5 after explicit step/input/output table; d8 from AU; static from AR/AS/AU
