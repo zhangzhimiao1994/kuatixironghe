@@ -56,6 +56,7 @@ output_schema:
 22. His body is composed of nine substances built upon nine circles, one inside the other, with the encompassing sphere surrounding them. These are: flesh, bones, muscle, nerve, marrow, skin, hair, and nails.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 23. Within the structure of the body are twelve openings358, corresponding to the twelve signs of the Zodiac. Just as six of the signs are southern and six are northern, there are six openings on the left side of a human and six on the right side, corresponding exactly in quantity and quality. Furthermore, just as there are seven wandering planets in the heavens by which the decrees of the spheres and all created things are governed（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 24. so too are there seven active forces in the human body, emanating from the human soul, through which the well-being of the body is achieved. Since these planets possess souls, bodies, actions, and spiritualities359 that act upon the manifest world of minerals, animals, and plants, there are likewise found in the human body physical forces that act upon the body to ensure its survival and well-being through the materials of seven other psychic powers: the Retentive, the Attractive, the Digestive, the Expulsive, and the Nutritive360.（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
+25. He feels shame at what is foul, endures, acts as he wishes, and feels regret. He is composed of both subtle and gross substances（《Picatrix》·Book I·智慧的卓越、魔法的本质与天球）
 
 
 ## I：核心解释
@@ -84,7 +85,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与已有材料 | 文本题/择时题与缺项 |
-| 3 取原句 | 用户所问 | 对应 R1–R24 句与条件 |
+| 3 取原句 | 用户所问 | 对应 R1–R25 句与条件 |
 | 4 标版本 | R 句 | Book I/版本边界/缺章提示 |
 | 5 收口 | 条件与边界 | 定义/二分/三界/不操作边界 |
 
@@ -94,7 +95,7 @@ output_schema:
 2. **分词题与择时题**：问魔法本质、理论/实践二分、三界对应、言语或择时即护符 → 直接走第 3 步；涉及具体行星时刻时才要时间、地点与盘面，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要出生信息。
 
-3. **按 R 逐条回答**：R1 给魔法的「原因隐微、难以推演」定义；R2 分理论（恒星位置、射线、相位关系）与实践（三界、行星力、具体属性）；R3 补实践的范围；R4 说择时即造护符、言语亦为魔法；R5 说万物令人惊异而原因隐微，是隐微感知之学；R6 说魔法有“获得”与“技艺”之分；R7 说掌握魔法效果知识者比只掌握工艺知识者更有力量；R8 说智慧高贵、有层级、完美人以获取为爱；R9 说哲学最高定义是对智慧的偏好；R10 说不究自身存在者形似人而非真人；R11 说人是小宇宙、万物在于人；R12 说人有理性/植物/动物三魂，唯人具三；R13 说人以科学/谋略区别于动物；R14 说人可受科学/写作、发明技艺；R15 说人发明精致工艺与神奇护符；R16 说理性使人以梦预见当日之事；R17 说人是神智慧的库藏与传信者；R18 说人是大宇宙的子嗣与副本；R19 说人能变声/性格、治理自己与他人；R20 说人有密体/细灵的生/死、动/静、昼/夜、明/暗、显/隐对半；R21 说人身如地/山/草/谷/矿；R22 说身体由九种物质/九圈构成；R23 说身体十二孔对应黄道、七力行对应七星；R24 说七力源自灵魂并维持身体。用户问哪一句就只展开哪一句，不把二十四条混成一条。
+3. **按 R 逐条回答**：R1 给魔法的「原因隐微、难以推演」定义；R2 分理论（恒星位置、射线、相位关系）与实践（三界、行星力、具体属性）；R3 补实践的范围；R4 说择时即造护符、言语亦为魔法；R5 说万物令人惊异而原因隐微，是隐微感知之学；R6 说魔法有“获得”与“技艺”之分；R7 说掌握魔法效果知识者比只掌握工艺知识者更有力量；R8 说智慧高贵、有层级、完美人以获取为爱；R9 说哲学最高定义是对智慧的偏好；R10 说不究自身存在者形似人而非真人；R11 说人是小宇宙、万物在于人；R12 说人有理性/植物/动物三魂，唯人具三；R13 说人以科学/谋略区别于动物；R14 说人可受科学/写作、发明技艺；R15 说人发明精致工艺与神奇护符；R16 说理性使人以梦预见当日之事；R17 说人是神智慧的库藏与传信者；R18 说人是大宇宙的子嗣与副本；R19 说人能变声/性格、治理自己与他人；R20 说人有密体/细灵的生/死、动/静、昼/夜、明/暗、显/隐对半；R21 说人身如地/山/草/谷/矿；R22 说身体由九种物质/九圈构成；R23 说身体十二孔对应黄道、七力行对应七星；R24 说七力源自灵魂并维持身体；R25 说人羞耻/忍耐/随心/后悔与粗细物质构成。用户问哪一句就只展开哪一句，不把二十五条混成一条。
 
 4. **标明版本与卷次**：R 标注已核 Book I 的段落，E 不补造章号；Picatrix 用 Source Library AI 英译 v1.0.0（未经审校）。缺章号时明说缺依据。
 
@@ -124,7 +125,7 @@ output_schema:
 3. R 缺 Chapter 或细节时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1–R24 分别给定义、理论/实践、三界、择时？
+- [ ] 是否按 R1–R25 分别给定义、理论/实践、三界、择时？
 - [ ] 是否标明 Book I 无章号与版本属性？
 - [ ] 是否不提供护符制作或现实择时？
 
