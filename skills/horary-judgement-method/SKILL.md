@@ -47,6 +47,7 @@ output_schema:
 15. not that it is neceflary you have all that is wrote,in your memoryexattly,but thatuyou be able to know when you are in an errour, when not; when to judge a que- ftion$ when not: I (hould alfo have (hewed how to take the（《Christian Astrology》·卜卦判断法）
 16. if a King propound an A^rohgicall Queffion^ the Afcendant is for him, as well as for any meaner party; and all the houfes in order, as for any vulgar perfon: For Kings are earth, and no more then（《Christian Astrology》·卜卦判断法）
 17. If the Significator of the Querent, or the Mfon5 and Signified- ten* of the thing looked after, be joyned to any Planet who col¬ lets the light of both Planets, be he an Infortune or inform-1 irate, hedeflroyes the matter, and permits it not to be accom- pliflied, unleffe himfelfe receive both the Significator s 5 if he re¬ ceive one ondy of them, it matters not, the matter will not be- performed.（《Christian Astrology》·判断法）
+18. Coniider likewife, whether the Significator of the Querent be in the houfe of the thing dtrhred, or going to d of his Lord, ’ this intimates the Querent is going to the thing quelited after y if the Significator of the thing demanded be found in the Afcen- dant$ or haifeningjto the d of the Significator of the Querent,* at imports the matter enquired of, or thing ddired fhall come to the Querent, receptions not with handing, the 2 and other（《Christian Astrology》·判断法）
 
 ## I：核心解释
 
@@ -86,7 +87,7 @@ output_schema:
 
 3. **先过考量关**：按 R1-R3 先看 Void 度数、第七宫受制或主星逆行、Asc 主星 Combust 等考量；逐条标「有/无/缺资料」。考量未过，不进入成事判断。
 
-4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事按其宫位取宫主星（按 R12 的十二宫定位；问七宫所指之人按 R13 转宫法，并以 R14 核对循环、国王示例与本命例外、以 R16 区分国王自问（仍以上升为本人），按 R15 知道何时判断、何时不判断），月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）、并按 R17 核对集中光中介星不接纳时破坏成事；逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
+4. **定象征星并排判断次序**：问者取 Asc 主星，所问之事按其宫位取宫主星（按 R12 的十二宫定位；问七宫所指之人按 R13 转宫法，并以 R14 核对循环、国王示例与本命例外、以 R16 区分国王自问（仍以上升为本人），按 R15 知道何时判断、何时不判断），月亮为共象征星；再看两主星入相/出相、相位、宫位强弱、接纳/尊贵，以及是否有阻碍。按 R4-R11 的成事法（合相、刑相、集中光、驻留、光转移及中介星说明）、并按 R17 核对集中光中介星不接纳时破坏成事、按 R18 核对谁向谁（问者星在所事宫/所事星在上升）；逐条核对，给「成事/不成事/条件不足」的倾向与 R 编号。
 
 5. **收口**：具体问题给倾向 + 关键条件 + 边界；纯文本题给判断次序与篇名；不承诺结果、不给应期、不替用户做决定。
 
@@ -113,7 +114,7 @@ output_schema:
 **自查清单**：
 - [ ] 是否先过 Void/受制/Combust 考量？
 - [ ] 是否定象征星并说明判断次序？
-- [ ] 是否按 R 节列成事法（含 R10 光转移、R11 中介星说明、R12 宫位定位、R13 转宫法、R14 转宫示例/本命例外、R15 何时判断/不判断、R16 国王自问、R17 集中光凶星不接纳则破坏），并标出缺起盘、六合、三合？
+- [ ] 是否按 R 节列成事法（含 R10 光转移、R11 中介星说明、R12 宫位定位、R13 转宫法、R14 转宫示例/本命例外、R15 何时判断/不判断、R16 国王自问、R17 集中光凶星不接纳则破坏、R18 谁向谁），并标出缺起盘、六合、三合？
 - [ ] 是否不给应期、不替用户决策？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
