@@ -38,6 +38,7 @@ output_schema:
 6. ^ An OVPofitian or Diametrall Radiation is, when two Planets are equally diftant 180 degrees, or halfe the Circle from each（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 7. A Quadrate afpeft, or Quadrangular, orT’etragovall3 is the di¬ ftance of two Points, or two Planets by a fourth part of the Circle, for four times ninety doe containe three hundred and fixty degrees.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 8. when two Planets are in one and the lame degree and minute of a Signe（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+9. Of Moon her properties and ftgnifi cations* Name• Motion, Latitude* TIoufe. T’riplicitj, TH E Moon we find called by the Ancients, Lucixv, yCnthia9 Viand, Phoebe, Latona9 Nottituca, Proferpina 5 fhe is the neereft totheEarthof all the Planets 5 her colour in the Element is vulgarly knowne : fhe finifheth her courfe through the whole twelve Signs in 27 days, 7 hours and 43 min. or thereabouts: her meane motion is 13 degr. 10 min, and 3 6 leconds, but（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
