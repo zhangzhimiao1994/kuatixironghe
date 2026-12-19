@@ -30,6 +30,8 @@ output_schema:
 
 ## R：原文锚点
 
+
+
 1. Hoever interrogates, be his Condition what it will be. Kings Noble, Pricft or Layman^ the Afcendant, the Lord thereof and the 2> are his ftgnificators : and（《Christian Astrology》·第二宫：财帛与所有物）
 2. Confider the Signe afcending on the Culp of the feeond Houfe, the Lord thereof, the Planet or Planets therein pofited, or afpe&ing the Lord of that houfe or Gulp thereof; the Part of Fortunes the Signe and place of Heaven where it is placed,（《Christian Astrology》·第二宫：财帛与所有物）
 3. If the Lord of the Afcendant, or the 2> , and Lord of the fe¬ cund houfe, viz. of Subftance, be corporally joyned together*（《Christian Astrology》·第二宫：财帛与所有物）
@@ -59,6 +61,8 @@ output_schema:
 27. If in the Qjeftion you doe find the Lord of the Afcendant or the D joyned to the Lord of the eleventh houfe, or if any of them be joyned to any Planet in the eleventh houfe; and that Planet be'a Fortune, not in any meafure impedited,or ill difpoied, then you may affirms that the Querent (hall obtaine what Salary, wages,debt,or mo- ney the great perfon of what quality foever owes unto him 5（《Christian Astrology》·第二宫：财帛与所有物）
 28. or if it happen that the }) and Lord of the afcendant be Joyned to an unfortunate Planet, and he receive them into fome of his effinthll dignities,thequerent fhall obtaineliis Monies, Wa-' ges,8tc. but not without much folicitation, many weary ad^ drefLs, feares and difirufts; if it happen any Afpeft be betwixt the Significators, the one being ah infortune and without re¬ ception, the querent will never obtaine what he defires: In thisr manner of Judgement be very carefull to obferve the Planets true efientiall dignities, and their mutuall receptions, and by Which of their mutuall dignities they receive each other.（《Christian Astrology》·第二宫：财帛与所有物）
 29. Some ot the Ancients have faid, that if at the boure of the Queftion the Planet which fignifies the perfe&ion of the thing demanded be in one Signe with the Lord of the Afcendant,the matter (hall then be brought to conclufion when that Planet and the Lord of the Afcendant come to corporal 1 conjun&lon（《Christian Astrology》·第二宫：财帛与所有物）
+30. But if that Planet (hall not receive the Lord of the Afcendant, then the matter will not be effe&ed, unlcfie the forefaid fignificators be in an Angle when the Conjun&ion (hall be, or in one of his owne Houfes（《Christian Astrology》·第二宫：财帛与所有物）
+
 
 ## I：核心解释
 
