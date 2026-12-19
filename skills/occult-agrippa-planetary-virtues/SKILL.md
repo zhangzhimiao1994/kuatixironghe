@@ -59,6 +59,7 @@ output_schema:
 25. The fixth is called the leffer Dog (tar, and amongft ftones, rules over Achates ; a- mongft Plants the Flowers of Marigold, and Penyroial. . The feventh is called the Heart of the Lyon, which amongft ftones, rules overthe Granate ; amongft Plants,Sallendine,Mugwort, and Maftick.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 26. The eighth is the Taile ofthe leffer Bear, which amongtt (tones,rules over the Loadítone,amongft Hearbs,Suc- cory, whofe leaves, and Flowers turn towards the North, alfo Mugwort, and the flowers of Perwinckle; and amongft Ani- mals the tooth of a Wolf, - The ninth is called the Wing of the Crow, under which;amongft ftones, are fuch ftones as are of the Colour of the black Onyx ftone : amongft Plants the Bur, Quadraginus, Henbane,and Comfrey ; and amongft Animals the tongue of a Frog.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 27. The tenth is called Spica, which hath under it, amongft ftones, the Emrald : amongft Plants, Sage, Trifoile, Perwinkle, Mugwort, and Mandrake. The eleventh is called Alchamech, which amongft ftones, rules over the Jaf-- per: amongft Plants the Plantain. The twelfth is called El- pheia, under this, amongft.ftones, is the Topaze ; amonatt Plants, Rofemary, Trifoile,and Ivy.（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
+28. The chirceenth is called the Heart of the Scorpion, under which,amongit ftones, is the Sardonius, and Amythift; amongft Plants long Ariltolochy, and Saffron. The fourteenth is: the Falling Vultur, under which,amongft ftones,is the Chryfolite : amongft Plants Succo- ry,and Fumitary. The fifteenthisthe aile of Capricorn.un- der which,amongft {tones,is the Chalcedone : amongft Plants, Majoram, Mugwort, and Nip, and the root of Mandrake,（《Three Books of Occult Philosophy》·Agrippa·行星对应与隐秘品德）
 
 
 ## I：核心解释
@@ -94,7 +95,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词（行星、魔法、占星）单独出现不激活。
 
-2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属、按 R14 说明地界也分属行星/星座，并按 R15 查具体地域例，按 R16 查太阳/金星/水星地域，按 R17 查月亮/巨蟹地域，按 R18 说明比较行省/星象可获预言性神谕；按 R19 说明地上动物属天星/星座管辖；按 R20 查药草按星座/行星归属；按 R21 查 Hermes/Albertus 行星药草表；按 R22 查 Hermes/Thebit 恒星 Algol 的宝石/植物；按 R23 查 Pleiades 的 Crystal/Diacedon/乳香/茴香/水银；按 R24 查 Aldebaran 的红宝/乳蓟/苦艾等；按 R25 查小犬星与狮心星的宝石/植物；按 R26 查小熊尾/乌鸦翼星对应；按 R27 查 Spica/Alchamech/Elpheia 恒星对应。
+2. **只做文本对应**：按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应；用户只问一颗时只引该行星段，不混其他行星；可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属、按 R14 说明地界也分属行星/星座，并按 R15 查具体地域例，按 R16 查太阳/金星/水星地域，按 R17 查月亮/巨蟹地域，按 R18 说明比较行省/星象可获预言性神谕；按 R19 说明地上动物属天星/星座管辖；按 R20 查药草按星座/行星归属；按 R21 查 Hermes/Albertus 行星药草表；按 R22 查 Hermes/Thebit 恒星 Algol 的宝石/植物；按 R23 查 Pleiades 的 Crystal/Diacedon/乳香/茴香/水银；按 R24 查 Aldebaran 的红宝/乳蓟/苦艾等；按 R25 查小犬星与狮心星的宝石/植物；按 R26 查小熊尾/乌鸦翼星对应；按 R27 查 Spica/Alchamech/Elpheia 恒星对应；按 R28 查 Heart of Scorpion/Falling Vulture/Tail of Capricorn 对应。
    🔴 **CHECKPOINT**：不能把行星对应写成现代因果或医疗建议。
 
 3. **区分性质与意义**：R 给出的是古代自然哲学中的对应与品质；用户问「土星代表什么」时，只列 R 里的 Saturnine 事物与品质，不扩展到 R 没有的心理/命运结论。
