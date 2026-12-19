@@ -41,6 +41,7 @@ output_schema:
 9. lars from a at eftion : the unity amongft Brethren or Kinred, either in the prelent or future, is difccrnable by the laft afpeft the Lord of the third,and Lord of the Afcendant were in, or by the happy pofiture of Benevolent or malignant Planets in the Afcendant or third y for where the Former are placed, from thence it may be expe&ed ail unity and concord from that par¬ ty : from the Querent, if they be in the Afcendant: from the Brother, Sifter or Kinred in generall, if the Fortunes be in the third. The ill pofiture of h or cf out of their effchtiall Dignities in the third,or therfin,is a ftrong argument of untoward and c.ofie Brethren,Sifters oi Kinred,and of no unity betwixt them* but concinuail difeord, wrangling and jangling, &c.（《Christian Astrology》·第三宫：兄弟、短途与消息）
 10. yet you may judge he hath Brethren or Sifters; Bro¬ ther or Brethren, if a Mafcuiine Signe be there, and the Lord thereof in a Mafculine Signe or houre, or in afpeft: with a Mas¬ culine P lanet: Sifter or Sifters, if a Feminine Signe and Planet be in the third, or the Significators in Feminine Signes or Hou- fes, and in d or application to Feminine Planets *, Lome fay, fo many Planets as are in the houfe, or that the Lord of the third is in afpeft with, fo many Brothers or Sifters the Qjierent hath ; but I ever held it too fcrupulous to require fuch particu¬（《Christian Astrology》·第三宫：兄弟、短途与消息）
 11. Although this is better refolved from the proper Nativity of the Querent, then the Que ft ion ; yet you may oblerve thefe rules, which I have found true by experience*（《Christian Astrology》·第三宫：兄弟、短途与消息）
+12. Viz. If you find upon che cufp of the third houfea fnaitfull Sign,ass in. X（《Christian Astrology》·第三宫：兄弟、短途与消息）
 
 ## I：核心解释
 
@@ -76,7 +77,7 @@ output_schema:
 2. **收齐问题与盘面**：所问之事、提问时刻（公历/农历+时区）、地点、已有星盘（上升、宫位、行星位置）。只问第三宫含义的文本题直接走第 4 步；缺盘只做文本读法，不硬起盘。
    🔴 **CHECKPOINT**：缺时刻或地点时不给上升与宫位结论。
 
-3. **定位第三宫**：列上升主星与第三宫主星、第三宫内行星、与上升/三宫主成相位的行星；按 R1/R2 取第三宫主题（兄弟、姐妹、邻里、短途），按 R10 判断兄弟姐妹的有无/性别，并注明 Lilly 的保留，按 R11 说明此问更宜由本命判断、问卦规则仅作经验补充，按 R3/R4/R9 查和合与失和（含最后相位、吉凶星落上升或三宫）、过错归属、土火水落三宫的失尊/逆行/燃烧条件；按 R5 核对短途成行与方向；按 R8 核对消息/信件的吉凶；按 R6/R7 核对谣言真假。
+3. **定位第三宫**：列上升主星与第三宫主星、第三宫内行星、与上升/三宫主成相位的行星；按 R1/R2 取第三宫主题（兄弟、姐妹、邻里、短途），按 R12 先看三宫头是否多产星座、按 R10 判断兄弟姐妹的有无/性别，并注明 Lilly 的保留，按 R11 说明此问更宜由本命判断、问卦规则仅作经验补充，按 R3/R4/R9 查和合与失和（含最后相位、吉凶星落上升或三宫）、过错归属、土火水落三宫的失尊/逆行/燃烧条件；按 R5 核对短途成行与方向；按 R8 核对消息/信件的吉凶；按 R6/R7 核对谣言真假。
 
 4. **核对和合条件**：按 R3/R4 看「上升主与三宫主相照或互容」是否成立；再按 R9 看最后相位与吉凶星落上升/三宫；按 R4 看吉星落上升或照三宫、土火落上升等过错条件。按 R5 核对短途成行与方向；按 R8 核对消息/信件吉凶；按 R6/R7 核对谣言真假（上升主/月亮及其定位星、固定星座、吉星相位；四角固定、月金离凶入吉）。
 
@@ -104,7 +105,7 @@ output_schema:
 3. R 节缺某条件时，明说缺依据，不补造；短途按 R5、谣言按 R6/R7、消息按 R8。
 **自查清单**：
 - [ ] 是否定位第三宫与上升主/三宫主？
-- [ ] 是否按 R3/R4/R9/R10 核对兄弟姐妹有无/性别/数量及保留、按 R11 说明本命优先与方法边界、和合/失和与过错归属？
+- [ ] 是否按 R12 多产星座触发、R10 兄弟姐妹有无/性别/数量及保留、按 R11 说明本命优先与方法边界、和合/失和与过错归属？
 - [ ] 是否按 R5 核对短途、R8 核对消息、R6/R7 核对谣言真假？
 - [ ] 是否不替用户处理现实亲属纠纷？
 
