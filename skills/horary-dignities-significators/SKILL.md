@@ -43,6 +43,7 @@ output_schema:
 11. A Planet is then Paid to be Peregrine., when he is in the de¬ grees of any Signe wherein he hath no effentiall dignity : As T? in the tenth degree of V , that Signe being not his Houle* Exaltation* or of his Triplicity, or he having in that degree either Terme or Faces, he is then Paid to be Peregrine 5 had he been in 27, 28, &c. of T * he could not be termed Peregrine* becaule then he is in his owne Terme.（《Christian Astrology》·尊贵、接纳与象征星）
 12. Accidentall Fortitudes. n the Mid'heaven or Aj Cendant n the feventb,fourth & elevMtb boujes n the fecond and fifth n the ninth n the third boure（《Christian Astrology》·尊贵、接纳与象征星）
 13. )Wtft in motion h ¥ <d when Orient all 5 and $ when Occidental! fk j) encreafmgy or when fie is OccF > dentall j ?reefrom Combufiion and ® Beams In the heart of the ® 5 or Cazimi ln part ill d with % and 2 In part ill d with SI [n par till Ato ¥ and 2 - - In partiU^ to % and 2 In d with Cor Ltfonis* in 24»degr» Si Or in d with Spied J# > in 18* ^ In the twelfth Houfe（《Christian Astrology》·尊贵、接纳与象征星）
+14. Retrograde Slow in motion T? % d Occident all 2 2 Orient all 3) decreaftng in light Comkufl of the ® Vnder the ® Beatnes Part HI d with h td Bcjisgedof Tj and d PartillcPofh ord PartillOcfyj erd In d with Caput Alget' in 20. b' y or within] five degrees（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
@@ -81,7 +82,7 @@ output_schema:
 3. **定象征星**：问者取 Asc 星座主星（R4），所问之事取其对应宫头星座主星（R8），月亮为共象征星（R5）；若问者/所事另有与主星成相位的行星，按 R10 记为共同象征星（co-significator）。另可按 R9 查该宫宫头星座中尊贵最多的行星（Almuten）。
    🔴 **CHECKPOINT**：宫主、Almuten、共同象征星三者不混写；各自标明取法。
 
-4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R2/R3 查接纳的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
+4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R2/R3 查接纳的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13/R14 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫、被凶星围困、与 Algol 相合等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
 
 5. **收口**：输出「象征星表 + 尊贵/接纳依据 + 条件是否足」；纯文本题给定义与条件；不把一本古籍的断语当现实结论。
 
@@ -104,11 +105,11 @@ output_schema:
 **边界规则**：
 1. 只给原书条件与倾向，不写「一定/必然/注定」，不给具体应期、终身断语或现实保证。
 2. 不替用户做医疗、法律、投资、婚育或职业决定；不做改运/化解/超自然效果承诺。
-3. R 节偶然尊贵仅有 R12/R13 表头类别（无分值、OCR 失真）、星座性质等内容时，明说缺依据，不编造。
+3. R 节偶然尊贵仅有 R12/R13/R14 表头类别（无分值、OCR 失真）、星座性质等内容时，明说缺依据，不编造。
 **自查清单**：
 - [ ] 是否显式点名卜卦体系？
 - [ ] 是否分清宫主、所事宫主、月亮、共同象征星、Almuten？
-- [ ] 是否按 R 节列本质尊贵/接纳与 Peregrine，并说明偶然尊贵为 R12/R13 表头类别、无分值且 OCR 失真？
+- [ ] 是否按 R 节列本质尊贵/接纳与 Peregrine，并说明偶然尊贵为 R12/R13/R14 表头类别、无分值且 OCR 失真？
 - [ ] 是否不把单一尊贵或相位当保证？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
