@@ -30,15 +30,18 @@ output_schema:
 
 ## R：原文锚点
 
+
+
 1. Hoever interrogates, be his Condition what it will be. Kings Noble, Pricft or Layman^ the Afcendant, the Lord thereof and the 2> are his ftgnificators : and（《Christian Astrology》·第二宫：财帛与所有物）
 2. Confider the Signe afcending on the Culp of the feeond Houfe, the Lord thereof, the Planet or Planets therein pofited, or afpe&ing the Lord of that houfe or Gulp thereof; the Part of Fortunes the Signe and place of Heaven where it is placed,（《Christian Astrology》·第二宫：财帛与所有物）
 3. If the Lord of the Afcendant, or the 2> , and Lord of the fe¬ cund houfe, viz. of Subftance, be corporally joyned together*（《Christian Astrology》·第二宫：财帛与所有物）
-4. Herein you mu ft obferve,that if theLord of the fecond houfe be in the fecond, the querent fhall obtain an Eftate by his owne labour and proper induftry 5 Jf the Lord of the fecond be pla- mdm the Afcendant, .he fhall unexpectedly come to a Fortune*（《Christian Astrology》·第二宫：财帛与所有物）
+4. Herein you mu ft obferve,that if theLord of the fecond houfe be in the fecond, the querent fhall obtain an Eftate by his owne labour and proper induftry 5 Jf the Lord of the fecond be pla- mdm the Afcendant, .he fhall unexpectedly come to a Fortune* all manner of Qiieftions. \ 6$ or without much labour attaine it.（《Christian Astrology》·第二宫：财帛与所有物）
 5. If that the Lord of the fe cond or the }> doe promile fubilance by any afpeft they have to .each other3 you mufl confider from what Houle the afped is, or of what Houle the ]) is Lady of, or if neither of thele pro¬ mile Jubilance; fee to the® what houfe it is in,and what Houle of Heaven the Viftofer is Lord of.（《Christian Astrology》·第二宫：财帛与所有物）
 6. From this houfe is required judgment concerning the eftate or fortune of him that asks the Qjjeftion, of his Wealth or Poverty, of all moveabk Goods, Money lent, of Profit or gaine, Ioffe or damage;（《Christian Astrology》·第二宫：财帛与所有物）
 7. Firft, if you find the Planets all angular, ifs one good Signe of Subftance; if they be in fuccedant houfes, direft and fwift in> motion, it’s a good figne.-（《Christian Astrology》·第二宫：财帛与所有物）
 8. ^ ,or be in cf with. <8> ,or if the Lord of the fecond be in the Af¬ cendant, or the .}) , or. Lord of the Afcendant in the fecond, or ?fany Planet transfer the light and vertue of the Lord of die fecond to the Lord of the Afcendant, or if benevolent Planets caft their ^ or A to the Cufpe of the Afcendant or @ , or any .lissdStarre of the nature of If and 9 , doe afeend with the cufpe of the fecond or ® be in with or neerto fuch a fix d Starre; or if If who is natural! fignificator of fubftance,or 9 ] who is naturally a fortune or Q> be in the fecond, and no in¬ fortune caft his afpeft unto them, or if you finde all the Pla* nets dire$ and fwift in motion/viz*') if their daily motion be more then what is affigned for their meane or middle motion,（《Christian Astrology》·第二宫：财帛与所有物）
 9. If the Planets be in good houfes^ direft, and but moderate^ , 163 T/jf K efolutionof ly dignified in cflentiall Dignities, it’s an hopefull argument of an Eftate : Thofe Rules are general!.（《Christian Astrology》·第二宫：财帛与所有物）
+
 
 ## I：核心解释
 
