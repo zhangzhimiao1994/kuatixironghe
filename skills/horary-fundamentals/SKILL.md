@@ -55,6 +55,7 @@ output_schema:
 23. A Conjunction, Coition, Sjmd or Congreffe（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 24. From this houfe is required judgment concerning the eftate or fortune of him that asks the Qjjeftion, of his Wealth or Poverty, of all moveabk Goods, Money lent, of Profit or gaine, Ioffe or damage;（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 25. MA.ny are the Demands which may be made concerning Queftions appertaining to this Houfe ; but iii efredfc, the moft principal! and material!'' of them, and which naturally doe arife from hence, concern e the Querents Brethren,"Sifters, Kinred, or whether there is like ro be Unity and-Concord be¬ twixt the Querent and them, vea or ro ; or if the Que¬ rent (hall live in peace with his Neighbours,or what are their condition good or bad ^ or of alhort Journey ^whe¬ ther profperous, yea OMiot.（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
+26. Tins is the Houfe of Parents, of Lands,Tenements, He¬ reditaments, Cities, Towns, Villages, Farmes, Man- nours, Caflles, Treafure-trove, or of any thing hid* in the ground, See. •（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
