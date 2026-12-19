@@ -32,6 +32,8 @@ output_schema:
 
 
 
+
+
 1. FT Hereare four Elements, and original! grounds of alfcor- À poreall things, Fire, Earth, V Vater, Aire, of which all clementated inferiour bodies are compounded ; not by way of heaping them up cogether,but by tranfmutation,and union ; and when they are deftroyed, they are refolved into Elements.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 2. For there is none of the fenfible Elements that is pure,but they are more orlefsmixed, and apt to be changed one into the other: Even as Earth becoming dirty, and being diffolved, becomes Water, and the fame being made thick and hard, be- come Earth again ; but being evaporated through héat,paffeth into Aire, and that being kindled, paffethinto Fire , and this being extinguifhed , returns back again into Aire, but being cooled again after its burning, becomes Earth, or Stone, ot Sulphur, and this is manifefted by Lightening（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 3. Now every one of the Elements hath two fpecificall qualities, the former whereof it retainsas proper to it felf, in the other, as a mean, it agrees with-that which comes next afterit. For Fire is hot and dry, . the Earth dry and cold, the V Vater cold and moift, the Aire moift and hot.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
@@ -62,6 +64,9 @@ output_schema:
 28. a Rainbow- is conceived ina cloud of the Aire, asina Looking-glafs.. And A/bertws faith, that the effigies of bodies may. by the ftrength of nature, in a moift Aire be eafily repre- fented,（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 29. In like manner,by the artificialnefs of fome certain Look- ing-glaffes, may be produced at a diftance in the Aire, befide the Looking-glaffes, what images we pleafe ; which when ig- norant men fee, they think they feethe appearances: of {pirics, -（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
 30. And itis wellknown,i£ ina dark place where there is no light but by the coming in of a abeam of the Sun fomewhere through alitle hole; a white- paper,or plain Looking-glafs be fet up againft that light, that there may be fecn uponthem, whatfoever thingsaredone without, being (hined upon by the Sun.（《Three Books of Occult Philosophy》·Agrippa·元素、自然物与三界）
+31. And all thefe, and many more, and greater then thefe are grounded in the very nature ofthe Aire, and have their reafons, and caufes declared in Mathematicks,and Opticks.（《Three Books of Occult Philosophy》·Agrippa·空气与光学）
+32. And as thefe re- femblances are refle&ed back to the fight, fo alfo fometimes to the hearing, as is manifeft in the-Echo. But there are more fecrét arts then thefe, and fuch whereby any one may ata very remote diftance hear, and underítand what another 7 {peaks, or whifpers foftly.（《Three Books of Occult Philosophy》·Agrippa·空气与光学）
+
 
 
 ## I：核心解释
@@ -89,7 +94,7 @@ output_schema:
 | 步骤 | 输入 | 输出 |
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
-| 2 做文本解读 | 元素/性质问题 | R1–R30 对应与四元素性质 |
+| 2 做文本解读 | 元素/性质问题 | R1–R32 对应与四元素性质 |
 | 3 逐条对照 | 用户所问的物 | 对应关系或「R 无」 |
 | 4 引用层级 | R 句 | 篇名/1651 OCR 边界/原文形态 |
 | 5 收口 | 对照结果 | 原句/关系/缺项/不操作 |
@@ -97,7 +102,7 @@ output_schema:
 1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词（元素、自然、魔法）单独出现不激活。
 
-2. **只做文本解读**：用户问四元素、性质、混合或对立时，按 R1 列「Fire/Earth/Water/Air」为万物原始元素，按 R2 说明元素不纯、可相互转变，按 R3 列各元素一对性质（Fire hot/dry、Earth dry/cold、Water cold/moist、Air moist/hot），按 R4 列相反性质与重/轻（Earth/Water 重、Air/Fire 轻）。 R5 说明复合元素可作为自然魔法的基础；R6 说明天上火与地狱火的性质差异；R7 说明火土足以行奇事、火主动土被动；R8 说明光/火与灵性力量的关系；R9 说明古代圣贤以点烛/火炬行祈祷与崇拜；R10 说明土为元素根基/万物母体；R11 说明取土得天德可自生植物虫石金属；R12 说明水/气同样有效，水为生命与植物必需；R13 说明水中含万物种子之德、种子需水腐熟；R14 说明土水带出活魂、水有两重产物；R15 说明水在礼拜净化中的德用与万物赖以存续；R16 说明古希腊哲人以水为万物始源/最强元素；R17 说明水行诸多奇迹有史家诗人记述；R18 说明安息日河流的反复满流/干涸记载；R19 说明羊池/泉水治病记载；R20 说明 Agria 泉祈雨/水汽化云降雨；R21 说明气为生命精灵/世界媒介；R22 说明气受天体影响并传其他元素/如镜收存形相；R23 说明气入体致梦与凶地恐惧；R24 说明气是梦/心灵印象之因；R25 说明空气中形相入感官/幻想/灵魂；R26 说明形相受天界印相并依适合性入某人感官；R27 说明空气如镜反射远景；R28 说明彩虹与湿空气呈像；R29 说明人工镜片在空气投影被误认灵体；R30 说明暗室小孔日光在白纸/镜上映室外影。
+2. **只做文本解读**：用户问四元素、性质、混合或对立时，按 R1 列「Fire/Earth/Water/Air」为万物原始元素，按 R2 说明元素不纯、可相互转变，按 R3 列各元素一对性质（Fire hot/dry、Earth dry/cold、Water cold/moist、Air moist/hot），按 R4 列相反性质与重/轻（Earth/Water 重、Air/Fire 轻）。 R5 说明复合元素可作为自然魔法的基础；R6 说明天上火与地狱火的性质差异；R7 说明火土足以行奇事、火主动土被动；R8 说明光/火与灵性力量的关系；R9 说明古代圣贤以点烛/火炬行祈祷与崇拜；R10 说明土为元素根基/万物母体；R11 说明取土得天德可自生植物虫石金属；R12 说明水/气同样有效，水为生命与植物必需；R13 说明水中含万物种子之德、种子需水腐熟；R14 说明土水带出活魂、水有两重产物；R15 说明水在礼拜净化中的德用与万物赖以存续；R16 说明古希腊哲人以水为万物始源/最强元素；R17 说明水行诸多奇迹有史家诗人记述；R18 说明安息日河流的反复满流/干涸记载；R19 说明羊池/泉水治病记载；R20 说明 Agria 泉祈雨/水汽化云降雨；R21 说明气为生命精灵/世界媒介；R22 说明气受天体影响并传其他元素/如镜收存形相；R23 说明气入体致梦与凶地恐惧；R24 说明气是梦/心灵印象之因；R25 说明空气中形相入感官/幻想/灵魂；R26 说明形相受天界印相并依适合性入某人感官；R27 说明空气如镜反射远景；R28 说明彩虹与湿空气呈像；R29 说明人工镜片在空气投影被误认灵体；R30 说明暗室小孔日光在白纸/镜上映室外影；R31 说空气成像根于数学/光学；R32 说回声与远距听觉秘术。
    🔴 **CHECKPOINT**：不把古代元素论当成现代化学事实。
 
 3. **逐条对照**：把用户问题映射到一条 R 句；用户问「某物属哪元素」时，只引 R 中的对应关系或说明 R 节没有该物，不凭现代常识补表。
@@ -128,7 +133,7 @@ output_schema:
 3. R 节无 Book/Chapter 或现代对应时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Agrippa/西方秘学？
-- [ ] 是否按 R1–R30 列四元素、性质、相反、轻重？
+- [ ] 是否按 R1–R32 列四元素、性质、相反、轻重？
 - [ ] 是否不把古代元素论当现代化学？
 - [ ] 是否不给炼金/仪式操作？
 
