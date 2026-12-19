@@ -33,9 +33,10 @@ output_schema:
 1. In short, Magic is that whose cause is hidden from most minds and whose derivation is difficult to deduce.（《Picatrix》·Book I·总入口引文）
 2. Magic is divided into two parts: the theoretical and the practical. The theoretical is the knowledge of the positions of the fixed stars, for their positions are the loci of forms, and how they cast their rays upon the planets, and the configurations of their relationships...（《Picatrix》·Book I·总入口引文）
 3. The order and procefs of all thefe I (hall endeavor to deliverin thefe three Books : Whereof the firft contains natu- rall Magick, the fecond Celeftiall, and the third Ceremoniall.（《Three Books of Occult Philosophy》·总入口引文）
-4. We have already described to you, O observer, in the preceding treatise regarding the actions of talismans and images, their influences, their proportions, and their pairings, as much as we were able to bestow upon you. We noted that everything formed in the belly of the earth, upon its surface, and in the air above and beyond it, has a form in the celestial sphere904 that resembles its own form, a shape that corresponds to it, and a counterpart that is its likeness. For whenever the Sun reaches a position in the sphere through its perpetual motion, it performs an action different from the one before it; thus its actions are diverse and perpetual. This is due to the changing positions of the wandering planets905 and the fixed stars in their dwellings. Therefore, whenever there is a need to set something in motion...（《Picatrix》·Book III·总入口引文）
-5. ...one observes the proper time for it. When its form moves within the celestial sphere907 and aligns with the place where the action is intended to occur, we activate its nature by incorporating something terrestrial or aerial that resembles both natures. From this, a great spiritual movement occurs within the terrestrial object according to the intended purpose. For talismans act through two directions: one is celestial and the other is terrestrial. This is what I have deposited in this treatise regarding the types of magic related to the science of talismans908 in its high and noble status.（《Picatrix》·Book III·总入口引文）
+4. We have already described to you, O observer, in the preceding treatise regarding the actions of talismans and images, their influences, their proportions, and their pairings, as much as we were able to bestow upon you. We noted that everything formed in the belly of the earth, upon its surface, and in the air above and beyond it, has a form in the celestial sphere904 that resembles its own form, a shape that corresponds to it, and a counterpart that is its likeness. For whenever the Sun reaches a position in the sphere through its perpetual motion, it performs an action different from the one before it; thus its actions are diverse and perpetual. This is due to the changing positions of the wandering planets905 and the fixed stars in their dwellings. Therefore, whenever there is a need to set something in motion...（《Picatrix》·Book I·总入口引文）
+5. ...one observes the proper time for it. When its form moves within the celestial sphere907 and aligns with the place where the action is intended to occur, we activate its nature by incorporating something terrestrial or aerial that resembles both natures. From this, a great spiritual movement occurs within the terrestrial object according to the intended purpose. For talismans act through two directions: one is celestial and the other is terrestrial. This is what I have deposited in this treatise regarding the types of magic related to the science of talismans908 in its high and noble status.（《Picatrix》·Book I·总入口引文）
 6. Know that whoever makes a choice of timing has effectively created a talisman; this is an essential principle. The finest type of common magic is speech and similar gestures, as indicated by the Prophetic saying83: “Truly, some speech is magic.” Included in this is the statement of Al-Mu’ayyad citing “Plato” in the Book of Chapters: “Just as a friend may become an enemy to you through foul speech, so an enemy is turned into a friend through kind speech.” Is this not a form of magic?（《Picatrix》·Book I·总入口引文）
+7. The reality of the Talisman tilsam: an object inscribed with astrological symbols to exert influence is that its name is its own reverse: it is the Subjugator80. This is because it is made of the essences of subjugation and domination. It acts upon that for which it was composed with an act of overcoming and force, using numerical proportions and celestial secrets placed within specific bodies at favorable times, accompanied by strengthening incenses that attract the spirituality of that talisman.（《Picatrix》·Book I·总入口引文）
 
 ## I：核心解释
 
@@ -62,7 +63,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
-| 3 按 R 取总纲 | 主题 | R1–R6 总纲句 |
+| 3 按 R 取总纲 | 主题 | R1–R7 总纲句 |
 | 4 路由 | 主题与用户说法 | 1–2 个子 skill |
 | 5 收口 | 子 skill 条件 | 文本答案/版本边界/不承诺 |
 
@@ -72,7 +73,7 @@ output_schema:
 2. **先分文本题/择时题**：纯篇目、术语、概念 → 走第 3–4 步；涉及择时或行星时刻 → 才核对时间、地点、排盘条件，缺项只列缺，不硬起盘。
    🔴 **CHECKPOINT**：纯文本题不索要时间地点。
 
-3. **按问题选入口原句**：问「魔法是什么」用 R1/R2（定义、理论/实践二分）；问「择时即护符/言语魔法」用 R6；问「三书分工」用 R3（自然/天界/仪式三书）；问「护符原理」用 R4/R5（天界形相、择时、相似物激活、天地两向）。入口层只给总纲，具体条件交子 skill。
+3. **按问题选入口原句**：问「魔法是什么」用 R1/R2（定义、理论/实践二分）；问「择时即护符/言语魔法」用 R6；问「三书分工」用 R3（自然/天界/仪式三书）；问「护符原理」用 R4/R5（天界形相、择时、相似物激活、天地两向）；问「护符定义/构成」用 R7。入口层只给总纲，具体条件交子 skill。
 
 4. **路由**：按主题表选 1–2 个 `occult-*`；给子 skill 的 R 原句、卷次与版本边界。Picatrix 用 Source Library AI 英译 v1.0.0（未经审校），Agrippa 用 1651 OCR 文本，重要处回页图核。
 
@@ -82,13 +83,13 @@ output_schema:
 
 | 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
-| 入口层抢答子领域 | 不路由，直接给护符制作或择时结论 | 只给 R1–R6 的总纲；具体操作/条件交对应子 skill |
+| 入口层抢答子领域 | 不路由，直接给护符制作或择时结论 | 只给 R1–R7 的总纲；具体操作/条件交对应子 skill |
 | 把两书混为一口价 | 用 Agrippa 的三书分工解释 Picatrix 的护符 | 标清是《Picatrix》还是《Three Books》，两书并陈 |
 | 把历史对应当现实保证 | 说某物必受某行星控制/必灵验 | 只给书里说法；不做因果保证或现实操作 |
 | 无章号却补造 | 给出未见 Chapter、说文本已审校 | 只标已核 Book/篇名；版本按 I 节声明 |
 
 **如果 X 失败 → Y**：
-- 如果入口层抢答子领域 → 只给 R1–R6 的总纲；具体操作/条件交对应子 skill。
+- 如果入口层抢答子领域 → 只给 R1–R7 的总纲；具体操作/条件交对应子 skill。
 - 如果把两书混为一口价 → 标清是《Picatrix》还是《Three Books》，两书并陈。
 - 如果把历史对应当现实保证 → 只给书里说法；不做因果保证或现实操作。
 - 如果无章号却补造 → 只标已核 Book/篇名；版本按 I 节声明。
@@ -100,7 +101,7 @@ output_schema:
 3. R 缺章号或子 skill 无对应条时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名秘学，且不抢答子领域？
-- [ ] 是否按 R1–R6 分流并路由到子 skill？
+- [ ] 是否按 R1–R7 分流并路由到子 skill？
 - [ ] 是否两书并陈、标版本与卷次边界？
 - [ ] 是否不给择时/护符制作保证？
 
