@@ -41,6 +41,7 @@ output_schema:
 7. The reality of the Talisman tilsam: an object inscribed with astrological symbols to exert influence is that its name is its own reverse: it is the Subjugator80. This is because it is made of the essences of subjugation and domination. It acts upon that for which it was composed with an act of overcoming and force, using numerical proportions and celestial secrets placed within specific bodies at favorable times, accompanied by strengthening incenses that attract the spirituality of that talisman.（《Picatrix》·Book I·总入口引文）
 8. asserting that magic is not a set of superstitions but the ultimate refinement of natural philosophy. It defines the magician as a practitioner who understands the “chain of being” and the subtle influences that descend from the celestial spheres to the terrestrial realm.（《Picatrix》·Introduction·总入口引文）
 9. The text is structured into four distinct books, or treatises, which transition from theoretical cosmology to the practicalities of ritual and talismanic construction.（《Picatrix》·Introduction·总入口引文）
+10. Book II focuses on the movements of the heavens, the significance of the 28 Mansions of the Moon, and the mathematical precision required to capture planetary “spirits” within physical objects. Book III expands the practitioner’s toolkit, detailing the correspondences between the planets and specific stones, plants, animals, and metals. It includes elaborate instructions for the creation of planetary inks and the timing of operations according to electional astrology. Book IV is perhaps the most famous and controversial section, containing the purported rituals of the Sabians of Harran—a pagan community in Upper Mesopotamia known for preserving Hellenistic Hermeticism.（《Picatrix》·Introduction·总入口引文）
 
 
 ## I：核心解释
@@ -68,7 +69,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
-| 3 按 R 取总纲 | 主题 | R1–R9 总纲句 |
+| 3 按 R 取总纲 | 主题 | R1–R10 总纲句 |
 | 4 路由 | 主题与用户说法 | 1–2 个子 skill |
 | 5 收口 | 子 skill 条件 | 文本答案/版本边界/不承诺 |
 
@@ -88,13 +89,13 @@ output_schema:
 
 | 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
-| 入口层抢答子领域 | 不路由，直接给护符制作或择时结论 | 只给 R1–R9 的总纲；具体操作/条件交对应子 skill |
+| 入口层抢答子领域 | 不路由，直接给护符制作或择时结论 | 只给 R1–R10 的总纲；具体操作/条件交对应子 skill |
 | 把两书混为一口价 | 用 Agrippa 的三书分工解释 Picatrix 的护符 | 标清是《Picatrix》还是《Three Books》，两书并陈 |
 | 把历史对应当现实保证 | 说某物必受某行星控制/必灵验 | 只给书里说法；不做因果保证或现实操作 |
 | 无章号却补造 | 给出未见 Chapter、说文本已审校 | 只标已核 Book/篇名；版本按 I 节声明 |
 
 **如果 X 失败 → Y**：
-- 如果入口层抢答子领域 → 只给 R1–R9 的总纲；具体操作/条件交对应子 skill。
+- 如果入口层抢答子领域 → 只给 R1–R10 的总纲；具体操作/条件交对应子 skill。
 - 如果把两书混为一口价 → 标清是《Picatrix》还是《Three Books》，两书并陈。
 - 如果把历史对应当现实保证 → 只给书里说法；不做因果保证或现实操作。
 - 如果无章号却补造 → 只标已核 Book/篇名；版本按 I 节声明。
@@ -106,7 +107,7 @@ output_schema:
 3. R 缺章号或子 skill 无对应条时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名秘学，且不抢答子领域？
-- [ ] 是否按 R1–R9 分流并路由到子 skill？
+- [ ] 是否按 R1–R10 分流并路由到子 skill？
 - [ ] 是否两书并陈、标版本与卷次边界？
 - [ ] 是否不给择时/护符制作保证？
 
