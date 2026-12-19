@@ -46,6 +46,7 @@ output_schema:
 14. Beware with all your effort of the lunar eclipse in works of charity, and of the Moon being “under the sun’s rays” until it is released from the “node”215.（《Picatrix》·护符、图像与魔法操作）
 15. (1) ۞ Talisman for the gathering of a lover with the beloved and the permanence of their affection ۞ You shall make the image of them both in the hour of Jupiter, with the Head [North Node] in the Ascendant. Let the Moon be with Venus, connecting with it or in conjunction with it. The indicator of the Seventh House228 should be connected to the indicator of the Ascendant [the First House] by a Trine or Sextile229 with an “aspect of reception.” Join the two images in an embrace and bury them in the location of the lover. This may also be made for a man who has turned away from his wife and you wish for him to return to her.（《Picatrix》·护符、图像与魔法操作）
 16. (6) ۞ Talisman for the growth of wealth and trade ۞ You shall fashion an image after you have made fortunate the Ascendant, the Tenth House233, its Lord, the Lord of its House, the Moon and its Lord, and the Lord of the Ascendant. You must also make fortunate the Second House234 and its Lord, and make the significator235 of the Second House connected to the significator of the Ascendant by a trine or sextile aspect236 with mutual reception237 between them. You shall make fortunate the Second House and place the Lot of Fortune238 in the Ascendant or the Tenth House, connected to the Lord of the Lot. Let the Lord of the Lot of Wealth look upon the Lot of Wealth itself. Make fortunate the Eleventh House239 and its Lord. Whoever carries this image shall become the wealthiest of God’s creation; everything he attempts in trade or otherwise will be made easy for him, and he shall profit in all his dealings.（《Picatrix》·护符、图像与魔法操作）
+17. (7) ۞ Talisman for obtaining a high administrative office ۞ You shall fashion a talisman after you have made fortunate the Ascendant and the Tenth House and its Lord. Ensure that the malefics240 are absent from the Ascendant and its Lord. Make the Lord of the Eleventh House a benefic planet that looks upon the Ascendant and the Lord of the Ascendant. Make the Lord of the Tenth connected to the Lord of the Ascendant with an aspect of friendship241, such that it receives it with full reception. He for whom this is made should keep this image on his person and deliberately seek out the person from whom the office is requested; for he will not prefer anyone over him in prominence or in his personal counsel.（《Picatrix》·护符、图像与魔法操作）
 
 ## I：核心解释
 
@@ -73,7 +74,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
-| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性/R11 精神原因/R12 星座吉凶月蚀/R13 择时准备/R14 月蚀禁忌/R15 求爱例/R16 财富例 |
+| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性/R11 精神原因/R12 星座吉凶月蚀/R13 择时准备/R14 月蚀禁忌/R15 求爱例/R16 财富例/R17 高官例 |
 | 4 标版本/缺章 | R 句 | Book/篇名/章号缺项提示 |
 | 5 收口 | 条件与图像 | 定义/条件/不作制作与择时 |
 
@@ -83,7 +84,7 @@ output_schema:
 2. **分词题与择时题**：问答护符条件、天界形相、择时条件、行星图像 → 直接走第 3 步；涉及具体择时或制作时才补收时间、地点与材料，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要时间地点，也不主动给操作流程。
 
-3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因；R12 说明制造者须识星座/吉凶/月相/月蚀；R13 说明制造者须精确择时、准备接受治理效果；R14 说明避开月蚀与月亮在日光下；R15 给求爱/复合护符操作例；R16 给财富/贸易护符操作例。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
+3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因；R12 说明制造者须识星座/吉凶/月相/月蚀；R13 说明制造者须精确择时、准备接受治理效果；R14 说明避开月蚀与月亮在日光下；R15 给求爱/复合护符操作例；R16 给财富/贸易护符操作例；R17 给求高官护符操作例。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
 
 4. **标注版本与卷次**：只标已核的 Book/篇名；R1 保留源文省略号，不补写未见句子或章号；Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。
 
@@ -111,7 +112,7 @@ output_schema:
 3. R 缺章号时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1 通则、R2 条件、R3–R4 图像、R5 缺一失效、R6 定义、R7 择物材/上升七宫、R8 颜色布料、R9 对应项、R10 必要性、R11 精神原因、R12 制造者知识、R13 择时准备、R14 月蚀禁忌、R15 求爱操作例、R16 财富操作例分工？
+- [ ] 是否按 R1 通则、R2 条件、R3–R4 图像、R5 缺一失效、R6 定义、R7 择物材/上升七宫、R8 颜色布料、R9 对应项、R10 必要性、R11 精神原因、R12 制造者知识、R13 择时准备、R14 月蚀禁忌、R15 求爱操作例、R16 财富操作例、R17 高官操作例分工？
 - [ ] 是否标出 R1 省略号与无章号？
 - [ ] 是否不提供制作/择时操作？
 
