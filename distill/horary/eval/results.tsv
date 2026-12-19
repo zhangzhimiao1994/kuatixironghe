@@ -47,3 +47,4 @@ timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
 2026-12-19T23:35:00+08:00	10dd525	horary-fundamentals	79.84	80.54	keep	E/B	d8 5.3->5.6	skill-specific E/B rewrite; same prompts
 2026-12-19T23:45:00+08:00	847db81	horary-house-1-life	80.07	81.46	keep	E/B + E/R fix	d8 5.4->6.0	skill-specific E/B rewrite; fixed E/R mismatches; same prompts
 2026-12-19T23:45:00+08:00	847db81	horary-house-2-riches	80.77	81.70	keep	E/B + E/R fix	d8 5.7->6.1	skill-specific E/B rewrite; fixed E/R mismatches; same prompts
+2026-12-19T23:55:00+08:00	PENDING	horary-house-3-brethren	80.30	81.70	keep	E/B	d8 5.5->6.1	skill-specific E/B rewrite; same prompts
