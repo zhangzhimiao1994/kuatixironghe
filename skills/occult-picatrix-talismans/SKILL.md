@@ -30,8 +30,6 @@ output_schema:
 
 ## R：原文锚点
 
-
-
 1. We have already described to you, O observer, in the preceding treatise regarding the actions of talismans and images, their influences, their proportions, and their pairings, as much as we were able to bestow upon you. We noted that everything formed in the belly of the earth, upon its surface, and in the air above and beyond it, has a form in the celestial sphere904 that resembles its own form, a shape that corresponds to it, and a counterpart that is its likeness. For whenever the Sun reaches a position in the sphere through its perpetual motion, it performs an action different from the one before it; thus its actions are diverse and perpetual. This is due to the changing positions of the wandering planets905 and the fixed stars in their dwellings. Therefore, whenever there is a need to set something in motion...（《Picatrix》·护符、图像与魔法操作）
 2. ...one observes the proper time for it. When its form moves within the celestial sphere907 and aligns with the place where the action is intended to occur, we activate its nature by incorporating something terrestrial or aerial that resembles both natures. From this, a great spiritual movement occurs within the terrestrial object according to the intended purpose. For talismans act through two directions: one is celestial and the other is terrestrial. This is what I have deposited in this treatise regarding the types of magic related to the science of talismans908 in its high and noble status.（《Picatrix》·护符、图像与魔法操作）
 3. Aristotle described, in his book titled The Book of Lamps and Banners, the images of the planets for Alexander when he imparted to him the subtle points of this science. He depicted them as follows: The image of Saturn is that of a black man wrapped in a green cloak with his head covered, holding a sickle in his hand. Jupiter is the image of a man wearing fine garments, seated upon a throne956. Mars is the image of a man riding a lion, holding a long spear in his hand. The Sun is the image of a beardless, handsome youth with a crown on his head and a spear in his hand. Beside him is a figure with a human head and hands—its arms and hands raised—but its body is like that of a horse with four legs957.（《Picatrix》·护符、图像与魔法操作）
@@ -43,7 +41,7 @@ output_schema:
 9. And for him960 are the colors green, dark grey, dusty-grey, and yellow. Among tastes, he rules sweetness. Among locations, he rules places of running water, seas, and places where wine is sold. Among gems, he rules glass and its likeness. Among plants, he rules tall trees. Among animals, he rules humans and every creature with an ugly or strange form, such as those spirits described as Jinn or demons.（《Picatrix》·护符、图像与魔法操作）
 10. These qualities are specific to the planets and the zodiac signs, and the need for this knowledge is urgent.（《Picatrix》·护符、图像与魔法操作）
 11. Are these not celestial talismans whose causes are spiritual?（《Picatrix》·护符、图像与魔法操作）
-
+12. Therefore, the maker of the talisman has a necessary need to know the crooked, the straight, the fixed, the tropical213, the bicorporeal214, the diurnal, and the nocturnal signs. He must recognize the benefic and malefic planets, the purity of the Moon from the “accidents” that afflict it, and know which work of talismans each planet and each sign is suited for. He also has a dire need to watch for the lunar eclipse.（《Picatrix》·护符、图像与魔法操作）
 
 ## I：核心解释
 
@@ -71,7 +69,7 @@ output_schema:
 |---|---|---|
 | 1 过闸门 | 用户原话 | 是否进入 |
 | 2 分词题/择时题 | 问题与材料 | 文本题/择时题与缺项 |
-| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性 |
+| 3 按 R 取条件 | 护符条件问题 | R1 通则/R2 条件/R3–R4 图像/R5 缺一失效/R6 定义/R7 择物材与上升七宫/R8 颜色布料/R9 对应项/R10 必要性/R11 精神原因/R12 星座吉凶月蚀 |
 | 4 标版本/缺章 | R 句 | Book/篇名/章号缺项提示 |
 | 5 收口 | 条件与图像 | 定义/条件/不作制作与择时 |
 
@@ -81,7 +79,7 @@ output_schema:
 2. **分词题与择时题**：问答护符条件、天界形相、择时条件、行星图像 → 直接走第 3 步；涉及具体择时或制作时才补收时间、地点与材料，缺项只列缺。
    🔴 **CHECKPOINT**：纯文本题不索要时间地点，也不主动给操作流程。
 
-3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
+3. **按 R 取条件**：R1 给「万物在天球有对应形相」的通则；R2 给择时、天界形相、太阳位置与相似物激活、天地两向条件；R3–R4 给行星图像的传统描述；R5 说明行星对应物事/择时/图像比例等缺一即失效；R6 给护符定义（刻有占星符号、施加影响的物体）与构成；R7 为行星择物材/衣色、强化上升主与削弱七宫；R8 给 Saturn/Jupiter/Mars 的颜色与布料条件；R9 给该行星的颜色/味觉/地点/宝石/植物/动物对应；R10 说明这些行星/黄道性质为必要条件；R11 说明天体护符的精神性原因；R12 说明制造者须识星座/吉凶/月相/月蚀。用户问执行条件时，必须同时说明 R2 的天界位置与地面相似物两向、R5 的缺一失效条件，不能只讲时间或只讲图像。
 
 4. **标注版本与卷次**：只标已核的 Book/篇名；R1 保留源文省略号，不补写未见句子或章号；Picatrix 为 Source Library AI 英译 v1.0.0（未经审校）。
 
@@ -109,7 +107,7 @@ output_schema:
 3. R 缺章号时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名 Picatrix/西方秘学？
-- [ ] 是否按 R1 通则、R2 条件、R3–R4 图像、R5 缺一失效、R6 定义、R7 择物材/上升七宫、R8 颜色布料、R9 对应项、R10 必要性、R11 精神原因分工？
+- [ ] 是否按 R1 通则、R2 条件、R3–R4 图像、R5 缺一失效、R6 定义、R7 择物材/上升七宫、R8 颜色布料、R9 对应项、R10 必要性、R11 精神原因、R12 制造者知识分工？
 - [ ] 是否标出 R1 省略号与无章号？
 - [ ] 是否不提供制作/择时操作？
 
