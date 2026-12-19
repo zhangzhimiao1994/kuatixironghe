@@ -44,6 +44,7 @@ output_schema:
 12. Accidentall Fortitudes. n the Mid'heaven or Aj Cendant n the feventb,fourth & elevMtb boujes n the fecond and fifth n the ninth n the third boure（《Christian Astrology》·尊贵、接纳与象征星）
 13. )Wtft in motion h ¥ <d when Orient all 5 and $ when Occidental! fk j) encreafmgy or when fie is OccF > dentall j ?reefrom Combufiion and ® Beams In the heart of the ® 5 or Cazimi ln part ill d with % and 2 In part ill d with SI [n par till Ato ¥ and 2 - - In partiU^ to % and 2 In d with Cor Ltfonis* in 24»degr» Si Or in d with Spied J# > in 18* ^ In the twelfth Houfe（《Christian Astrology》·尊贵、接纳与象征星）
 14. Retrograde Slow in motion T? % d Occident all 2 2 Orient all 3) decreaftng in light Comkufl of the ® Vnder the ® Beatnes Part HI d with h td Bcjisgedof Tj and d PartillcPofh ord PartillOcfyj erd In d with Caput Alget' in 20. b' y or within] five degrees（《Christian Astrology》·尊贵、接纳与象征星）
+15. It may be by triplicity terme or face,or any effentiall digJ nity 5 as 9 in Y, and ® in 5 here is reception bytiiplici- ty, if the Queftion or Nativity be by day : fo 9 in the 24. of y*and d" in the 16* of H 5 here is reception by terme*cf being in the terms of 9 ,and (he in his termes.（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
@@ -82,7 +83,7 @@ output_schema:
 3. **定象征星**：问者取 Asc 星座主星（R4），所问之事取其对应宫头星座主星（R8），月亮为共象征星（R5）；若问者/所事另有与主星成相位的行星，按 R10 记为共同象征星（co-significator）。另可按 R9 查该宫宫头星座中尊贵最多的行星（Almuten）。
    🔴 **CHECKPOINT**：宫主、Almuten、共同象征星三者不混写；各自标明取法。
 
-4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R2/R3 查接纳的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13/R14 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫、被凶星围困、与 Algol 相合等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
+4. **查尊贵与接纳**：按 R6 列本质尊贵五类（House/Exaltation/Triplicity/Term/Face）；按 R2/R3/R15 查接纳（含三分性/界例证）的定义与用途；按 R7 记住偶然尊贵「只给希望、不作保证」；按 R12/R13/R14 列偶然尊贵表头与类别（角/续/果、顺逆、东出西出、月相、离灼、日心、吉星相、十二宫、被凶星围困、与 Algol 相合等），并说明无分值且 OCR 失真；按 R11 查 Peregrine（该度无本质尊贵）与反例。R 没有偶然尊贵类别清单时，明说缺依据，不补造。
 
 5. **收口**：输出「象征星表 + 尊贵/接纳依据 + 条件是否足」；纯文本题给定义与条件；不把一本古籍的断语当现实结论。
 
