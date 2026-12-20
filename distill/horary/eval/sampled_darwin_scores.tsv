@@ -1,5 +1,5 @@
 skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
-horary-fundamentals	9.0	9.5	9.5	9.5	9.0	9.5	9.0	8.2	9.0	88.96	89.86	d8 updated after selfcheck cites R36 latitude-52 houses table; static from AR/AS/AU/BA
+horary-fundamentals	9.5	9.5	9.5	9.5	9.2	9.5	9.0	8.2	9.5	89.95	90.86	static d1/d5/d9 upgraded after description, tz note, output map, example and blacklist; d8 fixed 8.2
 horary-dignities-significators	9.0	9.5	9.5	9.5	9.0	9.5	9.0	8.8	9.0	90.34	91.25	d8 updated after E4 cites R27 strength table; static from AR/AS/AU/BA
 horary-judgement-method	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.1	9.0	91.03	91.95	d8 updated after R19 wealth-persistence judgement example and E4/selfcheck sync; static from AR/AS/AU/BA
 horary-house-1-life	9.5	9.5	9.5	9.5	9.3	9.5	9.3	8.0	9.5	90.02	90.93	static d1/d5/d7/d9 upgraded after example, blacklist, text-branch and schema mapping; d8 fixed 8.0
