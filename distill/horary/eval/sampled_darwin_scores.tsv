@@ -3,5 +3,5 @@ horary-fundamentals	9.5	9.5	9.5	9.5	9.3	9.5	9.2	8.2	9.5	90.36	91.27	static d5/d7
 horary-dignities-significators	9.5	9.5	9.5	9.5	9.3	9.5	9.3	8.8	9.5	91.86	92.79	static d1/d5/d7/d9 upgraded after text branch, layered E4, example and blacklist; d8 fixed 8.8
 horary-judgement-method	9.5	9.5	9.5	9.5	9.3	9.5	9.4	9.1	9.5	92.67	93.61	static d1/d5/d7/d9 upgraded after text branch/table sync, example and blacklist; d8 fixed 9.1
 horary-house-1-life	9.5	9.5	9.5	9.5	9.5	9.5	9.5	8.0	9.5	90.60	91.52	static d5/d7 upgraded after full output sample and corrected condition_match/missing_info; d8 fixed 8.0
-horary-house-2-riches	9.5	9.5	9.5	9.5	9.3	9.5	9.4	9.6	9.5	93.82	94.77	static d1/d2/d5/d7/d9 upgraded after grouped E4, text branch, selfcheck, example and blacklist; d8 fixed 9.6
+horary-house-2-riches	9.5	9.5	9.5	9.5	9.4	9.5	9.4	9.6	9.5	93.99	94.94	static d5 upgraded after full sample consistency fixes; d8 fixed 9.6
 horary-house-3-brethren	9.5	9.5	9.5	9.5	9.4	9.5	9.4	8.0	9.5	90.31	91.22	static d5/d7 upgraded after full sample and corrected condition_match/missing_info; d8 fixed 8.0
