@@ -111,6 +111,14 @@ output_schema:
 
 5. **收口**：给「对应原句 + 性质/对立关系 + 缺项」；不提供炼金、改运或现实操作步骤。
 
+**完整输出样例（假设问题：Agrippa 的火元素是什么性质？）**：
+- perspective：这是文本元素论题，只按 Agrippa 的旧自然哲学读法，不把它当现代化学。
+- insight：R1 说四元素为 Fire/Earth/Water/Air 是万物原初；R3 说 Fire is hot and dry；R4 说 Fire 与 Water 相反、Fire 与 Air 属轻。只展开 R1/R3/R4，不全量铺陈。
+- action：若问现实炼金/仪式操作，说明越界；可回查 1651 OCR 并回页图核。
+- condition_match：已核 R1/R3/R4；missing_info：若问章号，只到篇名不补造。
+自然语言答段：据《Three Books of Occult Philosophy》Book I（1651 OCR，引文保留 Aire 等 OCR 形态），四元素是 Fire/Earth/Water/Aire；其中 Fire is hot and dry（R3），并与 Water 相反、与 Aire 同属 light（R4）。这是旧自然哲学，不是现代元素周期表。
+（不把 OCR 当现代化学、不提供炼金操作。）
+
 ## B：边界与失败模式
 
 | 失败模式 | 长什么样 | 怎么退回去 |

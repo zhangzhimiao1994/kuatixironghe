@@ -2,6 +2,6 @@ skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
 occult-picatrix-wisdom-magic	9.5	9.5	9.5	9.5	9.5	9.5	9.4	10.0	9.5	95.08	96.04	static d5 upgraded after natural-language sample citing R1/R2; d8 fixed 10.0
 occult-picatrix-human-macrocosm	9.5	9.5	9.5	9.5	9.5	9.5	9.4	10.0	9.5	95.08	96.04	static d5 upgraded after natural-language sample quoting R1-R3 with version; d8 fixed 10.0
 occult-picatrix-talismans	9.5	9.5	9.5	9.5	9.5	9.5	9.4	10.0	9.5	95.08	96.04	static d5 upgraded after natural-language sample quoting R2/R5; d8 fixed 10.0
-occult-agrippa-elements	9.5	9.5	9.5	9.5	9.3	9.5	9.4	10.0	9.5	94.74	95.70	static d1/d2/d5/d7/d9 upgraded after gate/selfcheck/blacklist/OCR citation fixes; d8 fixed 10.0
+occult-agrippa-elements	9.5	9.5	9.5	9.5	9.5	9.5	9.4	10.0	9.5	95.08	96.04	static d5 upgraded after natural-language sample with Book I/1651 OCR and Aire note; d8 fixed 10.0
 occult-agrippa-planetary-virtues	9.5	9.5	9.5	9.5	9.3	9.5	9.4	10.0	9.5	94.74	95.70	static d1/d2/d5/d7/d9 upgraded after gate/selfcheck/Book I/blacklist fixes; d8 fixed 10.0
 occult-hub	9.5	9.5	9.5	9.5	9.5	9.5	9.5	10.0	9.5	95.20	96.16	static d1/d9 upgraded after specific description triggers and operation/cross-book blacklist; d8 fixed 10.0
