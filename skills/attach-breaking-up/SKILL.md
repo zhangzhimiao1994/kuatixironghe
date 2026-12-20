@@ -1,176 +1,132 @@
 ---
 name: attach-breaking-up
-description: 分手困境与安全离场。当用户在糟糕关系里反复走不了、想问"该不该离开""为什么我明知不好还离不开""分开后忍不住想复合"时使用。用书里的 inner circle（盟友↔敌人）、反弹效应与分离之痛，帮用户看清处境并规划安全离场。**不替用户做分手决定**；遇暴力/控制/威胁先走安全通道。
+description: 分手困境、反弹效应拆解与安全离场规划。当用户在消耗型关系里反复走不了、追问「该不该离开」「明知道不好为什么离不开」「他对别人都好就对我最差」「分开后老想复合是不是我错了」时使用；依据《Attached》第 10 章的内圈（盟友 vs 敌人）信号、分离之痛与正面回忆劫持（rebound effect）、必要去活化及九条度过分手策略，帮用户看清处境、止住自责并规划支撑网与安全离场。不替用户拍板分手或复合，遇暴力、威胁、跟踪、控制或自伤危机优先安全通道。
 input_schema:
   required: [relationship_harm, attempts_to_leave, current_stage]
   optional: [inner_circle_signs, rebound_experience, support_network]
 output_schema:
-  primary: {inner_circle_read: string, stuck_mechanism: string, next_step: string}
+  primary:
+    inner_circle_read: string
+    stuck_mechanism: string
+    next_step: string
   secondary: [safety_flags, support_plan, uncertainty_flags]
 ---
 
 # 当异常成为常态：判断处境、理解"离不开"、并安全离场
 
-**来源**：《Attached》(Levine & Heller) 第 10 章「When Abnormal Becomes the Norm: An Attachment Guide to Breaking Up」 | 证据等级：firsthand
+**来源**：`sources/attached.txt`（《Attached》第 10 章「When Abnormal Becomes the Norm: An Attachment Guide to Breaking Up」）｜证据等级：firsthand｜速查与工作纸：[references/attach-breaking-up.md](references/attach-breaking-up.md)
 
 ## 触发条件
 
 **应该触发**：
-- "我明知道这段关系不好，可就是离不开，我是不是有病"
-- "我想分手，但每次都被他哄回去，怎么办"
-- "分开以后我天天想他、想复合，是不是我错了"
-- "我到底该不该离开？我自己都分不清了"
-- "为什么他对别人都好，就对我最差"
+- 「我明知道这段关系不好，可就是离不开，我是不是有病」
+- 「我想分手，但每次都被他哄回去，怎么办」
+- 「分开以后我天天想他、想复合，是不是我做错了决定」
+- 「我到底该不该离开？我自己都分不清了」
+- 「为什么他对别人都很客气，唯独对我最差」
 
 **不应触发**：
-- 用户只是想吐槽、没有想改变现状 → 先倾听，不推着走
-- 目标是"怎么修好关系" → 转 attach-anxious-avoidant-trap / attach-secure-communication
-- 只是想判断对方风格 → 转 attach-style-reading
-- **出现暴力、威胁、跟踪、限制自由 → 不停留分析，直接走安全通道（见 B 节）**
+- 用户只想倾诉情绪、暂不想评估处境 → 先倾听陪伴，不催着走
+- 双方愿意配合修复关系、目标是如何往安全区挪 → 转 `attach-anxious-avoidant-trap` / `attach-secure-communication`
+- 只是想判读对方依恋风格 → 转 `attach-style-reading`
+- **存在暴力、威胁、跟踪、限制自由或经济控制 → 不停留关系分析，直接走 B 节安全通道**
 
 ## R：原文锚点
 
-> "Marsha wasn’t aware that Craig treated her so badly not in spite of her being closest but because she was closest."（第 10 章，「LIFE IN THE INNER CIRCLE」）（已据原文核）
-
-> "When our partners join our inner circle, we become close to them in a way that we can be only with our closest relatives—our spouse and kids"（第 10 章，「LIFE IN THE INNER CIRCLE」）（已据原文核）
-
-> "As painful as it is to be mistreated by your partner, severing an attachment bond is even more excruciating."（第 10 章，「THE REBOUND EFFECT」）（已据原文核）
-
-> "You will get overwhelmed by positive memories of the few good times you had together and forget the multitude of bad experiences."（第 10 章，「THE REBOUND EFFECT」）（已据原文核）
-
-> "Deactivating is a necessary process that must occur in order to get someone out of your (attachment) system."（第 10 章，「WHEN DEACTIVATING STRATEGIES ARE A GOOD THING」）（已据原文核）
-
-> "If you can’t decide to break up, ask yourself whether you are treated like royalty or like the enemy. If you’re the enemy, it’s time to go."（第 10 章，「Surviving a Breakup」，strategy 1）（已据原文核）
+1. "Marsha wasn’t aware that Craig treated her so badly not in spite of her being closest but because she was closest."（《Attached》· 第 10 章 · 第 327 行）
+2. "When our partners join our inner circle, we become close to them in a way that we can be only with our closest relatives—our spouse and kids (and as children, with our parents and siblings)."（《Attached》· 第 10 章 · 第 327 行）
+3. "As painful as it is to be mistreated by your partner, severing an attachment bond is even more excruciating."（《Attached》· 第 10 章 · 第 333 行）
+4. "Once your attachment system becomes activated, another interesting phenomenon is triggered: You will get overwhelmed by positive memories of the few good times you had together and forget the multitude of bad experiences."（《Attached》· 第 10 章 · 第 333 行）
+5. "But only one intervention alleviated all the symptoms at once, and that was the reunion with their mother."（《Attached》· 第 10 章 · 第 335 行）
+6. "Deactivating is a necessary process that must occur in order to get someone out of your (attachment) system."（《Attached》· 第 10 章 · 第 339 行）
+7. "If you can’t decide to break up, ask yourself whether you are treated like royalty or like the enemy."（《Attached》· 第 10 章 · 第 339 行）
+8. "Build a support network ahead of time."（《Attached》· 第 10 章 · 第 339 行）
+9. "Don’t be ashamed if you slip up and go back to “the scene of the crime.”"（《Attached》· 第 10 章 · 第 341 行）
+10. "When you get flooded with positive memories, ask a close friend for a reality check."（《Attached》· 第 10 章 · 第 341 行）
+11. "Know that no matter how much pain you’re going through now, it will pass."（《Attached》· 第 10 章 · 第 343 行）
 
 ## I：核心解释
 
-1. **inner circle 的悖论**：最亲近的那个人，有时反而被当成敌人。书里的机制是——一旦对方进入你的 inner circle，你在他面前回到了"只有对最亲的人才会有"的状态；对焦虑-回避组合来说，越靠近越被推开，于是"异常成了常态"。（追 R 前两条）
-2. **"你成了敌人"的信号**：对外客气、对你刻薄；外人比你有面子；你羞于让人知道真实待遇；有急事你不确定他会放下一切赶来；你的身心健康在他的优先级里排得很后。（第 10 章，「SIGNS THAT YOU HAVE BECOME “THE ENEMY”」)
-3. **这不是"你活该、你有病"**：书里明确驳斥"只有自虐、可悲的人才会忍"这种看法，用 Marsha 的例子说明情感健康、来自有爱家庭的人也可能陷进破坏性关系——是依恋过程的力量，不是人格缺陷。
-4. **为什么离不开（一）：结束之痛比被虐待更痛**。书里说"severing an attachment bond is even more excruciating"，并指出影像研究里，与伴侣分开所激活的脑区和断腿时激活的脑区相同——痛是真实、生理性的。（追 R 第 3 条）
-5. **为什么离不开（二）：正面回忆劫持**。依恋系统一被激活，你会被"少数好时光"淹没，忘掉大量的坏经历。（追 R 第 4 条）
-6. **为什么离不开（三）：同处一室就能一键解除焦虑**。书里用幼鼠与母鼠分离的实验说明，只有"重逢"能同时缓解所有症状；对成人也是如此，别人做不到，只有他能——所以人反复回头。（第 10 章，「RETURNING TO THE SCENE OF THE CRIME」）
-7. **去活化是离开的必要过程**：想真正把一个人移出依恋系统，必须先经历"去活化"——开始留意他的缺点、不再聚焦偶尔的甜蜜。这件事可以在还在关系里时就开始，但它不保证你不会反弹。（追 R 第 5 条）
-8. **判断坐标**：inner circle 里你是被当 royalty 还是当 enemy。（追 R 第 6 条）
+1. **内圈（inner circle）悖论**：进入最亲密的内圈后，在焦虑-回避组合里，对方对你刻薄往往不是「尽管你最亲」，而是「正因为你最亲」（R1、R2）；于是异常待遇逐渐变成日常。
+2. **判断处境的核心坐标**：不要在零星甜蜜里迷失，直接对照内圈里你是被当「珍贵盟友（royalty）」还是「敌人（enemy）」（R7）。
+3. **离不开不是软弱，而是三重生理与依恋机制**：① 切断依恋纽带的生理痛感比被虐待还剧烈，激活与断腿相同的脑区（R3）；② 正面回忆劫持——系统激活时只涌出少数好时光、自动屏蔽大量坏经历（R4）；③ 重逢即刻止痛效应——就像分离幼鼠只有重逢能一键缓解全部症状，所以人会反复回头（R5）。
+4. **去活化是离开的必要阶段**：把一个人移出依恋系统，必须经历主动看见缺点、不再沉溺甜蜜的「去活化」过程（R6）。
+5. **允许反弹、拒绝自责**：提前搭好亲友支撑网（R8），被正面回忆淹没时找好友做现实核对（R10）；就算一时滑回去也绝不自责（R9，越自责越激活依恋系统），记住再剧烈的痛终会过去（R11）。
 
-## A1：来源应用 — 书上的三张清单
+## A1：来源应用
 
-**一、"你成了敌人"的九条信号（第 10 章）**：
-1. "You are ashamed to let friends and family know how your partner really treats you."
-2. "You are surprised when people tell you how sweet, nice, or considerate your mate is."
-3. "You listen in on your partner’s conversations to learn what is really going on in his or her life."
-4. "Your partner often consults other people, rather than you, about important issues."
-5. "In an emergency, you feel uncertain that your partner will drop everything in order to be there for you."
-6. "It is more important for your partner to make a good impression on strangers than on you."
-7. "You’re surprised when you see friends being treated considerately by their partners."
-8. "You are the person most likely to be insulted or put down by your mate."
-9. "Your emotional and physical health are low on your partner’s priority list."
-
-**二、被当 royalty 的 inner circle（对照参考，第 10 章）**：
-- "Your well-being comes second to none."
-- "You are confided in first."
-- "Your opinion matters most."
-- "You feel admired and protected."
-- "Your need for closeness is rewarded with even more closeness."
-
-**三、Surviving a Breakup 的九条（第 10 章）**：
-1. "If you can’t decide to break up, ask yourself whether you are treated like royalty or like the enemy. If you’re the enemy, it’s time to go."
-2. "Build a support network ahead of time."（提前向亲友开口说清真实处境）
-3. "Find a comforting, supportive place to stay for the first few nights."（头几晚住在一个有支持的地方）
-4. "Get your attachment needs met in other ways."（向亲近的人求助，也用按摩、运动、健康饮食等转移注意）
-5. "Don’t be ashamed if you slip up and go back to “the scene of the crime.”"（滑回去别自责——越自责越激活依恋系统）
-6. "If you’re having a hard time, don’t feel guilty. Remember, the pain is real!"（善待自己，像对待一条断腿那样）
-7. "When you get flooded with positive memories, ask a close friend for a reality check."
-8. "Deactivate: Write down all the reasons you wanted to leave."（想复合时翻这份清单）
-9. "Know that no matter how much pain you’re going through now, it will pass."
-
-**四、Marsha 的安全离场（第 10 章，「ESCAPE FROM ALCATRAZ」）**：她打包一个小包、当晚就叫姐姐立刻来接；靠亲人、朋友的电话支持，加上吃冰激凌巧克力等小安慰，一层层缓解分离之苦；亲友甚至每小时提醒她为什么必须离开。书里称这是一次"well-planned departure"。
+- **「敌人 vs 盟友」内圈九项信号对照（第 10 章 · 第 327~329 行）**：对外客气对你刻薄、羞于让亲友知道真实待遇、有急事不确定他会赶来、你的身心健康排位极低等，完整对比表见 [references/attach-breaking-up.md](references/attach-breaking-up.md)。
+- **度过分手的九条实操策略（第 10 章 · 第 339~343 行）**：① 问自己是 royalty 还是 enemy（R7）；② 提前建支撑网（R8）；③ 头几晚住在有支持的住处；④ 用亲友、运动、饮食等满足依恋与安抚需要；⑤ 滑回去别羞耻（R9）；⑥ 像照顾断腿一样善待自己；⑦ 正面回忆涌上时找朋友 reality check（R10）；⑧ 写下所有想离开的理由清单随时翻看（R6）；⑨ 记住这阵痛终会过去（R11）。
 
 ## A2：典型触发场景
 
-- 关系里天天哭、被贬低，却一次次"下定决心又没走成"
-- 分开后忍不住复合，或在社交媒体上反复看他的动态
-- 对外人甜、对自己差，怀疑是不是自己不够好
-- 明知该走，却总想起他偶尔的好而心软
-- 已在考虑离开，但没人可说，也不知道第一步做什么
+- 关系里反复哭泣、被贬低，却一次次下定决心又走不掉
+- 分手后控制不住想复合、反复翻看对方动态或深夜发消息
+- 对方对外人温柔体贴、唯独对自己冷漠刻薄，怀疑是不是自己不够好
+- 明知道该离开，却总因为想起他偶尔的好而心软动摇
+- 正在筹备离开，但独自硬扛、不知第一步先做什么
 
 ## E：执行步骤
 
-### 步骤1：先确认人身安全
+1. **优先核查人身与现实安全红线**　输入：用户对当前关系伤害的描述 → 输出：是否存在暴力、威胁、跟踪、限制自由、经济控制或自伤/伤人风险。
+   - 🛑 **CHECKPOINT（安全闸）**：一旦出现任何暴力、威胁、跟踪、限制人身自由、经济胁迫或自伤/伤人意念 → **立即停止「该不该分」的关系分析**，直接转入 B 节安全兜底与紧急求助渠道。
+2. **对照内圈坐标，摆清处境而不代做决定**　输入：日常相处的具体待遇 → 输出：「敌人 vs 盟友」对照画像（R1、R7，详见 [references/attach-breaking-up.md](references/attach-breaking-up.md)）。
+   - 🔴 **CHECKPOINT**：若用户逼问「你直接告诉我该不该分吧」 → 明确拒绝代做决定，只把内圈信号、继续留下的代价与离开的选项摆清，把最终选择权交还用户。
+3. **拆解「离不开」的三重机制，先止住羞耻与自责**　输入：用户反复回头或想复合的经历 → 输出：用分离之痛（R3）、正面回忆劫持（R4）、重逢止痛（R5）三点解释，明确驳斥「我活该/我软弱/我有病」。
+   - 🔴 **CHECKPOINT**：若用户正处强烈反弹期（刚滑回去复合或又联系了对方）→ 严禁指责或催促「你怎么又回去了」，引用 R9 止住自责，改给「找亲友现实核对（R10）+ 翻离开理由清单（R6）」。
+4. **若用户选择离场，落出支撑网与安全离场清单**　输入：用户的居住、亲友与现实约束 → 输出：离场行动卡（提前向 1 位可信亲友说清实情 R8 + 头几晚有支持的住处 + 离开理由清单 R6 + 照顾身体与饮食 + 反弹应对卡 R10、R11）。
 
-**输入**：用户对处境的描述。 **输出**：是否存在暴力、威胁、跟踪、限制自由、经济控制、被胁迫。
-
-🔴 **CHECKPOINT — 触发条件：出现任何暴力、威胁、跟踪、限制自由或经济控制**：**立即停下"该不该分手"的分析**，先走 B 节安全兜底，指求助渠道与紧急服务，不继续做关系分析。
-
-### 步骤2：读 inner circle —— 你在被当盟友还是敌人
-
-**输入**：用户描述。 **输出**：对照"敌人 / royalty"两张清单，给出处境画像。
-
-🔴 **CHECKPOINT — 触发条件：用户要你替他决定"我到底该不该分"**：**明确拒绝替他决定**——只帮他把处境、代价、选项摆清楚，选择权归他。若涉及暴力则回到步骤 1。
-
-### 步骤3：解释"离不开"的机制，让他不再自责
-
-**输入**：用户的反复。 **输出**：用三点讲清楚——结束之痛、正面回忆劫持、同处一室即解除焦虑——让他明白这不是软弱。
-
-🔴 **CHECKPOINT — 触发条件：用户正处强烈反弹期（刚复合、反复回头）**：不评判、不催；给"再等一阵、找朋友做 reality check"的支持，而不是"你怎么又回去了"。
-
-### 步骤4：若用户决定离开，规划安全离场与支撑网
-
-**输入**：用户的资源与风险点。 **输出**：一份"先做这几件"的清单（头几晚住到有支持的地方、提前向一位亲友开口、写下离开的理由清单、照顾身体与饮食、准备想复合时的应对卡）。
-
-🔴 **CHECKPOINT — 触发条件：用户独自承担、或存在安全风险**：强调不要独自硬扛；串联安全通道、可信任的人与专业资源。
-
-### 步骤5：预设"会想回头"，并允许滑回去
-
-**输入**：用户设想的高风险时刻。 **输出**：一张应对卡（想复合时翻离开理由清单、找朋友对现实）＋一句"滑回去不自责"的提醒。
-
-🔴 **CHECKPOINT — 触发条件：用户因滑回去而剧烈自责**：停住自责——书里明确说，越自责越激活依恋系统，越容易再回头。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-| 情况 | 表现 | 怎么处理 |
+| 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
-| 替用户做分手决定 | "照你说的，你就该分" | 🛑 只摆处境与选项，决定权归用户 |
-| 无视安全风险 | 用户在暴力关系里谈"要不要分" | 🛑 先安全出口，再做别的 |
-| 把痛当软弱 | "别矫情，赶紧忘了他" | 🛑 书里：痛是真的，与断腿同源 |
-| 把去活化当冷血 | 谴责用户"你怎么能不想他" | 🛑 去活化是离开的必要过程 |
-| 要求立刻彻底断联 | 不顾反弹效应 | 🛑 允许滑回去且不自责，预设反弹 |
-| 给受害者加污名 | "你活该、你有病" | 🛑 书里明确驳斥，不做指责 |
+| 替用户拍板分手或复合 | 「照你说的，你今天必须马上分手」 | 🛑 只摆内圈事实与选项（R7），最终去留由用户本人决定 |
+| 在暴力/控制关系里分析依恋 | 对方有摔物、恐吓或跟踪，仍在聊内圈理论 | 🛑 立即安全出口，停止关系分析，优先人身安全 |
+| 把分离之痛轻描淡写为矫情 | 「别矫情了，赶紧狠心忘了他」 | 🛑 引 R3、R11 校准：痛是真实生理性的，像照顾断腿一样允许恢复 |
+| 谴责用户「去活化太冷血」 | 指责用户开始罗列对方缺点不够体面 | 🛑 引 R6 纠偏：去活化是把人移出依恋系统的必要过程 |
+| 因滑回去复合而羞辱或定性失败 | 「你又联系他了，彻底没救了」 | 🛑 引 R9 纠偏：反弹是常态，越自责越激活系统；拿出现实核对卡重来 |
+| 给受害者贴「活该/自虐」污名 | 「正常人早走了，你离不开肯定你有问题」 | 🛑 明确驳斥污名：依恋机制力量极强（R3~R5），与人格缺陷无关 |
+
+**如果 X 失败 → Y**：
+- 如果用户面临孩子抚养、经济依赖、住房或身份等沉重现实约束 → 不轻飘飘喊「快走」，先盘点可调动的现实支持、法律/社工资源与分步安全缓冲。
+- 如果用户要求替其起草报复、公开曝光或羞辱对方的方案 → 拒绝报复与曝光，拉回保护自身安全与顺利离场。
+- 如果出现暴力、威胁、跟踪、控制、限制自由或自伤/伤人意念 → 立即中止分析，提供安全求助渠道：中国大陆 **110（报警）**、**12338（妇女维权）**、心理援助热线 **12320** 转精神卫生；美国全国反家暴热线 **1-800-799-7233**、危机热线 **988**。
+- 如果用户引用的书内细节未在 R1–R11 命中 → 回查 `sources/attached.txt` 第 10 章核验；未载明则明说，不编造出处。
 
 **边界规则**：
-1. **不替用户决定去留**：本 skill 帮看清处境与机制、规划安全，不宣判。
-2. **暴力、威胁、跟踪、限制自由、经济控制 → 一切让位于人身安全**。
-3. **不做诊断**：不把"活该 / 有病"的污名加给用户。
-4. **分离之痛是生理性的**，不轻视、不催"快点走出来"。
-5. **不鼓励报复、羞辱、公开曝光**等行为。
+1. **不代做决定**：本 skill 负责看清内圈处境、解释反弹机制与规划安全离场，绝不替用户拍板。
+2. **人身安全至上**：任何暴力、恐吓、跟踪、控制或自伤危机高于一切分析。
+3. **尊重生理痛感**：不轻视、不催促「快点走出来」，允许反复并防范自责（R3、R9）。
+4. **拒绝报复与污名**：不羞辱用户，也不鼓励报复或公开曝光对方。
 
-**用户自查清单**：
-- [ ] 我确认了人身安全（没有暴力/威胁/限制自由）
-- [ ] 我给的是处境与选项，没有替他决定
-- [ ] 我解释了"离不开"的机制，而不是指责他
-- [ ] 我给了支撑网与安全通道
-- [ ] 我把"滑回去"当正常反弹，不当彻底失败
-
-**安全兜底（高风险时必须写清）**：出现暴力、威胁、跟踪、控制、限制人身自由，或自伤/伤人意念时 → **先停下关系分析，优先人身安全**。鼓励联系可信任的人、当地求助渠道与紧急服务：中国大陆可拨 **110（紧急报警）**、**12338（妇女维权热线）**，心理援助热线 **12320** 转精神卫生；美国全国反家暴热线 **1-800-799-7233**，危机短信热线可发短信至 **988**。只做陪伴与提醒，不做诊断。（热线为常识性安全资源，非书中内容）
+**自查清单**：
+- [ ] 我已第一时间核查并排除了暴力、威胁、跟踪、限制自由等安全红线
+- [ ] 我对照内圈「敌人 vs 盟友」摆清了处境，没有替用户拍板决定
+- [ ] 我用三重机制解释了「离不开」，帮用户撤掉了自责与污名
+- [ ] 我已帮用户列出提前支撑网与离开理由清单
+- [ ] 我预设了反弹应对卡，并明确滑回去不等于失败
 
 ## 📖 练习手册
 
-1. **inner circle 盘点**：逐条对照"敌人 / royalty"两张清单，划出符合的项。
-2. **离开理由清单**：写下所有让你想离开的理由，放在随手可翻的地方（书里 strategy 8）。
-3. **支撑网预热**：今天向一位朋友说出关系的真实处境，为离场做准备（书里 strategy 2）。
-4. **反弹应对卡**：写下"当我又想复合时，我要做的一件事"。
+1. **内圈待遇盘点**：用 [references/attach-breaking-up.md](references/attach-breaking-up.md) 逐条对照「敌人九信号」与「盟友五信号」，划出真实发生项。
+2. **离开理由清单（去活化工具）**：写下所有让你想离开的具体事件，保存在手机备忘录置顶，想复合时先翻 3 遍（R6）。
+3. **支撑网预热**：今天向至少 1 位可信亲友说出关系的真实处境，打破「羞于启齿」的孤立状态（R8）。
+4. **反弹应对卡**：写下「当我被少数好回忆淹没想联系他时，我要先发消息给 ____ 做现实核对，再等 24 小时」（R10）。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
-1. 禁止替用户拍板分手或复合。
-2. 禁止在暴力/控制关系里做依恋风格分析，必须先走安全通道。
-3. 禁止用"你太敏感""你活该"羞辱受害者。
-4. 禁止鼓励报复、曝光、羞辱对方。
-5. 禁止把"滑回去"定性为彻底失败。
+1. **替用户下达「必须分手」或「必须复合」的命令**——剥夺用户自主权。
+2. **在暴力、威胁、跟踪或限制自由关系中停留于依恋分析**——必须立刻转安全出口。
+3. **用「你太软弱」「你活该」「正常人早走了」羞辱陷入关系的人**——违背 R3~R5 科学事实。
+4. **把「滑回去联系对方」定性为彻底失败并加重自责**——违背 R9，会反向激活依恋系统。
+5. **鼓励报复、羞辱、私密曝光或恶意纠缠前任**——增加安全与法律风险。
+6. **忽视孩子、经济、住房等现实约束，空口喊「直接拎包走人」**——必须结合现实资源分步规划。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-5. **关系是"坏"还是只是"有冲突"**：不轻易定性，看是否有反复的贬低、伤害与长期不满足。
-6. **用户还在犹豫**：不催、不推，只提供看清处境与安全的支持。
-7. **现实约束**（孩子、经济依赖、移民身份、住房）→ 转具体支持资源，不轻飘飘地说"走就好"。
-8. **用户同时有自伤风险** → 安全优先，先处理危机，再谈关系。
+- **坏关系 vs 阶段性剧烈冲突**：不轻易一棍子打死，重点看是否存在反复的贬低、情绪无视与长期排位垫底，还是偶发冲突且双方均愿修复。
+- **用户仍在犹豫摇摆**：不催促、不施压，只持续提供清晰的事实对照与支撑网准备，尊重用户自己的离场时机。
+- **叠加现实约束（经济、育儿、住房、身份）**：把现实约束纳入离场准备清单，必要时同步接入法律咨询、社工或妇联/社区资源。
+- **伴随自伤或重度抑郁风险**：安全优先于关系决策，先稳定当下生命安全并衔接专业医疗与危机干预。
