@@ -1,7 +1,7 @@
 commit	skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	eval_mode	notes
 2fefb62	ziwei-anming-shiergong	9.0	9.0	7.8	9.5	8.8	9.5	8.6	8.6	9.0	86.42	87.29	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
 PENDING	ziwei-anxing-paipan	8.8	8.6	8.0	9.0	7.8	9.5	8.4	7.6	9.0	81.50	82.32	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z13 upgrade: anxing-paipan R 3->17 covering star placement, limits, life-master; concrete B/selfcheck; d3/d5/d7/d8 raised
-PENDING	ziwei-doushu-gusui-fu	8.8	8.5	8.0	9.0	8.3	9.5	8.5	8.3	9.0	83.96	84.81	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z22 upgrade: doushu-gusui R 3->15, resolved two order systems, concrete B/selfcheck; d3/d5/d7/d8 raised
+PENDING	ziwei-doushu-gusui-fu	8.8	8.5	8.5	9.0	8.3	9.5	8.5	8.3	9.0	84.56	85.41	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z23 improvement: gusui explicit if-then branches; d3 raised 8.0->8.5
 2fefb62	ziwei-fugui-pinjian-ju	8.7	8.5	7.5	9.0	7.3	9.5	8.3	7.7	9.0	79.97	80.78	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
 PENDING	ziwei-fuxing-wendalun	8.5	7.8	7.7	8.2	7.5	7.4	7.5	8.0	8.2	77.50	78.28	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z16 improvement: fuxing E3 category mapping + explicit if-then B; d3/d7 raise
 PENDING	ziwei-geju-koujue	8.5	7.8	7.5	8.2	7.9	7.5	7.8	8.4	8.2	79.26	80.06	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z10 upgrade: geju R 3->18 full pattern definitions, concrete B/selfcheck; d3/d5/d7/d8 raised
