@@ -13,14 +13,7 @@ output_schema:
 
 **来源**：Noam Wasserman, *The Founder's Dilemmas*，CHAPTER SIX “Reward Dilemmas: Equity Splits and Cash Compensation”｜证据等级：firsthand（原书回归研究、案例与引述）；R 节引文均按 `sources/founders-dilemmas.txt` 归一化后逐字核对。
 
-- **配套速查**：`references/founder-equity-splits.md`（判断记录表与复核清单）
-
-## 回答契约（先做，再展开）
-
-1. **先接住具体情况**：用一两句复述用户给出的人、阶段、争议点和时间压力；缺失事实标 `[待确认]`，不替用户补造。
-2. **说人话再讲框架**：vesting、buyout、dynamic split 等核心词第一次出现时，先给一句白话解释，再继续使用；核心概念需要保留。
-3. **不替当事人裁定最终比例**：只给判断原则、相对权重、条件演算和条款方向。若做数字推演，必须列出假设并明确写“条件演算，不是推荐”。
-4. **按问题复杂度决定详略**；结尾给 1–3 个本周可完成、可验证的动作及完成标准。正式股权、期权、回购、薪酬与税务文件交律师、税师审阅。
+- **配套速查**：[references/founder-equity-splits.md](references/founder-equity-splits.md)（来源地图、四维证据表与动态条款工作纸）
 
 ## 触发条件
 
@@ -41,25 +34,34 @@ output_schema:
 
 ## R：原文锚点
 
-以下 9 条均为源文件的逐字英文；引用中的引号/连字符差异不影响归一化核对。页码为原书页码。
+以下 9 条均为源文件的逐字英文；页码为原书页码。
 
-> "In my dataset, 73% of teams split the equity within a month of founding, a striking number given the big uncertainties early in the life of any startup."（CHAPTER SIX, When to Split, p. 147）
+1. "In my dataset, 73% of teams split the equity within a month of founding, a striking number given the big uncertainties early in the life of any startup."（CHAPTER SIX, When to Split, p. 147）
+   中译：在我的数据集中，73% 的团队在创立一个月内就分配了股权——考虑到创业初期的巨大不确定性，这是个惊人的比例。
 
-> "Setting the early equity split in stone, without allowing for changes, is one of the biggest mistakes founders can make."（CHAPTER SIX, Static versus Dynamic Splits: The Perils of Setting Things in Stone, p. 165）
+2. "Setting the early equity split in stone, without allowing for changes, is one of the biggest mistakes founders can make."（CHAPTER SIX, Static versus Dynamic Splits: The Perils of Setting Things in Stone, p. 165）
+   中译：把早期股权分配一锤定死、不留调整空间，是创始人最容易犯的大错之一。
 
-> "when the pie is split, 95% of the work required for success remains in the future."（CHAPTER SIX, Future Contributions, p. 155，书中引创业者语）
+3. "when the pie is split, 95% of the work required for success remains in the future."（CHAPTER SIX, Future Contributions, p. 155，书中引创业者语）
+   中译：分蛋糕的时候，成功所需的 95% 工作还在未来。
 
-> "All other things being equal, idea people receive 10 to 15 more percentage points of equity than do non-idea people."（CHAPTER SIX, The Idea Premium, p. 152）
+4. "All other things being equal, idea people receive 10 to 15 more percentage points of equity than do non-idea people."（CHAPTER SIX, The Idea Premium, p. 152）
+   中译：在其他条件相同时，提出点子的人平均比未提出点子的人多拿 10 到 15 个百分点股权。
 
-> "a quick-equal split is a symptom of a founding team that doesn't have any experience or methodology for making the founder split so they just say screw it and do 1/N"（CHAPTER SIX, Financing Outcomes: Quick Handshakes versus Thoughtful Equal Splits, p. 161，书中引连续创业者语）
+5. "a quick-equal split is a symptom of a founding team that doesn't have any experience or methodology for making the founder split so they just say screw it and do 1/N"（CHAPTER SIX, Financing Outcomes: Quick Handshakes versus Thoughtful Equal Splits, p. 161，书中引连续创业者语）
+   中译：快速平分是创始团队缺乏分股经验与方法的症状，干脆摆烂按 1/N 平分。
 
-> "quick-equal teams received significantly lower valuations than slow-equal teams and unequal-split teams"（CHAPTER SIX, Financing Outcomes: Quick Handshakes versus Thoughtful Equal Splits, pp. 161–162）
+6. "quick-equal teams received significantly lower valuations than slow-equal teams and unequal-split teams"（CHAPTER SIX, Financing Outcomes: Quick Handshakes versus Thoughtful Equal Splits, pp. 161~162）
+   中译：快速平分团队拿到的估值，显著低于慢谈平分团队和非平分团队。
 
-> "In my dataset, half of the teams had neglected to include any dynamic elements (vesting, buyout terms, and the like) in their equity agreements"（CHAPTER SIX, Static versus Dynamic Splits: The Perils of Setting Things in Stone, p. 168）
+7. "In my dataset, half of the teams had neglected to include any dynamic elements (vesting, buyout terms, and the like) in their equity agreements"（CHAPTER SIX, Static versus Dynamic Splits: The Perils of Setting Things in Stone, p. 168）
+   中译：在我的数据集中，一半团队忽略了在股权协议中加入任何动态元素（归属期 vesting、回购条款等）。
 
-> "Rather than succumbing to their natural optimism, founders should structure their equity split on the assumption that some aspects of the startup (such as its business model or strategy) and their founding team (such as the founders' roles or levels of commitment) will change."（CHAPTER SIX, Closing Remarks, p. 184）
+8. "Rather than succumbing to their natural optimism, founders should structure their equity split on the assumption that some aspects of the startup (such as its business model or strategy) and their founding team (such as the founders' roles or levels of commitment) will change."（CHAPTER SIX, Closing Remarks, p. 184）
+   中译：创始人不应屈从于天然乐观，而应基于“商业模式/战略以及创始人的角色/投入度都会变化”的前提来设计股权分配。
 
-> "founders received $25,000 less in salary than equivalent nonfounders did—clear evidence of a 'founder discount.'"（CHAPTER SIX, The Founder Discount—Dedication or Exploitation?, p. 180）
+9. "founders received $25,000 less in salary than equivalent nonfounders did—clear evidence of a 'founder discount.'"（CHAPTER SIX, The Founder Discount—Dedication or Exploitation?, p. 180）
+   中译：创始人平均比同等条件的非创始人少拿 25,000 美元薪资——这是“创始人折扣”的明确证据。
 
 ## I：核心解释
 
@@ -100,7 +102,7 @@ output_schema:
 
 ## E：执行步骤
 
-🛑 **STOP — 先向用户确认再进入结论**：确认（1）当前阶段或问题焦点，（2）已知事实与待确认项，（3）用户想得到的决定/选项边界。关键事实缺失时只列 `[待确认]` 与可验证动作，不编造事实、不替用户拍板。
+🛑 **STOP — 先向用户确认再进入结论**：确认（1）当前阶段或问题焦点，（2）已知事实与待确认项，（3）用户想得到的决定/选项边界。关键事实缺失时只列 `[待确认]` 与可验证动作，不编造事实、不替用户裁定最终比例。完整四维证据表、阶段加权表与动态条款工作纸见 [references/founder-equity-splits.md](references/founder-equity-splits.md)。
 
 **输入→输出表**：
 
@@ -112,40 +114,41 @@ output_schema:
 | 4 谈判并形成书面备忘 | 证据表、条款菜单、各方异议 | 书面条款方向、未决问题、假设、复核日期、律师/税师问题清单 |
 | 5 设复核与触发机制 | 已谈共识、公司变化、离职/减时事件 | 复核节点、触发后的处理流程、负责人 |
 
-1. **明确事实与时机**：先复述用户的具体处境，再判断现在是否必须分。若有融资、关键人竞争或协议期限，列出截止日；若团队与战略还在快速变化，建议设定“何时必须分”的触发事件，先做证据和条款准备。
-   - 输出：时机判断 + 触发清单 + 需要在何时前解决的事项。
+1. **明确事实与时机**　输入：团队构成、阶段、争议点、外部时间压力 → 输出：时机判断（现在分 / 可等）+ 触发清单 + 决策截止时间线。
+   先复述用户的具体处境，依据 R1（73% 团队首月仓促分股）判断现在是否必须分。若有融资、关键人竞争或协议期限，列出截止日；若团队与战略仍在快速变化，先设定“何时必须分”的触发事件，同步做证据和条款准备。
    - 🔴 **CHECKPOINT**：用户没有外部截止日、团队/战略仍高度流动时，不把“马上定死比例”当默认方案。
-   - **如果用户说“现在必须分，否则人要走了”失败 → 转成“先分但保留动态调整”**：核心条款先定以吸引人，同时写 vesting/buyout/contingency；不要让紧迫性变成永久静态分配。
-   - **如果关键事实缺失（谁全职、谁出资多少、谁掌握 IP）失败 → 标 `[待确认]`**：把已知/未知分列，用明确假设做情景表，不补造事实。
+   - **如果用户说“现在必须分，否则人要走了” → 转成“先分但保留动态调整”**：核心条款先定以吸引人，同时写 vesting/buyout/contingency（R2、R7）；不让紧迫性变成永久静态分配。
+   - **如果关键事实缺失（谁全职、谁出资多少、谁掌握 IP） → 标 `[待确认]`**：把已知/未知分列，用明确假设做情景表，不补造事实。
 
-2. **建立四维证据表**：逐人列过去贡献（点子/知识产权、资金）、机会成本（放弃的工资/机会）、未来贡献（全职程度、相关经验、角色、可验证的下一步）、动机（财富/控制/风险/冲突容忍）。把“事实”和“主张”分开，不把自评当结论。
-   - 输出：维度×人的对照表；每项的证据/待核；尚未解决的优先级冲突。
-   - 🔴 **CHECKPOINT**：有人用“我出了点子”要求固定的大比例时，提醒平均 idea premium 是 10–15 个百分点（R4）而非 entitlement；同时看点子成熟度、专利、资金和未来投入。
-   - **如果用户直接要求“给我一个 45/35/20 的最终比例”失败 → 给条件演算而非裁定**：用用户同意的权重列公式，标明每条假设，说明这是“若采用这些假设会得到什么”，最终比例由团队谈定并交专业人士。
-   - **如果各方对贡献事实争执失败 → 先停数字**：把争议拆成可核对的事实（出资记录、工时、交付物、客户/融资结果），约定 2–4 周证据窗口，或改用阶段加权表；仍僵持则引入中立的协调人，不让 skill 站队。
+2. **建立四维证据表**　输入：各人过去贡献、机会成本、未来贡献、动机与既有关系 → 输出：四维×人对照表 + 事实/主张/待核分层 + 尚未解决的优先级冲突。
+   逐人列四维事实，并依据 R3（95% 工作在未来）避免只按过去贡献或点子定价；把“事实”和“主张”分开，不把自评当结论。
+   - 🔴 **CHECKPOINT**：有人用“我出了点子”要求固定的大比例时，引 R4（平均 idea premium 为 10–15 个百分点而非固定权利），同时核对点子成熟度、专利、资金和未来投入。
+   - **如果用户直接要求“给我一个 45/35/20 的最终比例” → 给条件演算而非裁定**：用用户同意的权重列公式，标明每条假设，写明这是“条件演算，不是最终裁定”。
+   - **如果各方对贡献事实争执 → 先停数字**：把争议拆成可核对的事实（出资记录、工时、交付物、客户/融资结果），约定 2–4 周证据窗口或改用阶段加权表；仍僵持则引入中立协调人。
 
-3. **设计动态与现金条款**：把可预见变化写成条款：时间/里程碑 vesting、buyout、对退出/减时/健康/签证/战略转向的条件条款；同时把工资、奖金与股权分开，按现金需求、机会成本、角色与阶段做组合。对每个里程碑做 worst/base/best 压力测试。
-   - 输出：2–3 个条款组合方案，各自代价；现金/股权组合；压力测试结果。
-   - 🔴 **CHECKPOINT**：用户想把分配“一锤定死”时，引 R2/R7/R8，说明这是最常见错误之一；若坚持静态，要求其明确写下“我们假设哪些东西不会变”，并标注风险。
-   - **如果 vesting 只有很短时间或里程碑很主观失败 → 调整设计**：vesting 期限对齐预期贡献周期；里程碑要可客观验证且受该创始人影响；无法客观化的部分改用时间 vesting + buyout，而不是假装精确。
-   - **如果团队只谈股权、拒绝谈现金失败 → 分开算账**：先列每人最低现金需求与公司跑道，再决定工资和股权补偿；现金不足时明确谁承担牺牲、是否用股权/里程碑补偿，避免“创始人折扣”变成长期怨气。
-   - **如果没有历史数据可估计失败 → 用三档情景**：写明最坏/基准/最好情景下的现金与贡献假设，不把情景值当承诺。
+3. **设计动态与现金条款**　输入：可预见变化清单、各人现金需求、公司跑道、融资计划 → 输出：2–3 个动态条款组合（vesting/buyout/contingency）+ 现金/股权组合 + worst/base/best 压力测试结果。
+   依据 R2、R7、R8 把可预见变化写成条款，并依据 R9（founder discount）将工资、奖金与股权分开核算，按现金需求、机会成本、角色与阶段做组合。
+   - 🔴 **CHECKPOINT**：用户想把分配“一锤定死”时，引 R2/R7/R8 说明静态分配的高危代价；若坚持静态，要求其书面列出“我们假设哪些东西不会变”并标注风险。
+   - **如果 vesting 过短或里程碑主观 → 调整设计**：vesting 期限对齐预期贡献周期；里程碑必须客观可验证且受该创始人可控；无法客观化的部分改用时间 vesting + buyout。
+   - **如果团队只谈股权、拒绝谈现金 → 分开算账**：先列每人最低现金需求与公司跑道，再决定工资和股权补偿，防止 founder discount 演变为长期怨气。
 
-4. **谈判并形成书面备忘**：按“标准 → 权重 → 条件演算 → 条款”的顺序谈，不先抛最终数字。让每人写下不能接受的点；把已同意、未决、假设、下一步写成备忘。
-   - 输出：书面条款方向与未决问题清单；下一步负责人和日期；需律师/税师回答的问题。
-   - 🔴 **CHECKPOINT**：用户想跳过讨论、当天直接签时，做一次“慢平分”检查：每人独立写下贡献判断和最担心的事；若仍一致同意平分且贡献确实接近，可以平分，但把理由写下。
-   - **如果谈判迅速升温、变成人身攻击失败 → 暂停并换程序**：先复述共同目标，要求回到书面标准；拆成“事实争议”和“价值判断”两组；必要时请中立的第三方协调。关系已受损时转 `founder-friends-family`。
-   - **如果用户要求“直接把协议写出来”失败 → 提供律师问题清单和条款方向**：说明本 skill 不做法律文书；把已谈条款、回购/归属公式、税务问题交给律师与税师定稿。
+4. **谈判并形成书面备忘**　输入：四维证据表、条款菜单、各方异议 → 输出：书面条款方向 + 未决问题与假设清单 + 律师/税师审阅问题清单。
+   按“标准 → 权重 → 条件演算 → 条款”的顺序谈，不先抛最终数字。让每人写下不能接受的点；把已同意、未决、假设、下一步写成 1–2 页备忘。
+   - 🔴 **CHECKPOINT**：用户想跳过讨论、当天直接平分时，引 R5、R6 做“慢平分”检查：每人独立写下贡献判断和最担心的事；若仍一致同意平分且贡献确实接近，记下理由与复核点。
+   - **如果谈判升温、变成人身攻击 → 暂停并换程序**：复述共同目标，回到书面标准，拆分“事实争议”和“价值判断”；关系已受损时路由 `founder-friends-family`。
+   - **如果用户要求“直接把协议写出来” → 提供律师问题清单和条款方向**：明确本 skill 不做法律文书，交律师与税师定稿。
 
-5. **设复核与触发机制**：约定在融资、角色变化、有人退出/减时、公司规模明显变化时复核；把触发条件、负责人、计算公式和争议处理路径记录在案。
-   - 输出：复核日历/触发清单；每项条款的触发后动作；更新后的协议问题列表。
-   - 🔴 **CHECKPOINT**：用户认为“分完就结束了”时，引用 R8 和 95% 工作在未来（R3），要求至少设一个固定复核点（如融资前或 12 个月后）。
-   - **如果某个条件触发但条款含义不清失败 → 先按书面程序保全证据与沟通记录**：暂停单方解释，要求律师/税师解释；必要时调解；不要用“当初说好”代替文件。
-   - **如果未达成任何协议失败 → 先写“未决清单 + 临时决策权”**：明确哪些事项暂按现状、哪些必须共同同意、何时再谈；避免用模糊口头共识继续拖。
+5. **设复核与触发机制**　输入：已谈共识、融资/角色/退出触发事件 → 输出：复核日历/触发清单 + 触发后处理流程 + 负责人。
+   约定在融资、角色变化、有人退出/减时、公司规模明显变化时复核；把触发条件、负责人、计算公式和争议处理路径记录在案。
+   - 🔴 **CHECKPOINT**：用户认为“分完就结束了”时，引 R3 与 R8，要求至少设一个固定复核点（如融资前或 12 个月后）。
+   - **如果条件触发但条款含义不清 → 先按书面程序保全证据与沟通记录**：暂停单方解释，交律师/税师解释；不用口头回忆代替文件。
+   - **如果未达成协议 → 先写“未决清单 + 临时决策权”**：明确哪些事项暂按现状、哪些必须共同同意、何时再谈。
 
-## B：失败模式与边界
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
-| 失败模式 | 典型表现 | 退回动作 |
+## B：边界与失败模式
+
+| 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
 | 把样本平均当个人判决 | “书中说 idea 多 10–15 点，所以我必须多拿 15%” | 说明这是控制其他变量后的平均关联，不是 entitlement；回到四维证据和团队谈判。 |
 | 快速平分 | “我们关系好，直接 1/N，别谈了” | 区分快速平分与慢谈后的平分（R5、R6）；先做标准讨论和证据表，再决定是否平分。 |
@@ -159,15 +162,15 @@ output_schema:
 | 术语不解释或堆砌 | 满篇 vesting、回购、anchor，却不说人话 | 保留必要术语，第一次出现加一句白话解释；不要删掉核心概念。 |
 
 **如果 X 失败 → Y**：
-- 如果用户只想要一个数字 → 给带假设的条件演算 + 谈判问题清单，不给“最终建议比例”。
-- 如果团队坚持平分 → 先做快速/慢速平分检查；若确实贡献接近，允许平分并记录理由。
-- 如果团队拒绝任何动态条款 → 让他们写下“假设未来什么都不会变”的清单，并标明风险；至少保留一个复核点。
-- 如果谈判变人身冲突 → 暂停、回到书面标准，必要时引入中立协调人；关系问题转 `founder-friends-family`。
-- 如果条款要落到协议/税务 → 转律师、税师；本 skill 只做业务框架和条款方向。
+- **如果用户只想要一个最终比例数字** → 给带假设的条件演算 + 谈判问题清单，不给“最终裁定比例”。
+- **如果关键贡献事实缺失或团队拒绝任何动态条款** → 未知项标 `[待确认]` 并设 2–4 周证据窗口；拒绝动态条款时，要求书面写下“假设未来什么都不变”的清单并至少保留一个复核点（R2、R7、R8）。
+- **如果问题实际属于谁当 CEO/分权、员工薪酬或融资条款** → 路由 `founder-role-dilemmas`、`founder-hiring-dilemmas` 或 `founder-investor-dilemmas`；谈判变人身冲突则路由 `founder-friends-family`。
+- **如果引文或书中统计比例核验未命中** → 回查 `sources/founders-dilemmas.txt` 与 [references/founder-equity-splits.md](references/founder-equity-splits.md)，删改未核表述。
+- **如果条款要落到正式协议、回购公式或税务筹划** → 立即触发专业分流，交持证律师与税师定稿；本 skill 只交付业务框架与条款方向。
 
 **边界规则**：
 1. 只提供分配框架、证据组织和条款方向；不替用户做最终数字决定。
-2. 不构成法律、税务或投资建议；正式文件由律师与税师审阅。
+2. 不构成法律、税务或投资意见；正式文件由律师与税师审阅。
 3. 相关性结论用“平均/更可能”表述，不把研究结果当作对某个具体人的判决。
 
 **自查清单**：
@@ -186,7 +189,7 @@ output_schema:
 3. **现金与股权分开谈**：每位创始人写下“最低生活现金”“市场可比工资”“为公司放弃的收入”“愿意用多少股权换现金”，再对照公司现金跑道讨论；练习不用离职威胁表达诉求。
 4. **快速 vs 慢速平分角色扮演**：两人一组，一人主张直接平分，一人要求按贡献；先各自写下标准，再谈 15 分钟。观察哪些争论是事实、哪些是价值判断，最后判断平分是否是“谈过后的选择”。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
 1. **“我们关系好，直接平分，省得伤感情。”** → 关系好不是分配依据；先用证据表谈标准，再决定是否平分。
 2. **“早期股权一锤定死，以后再说。”** → 这是书里点名的大错误之一；至少加 vesting/buyout 或条件条款。

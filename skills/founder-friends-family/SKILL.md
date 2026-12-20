@@ -13,14 +13,7 @@ output_schema:
 
 **来源**：Noam Wasserman, *The Founder's Dilemmas*，CHAPTER FOUR “Relationship Dilemmas: Flocking Together and Playing with Fire”｜证据等级：firsthand（原书研究与案例；含被引用的投资人和创业者观点，正文会标明）；R 节引文均按 `sources/founders-dilemmas.txt` 归一化后逐字核对。
 
-- **配套速查**：`references/founder-friends-family.md`（判断记录表与复核清单）
-
-## 回答契约（先做，再展开）
-
-1. **先复述具体关系与事件**：用一两句说清“谁和谁、什么关系、卡在哪件事上”，不把对方直接定性为“拖累”或“有毒”；缺失事实标 `[待确认]`。
-2. **术语说人话**：playing-with-fire gap、elephants、firewall 等核心词第一次出现时给一句白话解释，之后可继续使用；必要的机制名称要保留。
-3. **不替用户决定断不断**：把“留任 / 换角色 / 退出 / 引入规则”作为并列选项，各写代价；不鼓动反目、不替用户摊牌、不站队。
-4. **按问题复杂度决定详略**；结尾给 1–3 个本周可完成、可验证的动作（例如一次 30 分钟谈话、一页备忘录），并说明怎样算完成。涉及股权、解雇、合同、税务的正式安排，交律师与税师。
+- **配套速查**：[references/founder-friends-family.md](references/founder-friends-family.md)（来源地图、玩火 gap 诊断表与灾难预案工作纸）
 
 ## 触发条件
 
@@ -43,23 +36,32 @@ output_schema:
 
 以下 9 条均为源文件的逐字英文；页码为原书页码。其中 R9 是书里引用的投资方观点，不是作者的统计结论。
 
-> "each additional social relationship (i.e., a preexisting relationship not involving shared work experience) within the team increased the hazard rate—that is, the likelihood—of cofounder departure by 28.6%."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 101）
+1. "each additional social relationship (i.e., a preexisting relationship not involving shared work experience) within the team increased the hazard rate—that is, the likelihood—of cofounder departure by 28.6%."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 101）
+   中译：团队中每增加一层既有的非共事社会关系，联合创始人离职风险率提高 28.6%。
 
-> "Most surprising, teams with prior social relationships were even less stable than teams of strangers."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 101）
+2. "Most surprising, teams with prior social relationships were even less stable than teams of strangers."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 101）
+   中译：最令人意外的是，带有既有社会关系的团队甚至比陌生人团队更不稳定。
 
-> "during the first six months of the startup's life, there is no statistical difference in the stability of teams with and without prior social relationships, but after that honeymoon period, teams with prior social relationships are significantly less stable."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 103）
+3. "during the first six months of the startup's life, there is no statistical difference in the stability of teams with and without prior social relationships, but after that honeymoon period, teams with prior social relationships are significantly less stable."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 103）
+   中译：创业前六个月里，有无既有社会关系的团队稳定性无统计差异；但蜜月期过后，有既有社会关系的团队显著更不稳定。
 
-> "The Playing-with-Fire Gap is greatest for cofounders with a prior social relationship."（CHAPTER FOUR, The Playing-with-Fire Gap, pp. 109–110）
+4. "The Playing-with-Fire Gap is greatest for cofounders with a prior social relationship."（CHAPTER FOUR, The Playing-with-Fire Gap, pp. 109~110）
+   中译：对带有既有社会关系的联合创始人而言，“玩火缺口”（Playing-with-Fire Gap）最大。
 
-> "it is natural but wrong to assume that trust and relationships developed in the social realm will transfer easily to the professional realm."（CHAPTER FOUR, Closing Remarks, p. 113）
+5. "it is natural but wrong to assume that trust and relationships developed in the social realm will transfer easily to the professional realm."（CHAPTER FOUR, Closing Remarks, p. 113）
+   中译：以为社交领域建立的信任与关系会自然迁移到职业领域，很常见，却是错的。
 
-> "The irony is that friends and family risk much more—a treasured relationship—than strangers do, yet typically take much less care to mitigate that risk."（CHAPTER FOUR, Closing Remarks, p. 114）
+6. "The irony is that friends and family risk much more—a treasured relationship—than strangers do, yet typically take much less care to mitigate that risk."（CHAPTER FOUR, Closing Remarks, p. 114）
+   中译：讽刺的是，亲友冒的风险比陌生人大得多（一段珍贵的关系），却通常最少采取措施来缓释这种风险。
 
-> "A friendship built on business can be glorious, while a business built on friendship can be murder."（CHAPTER FOUR, Cofounding with Past Coworkers: Less Endearing but More Enduring, p. 104，书中引商业史学家转述）
+7. "A friendship built on business can be glorious, while a business built on friendship can be murder."（CHAPTER FOUR, Cofounding with Past Coworkers: Less Endearing but More Enduring, p. 104，书中引商业史学家转述）
+   中译：建立在生意上的友谊可以很辉煌，而建立在友谊上的生意可能要人命。
 
-> "When the best professional decision — say, demoting or firing an underperforming CFO—conflicts with what is best for the social relationship—say, that CFO is your brother—the hard decision is typically either avoided, thus damaging the startup, or taken, thus damaging the relationship."（CHAPTER FOUR, Closing Remarks, p. 114）
+8. "When the best professional decision — say, demoting or firing an underperforming CFO—conflicts with what is best for the social relationship—say, that CFO is your brother—the hard decision is typically either avoided, thus damaging the startup, or taken, thus damaging the relationship."（CHAPTER FOUR, Closing Remarks, p. 114）
+   中译：当最佳职业决定（例如降级或辞退不胜任的 CFO）与社交关系最佳选择（例如这位 CFO 是你亲兄弟）冲突时，艰难决定通常要么被回避而伤及公司，要么被执行而伤及关系。
 
-> "those who found companies with friends will (a) lose the company, (b) lose their friends, or (c) lose both."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 100，书中引波士顿风投人士 Paul McManus 的观点）
+9. "those who found companies with friends will (a) lose the company, (b) lose their friends, or (c) lose both."（CHAPTER FOUR, Founding-Team Outcomes: Friends and Family Are Less Stable, p. 100，书中引波士顿风投人士 Paul McManus 的观点）
+   中译：和朋友一起创业的人，要么失去公司，要么失去朋友，要么两者都失去。
 
 ## I：核心解释
 
@@ -69,7 +71,7 @@ output_schema:
 
 3. **“玩火 gap” = 关系炸了的损失 × 敢不敢把大象摆上桌**。这是本书的诊断工具：两个因子差距越大，越像在玩火。家人/最好的朋友一旦翻脸损失最大，却最不敢谈敏感议题，所以 gap 最大（R4）；前同事翻脸损失中等，但更愿意把丑话说在前头，gap 小甚至为负；陌生人损失较低、也较愿意在合作前谈清楚（pp. 109–110）。它不是给关系打分的道德判决，而是帮你判断该优先补哪一头：降低“炸掉后的损害”，还是提高“敢谈”的概率。
 
-4. **亲友团队并非一无是处**。朋友/家人带来信任、情感支持、快速组队和共同语言；这些是真实收益。问题在于：好处让人以为不需要制度，而亲密关系还会降低团队多样性、让“换人/降级”更难看。书里建议不是一律不合伙，而是识别风险、主动做防火墙；对同学/朋友尤其要先“试试再买”（try before you buy）——在承诺合夥前先一起完成一个有边界的真实任务（pp. 104、113、116）。
+4. **亲友团队并非一无是处**。朋友/家人带来信任、情感支持、快速组队和共同语言；这些是真实收益。问题在于：好处让人以为不需要制度，而亲密关系还会降低团队多样性、让“换人/降级”更难看。原书路径不是一律不合伙，而是识别风险、主动做防火墙；对同学/朋友尤其要先“试试再买”（try before you buy）——在承诺合伙前先一起完成一个有边界的真实任务（pp. 104、113、116）。
 
 5. **五个经书中案例支持的防火墙**：① compartmentalize relationships（切分关系）——团队规模允许时，不让亲友直接向你汇报，改向另一位高管汇报；② envision negative scenarios（预想坏情况）——家庭、疾病、法律、签证、移居等；③ create a disaster plan（灾难预案）——白纸黑字写清最坏情形、僵局谁有最终决定权，并签退出合同；④ force sensitive discussions（强制敏感讨论）——把开诚布公变成长期机制，而非“等出事再说”；⑤ involve a referee（引入裁判）——写备忘并抄送全体高管（Sittercity 的“日内瓦公约”），或请双方都尊重的外部经验人士做客观调解、必要时打破僵局（pp. 111–115）。
 
@@ -85,9 +87,9 @@ output_schema:
 - **故意先做“试合作”**：在正式合伙/入股前，一起做一件 2–4 周、目标明确、可交付的真实任务（如完成一次客户方案、做出一个原型、跑一轮用户访谈）。观察对方如何处理分歧、截止日、质量标准和反馈；这比“我们认识很多年”更能预测工作兼容性（pp. 113、116 的操作化）。
 - **切分汇报线与决策权**：团队规模允许时，让亲友/配偶向另一位高管汇报，避免直接向你汇报；如果团队太小做不到，就写清每个关键决定谁拍板、谁必须被咨询、什么情况需要第三人裁决。
 - **列“大象清单”并固定开会**：把最敏感的 3 个议题写成议程（例如：谁该降级、亲属的实际贡献、股权与薪酬、家庭时间冲突），每次只谈一个；用“事实 → 对业务的影响 → 我的请求”表达，不贴人格标签。可规定每两周 30 分钟“难话题时间”，不允许“以后再说”。
-- **建“日内瓦公约”式备忘录**：出现分歧时，把问题写成简短备忘（事实、选项、建议、需谁决定），抄送全体高管/相关人，逼大家围绕议题而不是围绕人；约定会议只解决议题、不翻旧账。
+- **建“日内瓦公约”式备忘录**：出现分歧时，把问题写成简短备忘（事实、选项、方案、需谁决定），抄送全体高管/相关人，逼大家围绕议题而不是围绕人；约定会议只解决议题、不翻旧账。
 - **预演坏情况并写灾难预案**：列出家庭问题、疾病、法律麻烦、移居/签证、精力耗尽、长期离开等情景；每个情景写触发条件、谁有什么决策权、僵局谁最终拍板、退出/回购条款方向。签字前交律师审阅。
-- **选裁判**：找双方都尊重、与双方无直接利益冲突、愿意强制谈难题的外部经验人士；可以是共同导师、顾问或专业调解人。先约定裁判权限（只能调解、还是能在僵局时打破平局）、保密和费用。用投资人/董事当裁判时，要额外检查其利益冲突（这是操作建议，不是原书结论）。
+- **选裁判**：找双方都尊重、与双方无直接利益冲突、愿意强制谈难题的外部经验人士；可以是共同导师、顾问或专业调解人。先约定裁判权限（只能调解、还是能在僵局时打破平局）、保密和费用。用投资人/董事当裁判时，额外检查其利益冲突（操作化补充，非原书结论）。
 - **不把规则当武器**：防火墙的目的是保护双方和公司，不是“按书治你”。任何规则都应双方同意、双向适用；若一方用规则压制另一方，机制会失效。
 - **把“留/换角色/退出”并列写清代价**：留下需要改什么、换角色需要什么支持与权限、退出的财务/法律/关系后果分别是什么；不要替用户选，也不要把退出说成唯一勇敢的选择。
 
@@ -102,7 +104,7 @@ output_schema:
 
 ## E：执行步骤
 
-🛑 **STOP — 先向用户确认再进入结论**：确认（1）当前阶段或问题焦点，（2）已知事实与待确认项，（3）用户想得到的决定/选项边界。关键事实缺失时只列 `[待确认]` 与可验证动作，不编造事实、不替用户拍板。
+🛑 **STOP — 先向用户确认再进入结论**：确认（1）当前阶段或问题焦点，（2）已知事实与待确认项，（3）用户想得到的决定/选项边界。关键事实缺失时只列 `[待确认]` 与可验证动作，不给当事人贴标签、不替用户决定断不断。完整关系地图、大象议程与灾难预案工作纸见 [references/founder-friends-family.md](references/founder-friends-family.md)。
 
 **输入→输出表**：
 
@@ -114,39 +116,41 @@ output_schema:
 | 4 写灾难预案与退出条款 | 坏情况清单、僵局规则、法律/财务约束 | 一页灾难预案；触发条件、最终决定人、退出/回购问题清单 |
 | 5 建持续机制与复核 | 已同意规则、会议节奏、裁判安排 | 固定复盘节奏、未决清单、升级/外部支持路径 |
 
-1. **画关系与 gap**：复述当前事件，识别每对关系的损失大小与“敢不敢谈”程度；把最不敢碰、但会直接影响公司决策的议题列出来。
-   - 输出：关系地图 + top 3 elephants + 每条判断的依据。
+1. **画关系与 gap**　输入：关系类型、团队角色、当前张力、谈话历史 → 输出：关系地图 + 损失/敢谈双因子判定 + top 3 elephants 及依据。
+   先复述具体关系与事件，依据 R1–R4 评估每对关系的破裂损失与“敢不敢谈”程度，列出最不敢碰但直接影响公司决策的议题。
    - 🔴 **CHECKPOINT**：用户以“我们太熟了，不用谈”开头时，引 R5/R6：社交信任不会自动转成职业规则；至少做一次结构化谈话和书面期望。
-   - **如果用户认为“我们关系好，不需要任何规则”失败 → 先用低风险方式试一次**：一起做一个 2–4 周、有交付物的小任务，结束时复盘分歧与反馈；看结果再决定要不要加强防火墙。
-   - **如果用户说不清问题、只说“最近不对劲”失败 → 做一周观察记录**：记下反复出现的 3 件事、每次谁做了什么、造成什么业务后果、你当时没说出口的话；带着具体事实回来。
+   - **如果用户认为“我们关系好，不需要任何规则” → 先用低风险方式试一次**：一起做一个 2–4 周、有交付物的小任务，结束时复盘分歧与反馈，再决定防火墙深度。
+   - **如果用户说不清问题、只说“最近不对劲” → 做一周观察记录**：记下反复出现的 3 件事、谁做了什么、造成什么业务后果、当时没说出口的话，带具体事实回来。
 
-2. **把大象变成议程与脚本**：把最敏感议题写成一页：事实是什么、对业务/团队的具体影响、我需要什么决定、截止时间、如果达不成怎么处理。准备一句不攻击人的开场。
-   - 输出：可直接用于会谈的议程与 1–2 分钟开场；每人可先写后谈，避免当众突袭。
+2. **把大象变成议程与脚本**　输入：最敏感议题、可核查事实、业务影响、期望结果 → 输出：1 页会谈议程 + 1–2 分钟开场脚本 + 决策人与截止时间。
+   把议题写成“事实 → 业务影响 → 具体请求 → 截止日 → 僵局处理”，每人先写后谈，避免当众突袭。
    - 🔴 **CHECKPOINT**：用户只想“暗示一下”或“让他自己懂”时，要求把议题直接但尊重地说出来；暗示不会形成可执行决定。
-   - **如果一谈就吵/对方否认失败 → 停下来改书面流程**：先发事实备忘，约定 48 小时后与第三人一起谈；把议题从“你这个人不行”改成“这个角色未来 6 个月需要的结果 vs 目前结果”。
-   - **如果对方拒绝谈失败 → 说明后果并设定决策期限**：告诉对方议题不解决会影响哪些决策/资源，约定由谁在什么日期做决定；必要时引入裁判/董事会/专业支持，不替用户决定关系去留。
+   - **如果一谈就吵/对方否认 → 停下来改书面流程**：先发事实备忘，约定 48 小时后与第三人一起谈；把议题从“人不行”改成“该角色未来 6 个月需要的结果 vs 目前结果”。
+   - **如果对方拒绝谈 → 说明后果并设定决策期限**：写明不解决会影响哪些决策/资源，约定由谁在何日做决定；必要时引入裁判/董事会。
 
-3. **设计结构性防火墙**：看汇报线、角色重叠、决策权与薪酬/股权是否把私人关系带进工作。规模允许时切分汇报关系；规模不允许时用书面决策权、定期复盘和第三人监督来替代。
-   - 输出：谁向谁汇报、哪些决定谁拍板、哪些必须共同决定、哪些利益冲突需回避；一份双方确认的规则。
-   - 🔴 **CHECKPOINT**：配偶/亲戚直接向对方汇报时，评估是否可改向另一位高管汇报；如果改不了，明确“工作反馈”和“家庭讨论”分开的时段与决策程序（R4 的降损思路）。
-   - **如果公司太小、没有“另一位高管”失败 → 用书面决策权 + 外部裁判补位**：把关键决策类型列成表（预算、招聘、薪酬、产品优先级），指定唯一负责人；重要争议由外部顾问/董事会/中立调解人介入。
-   - **如果规则被一方用来压制另一方失败 → 立即停用并重定**：规则必须双方同意、同等适用；重新写明目的（保护公司+关系），必要时请第三方主持。
+3. **设计结构性防火墙**　输入：团队规模、汇报线、决策权、薪酬股权安排 → 输出：汇报线切分方案 + 决策权矩阵 + 双方确认的双向沟通规则。
+   检查汇报线、角色重叠与决策权是否把私人关系带进工作；规模允许时切分汇报关系，规模不允许时用书面决策权、定期复盘和第三人监督补位（R4 降损思路）。
+   - 🔴 **CHECKPOINT**：配偶/亲戚直接向对方汇报时，评估是否改向另一位高管汇报；改不了则明确“工作反馈”与“家庭讨论”分开的时段与决策程序。
+   - **如果公司太小、没有“另一位高管” → 用书面决策权 + 外部裁判补位**：把预算、招聘、薪酬、产品优先级列成表，指定唯一负责人；重要争议由外部裁判介入。
+   - **如果规则被一方用来压制另一方 → 立即停用并重定**：规则必须双方同意、同等适用。
 
-4. **写灾难预案与退出条款**：用 worst/base/best 情景列出可能破坏投入的事项（家庭、健康、法律、移民、精力、关系破裂、不可调和业务冲突）；每个情景写触发条件、决策权、最终拍板人、退出/回购/交接安排。提示：这是业务连续性文件，不是诅咒。
-   - 输出：一页灾难预案 + 需要律师/税师处理的条款清单；明确僵局谁有最终决定权。
-   - 🔴 **CHECKPOINT**：用户觉得“写预案不吉利/伤感情”时，把它重构成“保护关系与公司”的连续性计划；先写一页即可，不要求一次写完。
-   - **如果用户问“是不是该直接跟他/她摊牌、把亲戚请走”失败 → 只摆选项与代价**：留任/换角色/退出各自需要什么条件、成本、时间、对关系的影响；不给“断或不断”的裁决，不鼓动反目。
-   - **如果坏情况真的发生（退出/减时/关系破裂）失败 → 先按预案启动，再补专业支持**：暂停争议、保全记录、按约定通知相关人；合同/股权/税务找律师与税师；情绪/家庭危机找相应专业支持。
+4. **写灾难预案与退出条款**　输入：坏情况清单、僵局规则、法律/财务约束 → 输出：一页灾难预案（触发条件/最终拍板人/退出与回购方向）+ 律师/税师审阅清单。
+   用 worst/base/best 情景覆盖家庭、健康、法律、移民、精力耗尽、关系破裂等情况，明确这是保护关系与公司的业务连续性计划（防 R8 冲突爆发）。
+   - 🔴 **CHECKPOINT**：用户觉得“写预案不吉利/伤感情”时，重构成“保护关系与公司”的连续性计划，先写一页核心触发项。
+   - **如果用户问“是不是该直接摊牌把亲戚请走” → 只摆选项与代价**：并列留任/换角色/退出的条件、成本与关系影响，不给“断或不断”的裁决。
+   - **如果坏情况已发生 → 先按预案启动，再补专业支持**：保全记录、按约定通知相关人，合同/股权/税务交律师与税师，家庭危机交专业支持。
 
-5. **建持续机制与复核**：把“难话题时间”、备忘录、复盘节奏、裁判方式写进日历；每隔一段时间检查 gap 是否缩小、规则是否仍适用。
-   - 输出：下次会议日期、议题清单、负责人；规则复核点；未决问题与升级路径。
-   - 🔴 **CHECKPOINT**：用户认为“谈一次就够了”时，引 R3/R6/R8：关系风险不会因一次谈话消失；至少设一个固定复盘点，检查大象是否回来、角色是否仍匹配。
-   - **如果机制几周后失效失败 → 简化并指定唯一负责人**：只保留最重要的一个例会 + 一个升级路径；把“保持开放”改成可检查的动作（议题、决定、期限）。
-   - **如果同类问题反复出现失败 → 升级处理**：重审角色/决策权/利益冲突；考虑换角色、引入裁判或外部支持；若用户决定退出，帮助列代价并转律师/税师。
+5. **建持续机制与复核**　输入：已同意规则、会议节奏、裁判安排 → 输出：固定“难话题时间”日历 + 规则复核节点 + 升级与外部支持路径。
+   依据 R3（6 个月蜜月期后风险显现）与 R6/R8，把例会、备忘录与裁判机制落进日历，定期检查 gap 是否缩小。
+   - 🔴 **CHECKPOINT**：用户认为“谈一次就够了”时，引 R3/R6/R8 设定固定复盘点，核查大象是否回来、角色是否仍匹配。
+   - **如果机制几周后失效 → 简化并指定唯一负责人**：只保留一个例会 + 一个升级路径。
+   - **如果同类问题反复出现 → 升级处理**：重审角色/决策权/利益冲突，引入外部裁判；若用户决定退出，列代价并转律师/税师。
 
-## B：失败模式与边界
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
-| 失败模式 | 典型表现 | 退回动作 |
+## B：边界与失败模式
+
+| 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
 | 把亲密关系当职业保险 | “我们这么好，肯定不会有问题” | 引 R5/R6：社交逻辑不会自动变成职业逻辑；至少做一个试合作和一次结构化对话。 |
 | 回避“大象” | 谁不合格/谁该降级没人敢说，拖到爆发 | 把议题写成 agenda，用“事实→影响→请求”；设固定难话题时间。 |
@@ -155,17 +159,17 @@ output_schema:
 | 把平均当命运 | “书说朋友团队更不稳，所以我们肯定失败” | 引 R1–R3 的限定：是样本平均与风险率，不是个人判决；用防火墙降低风险。 |
 | 用“失去公司/朋友”吓唬用户 | 把 McManus 的话当必然预言 | 标明 R9 是投资方观点，不是统计结论；同时说明真实风险与可控措施。 |
 | 跳过灾难预案 | “谈离婚/退出太晦气” | 重构为业务连续性计划；先写一页，列触发条件、最终决定人、退出条款。 |
-| 裁判有利益冲突 | 让明显偏向一方的投资人/密友当“中立裁判” | 选双方尊重、外部、与双方无直接利益冲突的人；明确权限；有冲突则换人。（独立性检查为操作建议，非原书结论） |
+| 裁判有利益冲突 | 让明显偏向一方的投资人/密友当“中立裁判” | 选双方尊重、外部、与双方无直接利益冲突的人；明确权限；有冲突则换人。（独立性检查为操作化补充，非原书结论） |
 | 规则只约束对方 | “这条只对我表哥有效” | 规则必须双方同意、双向适用；否则停用重谈。 |
 | 越界给法律/税务结论 | “这样签就没风险”“离了也拿不到股份” | 只给问题清单与方向；合同、股权、税务交律师与税师。 |
 | 术语堆砌或不解释 | 满篇 gap、elephants、firewall，用户听不懂 | 保留术语，第一次出现给白话解释；后续可继续使用。 |
 
 **如果 X 失败 → Y**：
-- 如果用户说“我们关系好不用谈” → 先用一次 2–4 周试合作/一次结构化对话降低门槛，再决定防火墙深度。
-- 如果一谈就变成人身攻击 → 停止对话、改书面备忘 + 第三方裁判；把议题缩到一个具体业务决定。
-- 如果用户想用规则“治”家人 → 停止，重写目的与双向条款；必要时请第三方主持。
-- 如果用户要求“你就说我该不该断” → 给选项与代价，不给裁决；不鼓动反目。
-- 如果涉及合同/股权/税务 → 提供律师/税师问题清单，不代替专业意见。
+- **如果用户说“我们关系好不用谈”或事实缺失** → 缺失事实标 `[待确认]`，先用 2–4 周试合作或一次结构化对话降低门槛（R5、R6），再定防火墙深度。
+- **如果用户要求“你就说我该不该断/赶走亲戚”** → 只给留任/换角色/退出选项与代价，不给裁决、不鼓动反目。
+- **如果问题实际属于互补选人、股权分配、招聘解雇或纯婚姻关系** → 路由 `founder-cofounder-selection`、`founder-equity-splits`、`founder-hiring-dilemmas` 或关系类咨询。
+- **如果引文或书中统计核验未命中** → 回查 `sources/founders-dilemmas.txt` 与 [references/founder-friends-family.md](references/founder-friends-family.md)，删改未核表述。
+- **如果冲突升级为人身攻击、家庭危机或涉及合同/股权/解雇/税务** → 立即停止口头对抗，转书面备忘与第三方裁判；合同/股权/税务交律师与税师，情绪/家庭危机转专业支持。
 
 **边界规则**：
 1. 研究结论是样本平均/风险关联，不是对具体关系的判决；用“更可能/平均”表述。
@@ -188,12 +192,12 @@ output_schema:
 3. **灾难预案一页纸**：选一个最可能发生的坏情况（如某人 3 个月后转兼职/退出/健康问题），写触发条件、谁知道、谁决定、何时启动退出/交接、需要哪位专业人士。
 4. **裁判选择练习**：列出 3 个可能裁判，逐一写“与双方的关系、是否有利益冲突、是否敢打破僵局、权限怎么定”；练习不把“地位高”误当“中立”。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
 1. **“我们关系这么铁，谈这些太伤感情，直接干吧。”** → 关系越近，越容易把“不敢谈”误当“没问题”；先做试合作或结构化对话，再设防火墙。
 2. **“书说朋友合伙更不稳，那你俩肯定完蛋，趁早散。”** → 这是把平均风险说成个人命运；应给机制与预案，保留用户选择权。
 3. **“你就按我说的，明天把表哥从公司赶出去。”** → 不替用户决定断不断，更不鼓动反目；只列留任/换角色/退出各自的代价与步骤。
-4. **“让我们的领投人当裁判，他最有权威。”** → 投资人/董事可能有自身利益；先做独立性检查，必要时换双方尊重的外部顾问（操作建议）。
+4. **“让我们的领投人当裁判，他最有权威。”** → 投资人/董事可能有自身利益；先做独立性检查，必要时换双方尊重的外部顾问（操作化补充）。
 5. **“我们把规则写细一点，只约束我亲戚。”** → 单向规则会破坏信任；规则须双方同意、双向适用。
 6. **“谈过一次了，以后不用再提。”** → 风险会随阶段变化；至少设固定复盘点和可触发的升级路径。
 7. **“这是家事，不用签什么预案。”** → 可以用“业务连续性计划”的语言降低抵触，但该写的触发条件、决定人与退出安排仍要写，正式条款交律师。

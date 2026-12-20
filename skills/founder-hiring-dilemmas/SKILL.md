@@ -13,14 +13,7 @@ output_schema:
 
 **来源**：Noam Wasserman, *The Founder's Dilemmas*，CHAPTER EIGHT “Hiring Dilemmas: The Right Hires at the Right Time”｜证据等级：firsthand（原书定量研究、案例与引述）；R 节引文均按 `sources/founders-dilemmas.txt` 归一化后逐字核对。
 
-- **配套速查**：`references/founder-hiring-dilemmas.md`（判断记录表与复核清单）
-
-## 回答契约（先做，再展开）
-
-1. **先复述具体处境**：用一两句说清“公司到哪一步、什么岗位/谁出了问题、你已经试过什么”；缺失事实标 `[待确认]`，不替用户假设。
-2. **术语说人话**：blueprint（招聘蓝图）、generalist/specialist（通才/专才）、title inflation（头衔通胀）等核心词第一次出现时给一句白话解释，再继续使用；不要删掉必要概念。
-3. **不替用户决定 hire/fire**：只给阶段判断、角色标准、方案与代价；尤其不替用户“下开除令”。解雇程序、竞业、合同、劳动法问题交律师/HR。
-4. **按问题复杂度决定详略**；结尾给 1–3 个本周可完成的验证动作和完成标准，例如一份角色记分卡、一次工作样本面试、一次绩效证据复盘。
+- **配套速查**：[references/founder-hiring-dilemmas.md](references/founder-hiring-dilemmas.md)（来源地图、蓝图审计表与岗位记分卡工作纸）
 
 ## 触发条件
 
@@ -44,25 +37,35 @@ output_schema:
 
 以下 10 条均为源文件的逐字英文；页码为原书页码。R5 是书里引用的猎头观点，作者紧接着提醒这是“broad brush”。
 
-> R1. "Throughout the course of the study, only 10.9% of startups deviated from their original blueprint along all three dimensions, and they were 2.3 times as likely to fail as firms that kept to one blueprint."（CHAPTER EIGHT, opening discussion of the SPEC blueprint study, p. 211）
+1. "Throughout the course of the study, only 10.9% of startups deviated from their original blueprint along all three dimensions, and they were 2.3 times as likely to fail as firms that kept to one blueprint."（CHAPTER EIGHT, opening discussion of the SPEC blueprint study, p. 211）
+   中译：整个研究期间，仅 10.9% 的创业公司在全部三个维度上偏离了原蓝图，而它们失败的概率是坚持单一蓝图公司的 2.3 倍。
 
-> R2. "founder-CEOs are the source of 49% of all hires"（CHAPTER EIGHT, The Founder-CEO's Hires versus the Investors' Hires, p. 212）
+2. "founder-CEOs are the source of 49% of all hires"（CHAPTER EIGHT, The Founder-CEO's Hires versus the Investors' Hires, p. 212）
+   中译：创始 CEO 是全部高管招聘中 49% 的来源。
 
-> R3. "high-potential startups that relied relatively heavily on the founders' personal networks received valuations that were 37% higher than those received by startups that barely tapped the founders' networks."（CHAPTER EIGHT, The Founder-CEO's Hires versus the Investors' Hires, p. 213）
+3. "high-potential startups that relied relatively heavily on the founders' personal networks received valuations that were 37% higher than those received by startups that barely tapped the founders' networks."（CHAPTER EIGHT, The Founder-CEO's Hires versus the Investors' Hires, p. 213）
+   中译：相对高度依赖创始人个人人脉招聘的高潜创业公司，估值比几乎不动用创始人人脉的公司高 37%。
 
-> R4. "Investors are a source of 26% of all CFO hires, a far higher percentage than for any other non-CEO position."（CHAPTER EIGHT, The Founder-CEO's Hires versus the Investors' Hires, p. 213）
+4. "Investors are a source of 26% of all CFO hires, a far higher percentage than for any other non-CEO position."（CHAPTER EIGHT, The Founder-CEO's Hires versus the Investors' Hires, p. 213）
+   中译：投资人是全部 CFO 招聘中 26% 的来源，远高于其他任何非 CEO 岗位。
 
-> R5. "If a startup has a COO, it's a red flag: Either the COO doesn't belong or the CEO doesn't."（CHAPTER EIGHT, When to Create New Positions?, pp. 218–219，书中引猎头 Bill Holodnak 的观点；作者补充这是 broad brush）
+5. "If a startup has a COO, it's a red flag: Either the COO doesn't belong or the CEO doesn't."（CHAPTER EIGHT, When to Create New Positions?, pp. 218~219，书中引猎头 Bill Holodnak 的观点；作者补充这是 broad brush）
+   中译：创业公司若设有 COO 往往是警示信号：要么 COO 多余，要么 CEO 不合适。
 
-> R6. "Early in the company's life, you don't have the ability to give them more salary, but titles are cheap to give out so you use that to make the package more attractive."（CHAPTER EIGHT, When Should I Upgrade Existing Positions?, p. 223，书中引 Masergy 创始人 Barry Nalls）
+6. "Early in the company's life, you don't have the ability to give them more salary, but titles are cheap to give out so you use that to make the package more attractive."（CHAPTER EIGHT, When Should I Upgrade Existing Positions?, p. 223，书中引 Masergy 创始人 Barry Nalls）
+   中译：公司早期你给不起更高薪水，但头衔很便宜，于是用头衔让方案更有吸引力。
 
-> R7. "It's like if you have a crank, he can crank, but he can't actually build the crank. Building something from nothing requires a different skill set."（CHAPTER EIGHT, Small-Company versus Big-Company Backgrounds: “He Can't Actually Build the Crank”, p. 228，书中引 Frank Addante）
+7. "It's like if you have a crank, he can crank, but he can't actually build the crank. Building something from nothing requires a different skill set."（CHAPTER EIGHT, Small-Company versus Big-Company Backgrounds: “He Can't Actually Build the Crank”, p. 228，书中引 Frank Addante）
+   中译：就像有了摇柄他能摇，但造不出摇柄；从零搭建需要完全不同的技能组合。
 
-> R8. "In the end, five of our original twenty moved into radically different positions at some point."（CHAPTER EIGHT, Generalists versus Specialists: Option Value versus Depth, p. 225，书中引 FeedBurner 创始人 Dick Costolo）
+8. "In the end, five of our original twenty moved into radically different positions at some point."（CHAPTER EIGHT, Generalists versus Specialists: Option Value versus Depth, p. 225，书中引 FeedBurner 创始人 Dick Costolo）
+   中译：最终我们最初 20 名员工里有 5 人在不同阶段转到了完全不同的岗位。
 
-> R9. "The worst problem with a bad hire is that they get into the organization, they become friends with people, and then it's, 'Why are you firing my friend?'"（CHAPTER EIGHT, Closing Remarks, p. 247，书中引 Dick Costolo）
+9. "The worst problem with a bad hire is that they get into the organization, they become friends with people, and then it's, 'Why are you firing my friend?'"（CHAPTER EIGHT, Closing Remarks, p. 247，书中引 Dick Costolo）
+   中译：招错人最糟的问题在于，他们进公司后和大家交了朋友，之后就变成“你为什么要开除我朋友？”。
 
-> R10. "A salesperson will leave if he's not doing a good job and therefore not getting paid what he wants."（CHAPTER EIGHT, Closing Remarks, p. 248，书中引 Dick Costolo）
+10. "A salesperson will leave if he's not doing a good job and therefore not getting paid what he wants."（CHAPTER EIGHT, Closing Remarks, p. 248，书中引 Dick Costolo）
+    中译：销售如果做不好、拿不到想要的钱，会自己离开。
 ## I：核心解释
 
 1. **招聘不是孤立的“招人”，而是一套蓝图**。书里用 SPEC 研究说明：招聘来源（recruitment）、奖励（rewards）、控制方式（control）三者要相互配套，形成 coherent blueprint（一致的招聘蓝图）；只有 10.9% 的公司在这三个维度上全部偏离原蓝图，而这些公司失败的概率是坚持同一蓝图者的 2.3 倍（R1）。这不是说永远不能变，而是说变化要有意识、成组地调整；例如“commitment”蓝图偏向文化契合、低薪、非正式控制，而“bureaucracy”蓝图偏向经验/技能、较高薪、正式层级（p. 211）。一边讲使命和家庭文化，一边按成熟大公司的流程和薪酬预期管理，最容易错位。
@@ -77,7 +80,7 @@ output_schema:
 
 6. **头衔通胀会反噬升级**。早期现金少，头衔便宜，容易用“VP/总监”来补 package（R6）。但书里指出，早期 C 头衔或虚高头衔会让日后换人、降级、在其上再加一层变得困难；例如创始人 Barry Nalls 后来需要在早期 VP 之上再招“senior VP”，并提前告知对方未来可能会有外部老板（p. 224）。这不等于不给头衔，而是头衔要反映真实职责范围，并在招聘时把“未来可能加层/角色会变”讲清楚。
 
-7. **升级换人是常态，但决策要基于角色与证据**。随着公司成长，岗位要求会从“自己做”变成“招人、带团队、设计流程”；有些早期员工能完成 player → coach 的转变，有些不能。书中建议按正常业务标准升级，但也提醒小团队冲击、忠诚与知识/关系保留、头衔通胀和同事情绪都是真实成本（pp. 222–224）。坏 hire 最麻烦的是进入组织、交到朋友后，开除会引发“为什么开我朋友？”（R9）；亲友 hires 还会有更低的“敢谈”概率和更高的关系损失。不要因为怕冲突而拖，也不要在没有清晰标准与证据时草率处理。
+7. **升级换人是常态，但决策要基于角色与证据**。随着公司成长，岗位要求会从“自己做”变成“招人、带团队、设计流程”；有些早期员工能完成 player → coach 的转变，有些不能。原书做法是按正常业务标准升级，但也提醒小团队冲击、忠诚与知识/关系保留、头衔通胀和同事情绪都是真实成本（pp. 222–224）。坏 hire 最麻烦的是进入组织、交到朋友后，开除会引发“为什么开我朋友？”（R9）；亲友 hires 还会有更低的“敢谈”概率和更高的关系损失。不要因为怕冲突而拖，也不要在没有清晰标准与证据时草率处理。
 
 8. **奖励结构能对齐角色，也能“筛人”**。创业公司现金少，常用股权补；不同角色对风险/现金的偏好不同。书中数据显示，非创始销售 VP 的奖金平均约占其薪资的 49%，而工程师更依赖稳定月薪；Dick Costolo 说，销售如果做不好、拿不到想要的钱，会自己离开（R10），形成一种 self-selection。反过来，给工程团队套高变动销售提成，或给销售只发固定工资，都会错配。现金与股权是“跷跷板”：高薪常对应低股权；有些公司让候选人自己选组合，并把后果讲清楚（pp. 236、244–245）。早期期权池通常更大（约 20%），随融资轮次下降（p. 241）；vesting 也是激励设计的一部分，不能只当模板。
 
@@ -107,7 +110,7 @@ output_schema:
 
 ## E：执行步骤
 
-🛑 **STOP — 先向用户确认再进入结论**：确认（1）当前阶段或问题焦点，（2）已知事实与待确认项，（3）用户想得到的决定/选项边界。关键事实缺失时只列 `[待确认]` 与可验证动作，不编造事实、不替用户拍板。
+🛑 **STOP — 先向用户确认再进入结论**：确认（1）当前阶段或问题焦点，（2）已知事实与待确认项，（3）用户想得到的决定/选项边界。关键事实缺失时只列 `[待确认]` 与可验证动作，不编造事实、不替用户拍板 hire/fire。完整蓝图审计表与岗位记分卡工作纸见 [references/founder-hiring-dilemmas.md](references/founder-hiring-dilemmas.md)。
 
 **输入→输出表**：
 
@@ -119,42 +122,41 @@ output_schema:
 | 4 设计奖励、头衔与层级 | 现金/股权预算、市场数据、角色风险、阶段 | 现金-股权-奖金组合；头衔与汇报线；期权池/vesting 问题清单 |
 | 5 入职期望与升级预案 | 记分卡、未来 12–24 个月能力变化、现有人员表现 | 30/60/90 与半年目标；升级/换人触发条件；熟人退出与法律/HR 转介 |
 
-1. **定位阶段与真实瓶颈**：复述用户当前人数、融资/收入、团队和问题；判断是“缺一个能做的人”“缺一个能搭体系的人”“缺一个能带团队的人”，还是组织结构已经需要升级。看该职能的不确定性，不只看总人数。
-   - 输出：阶段 + 瓶颈假设 + 需要验证的 2–3 个事实（例如是否真的没有销售流程、是否真的需要全职 CFO）。
-   - 🔴 **CHECKPOINT**：用户只给“6 个人/大厂总监”这类信号时，先问清岗位要解决的具体问题；不要把“人少”自动等同于“需要经理”。
-   - **如果用户坚持“请个大厂总监来管”失败 → 先试“player-coach”或小范围顾问**：让候选人先做 2–4 周真实任务/诊断，看其是否愿意且能够亲手产出、在模糊中定优先级；若仍要招，明确支持资源、汇报线和退出机制。
-   - **如果关键事实不足失败 → 标 `[待确认]` 并用阶段标记推进**：以融资轮次、收入、该职能是否已标准化、当前团队能力缺口为临时判断依据，不编造用户数据。
+1. **定位阶段与真实瓶颈**　输入：融资轮次、收入、人数、该职能不确定性、当前招聘蓝图、现有团队 → 输出：阶段判断 + 瓶颈假设（缺执行/缺体系/缺管理/角色错配）+ 待核 2–3 项事实。
+   先复述用户当前处境，依据 R1（招聘-奖励-控制蓝图一致性）检查当前安排是否互相矛盾，按职能不确定性而非仅按总人数定位真实瓶颈。
+   - 🔴 **CHECKPOINT**：用户只给“6 个人/大厂总监”这类信号时，先问清岗位要解决的具体问题；不把“人少”自动等同于“需要经理”。
+   - **如果用户坚持“请个大厂总监来管” → 先试“player-coach”或小范围顾问**：让候选人先做 2–4 周真实任务/诊断，核验其是否愿意且能亲手产出；若仍要招，写清支持资源、汇报线和退出机制。
+   - **如果关键事实不足 → 标 `[待确认]` 并用阶段标记推进**：以融资轮次、收入、该职能标准化程度与团队缺口为临时判断依据。
 
-2. **定岗位与人才画像**：先决定是否需要新设岗位/升级现有岗位，再决定通才 vs 专才、大厂 vs 创业背景。把“结果记分卡”写出来；区分“现在必须有的能力”和“可以入职后补的”。
-   - 输出：岗位/升级建议；通才/专才/背景建议；记分卡（结果、能力、阶段适应行为）；如果暂时不需要设岗，给出替代方案（顾问、外包、内部培养、先招个人贡献者）。
-   - 🔴 **CHECKPOINT**：用户想设 COO/请大厂经理时，引 R5 的 broad-brush 警告与 R7：先问“这个岗位解决什么 CEO 解决不了的问题？”、“早期是否需要每个人都能亲手做？”；若答案是“职位好听/没人管人”，暂缓。
-   - **如果用户想早期就找只管理不产出的人失败 → 改为找能亲手做的 player-coach**：明确他自己也要有可交付结果；评估“从 0 搭建/无支持产出”的证据；若公司需要的是成熟体系，考虑顾问/外部服务先补。
-   - **如果候选人是大厂背景但缺乏创业证据失败 → 加工作样本/情景测试**：给一个真实但脱敏的问题（如 30 天销售计划、从 0 搭报表、首个客户访谈），看其假设、行动速度、是否愿意做细节；背景不是否决项，但要用行为证据定价。
+2. **定岗位与人才画像**　输入：未来 6–12 个月要达成的 3–5 个结果、职责范围、不确定性 → 输出：设岗/升级方案 + 通才/专才/大厂背景适配判断 + 结果记分卡（或顾问/外包/内部培养替代方案）。
+   依据 R5（COO 警示）、R7（会摇柄 vs 会造摇柄）、R8（早期通才转向率），先定是否需要新设/升级岗位，再写结果记分卡，区分“现在必须有”和“入职后可补”。
+   - 🔴 **CHECKPOINT**：用户想设 COO/请大厂经理时，引 R5 的 broad-brush 警告与 R7：先问“这个岗位解决什么 CEO 解决不了的问题？”、“早期是否需要人人亲手产出？”；若答案是“头衔好听/没人管人”，暂缓。
+   - **如果用户想早期招纯管理者 → 改为找能亲手做的 player-coach**：明确其个人可交付结果与从 0 搭建证据。
+   - **如果候选人是大厂背景但缺乏创业证据 → 加工作样本/情景测试**：给脱敏真实问题（30 天销售计划/从 0 搭报表/客户访谈），用行为证据定价。
 
-3. **选来源与评估**：决定创始人网络、投资人网络、其他高管推荐、猎头/外部渠道的组合；用记分卡结构面试，看具体行为与结果，避免只凭“聊得来”或履历。
-   - 输出：寻访渠道与优先级；面试/工作样本计划；每位候选人的强项、风险与待验证点；来源多样性检查。
-   - 🔴 **CHECKPOINT**：创始人网络是唯一来源时，安排至少一个外部渠道/外部候选人做对照；对投资人推荐的 CFO/高管，追问其与投资人的关系、汇报与决策边界。
-   - **如果熟人候选人与其他候选人难比较失败 → 全员用同一份记分卡和工作样本**：不由“我了解他”替代证据；熟人也要做同样的案例/工作样本，且明确未来汇报线和退出机制。
-   - **如果招的是销售岗位失败 → 先确认是“个人贡献者”还是“搭体系的 VP”**：看是否需要自己带客户、设 quota、搭流程、招团队；按这个区别写记分卡和薪酬，不要用同一个 VP 模板套两种人。
-   - **如果投资人来源候选人可能更对齐投资人失败 → 事前写清治理**：明确汇报线、董事会/投资人沟通规则、决策权限与利益冲突处理；请候选人正面回答“CEO 与投资人冲突时你怎么做”。
+3. **选来源与评估**　输入：候选人来源渠道、工作样本、面试与背调信息 → 输出：多渠道寻访计划 + 结构化评估表 + 候选人风险与待验证点。
+   依据 R2–R4（创始 CEO 占 49% 来源、人脉依赖估值溢价、投资人占 CFO 来源 26%），平衡创始人网络与外部/投资人渠道，并用同一份记分卡评估。
+   - 🔴 **CHECKPOINT**：创始人网络是唯一来源时，安排至少一个外部渠道/候选人做对照；对投资人推荐的 CFO/高管（R4），追问其与投资人的关系、汇报与决策边界。
+   - **如果熟人候选人与其他候选人难比较 → 全员用同一份记分卡和工作样本**：熟人同样做工作样本，事前写清汇报线和退出机制。
+   - **如果投资人来源候选人可能更对齐投资人 → 事前写清治理**：明确汇报线、董事会沟通规则与利益冲突处理。
 
-4. **设计奖励、头衔与层级**：把角色、阶段与蓝图对齐。销售偏变动奖金，工程偏稳定现金；现金与股权做跷跷板；头衔反映真实范围；早期期权池留够；vesting 与预期贡献周期匹配。
-   - 输出：现金/股权/奖金组合及理由；头衔与汇报线；未来加层/升级沟通话术；期权池与 vesting 需律师/税师确认的清单。
+4. **设计奖励、头衔与层级**　输入：现金/股权预算、市场数据、角色风险、公司阶段 → 输出：现金-股权-奖金组合 + 头衔与汇报线 + 期权池/vesting 专业审阅清单。
+   依据 R6（头衔通胀代价）与 R10（销售高变动奖金自筛机制），把奖励结构与角色对齐：销售偏变动、工程偏稳定现金，头衔反映真实范围，提前沟通未来加层可能。
    - 🔴 **CHECKPOINT**：用户想用虚高头衔补低薪时，引 R6 与头衔通胀后果：头衔便宜但会挡升级；把预算、职责范围、成长机会和股权放在台面上谈。
-   - **如果现金流紧、只能给低薪失败 → 用非头衔的 package 组合**：明确股权/期权、成长与职责范围、灵活的现金-股权交换；把“未来可能需要更资深的人在你之上”提前说明，不用假 VP 头衔。
-   - **如果销售/工程奖励结构错配失败 → 按角色重设**：销售看 quota 与可归因奖金，工程看稳定现金与团队/产品目标；不要给工程套高变动销售提成，也不要让销售只拿固定工资。检查基本现金是否足以覆盖生活，避免“奖励自筛”变成只筛掉能活下来的人。
-   - **如果早期发出去的头衔挡路失败 → 设计“加层”而不是羞辱性降级**：提前沟通、明确新任上级的职责与候选人的新范围；必要时用角色重塑/内部转岗；具体合同与劳动法问题交律师。
+   - **如果现金流紧只能给低薪 → 用非头衔 package 组合**：明确股权/期权、成长与职责范围、现金-股权交换，不用假 VP 头衔。
+   - **如果早期头衔已挡路 → 设计“加层”而非羞辱性降级**：提前沟通新上级职责与原人新范围，劳动合同变更交律师。
 
-5. **入职期望与升级预案**：把记分卡变成 30/60/90 天和半年目标；提前讨论 12–24 个月后岗位可能需要什么变化；对熟人 hires 写清期望与退出机制；出现绩效问题时先分类再行动。
-   - 输出：入职 30/60/90 计划；半年/年度复盘节点；升级/换人触发条件；熟人退出条款问题清单；何时转律师/HR。
-   - 🔴 **CHECKPOINT**：用户问“该不该直接开除这个老朋友”时，只给分类框架（能力/角色/意愿）、证据要求和选项，不替用户做决定；正式解雇程序转律师/HR。
-   - **如果老朋友明显跟不上、用户张不开嘴失败 → 先做一次基于结果的绩效复盘**：用记分卡列具体结果、差距与影响，听对方解释；给清晰改进目标/期限与支持；若角色错配，评估转岗；若确认无法胜任，再按公司流程与法律意见处理。
-   - **如果早期 hire 的岗位要求已升级失败 → 先判断是“升格”还是“换人”**：给培训/影子期/外部支持的机会，同时评估是否有人能承担下一阶段；若必须引入更资深者，提前沟通加层和交接，不突袭。
-   - **如果朋友/亲属 hires 出现绩效问题失败 → 把关系与绩效分开**：使用同一套绩效标准与记录，不在私下“给面子”拖延；请一位不直接卷入关系的管理者参与；需要关系修复/预案时转 `founder-friends-family`。
+5. **入职期望与升级预案**　输入：记分卡、未来 12–24 个月能力变化、现有人员表现 → 输出：30/60/90 与半年目标 + 升级/换人触发条件 + 熟人退出与法律/HR 转介清单。
+   依据 R9（招错人交友后更难处理），提前写清绩效与退出标准；出现绩效问题先分三类（能力不足/角色错配/意愿不足），按证据推进。
+   - 🔴 **CHECKPOINT**：用户问“该不该直接开除这个老朋友”时，只给分类框架（能力/角色/意愿）、证据要求和选项，不替用户下开除令；正式解雇程序转律师/HR。
+   - **如果老朋友明显跟不上、用户张不开嘴 → 先做基于记分卡的绩效复盘**：列具体结果差距与影响，给改进期限或评估转岗；确认无法胜任则按公司流程与法律意见处理。
+   - **如果朋友/亲属 hires 出现绩效问题 → 把关系与绩效分开**：用同一套标准，请非直接关系管理者参与；关系修复路由 `founder-friends-family`。
 
-## B：失败模式与边界
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
-| 失败模式 | 典型表现 | 退回动作 |
+## B：边界与失败模式
+
+| 失败模式 | 长什么样 | 怎么退回去 |
 |---|---|---|
 | 只看人数，不看阶段/职能不确定性 | “6 个人就该请总监”“融资了就该有 CFO” | 看融资轮次、收入、结构杠杆、该职能是否标准化；先定位真实瓶颈。 |
 | 从别的公司抄蓝图 | “大厂都这么设，我们也设 COO/VP” | 审计招聘-奖励-控制三列是否一致；要变就成组、成阶段地变（R1）。 |
@@ -169,11 +171,11 @@ output_schema:
 | 术语不解释或堆砌 | blueprint、option value、title inflation 连发，用户听不懂 | 保留术语，第一次出现加白话解释；不要删概念。 |
 
 **如果 X 失败 → Y**：
-- 如果用户只想听“招/不招”一个答案 → 给阶段判断 + 2–3 个选项 + 各自代价；不替他拍板。
-- 如果用户要用头衔抢人 → 说明头衔通胀的后续成本，改用职责、成长、股权/现金组合。
-- 如果“大厂高管”短期不出结果 → 先看是否角色错配/缺支持；给工作样本、明确产出与期限，再决定留/换。
-- 如果老朋友绩效不达标 → 先做基于记分卡的复盘与改进期限/转岗评估；解雇程序转律师/HR。
-- 如果涉及投资人推荐/治理冲突 → 把汇报线、决策权、利益冲突摆到台面；必要时请董事/律师参与。
+- **如果用户只想听“招/不招/开/不开”的拍板结论** → 给阶段判断 + 2–3 个选项与各自代价，不替用户拍板 hire/fire。
+- **如果关键阶段或绩效事实缺失** → 标 `[待确认]`，先补融资轮次、该职能不确定性或记分卡结果差距再判断。
+- **如果问题实际属于创始团队角色/CEO 继任、股权分配或亲友关系修复** → 路由 `founder-role-dilemmas`、`founder-ceo-succession`、`founder-equity-splits` 或 `founder-friends-family`。
+- **如果引文或书中统计核验未命中** → 回查 `sources/founders-dilemmas.txt` 与 [references/founder-hiring-dilemmas.md](references/founder-hiring-dilemmas.md)，删改未核表述。
+- **如果涉及正式解雇程序、劳动仲裁、竞业、违法/歧视或期权税务** → 立即触发专业分流，交律师、HR 与税师处理。
 
 **边界规则**：
 1. 给阶段框架、岗位标准、证据与方案；不替用户决定具体 hire/fire。
@@ -198,7 +200,7 @@ output_schema:
 4. **升级对话演练**：假设一位早期员工半年后跟不上，用 15 分钟练习“事实/结果 → 影响 → 期望 → 支持/期限 → 下一步”；同时准备“角色错配转岗”与“退出”两套选项及代价。
 5. **蓝图一致性检查**：写下公司当前的招聘来源、奖励、控制方式；圈出矛盾（如“要使命驱动”但只谈大厂级薪酬和流程），提出一组最小改动。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
 1. **“6 个人，请个大厂总监来管，肯定更专业。”** → 先看是不是有工作可管、是否需要每个人亲手做；用 R7 的“会摇柄/造摇柄”测试，可能先招 player-coach。
 2. **“给不了高薪就给他一个 VP 头衔。”** → 头衔通胀会在升级/加层时挡路（R6）；提前说清未来层级，用职责、成长、股权/现金组合谈。
