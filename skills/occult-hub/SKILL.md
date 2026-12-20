@@ -18,7 +18,7 @@ output_schema:
 
 ## 触发条件
 
-⛔ **硬闸门（先看这条）**：只在用户显式要「Picatrix、占星魔法、行星护符、魔法方阵、阿格里帕、Agrippa、Three Books of Occult Philosophy」时进入；术语问句算显式。泛化词（魔法、仪式、占星、星座、神秘学）单独出现不算；闸门没过整行不显示。；闸门没过整行不显示，连「本轮不激活」都不写。
+⛔ **硬闸门（先看这条）**：只在用户显式要「西方秘学、Picatrix、占星魔法、行星护符、魔法方阵、阿格里帕、Agrippa、Three Books of Occult Philosophy」时进入；术语问句算显式。泛化词（魔法、仪式、占星、星座、神秘学）单独出现不算；闸门没过整行不显示。
 
 **应该触发**：
 - 用户显式点名西方秘学并问总览/怎么读/某主题该走哪一支。
@@ -90,7 +90,7 @@ output_schema:
 | 4 路由 | 主题与用户说法 | 1–2 个子 skill |
 | 5 收口 | 子 skill 条件 | 文本答案/版本边界/不承诺 |
 
-1. **过闸门**：检查用户是否显式点名 Picatrix/占星魔法/行星护符/魔法方阵/阿格里帕/Agrippa/Three Books of Occult Philosophy；没有 → 整行不显示。
+1. **过闸门**：检查用户是否显式点名 西方秘学/Picatrix/占星魔法/行星护符/魔法方阵/阿格里帕/Agrippa/Three Books of Occult Philosophy；没有 → 整行不显示。
    🔴 **CHECKPOINT**：泛化词单独出现不激活。
 
 2. **先分文本题/择时题**：纯篇目、术语、概念 → 走第 3–4 步；涉及择时或行星时刻 → 才核对时间、地点、排盘条件，缺项只列缺，不硬起盘。
@@ -98,7 +98,36 @@ output_schema:
 
 3. **按问题选入口原句**：问「魔法是什么」用 R1/R2（定义、理论/实践二分）；问「择时即护符/言语魔法」用 R6；问「三书分工」用 R3（自然/天界/仪式三书）；问「护符原理」用 R4/R5（天界形相、择时、相似物激活、天地两向）；问「护符定义/构成」用 R7。问「魔法是否迷信/科学地位」用 R8；问「四卷结构」用 R9；问「Book II–IV内容」用 R10；问「护符为活体」用 R11；问「魔法的获得/技艺二分」用 R13；问「第二卷天界图像」用 R14；问「第三卷行星与三子」用 R15；问「第四卷库尔德/纳巴泰/阿比西尼亚魔法与机械巧技」用 R16；问「智慧的定义」用 R17；问「第一因/智慧实在」用 R18；问「智慧作为宗教义务/德性」用 R19；问「智慧作为神与世界之中介」用 R20；问「创造的目的/认知与崇拜」用 R21；问「智慧三本质/三治理力」用 R22；问「众多原因上行至第一因」用 R23；问「第一因非身体/唯一/第一真理」用 R24。入口层只给总纲，具体条件交子 skill。
 
-4. **路由**：按主题表选 1–2 个 `occult-*`；给子 skill 的 R 原句、卷次与版本边界。Picatrix 用 Source Library AI 英译 v1.0.0（未经审校），Agrippa 用 1651 OCR 文本，重要处回页图核。
+4. **路由**：按下表选 1–2 个 `occult-*`；给子 skill 的 R 原句、卷次与版本边界。Picatrix 用 Source Library AI 英译 v1.0.0（未经审校），Agrippa 用 1651 OCR 文本，重要处回页图核。
+
+
+**主题→子 skill 路由表**：
+| 主题 | 子 skill |
+|---|---|
+| 魔法定义/智慧与第一因 | `occult-picatrix-wisdom-magic` |
+| 人世/大宇宙对应 | `occult-picatrix-human-macrocosm` |
+| 护符总论/构成 | `occult-picatrix-talismans` |
+| 类别与星辰 | `occult-picatrix-categories-stars` |
+| 国家与物性 | `occult-picatrix-nations-properties` |
+| 复合操作 | `occult-picatrix-operations` |
+| 行星精灵 | `occult-picatrix-planetary-spirits` |
+| 行星宝石 | `occult-picatrix-planetary-stones` |
+| 祷告/祝文 | `occult-picatrix-prayers` |
+| 科学图像/护符原理 | `occult-picatrix-science-images` |
+| 月之精灵 | `occult-picatrix-spirits-moon` |
+| 物质/材料 | `occult-picatrix-substances` |
+| 护符比例 | `occult-picatrix-talisman-proportions` |
+| 黄道十二面 | `occult-picatrix-zodiac-faces` |
+| Agrippa 边界/宗派 | `occult-agrippa-boundaries` |
+| 天界操作 | `occult-agrippa-celestial-operations` |
+| 对应体系 | `occult-agrippa-correspondences` |
+| 神名/数字 | `occult-agrippa-divine-names`、`occult-agrippa-numbers` |
+| 元素/行星德性 | `occult-agrippa-elements`、`occult-agrippa-planetary-virtues` |
+| 图像/护符 | `occult-agrippa-images` |
+| 魔法基础/仪式 | `occult-agrippa-magic-foundations`、`occult-agrippa-rites` |
+| 音乐/占星 | `occult-agrippa-music-astrology` |
+| 神秘德性/宗教 | `occult-agrippa-occult-virtues`、`occult-agrippa-religion` |
+| 精灵/方阵 | `occult-agrippa-spirits`、`occult-agrippa-squares` |
 
 5. **收口**：文本题给定义/条件/卷次 + 版本边界；涉及现实行动时只给核对项，不作择时、制作护符或超自然承诺。
 
