@@ -67,6 +67,8 @@ output_schema:
 35. cepted : for let us fuppofe a Letter is fent or delivered unto me, wherein I am defired to refolve fome doubts j perhaps I receive the Letter into my hands at three of clock in any day of the week, but in regard of fome occafions, doe not read it untill four or five hours after; that very hour and minute of hour when I,break it open, and perceive the intention oftht Querent* is the time to which I ought to erect my Figure, and-from thence to draw mine Attrologicall Judgment: This way and man¬ ner have I pradifed, and found fucceffe aniwerable: And（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 36. and after it a Table of Houfes for the latitude of 52. degrees, which will ferve in a manner, all the Kingdome of England on this fide Newark^ upon 7>e«f, without fenfible errour ; and this（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
+**R 范围说明**：R1–R23 为黄道/七政/宫位/相位基础定义；R24–R34 为十二宫主题索引（各宫详读对应宫位 skill，不把索引当完整宫位判断）；R23 与 R8 是合相的两种表述，引用时择一并注明编号。
+
 ## I：核心解释
 
 1. 本 skill 只读《Christian Astrology》中「基础：黄道十二宫、七政、宫位与相位」所管的主题：星座、行星、宫位、相位与基础判断语言。
