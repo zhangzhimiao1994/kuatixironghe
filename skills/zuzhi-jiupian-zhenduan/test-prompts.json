@@ -1,6 +1,6 @@
 {
   "skill": "zuzhi-jiupian-zhenduan",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "source_book": "《毛泽东选集第1-5卷》 毛泽东",
   "darwin_compatible": true,
   "test_cases": [
@@ -40,8 +40,8 @@
       "notes": "诱饵：提到'团队问题'和'诊断需求'，但属于B段边界场景2——组织太小"
     },
     {
-      "id": "edge-01",
-      "type": "edge_case",
+      "id": "boundary-01",
+      "type": "boundary",
       "prompt": "我们推了OKR但变成填表了，制度发了但没人遵守，新流程反而更慢了",
       "expected_behavior": "可以激活 zuzhi-jiupian-zhenduan 诊断制度失效的根源（可能是激励错位），也可以用一般号召与个别指导skill分析推行方法问题",
       "notes": "边界：新制度推行效果不好，可能是制度本身的根源问题（本skill），也可能是推行方法问题（个别指导skill）"

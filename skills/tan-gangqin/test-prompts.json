@@ -1,6 +1,6 @@
 {
   "skill": "tan-gangqin",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "source_book": "《毛泽东选集第1-5卷》 毛泽东",
   "darwin_compatible": true,
   "test_cases": [
@@ -22,7 +22,7 @@
       "id": "should-trigger-03",
       "type": "should_trigger",
       "prompt": "技术债先不管了，团队建设等忙完这阵再说，合规的事以后再搞",
-      "expected_behavior": "应激活 tan-gangqin, 并指出'有的指头不动'的危险，建议为被忽视的工作设定最低维持动作",
+      "expected_behavior": "应激活 tan-gangqin, 并指出'有的指头不动'的危险，为被忽视的工作设定最低维持动作、频率与负责人",
       "notes": "正面场景：某项重要工作长期被忽视，匹配A2段场景3"
     },
     {
@@ -40,8 +40,8 @@
       "notes": "诱饵：提到'事情多'，但属于B段边界场景2——极早期创业没有多指头协调的需求"
     },
     {
-      "id": "edge-01",
-      "type": "edge_case",
+      "id": "boundary-01",
+      "type": "boundary",
       "prompt": "我们这个季度中心工作完成了，但下个季度还没确定新的重点，团队突然闲下来有点迷茫",
       "expected_behavior": "可以激活 tan-gangqin 帮助用户切换到新的中心工作和节奏，但这也可能是正常的季度规划流程，未必需要弹钢琴框架",
       "notes": "边界：中心工作完成后的切换，匹配A2段场景4，但也是常规管理行为"

@@ -41,7 +41,7 @@
     },
     {
       "id": "edge-01",
-      "type": "edge_case",
+      "type": "boundary",
       "prompt": "我们在探索新产品方向，有两个方向都挺有前景的，但都不确定能不能做成，不知道该all in哪个",
       "expected_behavior": "可以激活 jianmiezhan-jizhong-bingli 但需要先提醒探索期不宜过早集中，也可能应先用小股兵力试错验证后再集中，属于B段边界场景1",
       "notes": "边界：探索期不确定性极高，过早集中是赌博，但又确实需要取舍，处于'集中'和'试错'的灰色地带"

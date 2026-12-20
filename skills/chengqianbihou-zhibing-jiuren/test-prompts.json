@@ -1,6 +1,6 @@
 {
   "skill": "chengqianbihou-zhibing-jiuren",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "source_book": "《毛泽东选集第1-5卷》 毛泽东",
   "darwin_compatible": true,
   "test_cases": [
@@ -40,8 +40,8 @@
       "notes": "诱饵：提到'犯错'和'改进'，但已多次尝试且被拒绝，不适用治病救人"
     },
     {
-      "id": "edge-01",
-      "type": "edge_case",
+      "id": "boundary-01",
+      "type": "boundary",
       "prompt": "团队里大家表面上都做得不错，有什么问题私下说，不愿意当面指出问题怕让人难堪",
       "expected_behavior": "可以激活 chengqianbihou-zhibing-jiuren 帮助建立'不讲情面地揭发问题'的文化，但也可能更需要组织纠偏诊断模型来系统解决团队文化问题",
       "notes": "边界：表面和谐但不指出问题，是自由主义倾向，两个skill都可适用"

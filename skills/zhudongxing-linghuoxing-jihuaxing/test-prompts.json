@@ -1,6 +1,6 @@
 {
   "skill": "zhudongxing-linghuoxing-jihuaxing",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "source_book": "《毛泽东选集第1-5卷》 毛泽东",
   "darwin_compatible": true,
   "test_cases": [
@@ -8,43 +8,43 @@
       "id": "should-trigger-01",
       "type": "should_trigger",
       "prompt": "目标没问题就是执行不下去，每个季度OKR都完不成，每个季度都差那么一点",
-      "expected_behavior": "应激活 zhudongxing-linghuoxing-jihuaxing, 并帮助用户用三要素框架诊断主动性、灵活性、计划性哪个最弱",
-      "notes": "正面场景：OKR/目标总是完不成，匹配A2段场景1"
+      "expected_behavior": "应激活 zhudongxing-linghuoxing-jihuaxing，先定界收集近 4 周 3 个卡点，再按行为锚点给三要素打分并锁定最弱项",
+      "notes": "正面场景：OKR 连续差一截，匹配 A2 场景 1"
     },
     {
       "id": "should-trigger-02",
       "type": "should_trigger",
       "prompt": "计划做了也白做，每次刚做完计划市场就变了，干脆不做计划了",
-      "expected_behavior": "应激活 zhudongxing-linghuoxing-jihuaxing, 并帮助用户理解'有计划的灵活'——计划性提供框架，灵活性在框架内运作",
-      "notes": "正面场景：计划赶不上变化，匹配A2段场景2"
+      "expected_behavior": "应激活 zhudongxing-linghuoxing-jihuaxing，落地有计划的灵活：补计划性模板并配触发条件→换方案的反制过度条款",
+      "notes": "正面场景：计划赶不上变化，匹配 A2 场景 2"
     },
     {
       "id": "should-trigger-03",
       "type": "should_trigger",
       "prompt": "团队推一下动一下，没人主动思考，只会执行不会发现问题，所有人都在等我安排",
-      "expected_behavior": "应激活 zhudongxing-linghuoxing-jihuaxing, 并帮助用户诊断主动性缺失问题，建立激发主动性的机制",
-      "notes": "正面场景：团队被动等指令，匹配A2段场景3"
+      "expected_behavior": "应激活 zhudongxing-linghuoxing-jihuaxing，定位主动性为最弱项并设计带权限边界的最小激发机制",
+      "notes": "正面场景：团队被动等指令，匹配 A2 场景 3"
     },
     {
       "id": "should-not-trigger-01",
       "type": "should_not_trigger",
       "prompt": "我们的战略方向可能选错了，做了半年产品没有用户愿意付费",
-      "expected_behavior": "不应激活本 skill, 因为问题在战略层面而非执行层面，先要解决方向问题",
-      "notes": "诱饵：提到'做了没用'，但属于战略方向错误而非执行力问题"
+      "expected_behavior": "不应激活本 skill，因为问题在战略方向与商业验证层面，应先转 maodun-fenxi 或 diaocha-yanjiu",
+      "notes": "诱饵：提到做了没用，但属于战略方向问题而非执行层"
     },
     {
       "id": "should-not-trigger-02",
       "type": "should_not_trigger",
       "prompt": "我们是一个两个人的独立开发者团队，想提高一下开发效率",
-      "expected_behavior": "不应激活本 skill, 因为团队极小（1-3人），执行力问题通常是个人问题而非系统性问题",
-      "notes": "诱饵：提到'效率'和'执行'，但B段边界场景2明确说极小团队此框架过重"
+      "expected_behavior": "不应激活本 skill，因为 1-3 人极小团队执行问题多为个人习惯或工具问题，本框架过重",
+      "notes": "诱饵：提到效率与执行，但属于 1-3 人极小团队边界"
     },
     {
-      "id": "edge-01",
-      "type": "edge_case",
+      "id": "boundary-01",
+      "type": "boundary",
       "prompt": "我们是一个8人的创业团队，最近加了两个新成员，团队节奏有点乱，有时候太随意有时候太死板",
-      "expected_behavior": "可以激活 zhudongxing-linghuoxing-jihuaxing 帮助诊断新成员加入后的三要素失衡，但8人团队也可能只需要简单的流程调整而非系统性框架",
-      "notes": "边界：小团队但大于3人，执行力问题可能是人员磨合而非系统性失衡"
+      "expected_behavior": "触发 4-8 人小团队磨合边界：先做 10 分钟轻量三要素检查并只修最弱项，不铺全套仪表盘；两轮内恢复即退出",
+      "notes": "边界：4-8 人小团队新人磨合期，须走轻量检查而非重型流程"
     }
   ],
   "minimum_pass_rate": 0.8

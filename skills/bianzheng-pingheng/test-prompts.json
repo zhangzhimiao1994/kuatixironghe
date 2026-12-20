@@ -1,6 +1,6 @@
 {
   "skill": "bianzheng-pingheng",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "source_book": "《毛泽东选集第1-5卷》 毛泽东",
   "darwin_compatible": true,
   "test_cases": [
@@ -40,8 +40,8 @@
       "notes": "诱饵：提到'平衡'和'取舍'，但属于B段边界场景3——明确的零和博弈"
     },
     {
-      "id": "edge-01",
-      "type": "edge_case",
+      "id": "boundary-01",
+      "type": "boundary",
       "prompt": "我们在讨论要不要把一部分产品研发外包，既能降低成本又担心质量控制不住",
       "expected_behavior": "可以激活 bianzheng-pingheng 分析成本和质量的辩证关系，但也可能是简单的商业决策——需要评估外包的具体风险而非抽象的辩证分析",
       "notes": "边界：成本vs质量看似矛盾，但可能只是常规的商业权衡，未必需要完整的辩证平衡框架"
