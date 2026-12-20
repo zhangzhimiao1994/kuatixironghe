@@ -18,4 +18,4 @@ PENDING	ziwei-tianzhai-fude-fumu	8.5	7.8	7.7	8.2	7.8	7.4	7.6	8.3	8.2	78.82	79.62
 PENDING	ziwei-xingxing-fu	8.5	7.8	7.5	8.2	7.9	7.5	7.9	8.5	8.2	79.61	80.41	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z5 upgrade: xingxing R 3->16 across 形性赋, concrete B/selfcheck; d3/d5/d7/d8 raised
 PENDING	ziwei-xingyuan-xinfa	8.5	7.8	7.6	8.2	7.6	7.8	7.5	8.5	8.2	78.86	79.66	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z27 improvement: xingyuan full example; d5/d8 raised
 PENDING	ziwei-xiongdi-caibo	8.5	7.8	7.7	8.2	7.5	7.7	7.6	8.2	8.2	78.20	78.99	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z29 improvement: xiongdi per-palace R labels; d6/d7 raised
-PENDING	ziwei-zhuxing-wendalun	8.5	7.8	7.7	8.2	7.5	7.4	7.5	8.2	8.2	77.96	78.75	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z20 improvement: zhuxing-wendalun E3 star mapping + explicit if-then B; d3/d5/d7 raised
+PENDING	ziwei-zhuxing-wendalun	8.5	7.8	7.7	8.2	7.8	7.4	7.6	8.3	8.2	78.82	79.62	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z31 improvement: zhuxing-wendalun full sample; d5/d7/d8 raised
