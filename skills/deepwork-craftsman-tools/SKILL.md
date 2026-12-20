@@ -1,6 +1,6 @@
 ---
 name: deepwork-craftsman-tools
-description: 社交/工作工具的取舍（逐工具算账）。当用户说"我该不该卸载某个 App""我刷某个 App 停不下来但又觉得有用""社交媒体到底该不该用""我是不是离不开 XX"时使用。按你最重要的 2–3 项关键活动，给某个工具逐项打 +/0/－，用书里那套固定口径算总分并念出结论；若还犹豫就加一个 30 天退出实验。不劝人当卢德分子，也不做戒网式的道德评判。若被评的是退不掉的娱乐型站点、要的是"有质量的休闲替代"，走 deepwork-quality-leisure。
+description: 社交/工作工具的取舍（逐工具算账）。当用户说“我该不该卸载某个 App”“我刷某个 App 停不下来但又觉得有用”“社交媒体到底该不该用”“我是不是离不开 XX”时使用。按你最重要的 2–3 项关键活动，给某个工具逐项打 +/0/－，用书里那套固定口径算总分并念出结论；若还犹豫就加一个 30 天退出实验。不劝人当卢德分子，也不做戒网式的道德评判；若被评的是退不掉的娱乐型站点、要的是“有质量的休闲替代”，走 deepwork-quality-leisure。
 input_schema:
   required: [tool_name, life_goals, key_activities]
   optional: [domain, current_usage, quit_experiment_allowed]
@@ -11,152 +11,130 @@ output_schema:
 
 # 网络工具取舍：按关键活动逐项打分，念出留还是走
 
-**来源**：《Deep Work》Rule #3: Quit Social Media（工具取舍部分；子策略 *Don't Use the Internet to Entertain Yourself* 已拆出为 deepwork-quality-leisure） | 证据等级：firsthand
+**来源**：《Deep Work》Rule #3: Quit Social Media（工具取舍部分；子策略 *Don't Use the Internet to Entertain Yourself* 已拆出为 `deepwork-quality-leisure`）｜证据等级：firsthand｜**配套工作纸**：[references/deepwork-craftsman-tools.md](references/deepwork-craftsman-tools.md)
+
+R 节 10 条为英文原文直引，逐条回核 `sources/deep-work.txt`；等权折算分值标“（补充）”。
 
 ## 触发条件
 
 **应该触发**：
-- "我该不该卸载某个 App？"
-- "我刷某 App 停不下来，可又觉得里面有用。"
-- "社交媒体到底该不该用？我总怕错过什么。"
-- "我是不是离不开某个工具？"
-- "有人说不刷就落伍，可我一刷就半天。"
+- “我该不该卸载某个 App？”
+- “我刷某 App 停不下来，可又觉得里面有用。”
+- “社交媒体到底该不该用？我总怕错过什么。”
+- “我是不是离不开某个工具？”
+- “有人说不刷就落伍，可我一刷就半天。”
 
 **不应触发**：
-- 用户要选深度工作的排程方式（走 deepwork-depth-philosophy）
-- 用户要练专注时长（走 deepwork-embrace-boredom）
-- 用户要处理浅层工作太多、下班关不掉（走 deepwork-shallow-shutdown）
-- 用户要给退不掉的娱乐型站点（资讯/短视频）找有质量的休闲替代、或管理下班后被娱乐拉走（走 deepwork-quality-leisure）
-- 用户要戒断的是成瘾行为、或工具有工作硬性要求（如公司指定通讯工具）→ 前者指向专业帮助，后者不套用本 skill
+- 用户要选深度工作的排程方式 → `deepwork-depth-philosophy`
+- 用户要练专注时长 → `deepwork-embrace-boredom`
+- 用户要处理浅层工作太多、下班关不掉 → `deepwork-shallow-shutdown`
+- 用户要给退不掉的娱乐型站点（资讯/短视频）找有质量的休闲替代、或管理下班后被娱乐拉走 → `deepwork-quality-leisure`
+- 用户要戒断的是成瘾行为、或工具有工作硬性要求（如公司指定通讯工具）→ 前者指向专业帮助，后者不套用本 skill 的退出结论
 
 ## R：原文锚点
 
-> "The Any-Benefit Approach to Network Tool Selection: You're justified in using a network tool if you can identify any possible benefit to its use, or anything you might possibly miss out on if you don't use it."（Rule #3, *Quit Social Media*）（已据原文核）
-
-> "The Craftsman Approach to Tool Selection: Identify the core factors that determine success and happiness in your professional and personal life. Adopt a tool only if its positive impacts on these factors substantially outweigh its negative impacts."（Rule #3, *Quit Social Media*）（已据原文核）
-
-> "The Law of the Vital Few*: In many settings, 80 percent of a given effect is due to just 20 percent of the possible causes."（Rule #3, *Apply the Law of the Vital Few to Your Internet Habits*）（已据原文核）
-
-> "For each such tool, go through the key activities you identified and ask whether the use of the tool has a substantially positive impact, a substantially negative impact, or little impact on your regular and successful participation in the activity... Keep using this tool only if you concluded that it has substantial positive impacts and that these outweigh the negative impacts."（Rule #3, *Apply the Law of the Vital Few to Your Internet Habits*）（已据原文核）
+1. "The Any-Benefit Approach to Network Tool Selection: You’re justified in using a network tool if you can identify any possible benefit to its use, or anything you might possibly miss out on if you don’t use it."（Rule #3, *Quit Social Media*）
+2. "These services are engineered to be addictive —robbing time and attention from activities that more directly support your professional and personal goals (such as deep work)."（Rule #3, *Quit Social Media*）
+3. "The Craftsman Approach to Tool Selection: Identify the core factors that determine success and happiness in your professional and personal life. Adopt a tool only if its positive impacts on these factors substantially outweigh its negative impacts."（Rule #3, *Quit Social Media*）
+4. "The Law of the Vital Few * : In many settings, 80 percent of a given effect is due to just 20 percent of the possible causes."（Rule #3, *Apply the Law of the Vital Few to Your Internet Habits*）
+5. "all activities, regardless of their importance, consume your same limited store of time and attention. If you service low- impact activities, therefore, you’re taking away time you could be spending on higher- impact activities. It’s a zero-sum game."（Rule #3, *Apply the Law of the Vital Few to Your Internet Habits*）
+6. "For each such tool, go through the key activities you identified and ask whether the use of the tool has a substantially positive impact , a substantially negative impact , or little impact on your regular and successful participation in the activity."（Rule #3, *Apply the Law of the Vital Few to Your Internet Habits*）
+7. "Keep using this tool only if you concluded that it has substantial positive impacts and that these outweigh the negative impacts."（Rule #3, *Apply the Law of the Vital Few to Your Internet Habits*）
+8. "Would the last thirty days have been notably better if I had been able to use this service?"（Rule #3, *Quit Social Media*）
+9. "Did people care that I wasn’t using this service?"（Rule #3, *Quit Social Media*）
+10. "If your answer is “no” to both questions, quit the service permanently. If your answer was a clear “yes,” then return to using the service."（Rule #3, *Quit Social Media*）
 
 ## I：核心解释
 
-1. **默认的决策方式是"any-benefit"**：只要能想到一个好处，或"万一错过什么"，就把它留下了。书里说这种口径忽略了工具的**全部负面**——而这些工具是"engineered to be addictive"，会从你的时间与注意力里偷走深度工作。
-2. **换成"craftsman"口径**：先定你职业与个人生活里真正决定成败幸福的核心因素，工具只有在这些因素上"substantially outweigh"负面时才采用。书里类比摘樱桃的农民 Pritchard——他不会因为"捆草机有好处"就买，而是先定"土壤肥力是我的基线"，再算机会成本。
-3. **用二八律把关键活动压到 2–3 项**：每个目标下只保留最重要的两三项活动，因为所有活动都消耗同一份有限的时间与注意力，是**零和**的。书里说这不是武断，是把 20% 的决定性活动挑出来。
-4. **关键活动要"能想象得出、又不绑到一次性结果"**：书里的范例是 "regularly read and understand the cutting-edge results in my field"——"do better research" 太空，"投中某某会议那篇论文" 太具体，都不合格。
-5. **结论因人生阶段不同**：同样是 Facebook，对要"维持既有友谊"的人应放弃，对要"建立新关系"的大学新生、或驻外军人则应保留——因为关键活动不一样。本 skill 给的是算法，不是"某 App 一律该删"的结论。
-6. **打分不能凭感觉**：要对着关键活动逐项标 +/0/－，再用**固定口径**汇总并念出结论。若打分后仍犹豫，就用书里的 **30 天退出实验**来实测（不注销、不宣布，30 天后问两个问题）。
+1. **默认的决策方式是“any-benefit”**（R1、R2）：只要能想到一个好处，或“万一错过什么”，就把它留下了。这种口径忽略了工具的全部负面——而这些服务被设计成令人上瘾，会从你的时间与注意力里偷走深度工作。
+2. **换成“craftsman”口径**（R3）：先定你职业与个人生活里真正决定成败幸福的核心因素，工具只有在这些因素上的正面影响“实质性盖过”负面影响时才采用。书里类比农民 Pritchard：先定土壤肥力基线，再算机会成本。
+3. **用二八律把关键活动压到 2–3 项**（R4、R5）：所有活动都消耗同一份有限的时间与注意力，是零和博弈；服务低影响活动就会抽走高影响活动的时间。每个目标只保留 2–3 项决定性活动。
+4. **关键活动要“能想象得出、又不绑一次性结果”**：书里的范例是 "regularly read and understand the cutting-edge results in my field"——“多学习”太空，“投中某某会议那篇论文”太具体，都不合格。
+5. **结论因人生阶段不同，只给算法不给统一禁令**（R6、R7）：同样是 Facebook，要“维持既有亲密友谊”的人应放弃，要“快速建新关系”的大学新生或驻外军人则应保留。
+6. **打分后仍犹豫就上 30 天退出实验**（R8–R10）：停用 30 天、不注销、不宣布，30 天后用两问实测，避免凭感觉或错过焦虑拍板。
 
 ## A1：来源应用 — 书里那套工具评估法
 
-**三步评估（照书）**：
-1. 列出你职业与个人生活里为数不多的高层目标（如"做个好老师/好导师""做好研究""好好经营家庭"）。太具体的目标（"今年挣到一百万""一年发六篇论文"）不合格。
-2. 每个目标下列出最重要的 **2–3 项关键活动**——书里的标准是：具体到能清楚想象出自己在做它，同时又不绑到某一次性的结果。
-3. 对你正在用的每个网络工具，逐一问它对该活动是 **substantially positive / substantially negative / little impact**；**只有"substantial positive impacts... outweigh the negative impacts"才保留**。
-
-**书里的两个范本**：
-- Michael Lewis（职业目标：写改变读者看世界方式的叙事故事）→ 关键活动 "Research patiently and deeply." "Write carefully and with purpose." → Twitter 在这两项上 "at worst could be substantially negative" → 不用。
-- Facebook + 社交目标（"维持与我重要之人的亲密友谊"）→ 关键活动是"定期做有意义的连接""为重要的人付出"，两者都离线且费力 → Facebook 的好处够不上 → 该放弃。但大学新生（关键活动是"多参加活动、和很多人社交"）与驻外军人（关键活动是"和远方的亲友保持轻量联系"）→ 结论相反，该用。
-
-**辅助实验（30 天打包派对）**：把所有社交服务停用 30 天——不注销、**不宣布**；30 天后对每个服务问两个问题：
-> "Would the last thirty days have been notably better if I had been able to use this service?"
-> "Did people care that I wasn't using this service?"
-两个都答"no" → 永久退出；两个都明确"yes" → 恢复使用；含糊 → 书里的建议是倾向退出（以后还能再回）。
-
-**娱乐型站点（资讯/短视频）不在本 skill 范围**：书里说这类站点"not something you join"、退不掉，处理它们的"有质量休闲替代"已拆到 deepwork-quality-leisure。
+- **三步评估（照书）**：① 列出职业与个人生活里为数不多的高层目标（太具体如“今年挣一百万”不合格）；② 每个目标下只留 2–3 项关键活动（具体到能想象在做它，又不绑一次性结果）；③ 对正在用的每个网络工具逐项问是 substantially positive / substantially negative / little impact，只有“实质性正面影响盖过负面影响”才保留（R6、R7）。
+- **两个范本**：Michael Lewis（目标：写改变读者看世界方式的叙事故事；关键活动：耐心深入调研、有目的地写作）→ Twitter 在两项上至多显著负面 → 不用；Facebook 对“维持亲密友谊”好处落在关键活动之外 → 放弃，但对大学新生与驻外军人则相反。
+- **30 天打包派对实验**：灵感来自 Ryan Nicodemus 的 packing party——停用所有社交服务 30 天、不注销、不宣布；30 天后问 R8 与 R9 两个问题，双否永久退出、双是恢复使用、含糊倾向退出（R10）。
+- **娱乐型站点不走本 skill**：书里明说资讯/短视频站点不是“加入”的，退不掉，处理它们的“有质量休闲替代”见 `deepwork-quality-leisure`。
 
 ## A2：典型触发场景
 
 - 纠结要不要卸载某个社交/短视频 App，卸载又装回来。
-- 总觉得"不刷就错过什么"，但刷完又空虚。
+- 总觉得“不刷就错过什么”，但刷完又空虚。
 - 想给媒体消费定个边界，不知道从哪入手。
-- 想用"某个工具对我的真实目标到底有没有用"来决策，而不是凭内疚感。
+- 想用“某个工具对我的真实目标到底有没有用”来决策，而不是凭内疚感。
 
 ## E：执行步骤
 
-### 步骤1：列出目标与关键活动
+工作纸、打分矩阵与 30 天实验记录表见 [references/deepwork-craftsman-tools.md](references/deepwork-craftsman-tools.md)。一次只评一个工具，不连评一堆。
 
-**输入**：用户的职业与个人生活目标。
-**输出**：少量高层目标 + 每个目标下 2–3 项关键活动（能想象得出、不绑一次性结果）。
+1. **列出高层目标与 2–3 项关键活动**　输入：用户的职业与个人生活目标 → 输出：少量高层目标＋每个目标下 2–3 项关键活动（参照 R3–R5，写入 [references/deepwork-craftsman-tools.md](references/deepwork-craftsman-tools.md) B 表）。
+   - 🔴 **CHECKPOINT 1（关键活动太空或太细）**：用户写出“提升自己/多学习”或“这周把报告交了” → 打回重写，必须满足“能清楚想象在做它，又不绑一次性结果”。
+2. **对单个工具逐项打 ＋/0/－**　输入：1 个具体工具＋步骤 1 的关键活动 → 输出：`scored_matrix`（每项关键活动标 ＋／0／－，分别对应 R6 的 substantially positive / little impact / substantially negative）。
+   - 逼问标准：“用它，会让你**显著更好**地持续做这项活动吗？还是显著更糟？还是没有实质影响？”
+   - 🔴 **CHECKPOINT 2（滑回 any-benefit 理由）**：用户用“能娱乐/能看看别人在干嘛/万一错过信息”辩护 → 用 R1、R2 点破：这是次要且随机的好处，必须回到“有没有显著影响关键活动”。
+3. **用固定口径汇总并念出结论**　输入：步骤 2 的打分表 → 输出：`verdict`（保留／放弃）＋`spoken_conclusion`（念出来的一句话结论，参照 R7）。
+   - **固定汇总口径（等权折算为补充）**：＋ = +2，0 = 0，－ = －2；**当且仅当至少有一项 ＋ 且所有 ＋ 之和严格大于所有 － 之和时才保留**；其余（全 0、有 － 无足够 ＋、正负打平）一律放弃。
+   - 念出模板：“在关键活动 A/B/C 上，工具 X 得到 [＋/0/－]；因为它的正影响没有实质性盖过负影响，结论是**放弃 X**（或：正影响实质性盖过负面，结论是**保留 X**）。”
+4. **结论模糊或仍犹豫时启动 30 天退出实验**　输入：步骤 3 结论模糊或用户不信结论 → 输出：`thirty_day_test`（停用 30 天安排＋R8/R9 两个复盘问题＋`next_tool_to_review`，记入 [references/deepwork-craftsman-tools.md](references/deepwork-craftsman-tools.md) D 表）。
+   - 规则：停用 30 天，不注销账号、不公开发文宣布；30 天后逐条回答 R8、R9，按 R10 决定永久退出或恢复。
+   - 🔴 **CHECKPOINT 3（想发动态宣布退网）**：用户准备发“我要退网 30 天” → 立即拦住：宣布会制造“大家在关注我”的错觉，污染 R9 的真实观测。
+   - 🛑 **STOP（成瘾／睡眠情绪受损）**：刷工具已严重影响睡眠、日常功能、情绪或出现自伤念头 → 停止工具评估，只做陪伴与提醒，指向专业资源（12356；紧急 120/110）。
 
-🔴 **CHECKPOINT — 触发条件：用户列出的"关键活动"太空（"提升自己""多学习"）或太细（"这周把那份报告交了"）**：按书里标准打回重写。给对照：合格的是 "regularly read and understand the cutting-edge results in my field" 这类——具体到能想象、又不绑到一次性结果。
-
-### 步骤2：对某个工具逐项打分
-
-**输入**：具体的一个工具（一次只评一个）+ 步骤1 的关键活动。
-**输出**：一张打分表——每项关键活动标 **＋ / 0 / －**（分别对应 substantially positive / little impact / substantially negative）。
-
-按书里的措辞逼问："用它，会让你**显著更好**地持续做这项活动吗？还是显著更糟？还是没有实质影响？" 别停在"有点用"。
-
-🔴 **CHECKPOINT — 触发条件：用户给出的理由是"能娱乐/能认识人/能看看别人在干嘛"这类泛泛的好处**：这正是书里点名的 any-benefit 思维。回应："书里说这些好处'minor and somewhat random'——它们确实存在，但关键问题是它有没有**显著**影响你最重要的那几项活动。"
-
-### 步骤3：用固定口径汇总，并念出结果
-
-**输入**：步骤2 的打分表。
-**输出**：一句**念出来**的结论（保留 / 放弃）+ 一句理由。
-
-**固定汇总口径（照书里那句"substantial positive impacts... outweigh the negative impacts"；下面的等权折算为补充）**：
-- 计分：**＋ = +2，0 = 0，－ = －2**（补充：书里未给数字，此为等权折算，只为把口径固定下来）。
-- 判定（照书里口径）：**只有当该工具至少产生一项 ＋，且所有 ＋ 之和严格大于所有 － 之和时，才保留（即书里说的 positive impacts 要"substantially outweigh"负面）。** 其余情况——全是 0、有 － 而没有足够 ＋、或 ＋ 与 － 打平——一律放弃。
-- 全书口径的直觉：书里 Facebook 的例子就是"好处都落在关键活动之外 = 全是 0 = 该放弃"。
-
-**念出结果的模板（必须用一句话说出来）**：
-> "在关键活动 A/B/C 上，工具 X 得到 [＋/0/－、＋/0/－、＋/0/－]；因为它的正影响没有实质性盖过负影响，结论是**放弃 X**／当且仅当它有实质性正影响且盖过负面时，才**保留 X**。"
-
-### 步骤4：还犹豫就上 30 天实验
-
-**输入**：步骤3 结论模糊，或用户不信结论。
-**输出**：一个 30 天退出实验的安排 + 两个复盘问题。
-
-照书里：停用 30 天，不注销、不宣布；30 天后问 "Would the last thirty days have been notably better if I had been able to use this service?" 和 "Did people care that I wasn't using this service?"。
-
-🔴 **CHECKPOINT — 触发条件：用户想发一条"我要退网 30 天"的动态**：拦住。书里明确要求**不要宣布**——否则"人们想听我说"这种错觉会污染实验结果，你就测不出别人是不是真的在意。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 打分变成道德审判 | 一边打分一边自责“我太堕落了” | 拉回中性算账口径（R3），只问是否实质影响关键活动，不做品格评判 |
+| 关键活动列成愿望清单 | 列了十几项、每项都“重要” | 回到二八律与零和博弈（R4、R5），每个目标只留 2–3 项 |
+| 用 any-benefit 反悔 | “可万一错过重要信息呢？” | 按 R1、R2 点破次要随机好处，回到 R6 的“实质性影响”标准 |
+| 把工作必需工具套用退出 | 公司指定通讯工具没法卸载却硬算退出 | 不套用退出结论，改为评估其挤占深度的部分，转 `deepwork-shallow-shutdown` 定上限 |
+| 拿本 skill 评退不掉的娱乐站点 | 评资讯流、短视频却发现没账号可退 | 转向 `deepwork-quality-leisure`，用有质量休闲替代娱乐真空 |
+| 成瘾或自伤关联 | 刷到严重失眠、情绪恶化或出现自伤念头 | 🛑 停止工具评估，指向专业资源（12356；紧急 120/110），不做诊断 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 打分变成道德审判 | 用户一边打分一边自责"我太堕落了" | 拉回口径：这是算账，不是悔过。书里的框架是中性的，只问影不影响关键活动。 |
-| 关键活动列成愿望清单 | 列了十几项、每项都"重要" | 回到二八律：每个目标只留 2–3 项；零和，多的会稀释。 |
-| 用 any-benefit 反悔 | "可万一错过重要信息呢？" | 这正是 any-benefit 的经典表现；按书里回应——那是"minor and somewhat random"的好处，问题是有没有**显著**影响关键活动。 |
-| 被评工具是工作硬性要求 | 公司指定通讯工具，没法退出 | 不套用"退出"结论；只评估它挤占深度时间的部分，转 deepwork-shallow-shutdown 定上限。 |
-| 成瘾/自伤关联 | 刷到影响睡眠、情绪、或出现自伤念头 | 🛑 停止评估，指向专业帮助。 |
+**如果 X 失败 → Y**：
+- 如果用户未给出高层目标或关键活动太空/太细 → 停在步骤 1 按书里标准重写 2–3 项关键活动，不直接给工具打分。
+- 如果用户实际问的是选排程、练专注、浅层封顶或退不掉的娱乐站点 → 分别转 `deepwork-depth-philosophy`、`deepwork-embrace-boredom`、`deepwork-shallow-shutdown` 或 `deepwork-quality-leisure`。
+- 如果打分口径或实验步骤与原书（R1–R10）冲突 → 回到 `sources/deep-work.txt` 与 [references/deepwork-craftsman-tools.md](references/deepwork-craftsman-tools.md) 核验，明确标注 +2/0/-2 为补充等权折算。
+- 如果用户对打分结果仍不信服 → 不强迫接受，直接进入步骤 4 的 30 天不宣布退出实验（R8–R10），用 30 天实测说话。
+- 如果涉及成瘾影响基本生活、严重失眠或自伤念头 → 🛑 停止评估，只做陪伴与提醒，指向心理援助热线 12356（紧急情况拨 120/110）。
 
-### 边界规则
+**边界规则**：
+1. 不做道德评判：不是善恶与自律问题，是成本收益的账（R3）。
+2. 一次只评一个工具：连评一堆会互相污染。
+3. 汇总口径写死：不许临时改门槛迁就偏好（R7）。
+4. 不劝人当卢德分子：工具本身无原罪，只按关键活动筛选。
+5. 安全兜底：出现成瘾失控、严重失眠情绪恶化或自伤念头，转向专业支持（12356；紧急 120/110），不做诊断。
 
-1. **不做道德评判**：不评价"该不该用社交软件"，也不给"戒网光荣/不戒就堕落"的腔调。书里的立场是：这不是善恶问题，是成本收益的账。
-2. **一次只评一个工具**：连着评一堆会互相污染，也让人疲劳。
-3. **口径固定**：汇总必须用上面写死的规则，不许临时改门槛去迁就用户的偏好。
-4. **不劝人当卢德分子**：书里明说这些工具"not inherently evil"，有的可能很关键；本 skill 只做筛选。
-5. **安全兜底**：若涉及成瘾影响生活、睡眠、情绪，或有自伤念头，指向专业资源（心理援助热线 12356；紧急情况拨 120/110），不做诊断。
-
-### 用户自查清单
-
-- [ ] 我有少量**高层目标**，每个目标下只有 **2–3 项关键活动**
-- [ ] 我的关键活动**能想象得出、又不绑一次性结果**
-- [ ] 我对这个工具**逐项打了 ＋/0/－**，不是凭整体感觉
-- [ ] 我用**固定口径**算过，并**把结论说出口**了
-- [ ] 若还有疑虑，我有**30 天退出实验**可上
-
-**勾选 4+ 项**：取舍到位。**≤2 项**：多半是没把关键活动收紧到 2–3 项，回步骤1。
+**自查清单**：
+- [ ] 我有少量高层目标，每个目标下只有 2–3 项关键活动
+- [ ] 我的关键活动能想象得出、又不绑一次性结果
+- [ ] 我对这一个工具逐项打了 ＋/0/－，不是凭整体感觉
+- [ ] 我用固定口径算完，并把结论念出口了
+- [ ] 若仍犹豫，已排好不注销、不宣布的 30 天退出实验
 
 ## 📖 练习手册
 
-这周只评**一个**工具：写下一个高层目标 + 两三项关键活动，对它逐项打 ＋/0/－，用固定口径算完，**把结论念出来**。下周再评下一个（练习记录保存在用户批准的位置）。
+本周只评**一个**最纠结的社交或网络工具：在 [references/deepwork-craftsman-tools.md](references/deepwork-craftsman-tools.md) 写下 1 个高层目标＋2–3 项关键活动，对该工具逐项打 ＋/0/－，用固定口径算完并把结论念出来；若仍犹豫，立刻启动 30 天不宣布退出实验，第 30 天回答 R8、R9 两问。下周再评下一个。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
-1. **把结论强加给用户**（"所有人都该删掉某 App"）→ 书里明说结论因人而异（学生 vs 驻外军人），只给算法。
-2. **用"错过焦虑"当保留理由** → 这就是 any-benefit；回到"有没有**显著**影响关键活动"。
-3. **边评估边自责** → 不做道德审判；这是算账。
-4. **用本 skill 要求他人**（去劝家人朋友退网）→ 只用于自己；评估是私人账本。
-5. **把工作必需的工具当社交工具评** → 不套用"退出"；改用 shallow-shutdown 定上限。
+1. **把结论强加给所有人**（“所有人都该删掉某 App”）：书里明确结论因人生阶段与关键活动而异，只给算法不给统一禁令（R3、R6）。
+2. **用“万一错过什么”当保留理由**：这是典型的 any-benefit 思维（R1）；必须回到是否实质性影响 2–3 项关键活动（R7）。
+3. **边打分边自我道德审判**：“我太堕落/不自律”偏离中性算账口径，只会制造羞耻而非清晰取舍。
+4. **一次连评五六个工具或把关键活动列成十几项愿望清单**：违反二八律与零和博弈（R4、R5），会稀释判断。
+5. **在 30 天退出实验前发动态宣布退网**：会污染 R9 的真实观测结果，测不出别人是否真的在意。
+6. **把公司硬性通讯工具套用“退出”或拿本 skill 要求家人朋友退网**：工作硬性工具转 `deepwork-shallow-shutdown` 定上限；评估只用于自己的私人账本。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-6. **用户靠某平台吃饭**（自媒体创作者、销售）→ "发布/获客"可能确实是关键活动；照书里对不太出名的作者的分析——把"营销"当作目标、再问 2–3 项活动里是否包含它，而不是默认保留或默认退出。
-7. **用户只是想要一个"少刷点"的通则** → 本 skill 给的是逐工具算账，不是通用时长上限；要上限请走 deepwork-shallow-shutdown。
-8. **用户真的想彻底退网**（受 Baratunde Thurston 故事启发）→ 书里说那是"overstuffed straw man"，不可行；引导回"中层道路"：不劝退、只筛选，一次评一个工具。
+- **用户靠某平台吃饭（自媒体创作者、销售）**：把“获客/发布”当作职业目标下的 2–3 项关键活动之一来算账，而不是默认保留或默认退出；同时把工作发布与个人被动刷分开。
+- **用户只是想要“每天少刷点”的通则**：本 skill 给的是逐工具算账，不是通用时长上限；工作浅层封顶走 `deepwork-shallow-shutdown`，下班娱乐真空走 `deepwork-quality-leisure`。
+- **用户想彻底退网（受 Baratunde Thurston 故事启发）**：书里指出一刀切退网是不可行的稻草人方案，拉回“手艺人中层道路”——一次评一个工具。
+- **公司指定工具挤占深度时间**：不套用卸载/退出，只核算其打断成本并转 `deepwork-shallow-shutdown` 设集中处理时段。
+- **30 天实验两问回答含糊**：按 R10 与书中口径，含糊时默认倾向退出，因为以后随时还能恢复，成本极低。

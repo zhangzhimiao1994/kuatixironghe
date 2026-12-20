@@ -1,6 +1,6 @@
 ---
 name: deepwork-depth-philosophy
-description: 深度工作排程方式的选择。当用户说"我想每天留整块时间做重要的事却总排不进去""我该早上固定做还是攒着整块的几天做""周末到底该不该看工作消息""我试过专门空出时间但几天就崩了"时使用。按你的岗位产出形态、日程自主度、深度工作熟练度，从禁欲/双峰/节奏/新闻记者四种排程方式里选定一种，并给出为什么不是另外三种。不评价你有没有意志力。
+description: 深度工作排程方式的选择。当用户说“我想每天留整块时间做重要的事却总排不进去”“我该早上固定做还是攒着整块的几天做”“周末到底该不该看工作消息”“我试过专门空出时间但几天就崩了”时使用。按你的岗位产出形态、日程自主度、深度工作熟练度，从禁欲/双峰/节奏/新闻记者四种排程方式里选定一种，给出为什么不是另外三种，并配齐三问仪式与换方式信号；不评价你有没有意志力。
 input_schema:
   required: [job_output, schedule_autonomy, focus_skill]
   optional: [non_deep_commitments, prior_attempts, work_environment]
@@ -11,159 +11,128 @@ output_schema:
 
 # 深度工作排程：从四种方式里挑一种，并说清为什么不是另外三种
 
-**来源**：《Deep Work》Rule #1: Work Deeply，*Decide on Your Depth Philosophy* | 证据等级：firsthand
+**来源**：《Deep Work》Rule #1: Work Deeply，*Decide on Your Depth Philosophy* 与 *Ritualize*｜证据等级：firsthand｜**配套工作纸**：[references/deepwork-depth-philosophy.md](references/deepwork-depth-philosophy.md)
+
+R 节 10 条为英文原文直引，逐条回核 `sources/deep-work.txt`。
 
 ## 触发条件
 
 **应该触发**：
-- "我想每天留出整块时间做最重要的事，可事情一件接一件，排不进去。"
-- "我是该每天早上固定做深度工作，还是攒着整块的几天做？"
-- "我周末到底该不该看工作消息？"
-- "我试过关掉通知专门做重要的事，坚持不了几天。"
-- "我一有空隙就先想把邮件清干净。"
+- “我想每天留出整块时间做最重要的事，可事情一件接一件，排不进去。”
+- “我是该每天早上固定做深度工作，还是攒着整块的几天做？”
+- “我周末到底该不该看工作消息？”
+- “我试过关掉通知专门做重要的事，坚持不了几天。”
+- “我一有空隙就先想把邮件清干净。”
 
 **不应触发**：
-- 用户要练的是"能专注多久"本身（走 deepwork-embrace-boredom）
-- 用户要处理的是浅层工作太多、下班关不掉（走 deepwork-shallow-shutdown）
-- 用户要决定某个 App 该不该继续用（走 deepwork-craftsman-tools）
-- 用户已经稳定地在做深度工作，只是问某个具体任务怎么做（本 skill 管"排程方式"，不管任务本身）
+- 用户要练的是“能专注多久”本身 → `deepwork-embrace-boredom`
+- 用户要处理的是浅层工作太多、下班关不掉 → `deepwork-shallow-shutdown` 或 `deepwork-shutdown-ritual`
+- 用户要决定某个 App 该不该继续用 → `deepwork-craftsman-tools`
+- 用户已经稳定地在做深度工作，只是问某个具体任务怎么做 → 本 skill 管排程方式，不管任务本身
 
 ## R：原文锚点
 
-> "You must be careful to choose a philosophy that fits your specific circumstances, as a mismatch here can derail your deep work habit before it has a chance to solidify."（Rule #1, *Decide on Your Depth Philosophy*）（已据原文核）
-
-> "This philosophy attempts to maximize deep efforts by eliminating or radically minimizing shallow obligations."（Rule #1, *The Monastic Philosophy of Deep Work Scheduling*）（已据原文核）
-
-> "This philosophy asks that you divide your time, dedicating some clearly defined stretches to deep pursuits and leaving the rest open to everything else."（Rule #1, *The Bimodal Philosophy of Deep Work Scheduling*）（已据原文核）
-
-> "This philosophy argues that the easiest way to consistently start deep work sessions is to transform them into a simple regular habit... to generate a rhythm for this work that removes the need for you to invest energy in deciding if and when you're going to go deep."（Rule #1, *The Rhythmic Philosophy of Deep Work Scheduling*）（已据原文核）
-
-> "I call this approach, in which you fit deep work wherever you can into your schedule, the journalist philosophy."（Rule #1, *The Journalistic Philosophy of Deep Work Scheduling*）（已据原文核）
+1. "You have a finite amount of willpower that becomes depleted as you use it ."（Rule #1, *Work Deeply*）
+2. "You must be careful to choose a philosophy that fits your specific circumstances, as a mismatch here can derail your deep work habit before it has a chance to solidify."（Rule #1, *Decide on Your Depth Philosophy*）
+3. "This philosophy attempts to maximize deep efforts by eliminating or radically minimizing shallow obligations."（Rule #1, *The Monastic Philosophy of Deep Work Scheduling*）
+4. "This philosophy asks that you divide your time, dedicating some clearly defined stretches to deep pursuits and leaving the rest open to everything else."（Rule #1, *The Bimodal Philosophy of Deep Work Scheduling*）
+5. "This is why the minimum unit of time for deep work in this philosophy tends to be at least one full day."（Rule #1, *The Bimodal Philosophy of Deep Work Scheduling*）
+6. "This philosophy argues that the easiest way to consistently start deep work sessions is to transform them into a simple regular habit."（Rule #1, *The Rhythmic Philosophy of Deep Work Scheduling*）
+7. "By supporting deep work with rock-solid routines that make sure a little bit gets done on a regular basis, the rhythmic scheduler will often log a larger total number of deep hours per year."（Rule #1, *The Rhythmic Philosophy of Deep Work Scheduling*）
+8. "I call this approach, in which you fit deep work wherever you can into your schedule, the journalist philosophy ."（Rule #1, *The Journalistic Philosophy of Deep Work Scheduling*）
+9. "This approach is not for the deep work novice."（Rule #1, *The Journalistic Philosophy of Deep Work Scheduling*）
+10. "Where you’ll work and for how long . Your ritual needs to specify a location for your deep work efforts."（Rule #1, *Ritualize*）
 
 ## I：核心解释
 
-1. **先接受一个前提：意志力是有限的，会耗尽。** 书里引用 Hofmann 与 Baumeister 的研究——人们一整天都在和欲望搏斗，"Desire turned out to be the norm, not the exception."；而由于自控会消耗有限的意志力，那些诱惑常常赢。所以排程的目标不是"下决心多做深度工作"，而是**用固定套路减少进入与维持专注所需的意志力**（Rule #1 引言）。
-2. **四种方式解决同一个问题，代价不同。** 禁欲派砍掉绝大部分浅层；双峰派把时间切成"深度段"与"开放段"；节奏派把深度工作变成每天同一时段的固定习惯；新闻记者派见缝插针、随时切进深度模式。选错方式会让习惯"在稳固之前就崩掉"（R 第一条）。
-3. **选哪种，取决于三件事**（本书给的判据，不是性格测试）：
-   - **岗位产出形态**：若你的贡献是书里说的"discrete, clear, and individualized"（离散、清晰、个人化，如写书、做理论），禁欲派才现实。
-   - **日程自主度**：双峰派要求你能消失至少一整天（书里点名 "the minimum unit of time for deep work in this philosophy tends to be at least one full day"）；而"one of the most common among deep workers in standard office jobs"的是节奏派。
-   - **熟练度**：新闻记者派"is not for the deep work novice"——从浅层快速切进深度靠的是练出来的能力和既有职业成就带来的自信；新手用它会迅速耗光意志力。
-4. **节奏派与双峰派的取舍，是强度与总量的取舍。** 书里说双峰派可能达到最强的深度强度，但节奏派"works better with the reality of human nature"，一年下来总的深度小时数常常更高（*The Rhythmic Philosophy*）。
-5. **选好方式只是一半，还要配"仪式"。** 书里要求仪式固定三件事：在哪里做、做多久；开始后怎么工作（如禁用网络、按某个指标盯着自己）；怎么支持你的工作（咖啡、食物、走路、把材料摆好以减少摩擦）（*Ritualize*）。
+1. **前提：意志力有限且会耗尽**（R1）。人一整天都在和欲望搏斗，自控会消耗有限意志力；排程不是靠“更自律”，而是用固定套路减少决定“何时深度工作”的意志力消耗。
+2. **四种方式解决同一问题，选错会在稳固前崩掉**（R2）：禁欲派彻底砍掉浅层（R3）；双峰派切出明确整段深度与开放段（R4）；节奏派把深度做成每日固定习惯（R6）；新闻记者派见缝插针随时切换（R8）。
+3. **三把客观尺子（不是性格测试）**：
+   - **岗位产出形态**：产出离散、清晰、个人化（写书、做理论），禁欲派才现实（R3）。
+   - **日程自主度**：双峰派最小深度单位至少是一整天（R5）；标准办公室岗最常用节奏派（R6）。
+   - **熟练度**：新闻记者派明确不适合深度工作新手（R9），从浅切深需要练出来的切换能力与既有成果自信。
+4. **双峰 vs 节奏是强度与总量的权衡**（R7）：双峰派单次强度最高，但节奏派更符合人性，一年累计的深度小时数往往更高。
+5. **选完方式必须配齐“三问仪式”**（R10）：在哪做、做多久；开始后怎么工作（规则与指标）；怎么支持工作（饮品、材料、走动）。不配仪式就仍要每天耗意志力。
 
-## A1：来源应用 — 书里的四种排程方式
+## A1：来源应用 — 书里的四种排程范本
 
-书上给了四个范本（照书选，别自造第五种）：
-
-- **禁欲派 Monastic**：Donald Knuth 自 1990 年起不再用邮箱，只留一个邮政地址，助理筛信、非紧急的三个月集中处理一次；Neal Stephenson 的声明是 "All of my time and attention are spoken for—several times over. Please do not ask for them."。适合产出离散清晰、能对价值主张一刀切的人。
-- **双峰派 Bimodal**：Jung 平时在苏黎世行医、泡咖啡馆、讲学，只在 Bollingen 石屋闭关时完全无扰；Adam Grant 把课程压进一个学期，另一学期里每月有一两次连续两到四天的闭关。适合离不开大量非深度事务、但能挤出整段的人。
-- **节奏派 Rhythmic**：Seinfeld 的"链条法"——每天写了笑话就在日历上画一个红叉，"Just keep at it and the chain will grow longer every day... Your only job next is to not break the chain."；Brian Chappell 每天五点半（后提前到四点四十五）写到七点半再去上班，自称 "both astronomically productive and guilt free"。
-- **新闻记者派 Journalistic**：Walter Isaacson 度假时 "could retreat up to the bedroom for a while... he'd go up for twenty minutes or an hour"，见缝插针写完了八百多页的《The Wise Men》。作者自述这是他本人主用的方式，但他补充并不"纯用"——会在每周初、每日初先大致规划深度工作时间，以减少临场决策。
+- **禁欲派 Monastic**：Donald Knuth 1990 年起停用邮箱，仅留邮政地址由助理筛信；Neal Stephenson 声明时间已被占满。只适合产出离散清晰、能一刀切拒浅层的人（R3）。
+- **双峰派 Bimodal**：Carl Jung 在苏黎世行医讲学，去 Bollingen 石屋闭关时彻底无扰；Adam Grant 把课压在一学期，另一学期每月闭关 2–4 天。要求深度段明确且提前公告（R4、R5）。
+- **节奏派 Rhythmic**：Jerry Seinfeld 每天写笑话在日历画红叉“不断链”；Brian Chappell 每天清晨写作两小时再去上班，既高产又无负罪感（R6、R7）。
+- **新闻记者派 Journalistic**：Walter Isaacson 度假时见缝插针写完八百多页《The Wise Men》；作者本人也主用此法，但每周、每日初仍会先粗排深度时段以减少临场决策（R8、R9）。
 
 ## A2：典型触发场景
 
-- 全职上班 + 想读博/写书，问该早上挤两小时还是攒整块周末。
-- 自由职业者，日程碎，问怎么把深度工作塞进去。
+- 全职上班＋想读博/写书，纠结早上固定两小时还是攒整块周末。
+- 自由职业者日程碎，想把深度工作稳稳塞进每周。
 - 研究/创作型岗位，纠结要不要干脆关掉一部分沟通渠道。
-- 刚换到标准办公室岗位，发现以前那套"整块闭关"行不通了。
-- 试过一段时间某种方式后崩了，想知道是不是方式选错了。
+- 刚换到标准办公室岗位，以前那套整块闭关行不通了。
+- 试过某种方式几天就崩，想知道是人不行还是方式选错。
 
 ## E：执行步骤
 
-### 步骤1：确认"意志力有限"这个前提在你的描述里成立
+四种方式对照表、三问仪式卡与第一周记录表见 [references/deepwork-depth-philosophy.md](references/deepwork-depth-philosophy.md)。
 
-**输入**：用户现在是怎么安排（或想怎么安排）深度工作的。
-**输出**：一句判断——困难是"方式没定"，还是"方式定了但总被即时欲望打败"。
+1. **确认卡点并核查意志力前提**　输入：用户当前排程尝试与失败经过 → 输出：一句卡点判断（“方式未定”还是“方式不匹配导致意志力耗尽”，参照 R1、R2）。
+   - 🔴 **CHECKPOINT 1（自责或耗竭信号）**：用户开口说“我就是不自律/意志力差” → 立刻用 R1 拉回机制，不做品格评判。
+   - 🛑 **STOP（临床／耗竭信号）**：若用户描述持续情绪耗竭、失眠、焦虑到影响生活或自伤念头 → 停止排程，先谈休息并指向专业资源（12356；紧急 120/110）。
+2. **给岗位产出形态定性**　输入：用户的核心工作产出 → 输出：产出分类（“离散、清晰、个人化” vs “多样、模糊、协作型”，参照 R3，写入 [references/deepwork-depth-philosophy.md](references/deepwork-depth-philosophy.md) B 表）。
+   - 职业成功是否来自把一件事做到极致？是 → 禁欲派入候选；否 → 排除禁欲派。
+3. **给日程自主度定性**　输入：正常工作日能否消失几小时到几天 → 输出：自主度等级（可消失 ≥1 整天 → 双峰入候选，R4、R5；仅能固定每日一小块 → 节奏入候选，R6；完全不可预测 → 记者入候选，R8）。
+4. **给熟练度定性并唯一选定一种方式**　输入：进入深度的难易度＋既有成果背书 → 输出：`chosen_philosophy`＋`why_this_one`＋`why_not_the_other_three`（每条必须引 R3–R9 判据，不许写“你不适合”空话）。
+   - 🔴 **CHECKPOINT 2（产出像禁欲派但自主度为零，或新手想选记者派）**：产出离散但必须随时在线 → 降级为节奏派起步并写清降级理由（R2）；深度新手想选记者派 → 依 R9 拦住，先走节奏派或转 `deepwork-embrace-boredom` 练切换。
+5. **配齐书里三问仪式**　输入：选定方式与工作环境 → 输出：`ritual_requirements`＋`first_week_plan`（覆盖 R10：在哪做/做多久、开始后怎么工作、怎么支持工作，填入 [references/deepwork-depth-philosophy.md](references/deepwork-depth-philosophy.md) C 表）。
+6. **设定“换方式的触发信号”**　输入：第一周落地计划 → 输出：`switch_trigger`（明确什么数据出现时换方式，例如连续两周做不到固定时段就缩短块长或调整，不归因于个人意志力）。
 
-🔴 **CHECKPOINT — 触发条件：用户一开口就是"我就是不够自律/我意志力太差"**：不要顺着做品格评判。把话头拉回机制："书里的说法是——意志力像肌肉，会累，用一点少一点。我们要做的不是让你更能忍，而是设计一套让你**少用意志力**的固定套路。" 若用户描述的是持续的情绪耗竭、失眠、焦虑到影响生活 → 转 B 节安全分支，先谈休息与求助，不排深度工作。
-
-### 步骤2：给岗位产出形态定性
-
-**输入**：用户的工作产出是什么。
-**输出**：产出属于"离散、清晰、个人化"（写书、做理论、独立创作）还是"多样、模糊、需要协作"（管理、运营、业务）。
-
-用书里那把尺子：你的专业成功是否"comes from doing this one thing exceptionally well"？是 → 禁欲派进入候选；否 → 禁欲派基本排除。
-
-### 步骤3：给日程自主度定性
-
-**输入**：用户能否在正常工作日消失几小时到几天。
-**输出**：能不能容纳"至少一整天"的无扰段。
-
-- 能消失整段（哪怕只是每月一两次）→ 双峰派进入候选。
-- 只能保证每天同一小块时间、boss 的消息还得及时回 → 节奏派进入候选。
-- 日程完全不可预测、随时有空隙但都不长 → 新闻记者派进入候选。
-
-### 步骤4：给熟练度定性并定案
-
-**输入**：用户是否已能较轻松地进入深度状态、是否有拿得出手的既有成果。
-**输出**：从四种里**选定一种**，并写出"为什么不是另外三种"。
-
-🔴 **CHECKPOINT — 触发条件：用户的产出像禁欲派（离散清晰），但日程完全没有自主度（必须随时在线）**：不要硬推禁欲派。书里对这种 mismatch 有明确警告——选错方式会让习惯在稳固前就崩掉。把它降级成"在某个固定时段做局部沟通隔离"，或先用节奏派起步，并在步骤4 的"为什么不是禁欲派"里写清这个降级理由。
-
-给"为什么不是另外三种"的模板（每条一句，必须引到上面 I、A1 的判据，不许写"你不适合"这类空话）：
-- 不是禁欲派：因为你的产出是 ____（多样/协作型），砍掉浅层会伤到核心职责。
-- 不是双峰派：因为你无法保证"at least one full day"的无扰段，或你能但熟练度撑不起整天的强度。
-- 不是节奏派：因为你的日程无法固定同一时段，或你已能进入深度，节奏派会低估你达到的强度。
-- 不是新闻记者派：因为书里明说它"is not for the deep work novice"，或你缺乏支撑快速切换的既有成果与自信。
-
-### 步骤5：配套三件事的仪式
-
-**输入**：选定方式。
-**输出**：一段可执行的仪式描述，覆盖书里要求的三个问题——在哪里做、做多久；开始后怎么工作；怎么支持你的工作。
-
-照书里的问题逐条填。例如双峰派："闭关地点=____；时长=一次连续____天；开始后=禁用网络、按____指标自查；支持=____"。
-
-### 步骤6：定一个"换方式的信号"
-
-**输入**：新方式的落地描述。
-**输出**：一句"什么情况下该换"，防止用户崩掉时又归因于自己不够自律。
-
-例：连续两周做不到固定时段 → 把节奏派降级为更短更固定的时段，或改成新闻记者派；能稳定做到且熟练度上来 → 升级到双峰。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 把方式选错当“我不行” | 试了禁欲派两周崩掉，结论是“我做不了深度工作” | 回到 R2：是方式与处境不匹配，不是人不行，按三把尺子重选 |
+| 用禁欲派逃避本职 | 协作／管理岗拿“我要闭关”切断必须响应 | 按 R3 排除禁欲派，退回节奏派或双峰派并保留沟通段 |
+| 新手直接上新闻记者派 | 没练过且无既有成果背书，却想见缝插针 | 按 R9 拦住，改用节奏派起步或先走 `deepwork-embrace-boredom` |
+| 双峰做成临时消失 | 没有提前划清并公告的无扰段，想消失就消失 | 按 R4、R5 补齐明确边界与提前告知，否则改走节奏派 |
+| 只排程不配仪式 | 定了时段但每次开工前仍纠结去哪、干啥 | 补齐 R10 三问仪式（地点时长、工作规则、支持条件） |
+| 长期耗竭／失眠／焦虑 | 持续疲惫、睡不着、提不起劲、自伤念头 | 🛑 停止排程讨论，先确认安全，指向 12356（紧急 120/110） |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 把方式选错当"我不行" | 试了禁欲派两周崩了，结论"我就是做不了深度工作" | 回到书里的警告：mismatch 会让习惯在稳固前就崩；是方式不匹配，不是人不行。换一种重排。 |
-| 用禁欲派逃避本职工 | 明明是协作/管理岗，却拿"我要闭关"切断该有的响应 | 书里承认大部分知识工作岗需要相当量的浅层；禁欲派只适用于产出离散清晰的人。 |
-| 新手直接上新闻记者派 | 没练过、也没有既有成果背书，却想随时切进深度 | 书里明说"not for the deep work novice"；先练 deepwork-embrace-boredom，或先按节奏派起步。 |
-| 双峰做成"想闭关就闭关" | 没有事先划清并公开的固定段 | 书里强调段要"well defined and well advertised"；临时起意的消失既伤关系也守不住。 |
-| 只排程、不配仪式 | 定了时段，但每次开始前还在纠结用什么工具、做什么 | 回到 *Ritualize*：在哪、多久、怎么工作、怎么支持，四件事不落地就还得耗意志力。 |
-| 长期耗竭/失眠/焦虑 | 用户描述持续疲惫、睡不着、提不起劲 | 🛑 停止排程讨论，转安全分支。 |
+**如果 X 失败 → Y**：
+- 如果用户缺岗位产出、日程自主度或熟练度信息 → 停在步骤 2–4 先补齐三项事实，不凭直觉硬推一种方式。
+- 如果用户核心诉求是练专注时长、浅层封顶、收工仪式或工具取舍 → 分别转 `deepwork-embrace-boredom`、`deepwork-shallow-shutdown`、`deepwork-shutdown-ritual` 或 `deepwork-craftsman-tools`。
+- 如果排程判据或范本与原书（R1–R10）不符 → 回到 `sources/deep-work.txt` 与 [references/deepwork-depth-philosophy.md](references/deepwork-depth-philosophy.md) 核验，绝不自造第五种方式。
+- 如果连续两周按选定方式仍排不进任何整块 → 先转 `deepwork-shallow-shutdown` 压浅层，再回本 skill 重选方式。
+- 如果出现持续耗竭、失眠、焦虑或自伤念头 → 🛑 停止排程，只做陪伴与提醒，指向心理援助热线 12356（紧急情况拨 120/110）。
 
-### 边界规则
+**边界规则**：
+1. 不做品格评判：意志力有限是机制前提（R1），不是对人的判决。
+2. 不发明第五种方式：书里只有四种，情况不符就回退到最贴近的一种。
+3. 方式可换：处境变化时按触发信号重选，换方式不是失败（R2）。
+4. 安全兜底：持续耗竭、抑郁、失眠或自伤念头出现时立即停止排程，指向专业资源（12356；紧急 120/110），不做诊断。
 
-1. **不做品格评判**：本 skill 只选排程方式、配仪式，不评价用户是否自律。"意志力有限"是书里的机制前提，不是对人的判决。
-2. **不发明第五种方式**：书里就四种；用户的情况不符就回退到其中一种，不要自造新名词。
-3. **方式可换**："choose a philosophy that fits your specific circumstances"——情况变了就重选，换不是失败。
-4. **安全兜底**：若对话涉及持续的情绪耗竭、抑郁、失眠、或有自伤念头，立即停止排程工作，指向专业资源（心理援助热线 12356；紧急情况拨 120/110），不做诊断。
-
-### 用户自查清单
-
-- [ ] 我能说出我选的是四种里的哪一种（不是"混合着来"）
-- [ ] 我能说出**为什么不是另外三种**，且理由基于岗位产出/自主度/熟练度
-- [ ] 我按书里三个问题写好了仪式（在哪/多久、怎么工作、怎么支持）
-- [ ] 我知道**什么信号出现时该换方式**
-- [ ] 我没有把"做不到"归因于自己意志力差
-
-**勾选 4+ 项**：排程到位。**≤2 项**：回到对应步骤重做，尤其别跳过步骤 2–4 就定案。
+**自查清单**：
+- [ ] 我已明确选定四种里的唯一一种（不是含糊“混合着来”）
+- [ ] 我写清了为什么不是另外三种，且理由基于产出/自主度/熟练度
+- [ ] 我按三问写好了具体仪式（在哪/多久、怎么工作、怎么支持）
+- [ ] 我写下了具体的换方式触发信号
+- [ ] 我没有把之前的崩盘归因于意志力差
 
 ## 📖 练习手册
 
-第一周先只做一件事：按选定的方式做，并记录每天**实际进入深度状态的时长**，一周后对着记录回看——是方式不合，还是仪式没配齐（练习记录保存在用户批准的位置）。
+第一周只做一件事：按选定的方式和三问仪式执行，在 [references/deepwork-depth-philosophy.md](references/deepwork-depth-philosophy.md) 的 D 表记录每天实际进入深度状态的分钟数与卡点；第 7 天回看记录，判断是方式不合还是仪式没配齐，按 `switch_trigger` 决定保留或切换。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
-1. **把"意志力有限"当成"我很弱"的证明** → 🛑 机制说明不等于品格判决。
-2. **给所有人推禁欲派**（把"关掉邮箱"当成通用的深度工作法）→ 书里明说适用人群有限，对多数岗位会伤及本职工。
-3. **让新手直接上新闻记者派** → 违反书里"not for the deep work novice"的明示。
-4. **用排程名义切断必须的响应**（医护、值班、危机响应等角色）→ 本 skill 不适用，先守住职责。
-5. **把双峰/节奏做成"想做了才做"** → 那就不是排程，回到书里"ad hoc 不可行"的结论。
+1. **把“意志力有限”当成“我很弱”的证明**：R1 是生理机制说明，不是品格判决。
+2. **给所有人推禁欲派**：R3 仅适用于产出离散清晰的少数岗位，硬推会伤及多数人的本职协作。
+3. **让深度新手直接上新闻记者派**：直接违反 R9，迅速耗干意志力。
+4. **用排程名义切断必须的响应**：医护、值班、危机响应等角色必须先守职责，不套用闭关排程。
+5. **把双峰或节奏做成“想做了才做”**：临时起意会回到消耗意志力的老路，必须固定时段或提前公告。
+6. **只选名字不配三问仪式，或自造第五种排程流派**：缺 R10 仪式无法落地，也不在原书四法之外发明新流派。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-6. **用户是创业者/自由职业者，产出既想清晰又想多样** → 先按"最像哪一种"选，再用两周实测；书里承认这类取舍需要练习和试验。若仍定不下来 → 转 deepwork-shallow-shutdown 先把浅层压下来，方式会更容易浮现。
-7. **用户先问排程，其实真正卡点是"一停工就内疚"** → 这更接近收工问题，转 deepwork-shallow-shutdown 的固定下班点与收工仪式。
-8. **用户在治疗/休假中** → 优先遵医嘱与休息安排；本 skill 只在其恢复后作为复工排程的参考。
+- **创业者／自由职业者产出既想清晰又想多样**：先按最接近的一种选定并跑两周实测；若仍定不下来，先转 `deepwork-shallow-shutdown` 把浅层压下来，排程方式会自然浮现。
+- **用户先问排程，真实卡点是“一停工就内疚”**：属于收工与离线边界问题，转 `deepwork-shutdown-ritual`。
+- **用户能腾出半天但腾不出一整天**：不够双峰派 R5“至少一整天”的门槛，归入节奏派的大块变体，不强称双峰。
+- **用户在治疗或休假恢复期**：优先遵医嘱与休息，本 skill 只作复工后重建节奏的参考。
