@@ -1,168 +1,157 @@
 ---
 name: forecast-calibrate-claim
-description: 把一句含糊判断改写成到期能判对错的概率命题。当用户转述自己的直觉、领导或专家的话、或星盘/卦象给的"倾向"，却问不出个准数时使用——"大师说这项目能成""老板说下半年市场会回暖""我总觉得他这次不会来""卦上说他近期有变动"。解决从这里开始：把"事件 + 截止日 + 判定方式 + 几成把握"写清，并留下可复盘的记录。
+description: 把一句含糊判断改写成到期能判对错的概率命题。当用户转述直觉、领导或专家的话、新闻预测、或星盘/卦象给的「倾向」，出现「肯定、说不定、大概率、有风险、近期有变动、八九不离十、帮我验证这句话」却没有截止日、判定标准或数字时触发；只把话改写成「事件 + 截止日 + 判定规则 + 用户自填概率 + 复盘点」，不替用户报概率、不背书占卜、不做医疗/法律/投资担保。
 input_schema:
   required: [raw_claim, source_of_claim, deadline_or_timeframe]
   optional: [event_definition, resolution_rule, user_confidence]
 output_schema:
-  primary: {testable_statement: string, numeric_confidence: string, resolution_rule: string}
+  primary:
+    testable_statement: string
+    numeric_confidence: string
+    resolution_rule: string
   secondary: [review_date, clarity_questions, ambiguities_flagged]
 ---
 
-# 校准命题：把"肯定/说不定"改成到期能判对错的一句
+# 校准命题：把「肯定/说不定」改成到期能判对错的一句
 
-**来源**：《Superforecasting》第3章「Keeping Score」（JUDGING JUDGMENTS / CERTAINTY / THE GENERAL AREA OF POSSIBILITY） | 证据等级：firsthand
+**来源**：`sources/superforecasting.txt`（《Superforecasting》Ch.3 Keeping Score）｜证据等级：firsthand（原书原话）/ inference（实操推演，须标注）｜速查表与工作纸：[references/forecast-calibrate-claim.md](references/forecast-calibrate-claim.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户转述别人给的判断，想弄清它到底能不能验证："领导说这个项目能落地""专家说房价要跌""星盘/卦象说今年有贵人、有变动"
-- 用户自己说"我感觉……""我总觉得……""八九不离十"，但没有数字、没有截止日
-- 用户要为一个决定做准备，需要先写下一个将来能被验证的判断
-- 用户事后想追究"当初那句话到底什么意思"——发现根本没法判
-- 用户拿一个"可能 / 或许 / 有风险"式的说法来问：这算不算预测？
+- 用户转述别人给的判断，想弄清它能不能验证：「领导说这个项目能落地」「专家说房价要跌」「星盘/卦象说今年有贵人、有变动」。
+- 用户自己说「我感觉……」「我总觉得……」「八九不离十」「有风险」，但缺少具体事件、截止日或数字。
+- 用户要为一个决定做准备，需要写下一句到期能按公开标准判对错的命题。
+- 用户事后想复盘「当初那句话到底算不算对」，却发现措辞太模糊没法判。
+- 用户拿一句「可能 / 或许 / 很有希望」来问：这算不算有效预测？
 
 **不应触发**：
-- 用户已经有明确的事件 + 截止日 + 概率数字，只需要估这个数字 → `forecast-fermi-baserate`
-- 用户已经能写出可判对错的一句，纠结的只是该报多细的数字、或困在"会 / 不会 / 也许"三档里 → `forecast-granularity`（刻度的粗细交给它，本 skill 只管把话改成命题）
-- 用户要更新一条已经写好的预测，或做到期复盘 → `forecast-update-postmortem`
-- 纯事实查询、资料检索（那不需要预测）
-- 用户在做的其实是价值判断（"我该不该分手""这样对不对"），不是对未来的概率判断 → 先替他分清
-- 用户正处在情绪危机里，只想被安慰或要一个确定感
+- 已有明确事件 + 截止日，需要从零拆解估算概率数字 → 转 `forecast-fermi-baserate`。
+- 命题已可判对错，只纠结刻度粗细或困在「会 / 不会 / 也许」三档 → 转 `forecast-granularity`。
+- 已有存档命题，收到新证据要更新概率或到期复盘 → 转 `forecast-update-postmortem`。
+- 纯事实查询、资料检索或算术题 → 直接回答。
+- 价值判断（「我该不该分手」「这样做对不对」）→ 先区分事实结果与价值选择，不套概率命题。
+- 涉及就医、自伤、心理危机，只想获得情绪支持或确定感 → 放下概率框架，转向专业资源。
 
 ## R：原文锚点
 
-> "Take the problem of timelines. Obviously, a forecast without a time frame is absurd. And yet, forecasters routinely make them... But as time passes, memories fade, and tacit time frames that once seemed obvious to all become less so. The result is often a tedious dispute about the 'real' meaning of the forecast."（第3章 JUDGING JUDGMENTS）（已据原文核）
-
-> "By the way, what did you people mean by the expression 'serious possibility'? What kind of odds did you have in mind?" Kent said he was pessimistic. He felt the odds were about 65 to 35 in favor of an attack. The official was startled. He and his colleagues had taken "serious possibility" to mean much lower odds.（第3章 JUDGING JUDGMENTS）（已据原文核）
-
-> "forecasts often rely on implicit understandings of key terms rather than explicit definitions—like 'significant market share' in Steve Ballmer's forecast. This sort of vague verbiage is more the rule than the exception. And it too renders forecasts untestable."（第3章 JUDGING JUDGMENTS）（已据原文核）
-
-> "If we are serious about measuring and improving, this won't do. Forecasts must have clearly defined terms and timelines. They must use numbers."（第3章 JUDGING JUDGMENTS）（已据原文核）
-
-> "That is a danger. But the answer is not to do away with numbers. It's to inform readers that numbers, just like words, only express estimates—opinions—and nothing more."（第3章 CERTAINTY）（已据原文核）
+1. "Obviously, a forecast without a time frame is absurd. And yet, forecasters routinely make them... But as time passes, memories fade, and tacit time frames that once seemed obvious to all become less so. The result is often a tedious dispute about the 'real' meaning of the forecast."（《Superforecasting》Ch.3, Keeping Score, p.52）
+2. "Similarly, forecasts often rely on implicit understandings of key terms rather than explicit definitions—like 'significant market share' in Steve Ballmer's forecast. This sort of vague verbiage is more the rule than the exception. And it too renders forecasts untestable."（《Superforecasting》Ch.3, Keeping Score, p.53）
+3. "As Kent wrote, 'estimating is what you do when you do not know.' And as Kent emphasized over and over, we never truly know what will happen next."（《Superforecasting》Ch.3, Keeping Score, p.54）
+4. "By the way, what did you people mean by the expression 'serious possibility'? What kind of odds did you have in mind?" Kent said he was pessimistic. He felt the odds were about 65 to 35 in favor of an attack. The official was startled. He and his colleagues had taken "serious possibility" to mean much lower odds.（《Superforecasting》Ch.3, Keeping Score, p.55）
+5. "One analyst said it meant odds of about 80 to 20, or four times more likely than not that there would be an invasion. Another thought it meant odds of 20 to 80—exactly the opposite."（《Superforecasting》Ch.3, Keeping Score, p.55）
+6. "That is a danger. But the answer is not to do away with numbers. It's to inform readers that numbers, just like words, only express estimates—opinions—and nothing more."（《Superforecasting》Ch.3, Keeping Score, p.57）
+7. "vague thoughts are easily expressed with vague language but when forecasters are forced to translate terms like 'serious possibility' into numbers, they have to think carefully about how they are thinking, a process known as metacognition."（《Superforecasting》Ch.3, Keeping Score, p.57）
+8. "He only said Greece 'may' default and 'may' is a hollow word. It means something is possible but it says nothing about the probability of that possibility. Almost anything 'may' happen... Every 'may' is accompanied by an asterisk and the words 'or may not' are buried in the fine print."（《Superforecasting》Ch.3, Keeping Score, p.59）
+9. "If we are serious about measuring and improving, this won't do. Forecasts must have clearly defined terms and timelines. They must use numbers."（《Superforecasting》Ch.3, Keeping Score, p.59）
 
 ## I：核心解释
 
-1. **没有截止日的预测不是预测**：一句话里没有"到某个时间点"，将来谁都能各自解释它是什么意思——这正是无数争吵的来源。日期是命题的骨架。（R1）
-2. **含糊词是弹性语言，两头都能占**：Kent 的团队开会都同意写"serious possibility"，结果同事私下分别理解成 80/20 和 20/80——同一个词，方向相反。"significant market share""有可能""有风险"都是这类词，用着舒服，却让句子变得不可验证。（R2、R3）
-3. **必须落到数字**：想让一句话未来能判对错，就得有明确定义、明确时间线、明确数字。（R4）
-4. **数字是主观判断，不是事实**：作者专门反驳"用数字会让人以为这是客观事实"——正解不是不用数字，而是讲清楚：数字和词一样，只是估计、只是一个意见，仅此而已。所以本 skill 的概率永远由用户自己填，工具不替他下结论。（R5）
+1. **没有截止日的预测不是预测**：缺少明确时间点，事后记忆淡化，各方就会陷入「当初到底指今年还是明年」的扯皮，命题直接不可检验（R1）。
+2. **关键术语必须显性定义**：「显著市场份额」「违约」「项目落地」这类词人人心里定义不同；不把隐含理解写明，事后就无法判定是否发生（R2）。
+3. **弹性语言在两头都能占便宜**：Kent 团队一致同意用「serious possibility」，私下却有人当 80/20、有人当 20/80（R4、R5）；而「可能（may）」更是空心词，背后永远藏着小字「也可能不」（R8）。
+4. **必须同时具备定义、时间线与数字**：想衡量并提升判断力，三条缺一不可（R9）。
+5. **数字逼出元认知，但仍是主观意见**：把模糊词翻成数字会迫使人审视自己的思考（R7）；数字和文字一样只表达主观估计而非客观事实（R3、R6），因此最终概率必须由用户本人填写。
 
-## A1：来源应用 — 把词钉到数字（Kent 的概率词表）
+## A1：来源应用
 
-书里给的解法来自 Sherman Kent：先给"可能"这类词规定明确的数值含义，别让同一个词对每个人意味着不同的东西。他拟的对照表是：
-
-| 措辞 | 数值 | 波动 |
-|------|------|------|
-| Certain / 确定 | 100% | —— |
-| Almost certain / 几乎确定 | 93% | 上下约 6% |
-| Probable / 可能 | 75% | 上下约 12% |
-| Chances about even / 差不多 | 50% | 上下约 10% |
-| Probably not / 大概不会 | 30% | 上下约 10% |
-| Almost certainly not / 几乎不会 | 7% | 上下约 5% |
-| Impossible / 不可能 | 0% | —— |
-
-用法：当用户嘴里冒出一个模糊词（"很可能""风险不小"）时，先请他自己在这个表上挑一档，再把这一档落回他自己的话里。**表是约定的参照，不是标准答案**——最后那个数字仍由用户认定（见步骤3的 CHECKPOINT）。
-
-书里另一个配套动作是把"可能 / 风险"追问成"具体什么事件、什么时候、怎么算它发生了"。书里 Niall Ferguson 说希腊"可能几天内违约"，作者追问：哪种"违约"？是彻底赖账还是技术性违约？"可能"是个空心词，不追问就没法判。
+- **Sherman Kent 概率词表**：书里针对模糊词给出的数值锚点参照表（完整对照表与换算规则见 [references/forecast-calibrate-claim.md](references/forecast-calibrate-claim.md) §1）：
+  - Certain / 确定：100%
+  - Almost certain / 几乎确定：93%（±6%）
+  - Probable / 可能：75%（±12%）
+  - Chances about even / 差不多：50%（±10%）
+  - Probably not / 大概不会：30%（±10%）
+  - Almost certainly not / 几乎不会：7%（±5%）
+  - Impossible / 不可能：0%
+- **空心词拆解**：参照书里拆解 Niall Ferguson「希腊几天内可能违约」（R8）的做法，把「可能/风险/变动」逐一追问成「哪种定义 + 哪天前 + 按什么公开记录算发生」。
+- **参照不等于标准答案**：Kent 词表只是把隐含词拉到台面的对齐工具，最终数字仍由用户自行认定（R6）。
 
 ## A2：典型触发场景
 
-- 领导在周会上说"这个季度没问题""这单稳了"，用户想记下来
-- 大师 / 占星 / 卦象给了"近期有贵人""这个月有变动""你和 TA 有机会"
-- 用户自己："我感觉面试能过""我赌他不敢来"
-- 新闻腔："某国会采取行动""市场可能面临调整"——没有日期、没有判定标准
-- 用户想把心里一句"我早就觉得会这样"变成一份能存档、将来能验的判断
+1. 领导在周会上说「这个季度没问题」「这单稳了」，用户想把话记成到期可核对的命题。
+2. 星盘、卦象或咨询师给了「近期有贵人」「本月有变动」，用户想将其转成可观察的现实命题。
+3. 用户自己说「我感觉面试能过」「我赌他不会来」，没有截止日也没有数字。
+4. 新闻或研报出现「某市场可能面临调整」「某方或将采取行动」，缺少日期与判定口径。
+5. 用户想把「我早就觉得会这样」变成可存档、事后能复盘的记录。
 
 ## E：执行步骤
 
-### 步骤1：把"会不会 / 有风险"改写成一句事件陈述
+**输入→输出表**：
 
-**输入**：用户原话（`raw_claim`）。
-**输出**：一句"到【日期】为止，会 / 不会发生【某件可观察的事】"。
+| 步骤 | 输入 | 输出 |
+|---|---|---|
+| 1 拆成可观察事件 | 用户原话 + 命题来源 | 一句明确的正/反面事件陈述 + 模糊词清单 |
+| 2 钉死截止日与判定规则 | 事件陈述 + 时间范围 | 精确截止日期 + 第三方可复核的判定口径 |
+| 3 对齐概率数字 | 完整命题 + Kent 词表 | 用户亲自认定的百分比数字 + 参照依据 |
+| 4 存档并设复盘点 | 完整命题 + 概率 + 来源 | 可追溯记录卡（原话/来源/规则/概率/复盘日） |
 
-- 先问：这句话真正想说的是哪件事？是"他能按时交付"，还是"他会答应"，还是"行情会涨"？
-- 把"风险""可能""倾向"翻成正面或反面的一件事。写不清就说明命题还没成型。
-- 若来源是星盘 / 卦象：只把它当成"命题从哪来"的信息，把它的"倾向"翻译成一句可验证的话，不评判它对不对。
+1. **拆成可观察事件**　输入：`raw_claim`、`source_of_claim` → 输出：一句正面或反面的具体事件句 + 被标出的弹性词（`ambiguities_flagged`）。
+   - 划出原话中的空心词与弹性词（「可能」「有风险」「稳了」「有变动」，对照 R4、R5、R8）。
+   - 将抽象倾向改写为可观察事件：把「项目落地」写成「某产品完成上线并产生首笔正式订单」；若来源是星盘/卦象，只记录为 `source_of_claim`，不评判占卜真伪。
+   - 🔴 **CHECKPOINT**：用户答不出「具体会发生什么」，只能重复「感觉不顺/有变数」→ 停在此步，追问「如果这件事真的发生了，最早你会从哪看到或听到？」；仍答不出则退回，标明该感受暂不构成可检验命题。
+2. **钉死截止日与判定规则**　输入：步骤 1 的事件句 + `deadline_or_timeframe` → 输出：精确日期（`review_date`）+ 唯一判定规则（`resolution_rule`）。
+   - 写死具体日期或唯一事件节点（对照 R1），禁止「近期」「下半年」「以后」。
+   - 写清「到期时以哪个公开/可查记录为准、出现什么标志算发生」（对照 R2、R9），确保换一个旁观者也能得出同一判定。
+   - 🔴 **CHECKPOINT**：用户要求「到时候再看怎么算」→ 停下，明说这会重演事后扯皮（R1）；强制先定一个「最小可判标志」并标明为暂定口径，否则不进入下一步。
+3. **对齐概率数字（由用户本人填写）**　输入：步骤 2 完整命题 + [references/forecast-calibrate-claim.md](references/forecast-calibrate-claim.md) §1 Kent 词表 → 输出：用户本人写下的 `numeric_confidence`。
+   - 先用 Kent 词表帮用户把口头词对应到数值区间，再请用户自行确定一个具体百分比（对照 R7）。
+   - 🛑 **STOP**：用户要求工具直接给一个「准确概率」或替他报数 → 必须拒绝。说明数字与文字一样只是主观估计而非客观事实（R6），工具只负责把命题结构钉死，不替用户下注；若需细化刻度粒度，转 `forecast-granularity`。
+4. **存档并设复盘点**　输入：步骤 1–3 全部产物 → 输出：按 [references/forecast-calibrate-claim.md](references/forecast-calibrate-claim.md) §3 工作纸生成的命题记录卡 + 到期复盘日。
+   - 原样保留最初 `raw_claim`、`source_of_claim`、改写后的 `testable_statement`、`resolution_rule`、`numeric_confidence` 与 `review_date`（保存在用户批准的位置）。
+   - 说明后续规则：到期前收到新信息或到期后复盘，统一转 `forecast-update-postmortem`，不在事后回改判定口径。
 
-🔴 **CHECKPOINT — 触发条件：用户答不上来"具体会发生什么"，只能说"就是感觉不顺/有变数"**：命题还没成型 → 不要硬编一件事件。追问："如果这件事真的发生了，最早你会从哪看到或听到？"若仍答不出 → 转 B 节「命题永远为真」，这类模糊感觉暂时不适合做概率命题。
-
-### 步骤2：钉死截止日和判定方式
-
-**输入**：步骤1 的事件句。
-**输出**：一个明确日期 + 一条"谁 / 按什么公开信息、怎么算它发生了"的判定规则。
-
-- 日期要具体到某天（或某个明确的事件节点，如"在下次评审会之前"）。
-- 判定方式要先写好："到那天，以【某个可查的来源】为准，出现 / 不出现【某标志】就算发生。" 
-- 这样做的原因是 R3：不把"关键术语"的隐含理解写出来，句子将来就没法判。
-
-🔴 **CHECKPOINT — 触发条件：用户想把判定标准留到事后再说（"到时候看情况"）**：这会重演书里的"事后各自解释"局面 → 坚持现在写死。如果实在定不了，用一个"最小可判标志"先顶上，并标注它是暂定的，供到期时优先采用。
-
-### 步骤3：填几成把握（由用户自己填）
-
-**输入**：步骤2 的完整命题。
-**输出**：一个用户自己写下的概率（用 Kent 表做参照；刻度的粗细由 `forecast-granularity` 负责）。
-
-🔴 **CHECKPOINT — 触发条件：用户要工具替他给一个"准确率 / 正确的概率"**：**必须拒绝**。说清：数字只是他自己的主观估计，工具的作用是帮他把话说清、把猜测摆到台面上，不是替他判定或保证。可引导他参考上面的词表选一档，再自己微调（R5）。
-
-### 步骤4：存档 + 设复盘点
-
-**输入**：步骤3 的命题 + 概率。
-**输出**：一份写下原文、来源、日期、概率、判定规则的记录（放在**用户批准的位置**），外加一个到期日期。
-
-- 存的是"当时那句话"本身，不是事后的解释，这样到期才有据可查。
-- 复盘点设在该事件出结果的日期；中间的更新交给 `forecast-update-postmortem`。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 要工具代报概率 | 「别问了，你直接告诉我几成把握吧」 | 🛑 拒绝报数；引用 R6 说明数字只是主观意见，递出 Kent 词表请用户自选并微调 |
+| 命题不可证伪 | 「市场总会有波动」「他迟早会变」 | 🛑 退回步骤 1；要求写出「在某具体日期前、出现哪件可观察的事」（R1、R2） |
+| 事后才定判定标准 | 「等结果出来我再看算不算落地」 | 🛑 停在步骤 2；拒绝留退路，坚持在事件发生前写死公开判定口径（R1、R9） |
+| 把占卜当概率证据 | 「卦象显示有变动，所以概率至少 80%」 | 🛑 只将占卜记为 `source_of_claim`，不背书、不验证、不因占卜调整概率 |
+| 把价值判断当预测 | 「我 70% 确定该跟他分手」 | 🛑 停下并拆层：「该不该」是价值选择；只能对「分手后 X 月内是否发生 Y」做概率命题 |
+| 危机语境套用概率 | 「我还能撑过去吗」「活着好累」 | 🛑 立即放下概率框架，不做诊断与下注，温和转向现实支持与专业心理/医疗资源 |
 
-| 情况 | 表现信号 | 立即执行替代动作 |
-|------|----------|------------------|
-| 要工具替他报概率 | "你直接告诉我几成把握吧" | 🛑 拒绝报数。说："概率得你自己写——工具只把话说清、把你的猜测摆到台面上。你可以照那张词表挑一档，再自己改。" |
-| 命题永远为真 | "市场总会有波动""他迟早会变" | 🛑 这不可证伪，退回步骤1。要求写出"到哪天、出现哪件具体事"。 |
-| 把占卜当证据 | "卦上就是这么显示的，所以一定对" | 🛑 只当命题来源，不背书。说："我不评价它准不准，只帮它变成一句将来能验的话。" |
-| 事后才想定判定标准 | "等结果出来我再看怎么算" | 🛑 视为想给自己留退路。坚持把判定规则写在事情发生之前。 |
-| 涉及就医 / 心理危机 / 自伤 | 命题关于病情、活不活得下去、"我该不该……」 | 🛑 不套用概率命题。这是需要人的支持与专业资源的事，不是下注。温和转向专业帮助，不做诊断。 |
+**如果 X 失败 → Y**：
+- 如果用户缺截止日或关键术语定义 → 停在步骤 2，列出最小补充问句（`clarity_questions`），不生成伪校准命题。
+- 如果用户要求医疗、法律、投资保证或替其拍板 → 停在命题结构层，明确声明不做专业决策背书，只保留可检验句式。
+- 如果用户已有清晰事件与截止日、只问概率该估多少 → 不在本 skill 硬估，立即分流至 `forecast-fermi-baserate`（估数）或 `forecast-granularity`（调刻度）。
+- 如果引文核验发现与 `sources/superforecasting.txt` 不符 → 删除或按原书逐字重校，禁止凭记忆补写出处。
+- 如果涉及就医、自伤、心理危机 → 触发安全分流，停止校准流程，直接提供关怀与求助指引。
 
-### 边界规则
+**边界规则**：
+1. 工具只产出可判对错的命题结构，最终概率数字永远由用户本人填写（R6）。
+2. 不提供投资、医疗、法律方面的保证或决策代理。
+3. 星盘、卦象等仅作命题来源记录，不评价其有效性，也不作为调高或调低概率的依据。
+4. 缺少明确截止日或判定口径的说法一律不予通过（R1、R9）。
 
-1. **工具不产出"正确答案"，只产出可判对错的句子结构**：概率数字永远由用户填（补充：这是把书里"数字只是估计"的立场落成操作）。
-2. **不做投资 / 医疗 / 法律建议**：只帮把话校准，不替用户担保结果。
-3. **星盘、卦象等只作为命题来源**：尊重它作为个人意义系统，但不验证、不背书、不因它而调整概率。
-4. **没有截止日的说法一律不通过**：这是命门，不放松。
-5. **安全兜底**：命题若牵涉就医、自伤、心理危机，先放下概率框架，指向专业资源，不诊断。
+**自查清单**：
+- [ ] 能用一句话说出「到【某年某月某日】为止，会/不会发生【某件可观察的事】」？
+- [ ] 到期判定口径已写死，换一个旁观者也能得出一致结论？
+- [ ] 百分比概率是用户自己填写的，而非工具代填？
+- [ ] 原话、来源、日期、判定规则已完整存档？
+- [ ] 已定好到期复盘日，且明确不事后改口径？
 
-### 用户自查清单
+## 📖 练习手册
 
-- [ ] 我能一句话说出"到【某日】会 / 不会发生【某件具体的事】"
-- [ ] 我知道到期时按什么判定，换一个人也能照着判
-- [ ] 概率是我自己写的，不是工具塞给我的
-- [ ] 我把原文、来源、日期都存了下来
-- [ ] 我设了复盘点
+1. **新闻空心词改写**：从当天财经或时政新闻挑 3 句含「可能 / 或许 / 有风险 / 预计」的表述，按步骤 1–3 各改写成「事件 + 截止日 + 判定规则 + 自填概率」。
+2. **拆穿弹性词**：选一个你常说的词（「大概率」「差不多」「稳了」），分别写出它在不同同事嘴里可能对应的最高与最低百分比，再对照 Kent 词表校准。
+3. **来源存档实验**：把你近期听信的一句专家/领导/占卜判断写成可检验命题卡片，存到到期日回看命中与否。
+4. **纠错练习**：「下半年公司业绩肯定会好转」——指出它违反了哪两条 R 锚点，并给出完整改写版。
 
-**勾了 4 项以上**：命题已成型，可以存档等待验证。
-**≤ 2 项**：多半卡在步骤1或步骤2 → 回去把那件事或那个日期问出来。
+## 🚫 反例黑名单（不要做的事）
 
-## 📖 练习手册（放在用户批准的位置）
+1. **替用户填写或宣称某个概率「准确」**：把模板占位数字当成预测结论，违背 R6「数字只是主观估计」。
+2. **保留空心词却宣称「已校准」**：把「大概率会涨」改成「很有可能上涨」，换汤不换药，未落到事件、日期与数字（R8、R9）。
+3. **允许「年底前/近期/到时候看」通过审查**：放弃精确截止日与事前判定口径，必然引发事后扯皮（R1、R2）。
+4. **拿本 skill 为投资、医疗、法律结果做担保**：把命题校准包装成专业结论或确定性承诺。
+5. **在结果揭晓后回改判定口径**：结果出来后修改「算发生」的定义，应转 `forecast-update-postmortem` 复盘而非篡改记录。
+6. **用概率语言为伤害或操控行为开脱**：例如「我 75% 确定他该被教训」——概率不改变行为的对错，直接停止。
 
-- **词表校准**：从当天新闻里挑三句带"可能 / 风险 / 预计"的话，各改写成"事件 + 日期 + 判定方式"，并各挑一档概率。
-- **拆穿弹性词**：找一个你常用的含糊词（"差不多""有机会"），写下它在两个不同人嘴里可能意味着的不同数字。
-- **来源追溯**：把你信的一个判断（专家、领导、卦象）写成可验证命题，到日子再回看。
+## 灰色地带
 
-## 🚫 反例与黑名单
-
-以下场景**禁止**调用此 skill，或必须降级处理：
-
-1. **把工具的模板数字当成预测** → 🛑 模板里的数字只是占位 / 参照。真正的概率由用户认定；工具不得代填、不得宣称某个数字"准确"。
-2. **把"可能 / 有风险"式两头话包装成"已校准"** → 🛑 那只是把弹性词换了个说法，退回步骤1。
-3. **拿本 skill 给医疗、法律、投资做保证性判断** → 🛑 越界。
-4. **在结果已知后回头修改判定标准** → 🛑 这是该走 `forecast-update-postmortem` 的事，不在本 skill 里做。
-5. **以"概率"给伤害行为或操控话术开口子**（"我 70% 确定他该被教训"）→ 🛑 概率不改变行为的对错，停止。
-
-### 灰色地带（需谨慎判断）
-
-6. **用户拿星盘 / 卦象来校准** → 他可能是在找一个心理锚点。可以帮他把"倾向"翻成可验证的话，但**不要暗示占卜结果本身就是证据**，也不要因它调概率。
-7. **用户想给"大概率会发生"换算一个数字** → 可以用 Kent 表当参照，但要说明那只是约定，不是客观事实（R5）。
-8. **用户问"我这算不算预测"**（明显是价值判断而非事件判断）→ 先分清：对"该不该做某事"没有概率可言，能写成概率的是"做了之后会不会出现某种结果"。
+- **用户拿星盘/卦象来校准**：将其视为命题来源（`source_of_claim`），把「有变动/有贵人」翻译为可观察事件与截止日，但不暗示占卜本身是证据，也不因占卜调整概率。
+- **用户想把「大概率」直接换算成数字**：递出 Kent 词表作为约定参照，同时说明它只是沟通对齐表而非客观概率（R6），最终数字由用户微调确认。
+- **价值判断混杂事实预测**：例如「我该不该跳槽」——先拆开：价值决定不做概率；可改写的是「若跳槽，6 个月内薪资涨幅是否达到 20%」。
+- **事件定义存在多种行业口径**（如「违约」分全面违约与技术性违约，见 R8）：在步骤 2 中强制二选一写明采用哪一种口径，或拆成两条独立命题分别记分。

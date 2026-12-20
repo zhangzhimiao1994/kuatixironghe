@@ -1,170 +1,157 @@
 ---
 name: forecast-fermi-baserate
-description: 从零估一个概率，把"能不能按时完成""会不会发生"拆成可算的部件。当用户要一个没有现成数据的估计——"这项目几月能交付""他会不会答应""这事几成会成"——却要么凭感觉报数、要么觉得无从下手时使用：先拆开看 → 找同类情况一般多少（基准率 / 外部视角）→ 按本案加减（内部视角）→ 换一种算法核对。
+description: 从零估一个概率，把「能不能按时完成」「会不会发生」拆成可检查的部件。当用户面对没有现成数据的估计问题（「这项目几月能交付」「他会不会答应」「这事几成会成」「我随手报了 30% 靠不靠谱」「工期三天能做完吗」）时触发；通过费米拆解 → 外部视角（基准率）→ 内部视角加减 → 换算法核对，产出有据可查的估计与区间，不提供「唯一准数」、不替用户拍板、不做医疗/法律/投资担保。
 input_schema:
   required: [question, case_details, target_date_or_threshold]
   optional: [comparable_cases, base_rate_source, alternative_decomposition]
 output_schema:
-  primary: {decomposition: string, base_rate: string, adjusted_estimate: string}
+  primary:
+    decomposition: string
+    base_rate: string
+    adjusted_estimate: string
   secondary: [alternative_estimate, check_questions, uncertainty_range]
 ---
 
-# 拆开再估：从"说不准"到一个有根据的概率
+# 拆开再估：从「说不准」到一个有根据的概率
 
-**来源**：《Superforecasting》第5章「Supersmart?」（FERMI-IZE / OUTSIDE FIRST / THE INSIDE VIEW / THESIS, ANTITHESIS, SYNTHESIS）、第12章「What's Next?」（Ten Commandments 第2、3 条） | 证据等级：firsthand
+**来源**：`sources/superforecasting.txt`（《Superforecasting》Ch.5 Supersmart? / Ch.7 Supernewsjunkies? / Appendix Ten Commandments 第 2~3 条）｜证据等级：firsthand（原书原话）/ inference（实操推演，须标注）｜速查表与工作纸：[references/forecast-fermi-baserate.md](references/forecast-fermi-baserate.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户要把一个"能不能 / 会不会"变成概率或时间估计："这活儿几天能干完""他会不会来""这事几成能成"
-- 用户面对没有现成数据的问题，要么凭感觉报数，要么觉得无从下手
-- 用户已经有一个直觉数字，想检验它靠不靠谱
-- 工期 / 交付类问题："在 X 日之前完成的把握有多大"
-- 用户想给一个判断找"同类情况一般怎样"的参照
+- 用户要把一个明确的「能不能 / 会不会」变成概率或工期估计：「这活儿周五前能干完吗」「他会不会答应」「这事几成能成」。
+- 用户面对没有现成数据的问题，要么凭直觉一口价报数，要么觉得无从下手。
+- 用户已有直觉数字（「我随手说了 30%」），想检验它有没有依据。
+- 工期与交付类问题：「在某日前完成的把握有多大」。
+- 用户想给一个具体判断找「同类情况一般怎样」的外部参照。
 
 **不应触发**：
-- 说法本身还含糊、没有事件、没有截止日 → 先走 `forecast-calibrate-claim`
-- 只需更新一个已经估好的预测 → `forecast-update-postmortem`
-- 有现成权威统计可直接查（如"明天日出几点"）→ 直接查，别做费米估计
-- 纯算术题（输入齐全，只差计算）→ 直接算
-- 用户在把"精确概率"当事实证明，或要工具替他拍板 → 先纠正（见 B 节）
+- 说法本身含糊、缺事件或截止日 → 先转 `forecast-calibrate-claim`。
+- 只需更新已有预测或做到期复盘 → 转 `forecast-update-postmortem`。
+- 有现成权威统计或确定性公式可直接查（如「明天日出几点」「复利计算」）→ 直接查或算，不做费米估计。
+- 只需要多视角对抗、打破单一思维 → 转 `forecast-fox-dragonfly`。
+- 涉及就医、自伤、心理危机 → 放下估计框架，转向专业医疗或支持资源。
 
 ## R：原文锚点
 
-> "Fermi knew people could do much better and the key was to break down the question with more questions like 'What would have to be true for this to happen?'"（第5章 FERMI-IZE）（已据原文核）
-
-> "What Fermi understood is that by breaking down the question, we can better separate the knowable and the unknowable. So guessing—pulling a number out of the black box—isn't eliminated. But we have brought our guessing process out into the light of day where we can inspect it. And the net result tends to be a more accurate estimate than whatever number happened to pop out of the black box when we first read the question."（第5章 FERMI-IZE）（已据原文核）
-
-> "Statisticians call that the base rate—how common something is within a broader class. Daniel Kahneman has a much more evocative visual term for it. He calls it the 'outside view'—in contrast to the 'inside view,' which is the specifics of the particular case."（第5章 OUTSIDE FIRST）（已据原文核）
-
-> "When we make estimates, we tend to start with some number and adjust. The number we start with is called the anchor. It's important because we typically underadjust, which means a bad anchor can easily produce a bad estimate."（第5章 OUTSIDE FIRST）（已据原文核）
-
-> "He knows about the planning fallacy: when bosses ask employees how long it will take to finish a project, employees tend to underestimate the time they need, often by factors of two or three."（第12章 Ten Commandments 第3条）（已据原文核）
-
-> "Superforecasters know that there is nothing new under the sun. Nothing is 100% 'unique.' Language purists be damned: uniqueness is a matter of degree."（第12章 Ten Commandments 第3条）（已据原文核）
+1. "Fermi knew people could do much better and the key was to break down the question with more questions like 'What would have to be true for this to happen?'"（《Superforecasting》Ch.5, Supersmart?, p.111）
+2. "What Fermi understood is that by breaking down the question, we can better separate the knowable and the unknowable. So guessing—pulling a number out of the black box—isn't eliminated. But we have brought our guessing process out into the light of day where we can inspect it. And the net result tends to be a more accurate estimate than whatever number happened to pop out of the black box when we first read the question."（《Superforecasting》Ch.5, Supersmart?, p.111）
+3. "Statisticians call that the base rate—how common something is within a broader class. Daniel Kahneman has a much more evocative visual term for it. He calls it the 'outside view'—in contrast to the 'inside view,' which is the specifics of the particular case."（《Superforecasting》Ch.5, Supersmart?, p.118）
+4. "When we make estimates, we tend to start with some number and adjust. The number we start with is called the anchor. It's important because we typically underadjust, which means a bad anchor can easily produce a bad estimate."（《Superforecasting》Ch.5, Supersmart?, p.120）
+5. "A good exploration of the inside view does not involve wandering around, soaking up any and all information and hoping that insight somehow emerges. It is targeted and purposeful: it is an investigation, not an amble."（《Superforecasting》Ch.5, Supersmart?, p.120）
+6. "So you have an outside view and an inside view. Now they have to be merged, just as your brain merges the different perspectives of your two eyeballs into a single vision."（《Superforecasting》Ch.5, Supersmart?, p.121）
+7. "Unpack the question into components. Distinguish as sharply as you can between the known and unknown and leave no assumptions unscrutinized. Adopt the outside view and put the problem into a comparative perspective that downplays its uniqueness and treats it as a special case of a wider class of phenomena."（《Superforecasting》Ch.7, Supernewsjunkies?, p.153）
+8. "Dare to be wrong by making your best guesses. Better to discover errors quickly than to hide them behind vague verbiage."（《Superforecasting》Appendix, Ten Commandments #2, p.279）
+9. "Superforecasters know that there is nothing new under the sun. Nothing is 100% 'unique.' Language purists be damned: uniqueness is a matter of degree."（《Superforecasting》Appendix, Ten Commandments #3, p.280）
+10. "He knows about the planning fallacy: when bosses ask employees how long it will take to finish a project, employees tend to underestimate the time they need, often by factors of two or three."（《Superforecasting》Appendix, Ten Commandments #3, p.280）
 
 ## I：核心解释
 
-1. **把猜测摆到台面上**：费米估计并不消灭"猜"，它只是把原来闷在黑箱里的一口价，拆成几个能逐个检查的猜测。结果是估计反而更准。（R1、R2）
-2. **拆问法**：反复问"要答案为真，必须先有什么？"——把一个答不出的问题，换成几个答得出、至少猜得出的小问题。（R1）
-3. **外部视角先行**：先问"同类事情一般多久、多常发生"，这就是基准率。别一上来就钻本案的细节。（R3）
-4. **为什么必须先外部**：锚定效应——人会从某个起始数往上调，而且**总是调不够**；起始数是坏的，估计就坏。先落一个有意义的外部视角，等于给了一个好锚。（R4）
-5. **别信"我这事儿独一无二"**：人的本能是觉得本案特殊。先接受"它属于某一类"，再讨论它在类里偏哪边。（R6）
-6. **工期问题的通病是规划谬误**：员工估工期常常低估到"两三倍"的地步，这是有统计规律的偏向，不是个别失误。（R5）
-7. **两个视角要合成，不是二选一**：外部视角给起点，内部视角做加减；两边弄完，再换一种算法或换一个类比类别核对一遍。（第5章 THESIS, ANTITHESIS, SYNTHESIS）
-8. **估出来的仍是估计**：再细的数字也只是主观判断，不是客观事实（呼应第3章：数字"只表达估计、意见，仅此而已"）。所以结论是给用户参照，不替他拍板。
+1. **把黑箱猜测搬到台面上**：费米拆解不是消灭猜测，而是把一口价拆成若干可逐项检验的小猜；把过程摊在阳光下，结果反而更准（R1、R2、R8）。
+2. **外部视角（基准率）先行**：先问「同类事情一般多常发生、一般要多久」，不要一上来钻进本案故事（R3、R7）。
+3. **锚定效应决定起点顺序**：人做估计会从起始数往上或往下调，且普遍调不够；坏锚必出坏估计，所以必须先落有意义的外部锚（R4）。
+4. **不存在 100% 独一无二的案子**：独特性只是程度问题；先接受本案属于某个参照类，再看它偏哪边（R9）。
+5. **内部视角是定向侦查，不是漫无目的闲逛**：带着拆解出来的假设清单找正反证据（R5）；遇到工期类问题，默认存在低估两三倍的规划谬误（R10）。
+6. **两视角合并再交叉核对**：像两只眼睛合为一个画面一样合并内外视角（R6），再换一条分解路径复核，分歧大就回查假设而非简单平均。
 
-## A1：来源应用 — 书里的三个拆解示范
+## A1：来源应用
 
-1. **钢琴调音师（费米原题）**：不直接猜"芝加哥有多少个调音师"，而拆成——① 芝加哥有多少钢琴（人口 × 有钢琴的比例 + 机构钢琴）；② 一年调几次；③ 一次调多久；④ 一个调音师一年工作多少小时。每个都是一口可检查的粗猜，算出来是 63 个（黄页找得到的是 83 条，含重复）。
-
-2. **阿拉法特的钋（Bill Flack）**：问题问的是"法/瑞的检验会不会测出钋"，而不是"以色列有没有下毒"——后者是 System 1 偷偷把难问题换成易问题。Fermi 化之后，先问"要答案为真需要什么"：钋衰变得快，得先确认死亡多年后还能测出来；再列出多条"能测出钋"的路径（以色列、巴勒斯坦对手、死后污染），每条路径都抬高一点概率。找不到基准率时他用范围法：这类案子至少有 20%，又不可能到 80%，取中点 50% 当起点。
-
-3. **欧洲恐袭（David Rogg）**：先上外部视角——数过去五年同类国家里发生过的袭击次数（6 次），算出基准率 1.2 次/年；再用内部视角看 ISIS 崛起与安保升级两个反向因素，把基准率调到 1.8 次/年；最后按 69 天占比折算，得到 34%。
-
-书里给 Fermi 化列出的四步骨架：**分解问题 → 把未知摆出来、检查假设 → 敢猜（最好的粗估）→ 明确区分可知与不可知**。作者的原话是"Better to discover errors quickly than to hide them behind vague verbiage."
+- **费米拆解三示范**（详细拆算步骤与公式见 [references/forecast-fermi-baserate.md](references/forecast-fermi-baserate.md) §1）：
+  1. **芝加哥钢琴调音师**：拆成「钢琴总数 × 年调音频次 × 单次工时 ÷ 调音师年有效工时」，四口可查粗猜算出 63 人（黄页 83 条含重复）。
+  2. **阿拉法特钋检测（Bill Flack）**：避开 System 1 把难问题偷偷换成「以色列有没有下毒」的陷阱，拆成「多年后能否检出」+「多条致检出路径」；无现成基准率时用范围法（20%~80%，取中点 50% 作锚）。
+  3. **欧洲恐袭（David Rogg）**：先数近 5 年同类国家袭击 6 次 → 基准率 1.2 次/年；再结合 ISIS 威胁上升与安保升级调至 1.8 次/年；折算 69 天占比得 34%。
+- **四步骨架**：拆问题 → 显假设区分可知/不可知 → 外部锚定 → 内部定向加减并复核（R7、R8）。
 
 ## A2：典型触发场景
 
-- "这个开发任务三天能做完吗？"（工期 → 转成"X 日前完成的概率"）
-- "我投的简历会有人回吗？"
-- "他会答应我的请求吗？"
-- "今年这行业会不会裁员？"
-- "我想在某个日期前攒够一笔钱，有多大把握？"
+1. 「这个开发任务估了三天，周五前能交付的把握有多大？」（工期 → 防规划谬误）
+2. 「他会答应帮我这个忙吗？完全不知道怎么估。」（无数据 → 费米拆解 + 基准率）
+3. 「我随手报了 30%，说不清怎么来的。」（黑箱数字 → 拆到台面上核验）
+4. 「今年我们这个细分行业会不会大规模裁员？」（宏大事件 → 找历史频率再调内部因素）
+5. 「在年底前攒够一笔目标资金，把握有多大？」（拆收支与意外波动）
 
 ## E：执行步骤
 
-### 步骤1：拆开问题，写下"要答案为真，必须先有什么"
+**输入→输出表**：
 
-**输入**：待估的问题（`question`）+ 目标日期/阈值（`target_date_or_threshold`）。
-**输出**：一张分解清单——3-6 个可分别估的小量，或若干条"要答案为真必须成立的条件"。
+| 步骤 | 输入 | 输出 |
+|---|---|---|
+| 1 费米拆解与划界 | 问题 + 目标日期/阈值 | 3~6 个可分别估的小量或成立条件 + 可知/不可知清单 |
+| 2 外部视角定锚 | 拆解清单 + 可比类别 | 基准率（或范围法中点）+ 来源/参照类说明 |
+| 3 内部视角定向加减 | 基准率 + 本案细节 | 逐条调整后的估计 + 每条加减理由（工期含规划谬误修正） |
+| 4 合并与换算法复核 | 内外视角结果 | 合成点估计与区间 + 第二条算法的交叉核对结果 |
 
-- 用费米问法：要它是"是"，先得发生什么？要它是"否"，又得发生什么？
-- 对工期类问题，拆成：范围有多大、我实际能投入多少、中间要等的东西有哪些。
-- 划清"已知 / 未知"：哪些能查到、哪些只能猜。
+1. **费米拆解与划界**　输入：`question`、`target_date_or_threshold` → 输出：3~6 个可分别估算的子部件（`decomposition`）+ 可知/不可知划分。
+   - 用费米问法反复追问：「要答案为真，必须先成立什么？要答案为否，又需要什么？」（对照 R1、R7）。
+   - 工期类问题拆成「工作量范围 × 实际可用工时 × 外部依赖等待」；划清哪些可查、哪些属猜测（对照 R2）。
+   - 🔴 **CHECKPOINT**：问题里的事件或截止日依然含糊（「顺利的话」「大概很快」）→ 停在此步，先转 `forecast-calibrate-claim` 把事件与截止日钉死，再回本 skill 估算。
+2. **外部视角定锚（基准率先行）**　输入：步骤 1 拆解清单 + `comparable_cases` → 输出：基准率 `base_rate` 及对应参照类说明。
+   - 先问「同类事情在更大样本里一般发生率/用时是多少」，按 [references/forecast-fermi-baserate.md](references/forecast-fermi-baserate.md) §2 选择最匹配的参照类（对照 R3、R4）。
+   - 查不到直接数据时，用 Bill Flack 范围法框定上下界（例如「至少 20%、至多 80%，取中点 50%」），明标为粗锚。
+   - 🔴 **CHECKPOINT**：用户坚称「我这情况 100% 独一无二，没有基准率可比」→ 停下并拒绝跳过外部视角（R9）；把参照类放宽一档（如「同类中型研发项目」），仍找不到则用最宽类 + 范围法中点定锚。
+3. **内部视角定向加减**　输入：步骤 2 基准率 + `case_details` → 输出：调整后估计 `adjusted_estimate` + 逐条加减理由清单。
+   - 按拆解出的假设逐条定向核查正反证据，不做漫无目的的资料堆砌（对照 R5）。
+   - 对照锚定效应自查：基准率往上下调时，人通常调不够（R4），检查每一项增减是否合理。
+   - 凡属工期、进度或交付问题，强制检验规划谬误（R10）：若只有执行者乐观自估，先按历史超期倍数（常见 1.5~3 倍）拉高基线再结合本案微调。
+   - 🔴 **CHECKPOINT**：调整幅度几乎全由单一情绪或生动故事驱动（「我觉得这次肯定不一样」）→ 停下，要求把故事拆成具体可查证据，并与外部基准率并列权衡，禁止让单一故事吞掉外部锚。
+4. **合并视角并换算法复核**　输入：步骤 2–3 结果 + `alternative_decomposition` → 输出：合成估计 + `uncertainty_range` + 第二算法复核结果 `alternative_estimate`。
+   - 将外部基准与内部调整合并为单一画面（对照 R6），填写 [references/forecast-fermi-baserate.md](references/forecast-fermi-baserate.md) §3 工作纸。
+   - 换一条独立路径重算一遍（例如换参照类、自上而下 vs 自下而上）；若两条结果差距超过 20 个百分点，回步骤 1–2 查找隐藏假设，禁止机械取平均了事。
+   - 明确告知：输出数字仅供决策参照，最终概率仍由用户本人认定；杜绝「73.2%」类假精度。
 
-🔴 **CHECKPOINT — 触发条件：问题里的事件或时间点仍然含糊（"顺利的话""看情况"）**：命题没成型 → **转 `forecast-calibrate-claim`**，先把事件和截止日钉死，再回来估。
-
-### 步骤2：找基准率（外部视角）
-
-**输入**：步骤1 的分解清单。
-**输出**：一个"同类情况一般多少 / 多久"的基准数字，并注明它的来源。
-
-- 先问："这类事情，一般情况下发生率 / 用时是多少？"能查就查（历史频率、行业常态、以往类似项目）。
-- 找不到直接数据时，用最接近的类比类别，并说明假设——像 Bill Flack 那样先框定"至少 20%、至多 80%"。
-
-🔴 **CHECKPOINT — 触发条件：用户说"我这情况太特殊，没有同类可比"**：别让他跳过外部视角（R6）。帮他把"特殊"降一档，找一个更宽的类（"找不到一模一样的项目，那同类中型项目呢？"）。若真的一档都找不到 → 回到"最宽的那一类"，用范围法给上下界，取中点，并标注这只是个粗锚。
-
-### 步骤3：内部视角做加减
-
-**输入**：步骤2 的基准率 + 本案细节（`case_details`）。
-**输出**：在基准率基础上上调或下调后的估计，并写明每个加减的理由。
-
-- 逐条比对：本案有哪些因素让它比同类更容易 / 更难发生？各动多少？
-- 提醒锚定：起始数是基准率，往上/往下调时，人容易调不够，逼自己问一句"是不是调得太保守了？"
-- 工期类问题默认对方（包括自己）会低估，先按 R5 的偏向调高再缩范围。
-
-🔴 **CHECKPOINT — 触发条件：调整幅度几乎全靠一个生动的故事或一种情绪（"我觉得这次不一样，因为……"）**：这可能是被"内部视角的故事"带跑 → 让他先听完外部视角，再决定这个故事值几分；故事不能独自决定幅度。
-
-### 步骤4：合成两视角 + 换一种算法核对
-
-**输入**：步骤2、步骤3 的结果。
-**输出**：一个合成后的估计（区间或点估计）+ 一次换了算法的复核结果。
-
-- 像 David Rogg 那样把外部基准和内部调整乘到一起，得到一个数。
-- 再换一条路算一遍（换类比类别、换单位、从上往下拆 vs 从下往上乘）。两个结果差得远，说明有假设没交代清楚——回到分解找分歧，而不是把两个数一平均了事。
-- 最后明确：这个数是给用户的参照，最终概率仍由用户自己认定。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 索要「唯一准数」 | 「别给区间，直接告诉我精确到小数点的概率」 | 🛑 拒给假精度；说明数字是可检查的主观估计（R2、R8），只给合理粒度的点估计 + 区间与假设 |
+| 跳过外部视角 | 用户直奔本案细节讲一长串故事，拒绝找同类参照 | 🛑 退回步骤 2；引用 R3、R4、R9 说明坏锚必出坏估计，先落参照类再谈本案 |
+| 缺数据即弃估 | 「网上查不到统计，所以完全估不了」 | 🛑 启用范围法：先定「几乎不可能低于 X%、几乎不可能高于 Y%」，取中点作粗锚并显式标注 |
+| 工期轻信乐观自估 | 执行者说「3 天搞定」，直接照单给 80% 把握 | 🛑 触发 R10 规划谬误修正：核查过往同类任务实际耗时倍数，再重估按期概率 |
+| 两算法分歧硬平均 | 路径 A 算 25%，路径 B 算 75%，直接报 50% | 🛑 禁止掩盖分歧；退回步骤 1 找出导致差值的核心假设并单独检验 |
+| 危机/医疗语境估概率 | 「照这样算，我活过这轮治疗的概率是多少」 | 🛑 立即停止概率框架，不做诊断或预后估计，温和转向主治医生与专业医疗支持 |
 
-| 情况 | 表现信号 | 立即执行替代动作 |
-|------|----------|------------------|
-| 要一个"准数" | "你就告诉我几成，别给区间" | 🛑 说明这是估计不是事实；最多给一个好的点估计 + 区间，并说清假设。 |
-| 跳过外部视角 | 用户直奔本案细节、讲一长串故事 | 🛑 拉回来："先看同类情况一般怎样，再谈你这个特殊的。"（R3、R4） |
-| 找不到基准率就放弃 | "没有数据，估不了" | 🛑 用最宽的类比类别 + 范围法（上下界取中点），标注是粗锚。 |
-| 把小数当精确 | 输出 37.4% 这类假精度 | 🛑 收敛到合理粒度；说明细数字只是让思考更清楚，不代表更准。 |
-| 涉及就医 / 自伤 / 危机 | 命题关于病情、生死、"还撑不撑得住" | 🛑 不套用概率估计。转向人的支持与专业资源，不诊断。 |
+**如果 X 失败 → Y**：
+- 如果问题缺明确事件或截止日 → 停在步骤 1，分流至 `forecast-calibrate-claim` 先校准命题。
+- 如果用户要求医疗、法律、投资保证或替其拍板 → 停在估计参照层，明示本工具只提供拆解框架，不做专业背书。
+- 如果用户已有现成权威数据或纯算术题 → 退出费米流程，直接查询或计算。
+- 如果引文核验发现与 `sources/superforecasting.txt` 不一致 → 按原书逐字更正或删除，严禁凭记忆编造。
+- 如果涉及就医、自伤、心理危机 → 立即触发安全分流，停止估算并引导至专业帮助。
 
-### 边界规则
+**边界规则**：
+1. 工具只产出可检查的拆解与参照估计，不产出「客观真理」，最终概率由用户认定。
+2. 不提供投资、医疗、法律方面的专业指导或结果保证。
+3. 每一个子猜测都必须交代来源或标注「黑箱粗估」，不得伪装成硬数据（R2、R8）。
+4. 粒度必须匹配真实分辨能力，禁止输出「37.4%」等假精度。
 
-1. **工具只做拆解与参照，不替用户拍板**：结论的概率由用户认定（补充：把书里"数字只是估计"的立场落成操作）。
-2. **不做投资 / 医疗 / 法律建议**：只帮把估计做得更有根据。
-3. **每个猜测都要能检查**：任何一个蹦出来的数字，问它从哪来；答不出就标成"黑箱猜测"，别伪装成有依据。
-4. **粒度匹配真实区别**：分得越细不见得越好，只在真有区别的地方细分。
-5. **安全兜底**：牵涉就医、自伤、心理危机时，放下估计框架，指向专业资源，不诊断。
+**自查清单**：
+- [ ] 已将大问题拆成 3~6 个可单独检验的子部件或成立条件？
+- [ ] 已先建立外部视角（基准率或范围法粗锚），未直接跳入本案故事？
+- [ ] 每条内部视角加减都写明了具体证据，工期题已排查规划谬误？
+- [ ] 已换第二种算法或参照类做过交叉核对，且未靠简单平均掩盖大分歧？
+- [ ] 输出粒度合理，且明确标注结果为主观估计而非事实保证？
 
-### 用户自查清单
+## 📖 练习手册
 
-- [ ] 我把大问题拆成了几个能分别估的小问题
-- [ ] 我有一个外部视角（同类情况一般多少 / 多久）
-- [ ] 我写下了在基准率上加减的每一条理由
-- [ ] 我换了一种算法或类比类别核对过
-- [ ] 我清楚这个数字是估计，不是事实
+1. **费米热身**：不查搜索引擎，估算「你所在城市有多少家独立咖啡馆」，拆成 4 个子量并标出哪些可查、哪些属粗猜（对照 R1、R2）。
+2. **个人规划谬误系数**：翻出最近 3 个你以为「两三天就能做完」的任务，记录当初预估耗时与实际耗时，算出你自己的平均低估倍数（对照 R10）。
+3. **强制外部锚**：挑一个你正在关心的工作或生活判断，先不谈任何细节，只写一句话说明它的参照类与基准率（对照 R3、R9）。
+4. **双路径复核**：对同一个目标概率，分别用「自上而下历史频率」和「自下而上关键步骤相乘」各算一次，找出两条路径差值最大的那个假设。
 
-**勾了 4 项以上**：估计有根据，可用。
-**≤ 2 项**：多半漏了外部视角或没做复核 → 回步骤2或步骤4。
+## 🚫 反例黑名单（不要做的事）
 
-## 📖 练习手册（放在用户批准的位置）
+1. **把费米估计包装成「精确概率」**：宣称某数字是客观正确答案，或替用户强行拍板。
+2. **输出「73.4%」这类假精度唬人**：用虚假小数掩盖粗糙假设（书里称之为 granularity as bafflegab）。
+3. **还没钉死事件与截止日就硬算**：命题模糊时强行拆解，结果毫无验证价值；必须先转 `forecast-calibrate-claim`。
+4. **放任用户以「我这案子独一无二」跳过外部视角**：违背 R3、R4、R9，直接落入坏锚与内部故事陷阱。
+5. **在工期评估里照抄执行者口头承诺**：无视 R10 规划谬误，导致严重低估延期风险。
+6. **把两个差距悬殊的估算直接取平均**：掩盖隐藏假设冲突，而非回查分歧根源。
+7. **在医疗预后、自伤或危机场景中做概率拆解**：必须立刻停止并转专业资源。
 
-- **费米热身**：估算"本市有多少家咖啡馆"或"你公司一年用掉多少张 A4 纸"，拆成 3-4 个小量逐一粗估。
-- **工期校准**：回想你最近三个"以为几天能做完"的任务，写下实际用了多久，看看你的个人低估倍数。
-- **找基准率**：挑一个你关心的"会不会"问题，专门去找它的基准率，先只写外部视角那句结论。
-- **换算法核对**：同一个概率，用两种完全不同的分解各算一次，比较差多少、差在哪。
+## 灰色地带
 
-## 🚫 反例与黑名单
-
-以下场景**禁止**调用此 skill，或必须降级处理：
-
-1. **把估计当成"准确概率"来报** → 🛑 任何数字都只是主观估计。工具不得宣称某数字正确，也不得替用户认定最终概率。
-2. **没有截止日 / 没有事件就开始估** → 🛑 先走 `forecast-calibrate-claim`。
-3. **用本 skill 给医疗、法律、投资做保证** → 🛑 越界。
-4. **拿假精度唬人**（"73.2% 的概率"）→ 🛑 书里称之为"granularity as bafflegab"，退回合理粒度。
-5. **在危机 / 就医语境里做概率游戏** → 🛑 停，转专业资源。
-
-### 灰色地带（需谨慎判断）
-
-6. **用户想直接抄一个网上的基准率** → 可以，但要问它是不是"同类情况"，不是就直接搬一个不匹配的类（书里 Peggy Noonan 就是把"总统离任后支持率回升"这个常态看成了惊人信号）。
-7. **用户的目标是给决定壮胆或劝退自己** → 分清"他想估概率"还是"他想找理由"。若是后者，先说明估计不是用来站队的。
-8. **占卜 / 星盘给的"倾向"需要被估** → 可以把它当待验证命题来分解，但不因来源而调整估计，也不背书其有效性。
+- **用户想直接套用网上查到的基准率**：允许采用，但必须核对参照类是否匹配（避免如书里 Peggy Noonan 忽略「总统离任后支持率普遍回升」的常态而误读信号）。
+- **用户其实在为既定决定找「壮胆理由」**：先点破「估概率」与「找站队理由」的区别；若用户只想强化信心，明说拆解结果可能与预期相反。
+- **把星盘/卦象给出的「倾向」拿来做费米估算**：可将其作为待验命题拆解现实条件与基准率，但绝不因占卜来源而上下调整概率，也不背书其有效性。
+- **极度稀缺事件找不到历史频率**：先扩大参照类（例如从「某公司是否被收购」扩到「同规模细分赛道年均并购率」），再用范围法给宽区间并显式标注高不确定性。
