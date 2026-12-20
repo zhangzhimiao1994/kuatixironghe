@@ -30,8 +30,6 @@ output_schema:
 
 ## R：原文锚点
 
-
-
 1. Hoever interrogates, be his Condition what it will be. Kings Noble, Pricft or Layman^ the Afcendant, the Lord thereof and the 2> are his ftgnificators : and（《Christian Astrology》·第二宫：财帛与所有物）
 2. Confider the Signe afcending on the Culp of the feeond Houfe, the Lord thereof, the Planet or Planets therein pofited, or afpe&ing the Lord of that houfe or Gulp thereof; the Part of Fortunes the Signe and place of Heaven where it is placed,（《Christian Astrology》·第二宫：财帛与所有物）
 3. If the Lord of the Afcendant, or the 2> , and Lord of the fe¬ cund houfe, viz. of Subftance, be corporally joyned together*（《Christian Astrology》·第二宫：财帛与所有物）
@@ -62,7 +60,8 @@ output_schema:
 28. or if it happen that the }) and Lord of the afcendant be Joyned to an unfortunate Planet, and he receive them into fome of his effinthll dignities,thequerent fhall obtaineliis Monies, Wa-' ges,8tc. but not without much folicitation, many weary ad^ drefLs, feares and difirufts; if it happen any Afpeft be betwixt the Significators, the one being ah infortune and without re¬ ception, the querent will never obtaine what he defires: In thisr manner of Judgement be very carefull to obferve the Planets true efientiall dignities, and their mutuall receptions, and by Which of their mutuall dignities they receive each other.（《Christian Astrology》·第二宫：财帛与所有物）
 29. Some ot the Ancients have faid, that if at the boure of the Queftion the Planet which fignifies the perfe&ion of the thing demanded be in one Signe with the Lord of the Afcendant,the matter (hall then be brought to conclufion when that Planet and the Lord of the Afcendant come to corporal 1 conjun&lon（《Christian Astrology》·第二宫：财帛与所有物）
 30. But if that Planet (hall not receive the Lord of the Afcendant, then the matter will not be effe&ed, unlcfie the forefaid fignificators be in an Angle when the Conjun&ion (hall be, or in one of his owne Houfes（《Christian Astrology》·第二宫：财帛与所有物）
-
+31. jingle reception by exaltation without other teftimonies profit teth not *, that reception by eflentiall dignities of Houfc,when benevolent Planets are fignificators, though by □ or doe ufually (hew perfe&ion, yea beyond expeft-ition, and therefore very certainly when by ^ or A afpeft it fo fals out.（《Christian Astrology》·第二宫：接纳补充）
+32. And for the time when, 1 obferve, if a fortune, or the D or Lord of the tiling quefited be in the Afcendant, and have any eflenti- all dignity therein, the number of Degrees betwixt the Cufp of the Attendant and body of the Planet, doth denote the time when, dayes if a moveable Signe, and the bufine(ie capableof fcreing perfeded indayes, moneths, or yeers, according to the Segue, its quality and nature of the bufineiTe.（《Christian Astrology》·第二宫：时间判断）
 
 ## I：核心解释
 
@@ -105,6 +104,7 @@ output_schema:
    - 助财：R10/R11/R12/R13/R14/R24/R25/R26/R27/R28（妻/遗产/公职/朋友/大牲畜/求取财禄与薪债；先按 R6 确认主题范围）。
    - 阻碍与风险：R15/R16/R17/R18/R19（刑冲接纳、凶星、Cauda Draconis、吉星受制）。
    - 借/索款与遗产：R20/R21/R22/R23（象征、八宫吉相、接纳与拒绝）。
+   - 接纳补充与时间：R31 看单凭擢升接纳不足、本宫本质尊贵接纳可成；R32 的时间度数只作原书条件，不承诺现实应期。
    - 缺项：R3 只给开头缺结果句，直说缺依据；R25 为平民/共同体范围；R29/R30 作成事法补充。逐条列成立/不成立/缺资料。
 
 5. **收口**：盘题输出「二宫主/宫内行星/相位/福点 + 条件是否足 + 风险」；文本题输出「句义/主题 + R 条件 + 出处 + 缺依据」；将 perspective/insight/action 与条件对照/缺项依次回填；不承诺一定得财，不给现实投资建议。
@@ -135,7 +135,7 @@ output_schema:
 3. R 节对某些结果句或条件缺原文时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否定位第二宫主题与宫主？
-- [ ] 是否按 R2/R4–R28（含 R29/R30 成事补充）核对条件、按 R6 看主题范围，并标 R3 结果句缺？
+- [ ] 是否按 R2/R4–R32（含 R29/R30、R31 接纳补充、R32 时间条件）核对条件、按 R6 看主题范围，并标 R3 结果句缺？
 - [ ] 是否标出 R3 缺结果句？
 - [ ] 是否不给投资/财务保证？
 
