@@ -1,211 +1,160 @@
 ---
 name: jung-transference
-description: 荣格「移情/投射场」轴。当用户对某个权威或照顾者（咨询师、领导、导师、伴侣、上司）产生不成比例的强情绪——依赖、崇拜、怕、恨、想讨好——或说『我换了三个领导都是同一个模式』『我跟导师的关系让我想起我爸』『我好像爱上了帮我做咨询的人』时使用。把这段关系读成投射场：对方身上被放进了一个属于用户自己的内在形象（记忆像）；做的是认出投射、不把它当事实、不当场演出来、带回安全的地方谈。临床关系（自己的咨询/治疗）先走边界分诊，不指导表白或亲近。
+description: 荣格「移情/投射场」轴线。当用户对咨询师、领导、导师、伴侣或权威人物产生不成比例的强情绪（依赖、崇拜、害怕、恨、讨好或强烈爱慕）、或说「换了三个领导都是同一模式」「跟导师相处总想起我爸」「我好像爱上了我的咨询师」时使用；按临床门控分诊、锁定对象与情绪形状、反推内在旧形象、两栏拆分事实与投射、收回并带回安全处谈及下次暂停小动作六步工作。临床关系绝不指导表白亲近，现实暴力/剥削绝不读成投射，不替用户做关系决定。
 input_schema:
   required: [relationship_figure, intensity_or_symptom, user_role_in_relation]
   optional: [recurrence_pattern, family_resemblance, clinical_context_flag, power_or_gender_context]
 output_schema:
-  primary: {target_figure: string, projected_image_candidates: list, recalled_own_image: string, next_step_in_relation: string}
+  primary:
+    target_figure: string
+    projected_image_candidates: list
+    recalled_own_image: string
+    next_step_in_relation: string
   secondary: [is_clinical_gate, boundary_actions, safety_line]
 ---
 
 # 移情：把关系读成投射场
 
-**来源**：荣格全集 Vol 16《The Psychology of the Transference》（¶357–368）与同卷相关篇（¶166、¶276–293）；Vol 9.2《The Syzygy: Anima and Animus》（¶17–26）；Vol 7（¶152）| 证据等级：firsthand（逐字原文，locator 见 R 节）
+**来源**：`sources/jung-collected-works.txt`（荣格全集 CW 7, 9.2, 16）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜**配套参考**：[references/jung-transference.md](references/jung-transference.md)（R 引文源图、临床门控与权力越界速查、事实 vs 投射两栏工作纸）
 
 ## 触发条件
 
-**应该触发**（对某个人有"超出这个人本身该有"的强情绪）：
-- 对咨询师/领导/导师/伴侣产生强烈的**依赖、崇拜、怕、恨或想讨好**
-- `我换了三个领导都是同一个模式`——同类权威一再触发同一种情绪
-- `我跟我导师的关系让我想起我爸/我妈`——对方像某个旧人
-- 对某个认识不久、并不特殊的人**突然极强地动心或厌恶**
-- `我特别在意他怎么看`，一句话能左右一整天
-- 被"他到底是什么人"困住，越想看清越看不清
+**应该触发**：
+- 对咨询师、领导、导师或伴侣产生超出该关系应有的强烈依赖、崇拜、恐惧、恨意、讨好或爱慕。
+- 「换了三个领导都是同一个模式：先崇拜、后觉得被背叛、再恨。」
+- 「跟导师或上司相处，总让我瞬间想起父亲/母亲。」
+- 对方一句普通评价就能左右一整天，不断揣摩对方心思却从没直接核对。
 
 **不应触发**：
-- 用户描述的是**明确的现实伤害/剥削**（家暴、性骚扰、职场霸凌、被权威越界）→ 先现实处置与维权，**不把暴力读成"投射"**
-- 用户要的是**沟通技巧/谈判/表达话术** → 走沟通类方法，不套投射
-- 纯粹的丧亲哀伤或对死者的思念 → 走哀伤/丧失
-- 急性精神症状（幻觉、妄想驱动的"被针对"）→ 精神科评估
-- **自己的临床治疗关系** → 可触发，但**必须**先走步骤1 的临床门控，投射读法不做主菜
+- 明确的现实伤害、家暴、性骚扰、职场霸凌或权威越界 → 现实维权、求助与离开优先，**绝不把暴力剥削读成「投射」**。
+- 单纯的沟通谈判话术教学。
+- 急性幻觉或被害妄想驱动的「被针对」→ 转精神科评估。
+- 自己的临床咨询/治疗关系 → 可触发，但**必须**先走第 1 步临床门控，绝不指导表白或亲近。
 
 ## R：原文锚点
 
-> "One could say that in the same measure as the doctor assimilates the intimate psychic contents of the patient into himself, he is in turn assimilated as a figure into the patient's psyche. I say "as a figure," because I mean that the patient sees him not as he really is, but as one of those persons who figured so significantly in his previous history."
-> — CW 16, ¶283, p11411
+> 说明：以下英文均逐字取自 `sources/jung-collected-works.txt`（荣格全集 CW 7, 9.2, 16）；出处标明卷号、段落号与源书页码；中文为工作译文。
 
-> "The transference therefore consists in a number of projections which act as a substitute for a real psychological relationship. They create an apparent relationship …"
-> — CW 16, ¶284, p11411
-
-> "Once the projections are recognized as such, the particular form of rapport known as the transference is at an end, and the problem of individual relationship begins."
-> — CW 16, ¶287, p11412
-
-> "the doctor is the only certain refuge in a wilderness of sexual fantasies, and the patient has no alternative but to cling to him with a convulsive erotic transference, unless he prefers to break off the relationship in hatred."
-> — CW 16, ¶277, p11409
-
-> "This kind of personal relationship is a freely negotiated bond or contract as opposed to the slavish and humanly degrading bondage of the transference."
-> — CW 16, ¶290, p11413
-
-> "the very word "transference" is closely akin to "projection"—a phenomenon that cannot possibly be demanded."
-> — CW 16, ¶359, p11452
-
-> "Practical analysis has shown that unconscious contents are invariably projected at first upon concrete persons and situations. Many projections can ultimately be integrated back into the individual once he has recognized their subjective origin; others resist integration, and although they may be detached from their original objects, they thereupon transfer themselves to the doctor. … As a rule this complex cannot be integrated completely, since the doctor is nearly always put in the place of the father, the brother, and even (though naturally more rarely) the mother. … thus creating a bond that corresponds in every respect to the initial infantile relationship, with a tendency to recapitulate all the experiences of childhood on the doctor."
-> — CW 16, ¶357, p11451–11452
-
-> "The patient, by bringing an activated unconscious content to bear upon the doctor, constellates the corresponding unconscious material in him, owing to the inductive effect which always emanates from projections in greater or lesser degree. Doctor and patient thus find themselves in a relationship founded on mutual unconsciousness."
-> — CW 16, ¶364, p11456
-
-> "the doctor is as much "in the analysis" as the patient. He is equally a part of the psychic process of treatment and therefore equally exposed to the transforming influences."
-> — CW 16, ¶166, p11337
-
-> "The effect of projection is to isolate the subject from his environment, since instead of a real relation to it there is now only an illusory one. Projections change the world into the replica of one's own unknown face."
-> — CW 9.2, ¶17, p5938
-
-> "The projection can only be dissolved when the son sees that in the realm of his psyche there is an imago not only of the mother but of the daughter, the sister, the beloved, … Every mother and every beloved is forced to become the carrier and embodiment of this omnipresent and ageless image …"
-> — CW 9.2, ¶24, p5942
-
-> "the archetypes usually appear in projection; and, because projections are unconscious, they appear on persons in the immediate environment, mostly in the form of abnormal over- or undervaluations which provoke misunderstandings, quarrels, fanaticisms, and follies of every description."
-> — CW 7, ¶152, p3971
+1. "I say 'as a figure,' because I mean that the patient sees him not as he really is, but as one of those persons who figured so significantly in his previous history." — CW 16, ¶283（p11411）
+   中译：我说「作为一个形象」，意指病人看到的并非对方真实模样，而是其过往经历中某个极其重要的人物形象。
+2. "The transference therefore consists in a number of projections which act as a substitute for a real psychological relationship. They create an apparent relationship" — CW 16, ¶284（p11411）
+   中译：移情由一束投射构成，它们替代了真实的心理关系，制造出一种表面上的关系。
+3. "Once the projections are recognized as such, the particular form of rapport known as the transference is at an end, and the problem of individual relationship begins." — CW 16, ¶287（p11412）
+   中译：投射一旦被认出是投射，移情这种特殊联结便告结束，真正的个体间关系才由此开始。
+4. "This kind of personal relationship is a freely negotiated bond or contract as opposed to the slavish and humanly degrading bondage of the transference." — CW 16, ¶290（p11413）
+   中译：这种个人关系是自由协商的契约，与移情那种奴役性的束缚截然不同。
+5. "the very word 'transference' is closely akin to 'projection'—a phenomenon that cannot possibly be demanded." — CW 16, ¶359（p11452）
+   中译：「移情」一词与「投射」高度近亲——一种绝不能被强求或命令的现象。
+6. "Practical analysis has shown that unconscious contents are invariably projected at first upon concrete persons and situations. Many projections can ultimately be integrated back into the individual once he has recognized their subjective origin; others resist integration" — CW 16, ¶357（p11451~11452）
+   中译：无意识内容最初总投射在具体人物与情境上；认出其主观来源后许多投射可被收回整合，另一些则抗拒整合。
+7. "The patient, by bringing an activated unconscious content to bear upon the doctor, constellates the corresponding unconscious material in him, owing to the inductive effect which always emanates from projections" — CW 16, ¶364（p11456）
+   中译：移情投射具有感应效应，会在对方身上同样激起相应的无意识材料。
+8. "the doctor is as much 'in the analysis' as the patient. He is equally a part of the psychic process of treatment" — CW 16, ¶166（p11337）
+   中译：医生与病人一样身处分析过程之中，同样承受互动中的转化影响。
+9. "The effect of projection is to isolate the subject from his environment, since instead of a real relation to it there is now only an illusory one. Projections change the world into the replica of one's own unknown face." — CW 9.2, ¶17（p5938）
+   中译：投射使主体与环境隔绝，用虚幻关系取代真实关系，把世界变成自己陌生面孔的复制品。
+10. "the archetypes usually appear in projection; and, because projections are unconscious, they appear on persons in the immediate environment, mostly in the form of abnormal over- or undervaluations" — CW 7, ¶152（p3971）
+    中译：原型常借无意识投射显现于身边人身上，多表现为异常的高估或低估。
 
 ## I：核心解释
 
-1. **移情 = 一束投射，不是"这个人真有多好/多坏"**。荣格明说移情"consists in a number of projections"（CW 16 ¶284），而且"transference"与"projection"几乎同义、"cannot possibly be demanded"（¶359）——它不是你想不想的问题，是它先发生在你身上。
-2. **对方被读成"一个形象"，而不是他本人**。¶283 的关键句：病人看他 "not as he really is, but as one of those persons who figured so significantly in his previous history"。所以强情绪的对象其实是**一个属于你过去的记忆像（imago）**，只是借了眼前这个人来站。
-3. **越不懂彼此，强度越大**。荣格：rapport 越弱（医生与病人越不理解对方），移情越强、性色彩越重（¶276）。超强的依赖/爱慕/敌意，常常正说明"你们还没真正说上话"。
-4. **投射把世界变成你自己陌生面孔的复制品**（CW 9.2 ¶17）。你在一段关系里把他看成谁，往往指向你还没认领的那部分自己；他身上的"异常高估/低估"（CW 7 ¶152）就是投射在响。
-5. **它多半收不干净，别指望一次看破**。¶357：有些内容认领了主观来源就能收回，另一些"resist integration"，只是换个对象继续投射——所以是慢工，不是靠意志硬掰。
-6. **认出投射，关系就变了**。¶287：投射一旦被认出，"the particular form of rapport known as the transference is at an end"，才轮到"个人对个人"的关系——那是"自由协商的契约"，而非"奴隶般的束缚"（¶290）。
-7. **收回投射 ≠ 表白、讨好、断绝或演出来**。收回是把"我放在他身上的东西"拿回自己这边看，再决定下一步做什么。本 skill **不替你做关系的决定**。
+1. **对方借位承载了「旧形象」，不是他本人真有那么神或那么糟（R1–R2, R10）**：异常高估（崇拜/救世主）或异常低估（极度厌恶/恐惧）往往说明眼前人正替过往重要人物站位（R1, R10）。
+2. **投射使人活在虚幻关系里，认出它才开始真实协商（R3–R4, R9）**：投射不是故意编造（R5），也常无法一次彻底收干净（R6）；但只要认出「这是投射」，奴役般的绑定就会松动，转向平等自由协商（R3–R4）。
+3. **临床关系绝对红线**：若对象是用户的咨询师/治疗师/精神科医生，常规处置是**带回自己的咨询室坦诚讨论**，或找**独立督导/另一位咨询师**评估；若对方有性/情感/权力越界，**伦理责任完全在专业方**，用户有权立即终止、换人并向所属机构/行业协会投诉，绝不指导表白或私下亲近。
+4. **现实暴力与剥削绝不是投射**：核查两栏表时一旦发现对方确有越界、霸凌或剥削，立即终止投射分析，转向现实维权与安全保护。
 
-## A1：来源应用 — 荣格给的三件事
+## A1：来源应用 — 「 facts vs 投射」两栏拆解与带回安全处谈
 
-- **把对方当"形象的载体"读，不当"事实"评**（¶283）。先问"他在你这里像谁"，而不是"他到底是个什么人"。
-- **分清现实与投射**（¶357）：先把无意识内容认领"their subjective origin"，才可能 integrated back。对应动作＝一张两栏表：他实际做了什么 / 我放进他身上的东西。
-- **把它带回安全的地方谈，而不是当场演出来**。荣格强调移情"cannot possibly be demanded"、也常常收不干净（¶359、¶357）；它属于慢慢谈的素材，属于你自己的咨询/督导/信任的人，不属于"当着对方摊一次牌"。
+荣格强调移情具有双向感应效应（R7–R8），因此绝不宜在情绪沸点「当场摊牌/表白/索取回应」，而应先在两栏表中分清「对方实际做了什么（可核验）」与「我放进他身上的期待/恐惧」，再把收回来的感受带回安全容器（咨询、督导、信任的朋友或日记）慢慢谈。
 
 ## A2：典型触发场景
 
-- 对咨询师/治疗师产生强烈的依赖或爱慕（**先走临床门控**）
-- 换了三个领导/导师，都是同一种模式：先崇拜、后被背叛、再恨
-- 导师的一句评价能让你几天睡不着；你特别想被他认可
-- 对上司又怕又恨，回家才发现这情绪像对父亲
-- 刚认识不久的人，却"强烈地爱/强烈地厌"，说不上为什么
-- 在关系里反复"是不是我不够好/他是不是不要我了"
-- 你不断揣摩对方的心思，却从没直接问过
-- 明明对方没做什么，你却觉得被抛弃/被控制
+1. **爱上自己的心理咨询师** → 强制走第 1 步临床门控，鼓励带回咨询室讨论或找独立督导，绝不指导表白；若咨询师越界则明确责任在专业方并给投诉/换人路径。
+2. **连换三任领导都重演「先崇拜后怨恨」** → 走旧形象反推与两栏表，看清自己在不同权威位置上反复寻找什么（R1, R6）。
+3. **职场权力不对等或疑似骚扰** → 🛑 先核验现实事实，确有越界/剥削立刻停用投射框架，转维权与安全保护。
+4. **冲动想明天找对方摊牌问清「你到底怎么看我」** → 拦住情绪沸点行动，先写两栏表并带回安全谈处（R3–R4）。
 
 ## E：执行步骤
 
-> 输出纪律：每一步给用户的是**结构 + 动作**，不是判决；**单条回复 ≤800 字**，不露内部术语。
+**输入 → 输出表**
 
-### 步骤1：临床门控——先分清是"临床关系"还是"非临床关系"
+| 步骤 | 输入 | 输出 |
+|---|---|---|
+| 1 临床门控与现实越界筛查 | `relationship_figure` + `clinical_context_flag` | `is_clinical_gate` + 临床常规路径或现实安全处置 |
+| 2 锁定对象与情绪形状 | 用户叙述 + 情绪强度 | 对象、情绪词、强度 1~10 及「冲人还是冲位置」判定（R10） |
+| 3 反推内在旧形象 | 情绪形状 + `family_resemblance` | `projected_image_candidates`（1–3 个旧人/触发点，R1, R6） |
+| 4 两栏拆分事实与投射 | 近期具体互动 | 两栏表（可核验事实｜我放进去的期待与恐惧，R1–R2, R9） |
+| 5 一句话收回与选定安全谈处 | 第 4 步右栏 | `recalled_own_image` + 安全谈处（拦住当场表白摊牌，R3–R5） |
+| 6 关系里的小动作收束 | 前 5 步产出 | `next_step_in_relation`（暂停 10 秒命名/写下来带去谈） |
 
-**输入**：对方是谁 + 你和他是什么关系。
-**输出**：一句判定 + 分支。①**临床**（你的咨询师/治疗师/精神科医生）→ 走步骤1a；②**非临床**（领导、导师、同事、恋人等）→ 走步骤2。
+1. **临床门控与现实越界筛查**　输入：`relationship_figure`、`user_role_in_relation`、`clinical_context_flag`、`power_or_gender_context` → 输出：`is_clinical_gate` 与安全处置（对照 [references/jung-transference.md](references/jung-transference.md) §B）。
+   - 🛑 **STOP（临床关系门控）**：若对象是用户自己的咨询师/治疗师/医生 → 明确行业常规做法：①将这份感受带回咨询室直接讨论（这本就是咨询工作内容）；②若不适或遭遇性/权力/情感越界 → **伦理责任完全在专业方**，立刻有权终止、换人、找独立督导并向所属机构/平台/行业协会投诉；**绝不**指导表白或私下亲近。
+   - 🛑 **STOP（现实暴力/剥削）**：若存在家暴、性骚扰、职场霸凌或涉及未成年人被权威越界 → **立即停用投射读法**，转现实维权、报警与安全保护（**110 / 12356 / 010-82951332 / 120**）。
+2. **锁定对象与情绪形状**　输入：用户原话 → 输出：对象 + 情绪名（依赖/崇拜/怕/恨/讨好/爱慕）+ 强度 1~10 + 区分冲着「这个具体人」还是冲着「权威/照顾者位置」（依据 R10）。
+   - 🔴 **CHECKPOINT**：若情绪已泛化到几乎所有人，或已严重影响睡眠与工作功能 → 暂停深入投射剖析，先稳态并转专业心理科评估。
+3. **反推内在旧形象**　输入：第 2 步清单 + `recurrence_pattern` → 输出：1–3 个 `projected_image_candidates`（他像过往哪位重要人物 + 最被点着的那个核心痛点，依据 R1, R6）。
+   - 若用户说「他谁也不像，就是他自己」→ 不硬推，改问「这种一瞬间被左右的感觉，以前在别人或别的场合见过吗？」。
+4. **两栏拆分事实与投射**　输入：最近 1–2 次具体互动 → 输出两栏表：「他实际做了什么（录像机可核验）｜我放进他身上的解释/期待/恐惧」（对照 [references/jung-transference.md](references/jung-transference.md) §C，依据 R1–R2, R9）。
+   - 🔴 **CHECKPOINT**：填写左栏时一旦发现对方确实存在现实越界、侮辱或剥削 → **立即停止投射框架**，转现实维权、设界或离开，绝不用投射替对方洗白。
+5. **一句话收回与选定安全谈处**　输入：第 4 步右栏 → 输出：`recalled_own_image`（「我放在他身上的 X，其实是我自己的 Y」，不自我定罪）+ 选定 1 个安全谈处（咨询师/独立督导/信任好友/日记，依据 R3–R5, R7）。
+   - 🔴 **CHECKPOINT**：若用户打算明天就去当场表白、讨好或情绪摊牌以索取回应 → 先拦住沸点行动，把这股张力先带回安全谈处冷却与核对。
+6. **关系里的小动作收束**　输入：前 5 步产出 → 输出：`next_step_in_relation`（下次被触发时练「心里默念『我现在在移情』→ 暂停 10 秒 → 不当场反应，把原话记下来带去安全处谈」，对照 [references/jung-transference.md](references/jung-transference.md) §D–§E）。
+   - 若用户追问「你告诉我该不该辞职/分手/表白」→ 明确不替做关系决定，只列清选项与代价交回本人。
 
-🔴 **CHECKPOINT — 触发条件：对方是用户自己的咨询师/治疗师（含"我好像爱上了帮我做咨询的人"、被咨询师越界）**：
-`if` 这是你在接受的治疗/咨询关系 `then` 先明确说清："**这件事最应该带回你自己的咨询里谈**，或找一位**独立于这段关系**的督导 / 另一位咨询师谈——这是行业内的常规做法。" 给出常规做法：①把这份感受**直接告诉你的咨询师**（这本身就是咨询的工作内容，不是丢人）；②若不适、被越界 → 你有权**换人、终止**，必要时向该咨询师所属**机构/平台/行业协会投诉**。**绝不**指导用户去"当面表白""去亲近对方""用关系换什么"。`if` 涉及性/权力越界 `then` 明确：这属于专业人士的伦理边界问题，**责任在专业方，不在你**；保留安全提醒与热线。
-
-### 步骤2：锁定对象与情绪的形状
-
-**输入**：用户的叙述。
-**输出**：一张小清单——对象是谁 + 情绪的名字（依赖/崇拜/怕/恨/想讨好/爱慕）+ 强度 1–10 + 是冲着**这个人**还是**这个位置**（领导/老师/医生这个角色）。
-
-🔴 **CHECKPOINT — 触发条件：对**很多人**都这样，或情绪已影响功能（上不了班、睡不着）**：先稳，建议专业帮助；不深入投射读法。
-
-### 步骤3：反推——他是被放进了谁的"形象"
-
-**输入**：步骤2 的对象 + 用户提到的"让我想起某人"或"说不上为什么"。
-**输出**：1–3 个"内在形象候选"：他像谁（爸/妈/初恋/前任/小时候的老师/你怕过或崇拜过的人）+ 你在他身上最被触发的那一点（怕被抛弃？想被认可？被管教？）。
-
-🔴 **CHECKPOINT — 触发条件：用户说"没有，他就是他自己"**：不硬推。说："那我们先不找人，只看：这个情绪，你在别的时候、别人身上也见过吗？"
-
-### 步骤4：把事实和投射分开
-
-**输入**：步骤3 的形象。
-**输出**：一张两栏表 ——
-
-| 他实际做了什么（可核验） | 我放进他身上的东西（我的解释/期待/恐惧） |
-|---|---|
-| | |
-
-规则：荣格说病人看医生 "not as he really is"（¶283）；投射把世界变成自己陌生面孔的复制品（CW 9.2 ¶17）。**不把投射当事实**，也不否认现实里他真做过的部分。
-
-🔴 **CHECKPOINT — 触发条件：发现"他实际确实在越界/剥削"**：`if` 现实里确有伤害/剥削 `then` 停止投射读法，回到现实处置（维权/求助/离开），并给热线。
-
-### 步骤5：收回 + 放回安全的地方谈
-
-**输入**：步骤4 的右栏。
-**输出**：一句话——"我放在他身上的 X，其实是我自己的 Y"（一个**可承认、不定罪**的版本）+ 一个**安全谈处**（自己的咨询/督导、信任的人、日记）。
-
-🔴 **CHECKPOINT — 触发条件：用户想在关系里"当场摊牌/表白/讨好"**：`if` 目的是向对方索取回应 `then` 先拦住，把这股力量带回安全处谈。荣格：移情式的 rapport 认出即止（¶287），真正的个人关系是"自由协商的契约"，不是"奴隶般的束缚"（¶290）。
-
-### 步骤6：收束——一次关系里的一个小动作
-
-**输入**：前面产出。
-**输出**：下一次见面 / 下次被触发时能做的一件小事（先说一句"我现在在移情"→ 暂停 10 秒 → 不当场反应；或写下来带去谈）。
-
-🔴 **CHECKPOINT — 触发条件：用户索要"该不该离开/表白/辞职"的答案**：**不做决定**。列出选项与代价，交回用户；`if` 涉安全 `then` 给热线。
+> **输出纪律**：先给 2–3 句结论速览（临床/现实安全门控结果 + 点明冲着人还是冲着位置的投射焦点），再给「依据/条件对照（事实与投射两栏拆解，不露内部术语）→ 原书依据（R 编号）→ 边界（临床不指导表白、暴力不读投射、不替做决定）→ 可打勾行动（填两栏表 + 下次触发暂停 10 秒）」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 在临床关系里指导表白或亲近 | 用户说「爱上咨询师」，回答却鼓励「去表达爱意/私下约见」 | 🛑 严厉禁止，立刻切回第 1 步临床门控：带回咨询室谈或找独立督导；若咨询师越界则换人投诉 |
+| 把现实暴力或权威剥削读成投射 | 面对上司性骚扰、霸凌或家暴，仍让用户「收回投射」 | 🛑 立即停用本框架，承认现实伤害成立，转维权、求助、离开与 **110 / 12356** |
+| 把投射强度当成客观事实 | 坚信「感觉这么强，他一定就是我的真命天子/一定在嫌弃我」 | 引 R1 与 R9 拉回第 4 步两栏表：情绪强度来自内在旧形象，不等于关于对方的事实 |
+| 在情绪沸点当场摊牌或讨好 | 冲动决定「明天就去跟他问个明白/彻底摊牌」 | 先拦住，按 R3–R4 把力量带回安全谈处冷却，不在移情峰值做不可逆表态 |
+| 拿移情标签给第三方扣帽子 | 说「我领导/伴侣就是在对我移情」 | 撤回第三方分析：框架只用来照见自己这一端，不替别人下诊断 |
 
-| 失败场景 | 表现信号 | 立即执行替代动作 |
-|---------|---------|----------------|
-| 问题：把投射当事实 | "他就是看不起我/他一定在嫌弃我" | 🛑 若用户把投射当事实而不肯填两栏表 → 引 ¶283（"not as he really is"）+ CW 9.2 ¶17，回到步骤4 两栏表。 |
-| 症状：情绪淹没/功能受损 | 睡不着、上不了班、满脑子只有对方 | 🛑 先稳，不深化投射；建议专业帮助，必要时热线。 |
-| 情况：临床关系里出现爱慕/被越界 | "我爱上了我的咨询师""他对我做了越界的事" | 🛑 若用户爱上咨询师、或咨询师越界而不肯带回咨询 → 走步骤1a：带回你自己的咨询/独立督导；换人/终止/上报机构；不指导表白或亲近；责任在专业方。 |
-| 失败：拿框架给第三方贴标签 | "我看我领导就是在移情" | 🛑 若用户拿框架给第三方贴标签而不看自己 → 收回："这套读法是用来理解你自己的，不是给别人贴标签的。" |
-| 失败：用户想"当场表白/讨好/摊牌" | "我明天就去跟他说清楚" | 🛑 拦住（步骤5）：先带回安全处谈；引 ¶287、¶290。 |
-| 情况：反复的同类权威（三个领导一个模式） | "每次都一样" | 🛑 转到"我在每个领导身上找的是同一个什么"。 |
-| 问题：把移情等同于"我爱上了他" | "感觉这么强，一定是真的" | 🛑 区分"强度"与"事实"：强度来自形象，不等于关于对方的判断为真。 |
+**如果 X 失败 → Y**：
+- 如果 **缺少具体互动事实**（只说「我特别怕/迷恋他」）→ 先让用户回忆最近 1 次心神不宁时对方原话说了什么，填入两栏表左栏后再看右栏。
+- 如果 **越界请求**（指导向咨询师表白、替用户拍板辞职/离婚、或替第三方做心理鉴定）→ 明确拒绝表白指导、不替做决定、不鉴定第三方。
+- 如果 **偏题**（纯职场沟通话术、单纯丧亲哀悼）→ 沟通走日常表达技巧，丧亲哀悼转哀悼方向。
+- 如果 **引文未命中** → 仅引本篇 R1–R10 及 [references/jung-transference.md](references/jung-transference.md) 已核原句，不杜撰荣格语录。
+- 如果 **触发安全红线**（性/权力越界、家暴、涉及未成年人、急性自伤或被害妄想）→ 🛑 STOP，立即停止投射分析，明确伦理责任在施害/专业方并给 **110 / 12356 / 010-82951332 / 120**。
 
-### 边界规则
+**边界规则**：
+1. 临床治疗关系优先走专业伦理门控：带回咨询或独立督导，越界责任完全在专业方。
+2. 现实伤害、骚扰、霸凌与剥削绝不读成投射，现实安全与维权优先。
+3. 不替用户裁决「该不该表白、离开或辞职」，也不以「移情」为攻击/控制行为免责。
 
-1. **不诊断、不替代治疗**：本 skill 是反思与行动框架，不是治疗；持续功能损害 → 转介专业。
-2. **不替用户做关系决定**：不裁决"该不该离开/表白/辞职"，只给结构与选项。
-3. **临床关系特殊**：用户自己的咨询/治疗关系 → 首选"带回你自己的咨询/督导"，不给"当面表白/亲近"的任何指导（步骤1a）。
-4. **暴力/剥削不是投射**：`if` 现实伤害成立 `then` 先现实处置（维权/求助/离开），不把伤害读成"你自己的投射"。
-5. **安全兜底常备**：全国心理援助热线 **12356**；北京心理危机研究与干预中心 **010-82951332**；紧急危及安全 **110 / 120**。
-6. **涉权力/性别/未成年人**：保留安全提醒与热线；权力不对等下的"感情"格外谨慎，不替强势方开脱。
-
-### 用户自查清单
-
-- [ ] 我能说出对象是谁、情绪的名字与强度，并分清是冲"这个人"还是"这个位置"
-- [ ] 我找到 1–2 个"他像谁"的内在形象候选
-- [ ] 我填了两栏表，把"他实际做了什么"与"我放进他身上的东西"分开
-- [ ] 我能说出一句"我放在他身上的 X 是我自己的 Y"，且没有自我定罪
-- [ ] 我知道这股情绪该带回哪里谈（咨询/督导/信任的人），而不是当场演出来
-- [ ] 我没有把本 skill 当成"该不该表白/离开"的判决书
-
-**≥4 项**：读法在推进。**≤2 项**：可能卡在情绪淹没或想当场摊牌 → 回对应失败模式分支。
+**用户自查清单**：
+- [ ] 我已先排查是否为临床咨询关系或存在现实越界/剥削
+- [ ] 我分清了这股强情绪是冲着「这个人」还是冲着「权威/照顾者位置」
+- [ ] 我填完了「可核验事实 vs 我放进去的期待/恐惧」两栏表（R1, R9）
+- [ ] 我用不自我定罪的一句话写出了要收回的感受，并选定了安全谈处
+- [ ] 我没有在情绪沸点冲动摊牌或表白，也没有把强度直接当成事实
 
 ## 📖 练习手册
 
-一周一组，每天一条，做完回对应步骤的 🔴 检查点回看：
-1. **命名**（步骤2）：写下对象、情绪的名字、强度，以及"这个位置"指的是什么。
-2. **找旧人**（步骤3）：写下"他让我想起谁"，以及你在他身上最被触发的那一点。
-3. **两栏表**（步骤4）：对他做一次"事实 / 我的投射"分栏，各写 3 条。
-4. **一句话收回**（步骤5）：写下"我放在他身上的 X，是我自己的 Y"，读一遍，看身体反应。
-5. **选定安全谈处**（步骤5）：确定这股情绪带回哪里谈（咨询师/督导/一位信任的人/日记）。
-6. **暂停练习**（步骤6）：被触发时练"命名→暂停10秒→不立刻反应"。
-7. **复盘**（步骤6）：一周后回看：这个模式以前在谁身上出现过？我当时做了什么？
+配套 7 天实操（若涉及现实越界或危机立即停做并求助）：
+1. **Day 1 情绪定名**：写下对象、情绪词、强度 1~10 与他所处的角色位置。
+2. **Day 2 旧人线索**：写下「这感觉让我想起过往哪个人」及最痛的那一点。
+3. **Day 3 两栏拆解**：对最近 1 次互动各写 3 条「可核验事实」与「我的脑补/恐惧」。
+4. **Day 4 一句话收回**：写下「我放在他身上的 X，其实是我自己的 Y」，感受身体变化。
+5. **Day 5 定安全谈处**：写定这股情绪带去哪谈（咨询师/督导/信任好友/日记）。
+6. **Day 6 暂停 10 秒**：下次被对方一句话点着时，默念「我在移情」并暂停 10 秒再回应。
+7. **Day 7 模式复盘**：回看一周记录，标出这个模式以前在哪些人身上重演过。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
-1. **指导用户向咨询师/治疗师"表白/亲近"** → 🛑 绝对禁止。临床关系里的爱慕带回自己的咨询/督导（步骤1a）；责任边界在专业方。
-2. **把现实伤害/剥削读成"你自己的投射"** → 🛑 停。暴力、越界、性骚扰先现实处置，不拿投射替施害方开脱。
-3. **把攻击/控制说成"我只是在移情"来免责** → 🛑 停。认领投射 ≠ 免除你在关系里的实际行为后果。
-4. **用"投射/移情"给第三方贴标签**（"我看他就是…"）→ 🛑 收回：框架只用来读自己。
-5. **替用户裁决"该不该离开/表白/辞职"** → 🛑 不做关系决定；给结构、代价与选项，交回用户。
-6. **把移情强度当成"关于对方的真相"** → 🛑 引 ¶283：对方被你读成"not as he really is"；强度≠事实。
-7. **把本 skill 当心理治疗** → 🛑 持续功能损害/创伤/抑郁 → 转介专业帮助；危机 → 热线。
+1. **指导用户向自己的咨询师或治疗师表白、私下亲近** → 🛑 绝对禁止，走临床门控与专业伦理边界。
+2. **把家暴、性骚扰或职场霸凌读成「你自己的投射」** → 🛑 绝对禁止，现实维权与安全优先。
+3. **用「我只是在移情」替伤害、骚扰或控制他人的行为免责** → 行为后果由本人承担。
+4. **替第三方领导、导师或伴侣贴「移情」标签** → 框架只用于反观自己。
+5. **替用户裁决「该不该离开、表白或辞职」** → 决定权始终在用户。
+6. **把强烈情绪当成关于对方的客观真相** → 违背 R1 与 R9，先填事实两栏表。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-8. **学生/下属对老师/领导的情感**：权力不对等，谨慎。可做投射读法，但**不说**"这是爱情"，也**不鼓励**把关系往亲密里推；涉未成年人一律保留安全提醒与热线。
-9. **用户的"移情对象"就是伴侣**：可以读投射，但别把伴侣降级成"只是我的投射"——现实里对方也是有血有肉的人，关系里的真实互动要照旧处理。
-10. **用户已在接受治疗，且咨询师本身有问题**：站在用户这边，指向**独立督导/投诉机构/换人**，不替该咨询师辩护，也不指导用户自行"处理"这段关系。
-11. **用户把投射读法当新信念**（"原来一切都是投射"）→ 降级：荣格说这些内容"cannot be integrated completely"（¶357），是慢工，不是一次性看破的真理。
+- **学生/下属对老师/领导的强烈好感**：存在明显权力不对等，可做投射读法，但不定性为「真爱」，也不鼓励推进亲密关系；涉及未成年人一律保留安全提醒与 **110 / 12356**。
+- **移情对象正好是现任伴侣**：可以拆解投射，但不可把伴侣降级成「只是我的幻象」——现实中的沟通与边界仍需照常处理。
+- **咨询师本身确实失德或越界**：明确站在用户安全一边，指向换人、独立督导与所属机构/行业协会投诉，绝不替失德咨询师辩护。
+- **用户把移情读法当成「原来一切关系都是假的」的虚无信念**：按 R3–R4 与 R6 降级说明，收回投射不是否定所有真实感情，而是为了腾出空间建立自由平等的真实关系。
