@@ -13,7 +13,7 @@
     "我就是想吐槽（纯情绪）",
     "讼卦怎么处理这个争端（应转conflict-coalition-diagnosis）"
   ],
-  "edge_cases": [
+  "boundary": [
     "既是感情问题又涉及团队冲突（先本skill诊断关系结构，再需要时转conflict-coalition-diagnosis）",
     "关系修复一半又想放弃（应触发，属于恒卦浚恒/振恒的摇摆判断）"
   ]

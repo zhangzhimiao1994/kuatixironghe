@@ -19,7 +19,7 @@
       "reason": "这是冲突关系问题，应调用 conflict-coalition-diagnosis。"
     }
   ],
-  "edge_case": [
+  "boundary": [
     {
       "prompt": "小事可以做是不是代表我永远不能做大事？",
       "reason": "可触发，需要解释当前尺度限制和升级条件。"

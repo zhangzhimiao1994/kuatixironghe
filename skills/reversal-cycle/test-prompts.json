@@ -13,7 +13,7 @@
     "帮我算一下ROI（纯量化）",
     "我资源不够怎么办（资源不足，转scale-and-restraint-control）"
   ],
-  "edge_cases": [
+  "boundary": [
     "既是反转又是具体的进退决策（先本skill诊断反转类型，再转advance-retreat-boundary给动作边界）",
     "处于困卦但不确定是哪种困（应触发，属于诊断环节）"
   ]
