@@ -1,6 +1,6 @@
 ---
 name: deepwork-collaboration
-description: 协作式深度工作——反驳"深度＝闭关"的直觉。当用户说"深度工作是不是必须一个人躲起来""两个人一起推反而更快""开放办公室到底该不该用""想找人一起啃难题又怕只是聊天"时使用。用白板效应与 hub-and-spoke 布局，把"碰灵感"和"深挖"分开来做，并说明什么时候该找人一起深推。不否定独处的价值。
+description: 协作式深度工作——拆开“碰灵感”和“深挖”，判断何时该找人并排深推。当用户说“深度工作是不是必须一个人躲起来”“两个人一起推反而更快”“开放办公室能不能用”“想找人啃难题又怕只是聊天”时使用。用 hub-and-spoke 布局与白板效应，产出周课表与白板试跑；不是排程选择、浅层减负或减少同事打断。
 input_schema:
   required: [problem_type, collaboration_goal, environment]
   optional: [partner_profile, sync_mode, current_layout]
@@ -9,155 +9,247 @@ output_schema:
   secondary: [solo_quota, overload_signal, environment_fallback]
 ---
 
-# 协作式深度工作：把"碰灵感"与"深挖"分开，独处不是深度的必要条件
+# 协作式深度工作：hub 管碰灵感，spoke 管深挖
 
-**来源**：《Deep Work》Rule #1: Work Deeply，*Don't Work Alone* ｜ 证据等级：firsthand
+**来源**：《Deep Work》Rule #1 Work Deeply · Don't Work Alone ｜ 证据等级：firsthand。R 节 12 条英文句均逐字取自 `sources/deep-work.txt`；操作阈值标“（补充）”，可按实际改动。
+
+**输出形状**：定性一件事的 hub/spoke 需求 → 画出分开的周课表 → 判定白板效应是否成立 → 排一轮来回深推 → 守住独处配额 → 7 天试跑后保留或回滚。
+
+**配套工作单**：[references/deepwork-collaboration.md](references/deepwork-collaboration.md)（来源地图、周课表与白板回合记录表）。
 
 ## 触发条件
 
 **应该触发**：
-- "深度工作是不是就得一个人躲起来做？"
-- "我和同事两个人一起推一个问题，反而比我一个人快，为什么？"
-- "开放办公室到底能不能用？"
-- "我想找人一起啃这个难题，但怕最后只是聊天。"
-- "团队里既想有头脑碰撞，又想有整块的专注时间，怎么安排？"
+- “深度工作是不是就得一个人躲起来做？我总觉得和别人一起就不算。”
+- “我和同事两个人一起推一个难题，反而比我一个人快，这是为什么？”
+- “开放办公室到底能不能用？团队想要头脑碰撞，也想要整块专注时间。”
+- “我想找人一起啃这个难题，但怕最后只是聊天。”
+- “我们天天在开放工位并排做事，一问一答很热闹，可两人各自的方案越写越慢。”
 
 **不应触发**：
-- 用户要选的是整体排程方式（走排程类 skill）
-- 用户的问题是浅层事务太多、下班关不掉
-- 用户已经有固定的深度时段，只是想把它变成习惯
-- 用户真正需要的是"如何减少被同事频繁打断"（更接近浅层管理与通讯纪律）
+- 问该选禁欲／双峰／节奏／新闻记者哪种排程 → `deepwork-depth-philosophy`
+- 核心是浅层事务太多、下班关不掉 → `deepwork-shallow-shutdown`
+- 只想减少被同事频繁打断、定通讯纪律 → 先走 `deepwork-shallow-shutdown`，不做白板设计
+- 只是想把已有的深度时段养成习惯 → `deepwork-execute-4dx`
+- 问题是“一专注就摸手机”，不是协作安排 → `deepwork-embrace-boredom`
 
 ## R：原文锚点
 
-> "For some types of problems, working with someone else at the proverbial shared whiteboard can push you deeper than if you were working alone. The presence of the other party waiting for your next insight—be it someone physically in the same room or collaborating with you virtually—can short-circuit the natural instinct to avoid depth."（Rule #1, *Don’t Work Alone*）（已据原文核）
-
-> "The success of Building 20 and Bell Labs indicates that isolation is not required for productive deep work."（Rule #1, *Don’t Work Alone*）（已据原文核）
-
-> "This combination of soundproofed offices connected to large common areas yields a hub-and-spoke architecture of innovation in which both serendipitous encounter and isolated deep thinking are supported."（Rule #1, *Don’t Work Alone*）（已据原文核）
-
-> "Separate your pursuit of serendipitous encounters from your efforts to think deeply and build on these inspirations. You should try to optimize each effort separately, as opposed to mixing them together into a sludge that impedes both goals."（Rule #1, *Don’t Work Alone*）（已据原文核）
-
-> "Expose yourself to ideas in hubs on a regular basis, but maintain a spoke in which to work deeply on what you encounter."（Rule #1, *Don’t Work Alone*）（已据原文核）
-
-> "don’t lionize this quest for interaction and positive randomness to the point where it crowds out the unbroken concentration ultimately required to wring something useful out of the swirl of ideas all around us."（Rule #1, *Don’t Work Alone*）（已据原文核）
+1. “For some types of problems, working with someone else at the proverbial shared whiteboard can push you deeper than if you were working alone.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：对某些类型的问题，和另一个人站在俗称的共享白板前一起做，能把你推得比独自工作时更深。
+2. “The presence of the other party waiting for your next insight —be it someone physically in the same room or collaborating with you virtually—can short-circuit the natural instinct to avoid depth.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：对方在等你下一个洞察——无论是同处一室还是线上协作——都能短路你回避深度的本能。
+3. “The success of Building 20 and Bell Labs indicates that isolation is not required for productive deep work.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：Building 20 和 Bell Labs 的成功说明，高产出深度工作并不以隔离为必要条件。
+4. “Indeed, their example indicates that for many types of work—especially when pursuing innovation—collaborative deep work can yield better results.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：它们说明，许多类型的工作——尤其追求创新时——协作式深度工作能带来更好的结果。
+5. “This combination of soundproofed offices connected to large common areas yields a hub-and-spoke architecture of innovation in which both serendipitous encounter and isolated deep thinking are supported.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：隔音办公室连上大型公共区，形成 hub-and-spoke 的创新架构：偶遇与独处深想同时得到支持。
+6. “Expose yourself to ideas in hubs on a regular basis, but maintain a spoke in which to work deeply on what you encounter.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：定期到 hub 里接触想法，但保留一个 spoke，用来深挖你碰到的东西。
+7. “Separate your pursuit of serendipitous encounters from your efforts to think deeply and build on these inspirations.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：把“寻找偶遇”和“深入思考并发展这些灵感”分开来做。
+8. “This division of efforts, however, is not the full story, as even when one returns to a spoke, solo work is still not necessarily the best strategy.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：但只分工还不够：即使回到 spoke，独自工作也不一定是最优策略。
+9. “By working side by side with someone on a problem, you can push each other toward deeper levels of depth, and therefore toward the generation of more and more valuable output as compared to working alone.” — Rule #1 Work Deeply · Don't Work Alone
+   中译：并肩处理同一个问题，你们能互相把对方推向更深的层次，产出比独自工作更多、更有价值。
+10. “When it comes to deep work, in other words, consider the use of collaboration when appropriate, as it can push your results to a new level.” — Rule #1 Work Deeply · Don't Work Alone
+    中译：也就是说，合适时就用协作；它能把结果推到一个新水平。
+11. “At the same time, don’t lionize this quest for interaction and positive randomness to the point where it crowds out the unbroken concentration ultimately required to wring something useful out of the swirl of ideas all around us.” — Rule #1 Work Deeply · Don't Work Alone
+    中译：同时，别把“互动和正向随机”捧到挤掉不间断专注的程度——最终要从满屋想法里拧出有用东西，靠的正是那种专注。
+12. “You should try to optimize each effort separately, as opposed to mixing them together into a sludge that impedes both goals.” — Rule #1 Work Deeply · Don't Work Alone
+    中译：两类努力应分别优化，而不是搅成一锅粥，同时拖累两个目标。
 
 ## I：核心解释
 
-1. **"深度＝闭关"是一个被过度简化的直觉。** 书里先承认开放办公是对专注力的荒谬攻击，又指出真正产生创新的并不是开放式布局，而是"碰面生出协作与灵感"这个原理；两者并不冲突——错的是把它们**搅在一起**（R4）。Building 20 和 Bell Labs 用的都是**独立办公室 ＋ 共享长走廊**：走廊逼人碰面，办公室让人关起门想（R2、R3）。
-2. **hub-and-spoke：把两种行为分开、各自优化。** hub 是"定期暴露在想法里"的场所，spoke 是"对碰到的想法深入加工"的场所（R5）。书里要求把两件事**分开**优化，不要把碰灵感和深挖混成一锅粥（R4）。
-3. **白板效应：协作本身也能是一种深度工作。** Brattain（实验家）与 Bardeen（理论家）在 1947 年的一个月里，并排在一间小实验室里来回推进——一个拼命把对方的最新洞察做成实验设计，另一个拼命把实验结果纳入理论框架。书里的机制是：**对面有个在等你下一个洞察的人**，能掐断你想回避深度的本能（R1）。这个人可以在同一间房，也可以远在线上。
-4. **协作深度有它的适用面。** 书里说，对很多工作（尤其追求创新的工作），协作式深度工作能带来更好的结果；但它不是默认答案，独处也不可省（R2、R6）。
-5. **结论是一条配比，不是二选一。** 你要有能定期碰想法的 hub，也要有能关起门深挖的 spoke；在 spoke 里，只要合理，就用白板效应找人并排推进（R1、R5）。但别把互动与正向随机性推崇到挤掉那个必需的"unbroken concentration"（R6）。
+1. **独处不是深度的必要条件，协作也不是默认答案。** 书里先拆掉“深度＝闭关”：Bell Labs 与 Building 20 都同时支持偶遇和独处（R3）；对追求创新的许多工作，协作式深度工作甚至更好（R4）。但“可以协作”不等于“随时协作”，它要看问题类型（R1）。
+2. **hub 与 spoke 是两套动作，不能混着做。** hub 负责定期接触想法，spoke 负责关门深挖；两者要分开优化，而不是把聊天和干活塞进同一段时空（R5–R7、R12）。开放式布局错在把 hub 当成工作区；正确的结构是隔音办公室＋公共通道（R5），或同一空间里明确分时。
+3. **白板效应的机制是“有人在等你的下一个洞察”。** 对方在场会逼你交出下一步，而不是舒服地停在已知处（R1、R2）。形式可以是同屋，也可以线上；关键是来回：一个人把对方的最新洞察变成实验或方案，另一个人再把结果纳入下一轮（R8、R9）。
+4. **白板效应有门槛，会议不算。** 它要求两人同时深投入、围绕同一个可交付物来回推进（R1、R9）。松散的多方会议、各说各话的“头脑风暴”属于 hub；只有泛泛反馈、不逼出下一步的搭档不满足条件（R10）。
+5. **配比的目标是保住 unbroken concentration。** 书里明确警告：别让互动和正向随机挤掉最终必需的整段专注（R11）。所以先锁独处配额，再放协作；白板回合结束后必须回到可独自推进的产物，否则协作会变成新的打扰。
 
-## A1：来源应用 — 书里的两个范例
+## A1：来源应用 — 书里的三个范本
 
-- **Bell Labs（Murray Hill）**：主任 Mervin Kelly 拒绝"不同部门各占一栋楼"的大学式布局，把空间连成一体、用长走廊串起来——长到你站在一端看过去会觉得走廊汇聚到消失点。Bell Labs 编年史者 Gertner 形容：走完走廊而不碰到若干熟人、问题、岔子和想法"almost impossible"；去食堂的物理学家"was like a magnet rolling past iron filings"。战后几十年这里出了太阳能电池、激光、通信卫星、蜂窝通信、光纤网络，理论家建立了信息论与编码论，物理学家发明了晶体管。
-- **Building 20（MIT）**：战时搭起的临时建筑，便宜、可改，把核科学到语言学、电子学、甚至机械车间和钢琴修理铺挤在一起，墙和地板都能挪。MIT 的传说认为这种"拼盘式"组合带来了大量偶然相遇与创新（Chomsky 语法、Loran 导航雷达、电子游戏等）。后来它被 Frank Gehry 设计的 Stata 中心取代；而 Stata 里最说明问题的一个细节是——教授们坚持在门框上加装隔音垫，他们"wanted nothing to do with an open-office-style workspace"，要的是能把自己关起来。
-- **书里的两条操作准则**：① 把碰灵感与深挖分开；② 回到 spoke 时，合理就用白板效应——和别人并排工作能把彼此推向更深的深度。
+1. **Bell Labs（Murray Hill）**：Mervin Kelly 拒绝“各部门各一栋楼”，用超长走廊把不同部门连起来，走廊尽头的食堂像磁铁吸铁屑一样让人相遇；战后几十年产出激光、太阳能电池、通信卫星、光纤等。它说明**hub 只负责相遇**，不是办公室本身有魔力（§ Don't Work Alone）。
+2. **Building 20（MIT）与 Stata Center**：战时木结构楼便宜、可改，把核科学、语言学、电子学、钢琴修理铺挤在一起，带来大量偶遇与创新；后来 Frank Gehry 设计的 Stata 里，教授们坚持在门框加隔音垫，明确拒绝开放式工作区。这是“共享通道 ＋ 关得上的门”的双重证据（§ Don't Work Alone）。
+3. **晶体管（Brattain 与 Bardeen）**：1947 年一个月里，实验家 Brattain 与理论家 Bardeen 在一间小实验室并肩工作：一个拼命把对方的新理论做成实验，另一个拼命用新实验结果扩展理论。这是白板效应的原型——**来回、具体、互相逼出下一步**（§ Don't Work Alone）。
+4. **可直接照抄的两条准则**：① 先把“碰灵感”与“深挖”分开（R7、R12）；② 回到 spoke 后，若问题适合来回深推，就用白板效应（R10）。
 
 ## A2：典型触发场景
 
-- 研究或创作型工作，纠结要不要彻底切断沟通。
-- 团队在开放式办公与独立空间之间摇摆。
-- 和一个搭档结对攻关，不确定这算不算"深度工作"。
-- 远程协作，想知道线上结对能不能达到面对面白板的效果。
-- 一个人卡在一个难题上很久，想找人一起，又怕变成闲聊。
+- 要做一份很难的系统方案或研究，团队又希望你多参加讨论，你在“全锁独处”和“多开会”之间摇摆。
+- 团队在开放式办公与独立空间之间改布局，想知道怎样既不压抑灵感又不毁掉专注。
+- 和同事结对攻关两周，产出比各自单干好，但你不确定这算不算深度工作、是否该继续。
+- 两人远程结对：共享文档开了很久，却总在同步、聊天、等回复，没形成来回深推。
+- 一个人卡在难题上一个月，想找搭档，又怕对方只会问进度、给泛泛建议。
+- 公司把“多协作”写进文化，结果日程全是讨论，没人有整块时间把结论做成东西。
 
 ## E：执行步骤
 
-### 步骤1：给当前问题定性——它需要"碰想法"还是"深挖"
+🛑 **STOP — 先分流**：如果核心问题是选排程、浅层过载或专注训练，不进入本流程，按触发条件转对应 skill。出现持续焦虑、失眠、人际压迫或自伤念头，停止协作设计，仅做安全兜底（心理援助热线 12356；紧急情况拨 120/110）。
 
-**输入**：用户要解决的问题类型。
-**输出**：一句判断，分别指出这件事的 hub 需求与 spoke 需求。
+**输入 → 输出表**
 
-书里给的尺子：追求创新、需要跨领域灵感 → hub 权重高；需要把已有方向推到极限 → spoke 权重高。
+| 步骤 | 输入 | 可验收输出 |
+|---|---|---|
+| 1 定性 | 一个具体难题、本轮截止时间 | 一句 hub/spoke 需求判断 + 一个可验收交付物 |
+| 2 周布局 | 现有日历、可用空间与门禁条件 | 填好的 7 天 hub/spoke 周课表 |
+| 3 白板适配 | 问题、候选搭档 | 适合／不适合判定 + 3 个逼问式问题 |
+| 4 来回节奏 | 适配的问题与搭档 | 一份 90 分钟白板回合脚本与回合记录表 |
+| 5 独处配额 | 第 2 步课表 | 至少 2 个 90 分钟不间断 spoke 块（补充门槛） |
+| 6 7 天试跑 | 以上全部产出 | 试跑日志 + 保留／调整／回滚结论 |
 
-### 步骤2：画出你的 hub-and-spoke 布局
+### 步骤1：判定 hub 需求与 spoke 需求
 
-**输入**：现有环境与协作方式。
-**输出**：一张"哪里是 hub、哪里是 spoke"的安排。
+**输入**：一个具体难题、本轮截止时间。
+**输出**：一句判断＋一个交付物。
 
-照书里的模板：**hub**＝定期碰想法的地方（团队讨论、同行交流、共享空间／共享走廊）；**spoke**＝能关起门深挖的地方。物理上就照"独立空间 ＋ 共享通道"来配。
+让对方填完这句话，不能留空：
+> “我要解决的具体问题是 ____；本轮（__ 周内）的验收交付物是 ____；需要外部灵感／反馈的部分是 ____；必须由我独自深挖的部分是 ____。”
 
-🔴 **CHECKPOINT — 触发条件：用户想把 hub 和 spoke 合进同一个空间（比如用开放办公一边聊一边干）**：拦下来。书里明说把两者混成一锅粥会同时毁掉两个目标（R4）。要么给 hub 单独的时间／场地，要么给 spoke 一道能关上的门。
+- 偏创新、需要跨领域灵感 → hub 权重高；偏把已有方向推到极限 → spoke 权重高。
+- 🔴 **CHECKPOINT 1 — 交付物缺失或题目错配**：说不清 1–2 周内可验收的交付物 → 先停下写交付物，不进入步骤2；核心其实是“选哪种排程方式” → 转 `deepwork-depth-philosophy`，停止本流程；用户坚信“深度＝必须独处” → 先用 R3、R4、R8 纠偏，再继续。
 
-### 步骤3：判断这个难题适不适合用白板效应
+### 步骤2：画一张把 hub 与 spoke 分开的 7 天课表
 
-**输入**：问题性质、可合作的搭档。
-**输出**：值得／不值得找人并排深推。
+**输入**：现有日历、可用空间与门禁条件。
+**输出**：一张填满的周课表。
 
-书里的判据是"some types of problems"——当对方在场能**持续逼你交出下一个洞察**时，白板效应才成立（R1）。若对方只能给泛泛意见、反倒分散你注意力，就不适合。
+照抄下表并填实际时间。默认门槛（补充）：hub 每周 1–3 次、每次 30–60 分钟；spoke 每周至少 2 个 90 分钟块，排在最前，不排会、不开通知。
 
-🔴 **CHECKPOINT — 触发条件：用户把"开会／闲聊"当成白板效应**：要把它们分开。白板效应是**两人同时深度投入**、来回互相推；松散的多方会议属于 hub，不属于 spoke。若用户描述的场景是一屋子人各说各话 → 按 hub 处理，别指望它产出深度。
+| 日期 | 时段 | 模式（hub／spoke／白板） | 地点与“门” | 参与者 | 开始动作 | 结束动作 |
+|---|---|---|---|---|---|---|
+| 周一 | 09:00–10:30 | spoke | 会议室 A，门牌“勿扰”，手机放柜 | 仅自己 | 写本轮唯一问题 | 写下下一步 |
+| 周一 | 15:00–16:00 | hub | 公共区／共享走廊 | 任何路过的人 | 带问题去问 3 个人 | 只记线索 |
+| 周三 | 10:00–11:30 | spoke | 图书馆／降噪耳机＋状态牌 | 仅自己 | 从线索里选 1 个 | 产出草稿 |
+| 周三 | 14:00–15:30 | 白板 | 小房间／线上共享白板 | 固定 1 位搭档 | 交一版半成品 | 约定下次交付 |
+| 周五 | 15:00–16:00 | hub | 公共区／同行交流 | 团队或同行 | 汇总本周新线索 | 选入下一轮 |
+| 周六 | 09:00–10:30 | spoke | 家里关门／咖啡馆角落 | 仅自己 | 处理周一留下的问题 | 写周复盘 |
 
-### 步骤4：设计白板效应的具体协作形态
+- 🔴 **CHECKPOINT 2 — hub 与 spoke 混在同一段时空**：同一时间／同一开放区既聊又深挖 → 立刻拆开：给 hub 单独时段，给 spoke 一道能关上的门（房间、耳机＋状态牌、离线时段均可）；用户环境无法改造 → 不要求装修，改走“时间上的 spoke”（固定 90 分钟、拉群免打扰、延后回消息）。
+- **如果**课表排不出至少 2 个 90 分钟 spoke 块 → **则**先删 1 个 hub 或改成异步，再排一遍；连续两轮仍排不出 → 判定为排程／浅层问题，转 `deepwork-depth-philosophy` 或 `deepwork-shallow-shutdown`。
 
-**输入**：搭档条件与所在地。
-**输出**：一句"和谁、怎么并排、多久一轮"。
+### 步骤3：判定是否值得用白板效应
 
-书里的原型：一个人先集中做出能利用对方最新洞察的东西，另一个再集中消化对方的最新结果——如此来回。远程也可行（书里明说线上的协作也算）。
+**输入**：问题、候选搭档。
+**输出**：适合／不适合＋三个逼问问题。
 
-### 步骤5：守住独处的份额
+逐项打勾，三项全过才进入步骤4（补充门槛）：
+- [ ] 问题的下一步取决于对方的最新结果或反馈（实验、设计、论证、方案都行）。
+- [ ] 对方能在 **10 分钟内**提出一个关于“下一步做什么”的具体问题，而不是只说“挺好／再改改”。
+- [ ] 对方愿意在本次回合交付一句可验证的结论、一版文本或一个实验设计。
 
-**输入**：整周的安排。
-**输出**：一句"哪段时间绝对独处深挖"。
+把这三句写在纸上，作为对方的问题清单：
+1. “你从我这版拿到了什么新事实或新约束？”
+2. “下一步你要用什么实验／论证回答它？”
+3. “如果结果相反，你的方案怎么改？”
 
-回到 R6 的提醒：不要把互动与正向随机性推崇到挤掉那个最终必需的"unbroken concentration"。
+- 🔴 **CHECKPOINT 3 — 会议、闲聊或泛泛反馈冒充白板**：一屋子人各说各话、没有共享交付物 → 归为 hub，不按白板计时；搭档给不出具体下一步 → 不进入步骤4，改回独处或换人。**如果**对方只想听进度、不愿交自己的东西 → **则**停止配对，别把“陪同办公”当白板效应。
+- **如果**这是线上协作 → **则**照样按以上三项验证；书里明确把线上协作算进白板效应（R2），只是必须实时来回、共享同一块白板或文档。
 
-### 步骤6：定一个失效信号
+### 步骤4：排一轮 90 分钟白板回合
 
-**输入**：落地安排。
-**输出**：一句"什么情况说明协作过载了、该收回来"。
+**输入**：适配的问题与搭档。
+**输出**：回合脚本＋填好的回合记录。
 
-例：协作时间挤占了整块深挖时间、产出反而下降 → 削减 hub 频率，先把 spoke 还回来。
+脚本（补充；可按 60–120 分钟缩放，但四段不能省）：
+- 0–5 分钟：两人写下**本轮唯一问题**和结束时各交什么。
+- 5–30 分钟：A 静默深做，产出半成品；B 同时想自己的版本或准备追问。
+- 30–35 分钟：A 交半成品，B 只问“新事实／新约束是什么”。
+- 35–60 分钟：B 基于 A 的产物深做，A 旁观并准备下一问。
+- 60–85 分钟：角色互换再来一轮；每人必须写下对方逼出的**一个新洞察或下一步**。
+- 85–90 分钟：各自写下“下一次见面前我独自要交的产物”。
+
+回合记录表：
+
+| 回合 | 谁主做 | 带进来的对方成果 | 本次交付物 | 对方逼出的下一步 | 下一轮问题 |
+|---|---|---|---|---|---|
+| 1 | A／B |  |  |  |  |
+| 2 | A／B |  |  |  |  |
+
+- 🔴 **CHECKPOINT 4 — 连续两轮没有新洞察／新下一步**：停止本轮，不延长、不靠加时凑深度；回落独处或换问题。**如果**双方都在重复自己的旧观点 → **则**把“下一步问题”收窄成一个是非题或 30 分钟可验证的小实验，再试一轮；仍无进展 → 判定不适配白板，转步骤6 的回滚分支。
+- **如果**远程连接导致听不清、等消息 → **则**改为同一共享文档内 25 分钟静默＋5 分钟交接的轮流制；仍不成立 → 回独处。
+
+### 步骤5：先锁独处配额，再放协作
+
+**输入**：第 2 步课表。
+**输出**：至少 2 个 90 分钟不间断 spoke 块已进日历（补充门槛）。
+
+- 先在日历上锁 spoke 块，再安排 hub 与白板；不要反过来用会议填满后“找时间”。例：周一、周三、周六上午各 90 分钟；白板只放在周三下午；hub 每周最多 1–3 次。
+- 写一句“协作触发不变量”：`如果本周任一个 90 分钟 spoke 块被会议占用 → 先移走该会议或改约，不用下一个空档临时补。`
+
+- 🔴 **CHECKPOINT 5 — 独处被协作挤没**：出现“这周都排满了讨论、没有任何 uninterrupted 块” → 回到 R11：先恢复 spoke，再谈白板；**如果**用户不愿减少任何 hub → **则**明确告知这不是时间不足，而是配比选择，请其在“少一点偶遇”与“少一点深度”之间选一个，不能两头都要。
+
+### 步骤6：7 天试跑，按数据保留／调整／回滚
+
+**输入**：以上全部产出。
+**输出**：试跑日志＋一个三选一结论。
+
+每天只记 5 格（补充）：
+
+| 日期 | hub 分钟 | spoke 不间断分钟 | 白板回合数 | 新洞察／可验证下一步数 | 被打断次数 |
+|---|---|---|---|---|---|
+|  |  |  |  |  |  |
+
+7 天后的判定（补充门槛）：
+- **保留**：完成 ≥2 个 90 分钟 spoke 块，白板回合累计 ≥2 轮且每轮至少产出 1 个新洞察或下一步。
+- **调整**：spoke 达标但白板无产出 → 换搭档或换问题；白板有产出但 spoke 未达标 → 先砍 hub；两者都未达标 → 回到步骤1 重写交付物，不继续加码。
+- **回滚**：连续 2 次白板无新洞察，或协作已挤掉全部 spoke → 停白板与新增 hub，回到独自深挖，7 天后再评估。
+
+- 🔴 **CHECKPOINT 6 — 试跑失灵**：按上表结论执行；**如果** 7 天后仍说不清“该保留哪种协作” → **则**把范围缩到“1 个交付物＋1 位搭档＋1 个 90 分钟块”重跑 7 天，不同时试多种形式。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 情况 | 识别信号 | 如果 X 失败 → Y |
+|---|---|---|
+| 把深度理解为必须独处 | 拒绝一切协作，错失适配问题上的白板效应 | 用 R3、R4、R8 纠偏；先试一次 90 分钟白板，再决定是否继续。若试后协作只增打扰 → 回到独处，保留 spoke。 |
+| hub 与 spoke 混用 | 同一开放区既聊又干，两头落空 | 先分时／分地，再分人；若没有能关上的门 → 改时间上的 spoke；仍被打断 → 减少 hub，转 `deepwork-shallow-shutdown` 处理通讯纪律。 |
+| 会议冒充白板 | 多人各说各话、没有共享交付物 | 归为 hub，不按白板效应计时；要保留就收窄到 1 个问题、2 个人、1 份交付物。仍无来回 → 停止该形式。 |
+| 搭档只给泛泛反馈 | 10 分钟内提不出具体下一步 | 不进入白板回合；改回独处或换人。若换两人仍如此 → 先检查问题是否真需要协作。 |
+| 协作过载 | 日程全是讨论，spoke 块为 0 | 先恢复第一个 90 分钟 spoke 块，再把 hub 压到每周 1 次；连续 7 天仍为 0 → 回滚全部新增协作，转排程问题。 |
+| 独处过久、没有新线索 | 连续两周只在同一思路打转 | 加 1 次 hub 或 1 轮白板；没有搭档 → 去讲座、同行交流或读一篇跨领域材料，只记 3 条新线索。 |
+| 工作必须秒回 | 无法离线，hub 变成全天在线 | 不要求断网：采用更密的上网块并保护块间离线（见 `deepwork-embrace-boredom`）；把“秒回”降为固定检查时段，若岗位不允许 → 只做白板与独处配额，不安排整段离线。 |
+| 开放工位无处可去 | 每 90 分钟被打断 ≥3 次 | 先用会议室、图书馆、耳机＋状态牌；仍不行 → 把关键深挖移到上班前／下班后并缩短块；若长期无任何可控时段 → 诚实判定为环境问题，不把失败归因于个人。 |
+| 人际压迫或心理危机 | 被排斥、持续焦虑、失眠、自伤念头 | 🛑 停止一切协作设计，先做安全兜底，指向专业资源（心理援助热线 12356；紧急情况拨 120/110）。 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 把"深度"理解成必须独处 | 拒绝一切协作，错失白板效应 | 回到 R2：独处不是有效深度的必要条件；对创新型工作协作可能更好。 |
-| 把 hub 和 spoke 混着来 | 开放空间里既聊又干，两头落空 | 回到 R4：两者分开、各自优化，别搅成一锅粥。 |
-| 把会议／闲聊当成白板效应 | 一屋子人各说各话，没有来回深推 | 白板效应要求两人同时深度投入、彼此逼出下一个洞察；松散的会议属于 hub。 |
-| 过度协作、独处被挤没 | 日程全是碰面和讨论，没人深挖 | 回到 R6：别把互动推崇到挤掉那个必需的 unbroken concentration。 |
-| 找了个只会分散注意力的搭档 | 并排工作反而更容易走神 | 白板效应靠"对方在等你交付"；搭档不产生这种压力就换人或回到独处。 |
+**边界规则**：
+1. 不把“协作式深度”当社交借口；白板效应必须产出下一步（R1、R2）。
+2. 不劝人全天开放；没有门就没有 spoke（R5）。
+3. 不要求所有人都协作；独处与协作按问题配比（R1、R10）。
+4. 不把线上等同于不行；线上同样可做，但必须实时来回（R2）。
+5. 不改造用户无法控制的办公室；先做时间与工具上的 fallback。
 
-### 边界规则
+**验收清单**（全部打勾才进入执行）：
+- [ ] 能说出具体交付物，以及 hub／spoke 各自要解决什么
+- [ ] 课表里 hub、spoke、白板是不同的时间块
+- [ ] spoke 块已进日历，至少 2 个 90 分钟（补充门槛）
+- [ ] 白板搭档通过了三项适配检查
+- [ ] 已准备回合记录表与 7 天日志
+- [ ] 已写明“什么情况停止白板／砍 hub”
+- [ ] 没有把“多开会”当成白板效应
 
-1. **不做非此即彼**：独处与协作都要留份额。
-2. **分开，不要混合**：hub 管碰想法，spoke 管深挖。
-3. **白板效应有前提**：对方必须能持续逼出你的下一个洞察。
-4. **先有门再谈协作**：没有能关上的 spoke，hub 只会变回开放式打扰。
-
-### 用户自查清单
-
-- [ ] 我说得清这件事的 hub 需求与 spoke 需求
-- [ ] 我有明确的 hub（定期碰想法）和 spoke（关门深挖）
-- [ ] 我没有把两者塞进同一个空间或同一段时间
-- [ ] 我的协作是"来回深推"而不是"松散讨论"
-- [ ] 我保住了每周整块的独处深挖时间
-- [ ] 我知道什么信号说明协作过载了
-
-**勾选 4+ 项**：配比到位。**≤2 项**：回到对应步骤重做，尤其别跳过步骤 2、3。
-
-**安全兜底**：若协作冲突背后是持续的人际压迫、情绪耗竭或心理危机，只做提醒与陪伴，不做诊断，指向专业资源（心理援助热线 12356；紧急情况拨 120/110）。
+任一项未打勾 → 回到对应步骤，不进入试跑。
 
 ## 📖 练习手册
 
-一周里各做一次：① 一次真正的白板效应——找一个搭档，就一个具体难题并排深推一到两小时，各自记录"对方逼出了你哪个新洞察"；② 一次关门深挖——把 hub 关掉，处理上一轮碰到的想法。记录两次的产出差异，找出哪种问题更适合哪一种（补充）。
+本周做一次成对实验（各至少 90 分钟）：① **白板回合**：按步骤4 的脚本找一个搭档深推一个具体问题，结束时各自写出“对方逼出了我哪个下一步”；② **关门深挖**：关掉 hub，用同样 90 分钟独自处理上一轮的产物。第二天对照两段记录：哪类问题在哪个模式里推进更快？把结论写进 [references/deepwork-collaboration.md](references/deepwork-collaboration.md) 的周课表下方。
 
 ## 🚫 反例与黑名单
 
-1. **把"深度工作"等同于"永远独处"** → 书里明说独处不是有效深度的必要条件。
-2. **用开放办公"兼顾"协作与专注** → 会把两者搅成一锅粥，两个目标都受损。
-3. **把一切会议都算作白板效应** → 白板效应的门槛是"彼此逼出下一个洞察"。
-4. **推崇互动到挤掉整块独处** → 违反 R6。
-5. **为了协作把该关的门一直开着** → 那正是 Stata 教授们加隔音垫要避免的东西。
+1. **把“深度工作”等同于“永远独处”** → 书里明确说隔离不是高产出深度的必要条件（R3、R4）。
+2. **用开放办公“兼顾”协作与专注** → 书里要求把两类努力分开优化（R7、R12）；混着做两个目标都受损。
+3. **把一切会议／闲聊都算作白板效应** → 白板效应要两人同时深投入、彼此逼出下一步（R1、R2、R9）。
+4. **推崇互动到挤掉整块独处** → 违反 R11；先锁 spoke，再排 hub。
+5. **找个只会分散注意力的搭档硬凑** → 不产生“对方在等你交付”的压力就换人或回独处（R2）。
+6. **因为“线上不算”而放弃远程协作** → 书里明确线上协作也是白板效应的一种（R2）。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-- **用户的问题是"排不进独处时间"，而不是"要不要协作"** → 更接近排程问题，转排程类 skill。
-- **用户所在环境无法改变（大开放办公、无法关门）** → 不要求他们去改造办公室；先用时间与工具制造一个"spoke"（固定时段、降噪、把打扰延后），并保留独立的 hub 时段（补充）。
-- **远程协作达不到面对面白板效果** → 书里承认线上协作也算白板效应；先保证"两人同时深度投入、实时来回"，再谈用什么工具。
+- **用户真正的问题是排不进独处，而不是要不要协作** → 先转 `deepwork-depth-philosophy`；协作形式不能替代排程。
+- **环境完全无法改变（大开放办公、没有空房间）** → 不要求改造建筑；用固定时段＋降噪＋状态牌＋延后回复制造时间上的 spoke，另排独立 hub 时段。
+- **远程协作达不到面对面效果** → 先保证“两人同时深投入、实时来回、共享同一产物”；工具只服务于这个结构，达不到就回退异步交接，不硬撑。
+- **团队强推“多协作”，但关键产出靠个人深度** → 先给关键少数人锁 spoke 配额，再安排 hub；如果管理者拒绝任何独处 → 把“无门可关”的代价写清楚（交付延误、返工），用数据谈，而不是硬扛。
+- **问题需要跨部门政治协调，不是知识难题** → 白板效应不适用；属于组织协作／沟通问题，别用“深度工作”包装。
+- **用户或同事出现持续焦虑、失眠、人际压迫** → 只做提醒与陪伴，不做诊断；指向 12356（紧急 120/110）。
+
+**依据说明**：A1 的 Bell Labs／Building 20／Stata／晶体管细节来自 Rule #1 · Don't Work Alone；本页标注“（补充）”的门槛、表格、60/90 分钟脚本与 7 天判定是执行设计，不是书里原话。
