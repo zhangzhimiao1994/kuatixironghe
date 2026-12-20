@@ -1,191 +1,146 @@
 ---
 name: habit-bad-habit-reframe
-description: 坏习惯根因与重构。当用户"知道不好却觉得它有用"——"我戒不掉，因为只有它能让我放松 / 能社交""越焦虑越想抽 / 越想刷""总觉得做该做的事是在牺牲"——时使用。把表层渴望拆到深层动机，把"缓解"重讲成"代价"（如把"吸烟缓解压力"改写为"吸烟摧毁神经"），即第二定律的反演。
+description: 坏习惯根因拆解与认知重构。当用户出现「知道不好却觉得它有用、戒不掉因为只有它能放松或社交、越焦虑越想抽烟刷手机吃甜食、觉得做该做的事是在牺牲」时使用；基于《Atomic Habits》第10章（第二定律反演：make it unattractive），把表层渴望拆到深层动机，将「缓解」重写为「真实代价」，配合同动机替代解、「get to」换框与动机仪式。不替代物质成瘾的生理戒断医疗。
 input_schema:
   required: [bad_habit, perceived_benefit, underlying_pain]
   optional: [failed_quits, associated_cues, substitute_options]
 output_schema:
-  primary: {surface_vs_deep_motive: string, reframe_statement: string, substitute_solution: string}
+  primary:
+    surface_vs_deep_motive: string
+    reframe_statement: string
+    substitute_solution: string
   secondary: [get_to_reframe, motivation_ritual, cautions]
 ---
 
-# 坏习惯重构：把"它其实在帮我"改写成"它其实在收我费"
+# 坏习惯重构：把「它其实在帮我」改写成「它其实在收我费」
 
-**来源**：《Atomic Habits》第10章 How to Find and Fix the Causes of Your Bad Habits（含 WHERE CRAVINGS COME FROM、HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS、Chapter Summary）｜ 证据等级：firsthand
+**来源**：`sources/atomic-habits.txt`（《Atomic Habits》第10章 How to Find and Fix the Causes of Your Bad Habits）｜证据等级：firsthand｜速查与工作纸：[references/habit-bad-habit-reframe.md](references/habit-bad-habit-reframe.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户说"我知道这习惯不好，但就是觉得它能帮我放松 / 解压 / 社交"
-- 用户说"戒不掉，因为戒了就没法跟人处 / 没乐子 / 撑不住"
-- 用户问"为什么我越焦虑越想抽烟 / 越想吃甜食 / 越想刷手机"
-- 用户想要重新看待一个坏习惯，而不是只靠忍
-- 用户觉得做该做的事（运动、存钱、早睡）"是在牺牲"，想换个看法
+- 用户说「我知道这习惯不好，但就是觉得它能帮我放松 / 解压 / 社交」
+- 用户说「戒不掉，因为戒了就没法跟人处 / 没乐子 / 撑不住」
+- 用户问「为什么我越焦虑越想抽烟 / 越想吃甜食 / 越想刷手机」
+- 用户想重新看待一个坏习惯，而不是只靠硬忍
+- 用户觉得做该做的事（运动、存钱、早睡）「是在牺牲」，想换个看法
 
 **不应触发**：
-- 用户要的是"把坏习惯的提示挪走 / 变隐形" → 走 `habit-environment-design`（第一定律的反演）
+- 用户要的是「把坏习惯的提示挪走 / 变隐形」 → `habit-environment-design`（第一定律反演）
 - 用户连一个明确的目标行为都还没有 → 先走 `habit-starter-design`
-- 用户要的是"加入一群同样在做的人" → 走 `habit-social-circle`
-- 用户要的是把想做的和该做的绑成一条链 → 走 `habit-temptation-bundling`
-- 用户处在物质成瘾的**生理戒断**期（酒精、阿片、镇静剂等）→ 必须先就医，本 skill 只做补充，不替代治疗
+- 用户要的是「加入一群同样在做的人」 → `habit-social-circle`
+- 用户要的是把想做的和该做的绑成一条链 → `habit-temptation-bundling`
+- 用户处在物质成瘾的**生理戒断**期（酒精、阿片、镇静剂等） → 必须先就医，本 skill 只作心理层补充
 
 ## R：原文锚点
 
-> "He systematically reframes each cue associated with smoking and gives it a new meaning."（第10章）（已据原文核）
-
-> "You think smoking is about relieving stress, but it's not. Smoking does not relieve your nerves, it destroys them."（第10章）（已据原文核）
-
-> "A craving is just a specific manifestation of a deeper underlying motive."（第10章，WHERE CRAVINGS COME FROM）（已据原文核）
-
-> "Your habits are modern-day solutions to ancient desires."（第10章，WHERE CRAVINGS COME FROM）（已据原文核）
-
-> "there are many different ways to address the same underlying motive."（第10章，WHERE CRAVINGS COME FROM）（已据原文核）
-
-> "When you binge-eat or light up or browse social media, what you really want is not a potato chip or a cigarette or a bunch of likes. What you really want is to feel different."（第10章，WHERE CRAVINGS COME FROM）（已据原文核）
-
-> "Desire is the difference between where you are now and where you want to be in the future."（第10章，WHERE CRAVINGS COME FROM）（已据原文核）
-
-> "The cause of your habits is actually the prediction that precedes them."（第10章，WHERE CRAVINGS COME FROM）（已据原文核）
-
-> "Every behavior has a surface level craving and a deeper, underlying motive."（第10章，Chapter Summary）（已据原文核）
-
-> "You don't \"have\" to. You \"get\" to."（第10章，HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS）（已据原文核）
-
-> "Reframing your habits to highlight their benefits rather than their drawbacks is a fast and lightweight way to reprogram your mind and make a habit seem more attractive."（第10章，HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS）（已据原文核）
-
-> "If you want to take it a step further, you can create a motivation ritual."（第10章，HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS）（已据原文核）
-
-> "The key to finding and fixing the causes of your bad habits is to reframe the associations you have about them."（第10章）（已据原文核）
-
-> "It is an inversion of the 2nd Law of Behavior Change: make it unattractive."（第10章）（已据原文核）
+1. "He systematically reframes each cue associated with smoking and gives it a new meaning."（《Atomic Habits》· 第10章，第 217 行）
+2. "You think smoking is about relieving stress, but it's not. Smoking does not relieve your nerves, it destroys them."（《Atomic Habits》· 第10章，第 217 行）
+3. "The key to finding and fixing the causes of your bad habits is to reframe the associations you have about them."（《Atomic Habits》· 第10章，第 217 行）
+4. "It is an inversion of the 2nd Law of Behavior Change: make it unattractive."（《Atomic Habits》· 第10章，第 217 行）
+5. "A craving is just a specific manifestation of a deeper underlying motive."（《Atomic Habits》· 第10章 · WHERE CRAVINGS COME FROM，第 219 行）
+6. "Your habits are modern-day solutions to ancient desires."（《Atomic Habits》· 第10章 · WHERE CRAVINGS COME FROM，第 219 行）
+7. "there are many different ways to address the same underlying motive."（《Atomic Habits》· 第10章 · WHERE CRAVINGS COME FROM，第 219 行）
+8. "The cause of your habits is actually the prediction that precedes them."（《Atomic Habits》· 第10章 · WHERE CRAVINGS COME FROM，第 221 行）
+9. "When you binge-eat or light up or browse social media, what you really want is not a potato chip or a cigarette or a bunch of likes. What you really want is to feel different."（《Atomic Habits》· 第10章 · WHERE CRAVINGS COME FROM，第 223 行）
+10. "Desire is the difference between where you are now and where you want to be in the future."（《Atomic Habits》· 第10章 · WHERE CRAVINGS COME FROM，第 223 行）
+11. "You don't \"have\" to. You \"get\" to."（《Atomic Habits》· 第10章 · HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS，第 225 行）
+12. "Reframing your habits to highlight their benefits rather than their drawbacks is a fast and lightweight way to reprogram your mind and make a habit seem more attractive."（《Atomic Habits》· 第10章 · HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS，第 227 行）
 
 ## I：核心解释
 
-1. **每个行为都有表层渴望和更深层的动机**：想吃 taco 的表层渴望背后，是"必须吃东西才能活"的深层动机；刷 Instagram、打游戏也是一样，深层上你想的是降低不确定、缓解焦虑、赢得认可、拿到地位。（R3、R9）
-2. **坏习惯是古老欲望的现代解**：大脑不是进化出"想抽烟""想刷社媒"的，只是把古老的动机挂到了新东西上——Tinder 接"找爱"、Facebook 接"联结"、Google 接"降低不确定"、游戏接"地位"。（R4）
-3. **同一个动机有很多种解法**：有人用抽烟减压，有人用跑步减压。你现在的习惯不一定是你面临问题的**最好**解法，只是你**最早学会**的那一种；一旦把某个解法和问题绑上，你就会一直回到它。（R5）
-4. **你想要的不是那样东西，是"感觉不一样"**：暴食、点烟、刷社媒时，你真正要的不是薯片、香烟或点赞，而是改变内在状态。"渴望 = 你现在的位置和你想去的位置之间的落差"。（R6、R7）
-5. **行为的因是预测，不是事件本身**：同一根烟，一个人想抽，另一个人只觉得难闻。你看待事件的**预测 / 解读**（而不只是客观事实）决定了它触发好习惯还是坏习惯。（R8）
-6. **重构 = 把"缓解"改写成"代价"**：Allen Carr 的手法就是系统地重写每个与吸烟有关的提示、给它新含义——"你以为吸烟能缓解压力，但它不，它毁掉你的神经"。当人不再期待某个习惯带来好处，就没有理由再做它。（R1、R2）
-7. **这是第二定律的反演：把它变得没有吸引力**：重构针对的目标就是 make it unattractive。（R13、R14）
-8. **反过来对自己要用"get to"**：难习惯可以用一个词的替换变得有吸引力——不是"我得早起上班""我得上台讲"，而是"我**能**早起上班""我**能**上台讲"。两种说法都真，你找得到哪一种，就能用哪一种。（R10、R11）
-9. **动机仪式**：把难习惯和一个享受的动作绑定成仪式，让提示自己就带出渴望（书里：写作时戴上耳机的 Ed Latimore、作者的赛前拉伸投球仪式、三深呼吸 + 微笑 + 撸狗）。（R12）
+1. **每个行为都有表层渴望与深层动机**：想抽烟、刷社媒、打游戏的表层渴望背后，挂着的是缓解焦虑、降低不确定、获得联结或赢得地位等古老动机（R5、R6）。
+2. **同一深层动机有多种解法**：当前坏习惯不是唯一解、更不是最优解，只是你最早学会并反复绑定的那一种（R7）。
+3. **你真正要的是「感觉不一样」**：暴食、点烟、刷屏时，你要的不是薯片、香烟或点赞，而是从当下状态切换到理想状态；渴望就是现状与期待之间的落差（R9、R10）。
+4. **习惯的直接原因是「预测」**：同一提示引发不同行为，取决于你对它的预测解读（R8）。
+5. **重构的核心是重写关联（第二定律反演）**：像 Allen Carr 那样系统重写每个提示的含义，把「缓解」改写成真实「代价」，让大脑不再期待它带来好处，实现 make it unattractive（R1、R2、R3、R4）。
+6. **对难习惯用「get to」换框与动机仪式**：把「我得（have to）」换成「我能（get to）」，突出收益而非牺牲，并在难习惯前固定一个小享受动作作为启动仪式（R11、R12）。
 
-## A1：来源应用 — 书里给的具体做法
+## A1：来源应用
 
-- **Allen Carr 式的逐条重写**（书上原样给的例句）。"You think you are quitting something, but you're not quitting anything because cigarettes do nothing for you."；"You think smoking is something you need to do to be social, but it's not. You can be social without smoking at all."；"You think smoking is about relieving stress, but it's not. Smoking does not relieve your nerves, it destroys them."——反复念，直到"吸烟是世上最蠢的事"。
-- **"have to" → "get to"**：把"我**得**早起上班""我**得**再打一通销售电话""我**得**给家人做饭"换成"我**能**早起上班""我**能**再打一通电话""我**能**给家人做饭"。
-- **轮椅的视角**：书里引用一位用轮椅的男子——被问是否觉得被困住，他说 "I'm not confined to my wheelchair—I am liberated by it."——换框能彻底改变每天怎么过。
-- **四个重写示例**：
-  - 运动：把"我得去晨跑"换成"It's time to build endurance and get fast."
-  - 理财：省钱不是牺牲，而是自由——"living below your current means increases your future means."
-  - 冥想：每次走神不是失败，而是"练着把注意力拉回呼吸"的机会——"Distraction is a good thing."
-  - 上场前的紧张：把"I am nervous"重讲成"I am excited and I'm getting an adrenaline rush to help me concentrate."
-- **动机仪式**：在一个难习惯之前，先做一个固定的小享受——作者赛前十分钟的拉伸与投球、Ed Latimore 写作前戴上耳机、以及"三深呼吸、微笑、撸狗"的仪式。
+- **Allen Carr 逐条重写句式**（第10章）：把「戒烟是在牺牲」「吸烟帮助社交」「吸烟缓解压力」逐条重写为「你没有放弃任何东西」「不抽烟照样社交」「吸烟不舒缓神经，而是摧毁神经」（R1、R2）。
+- **四组「have to → get to」重写**（第10章）：运动（建立耐力而非苦差）、理财（量入为出换取未来自由）、冥想（走神是练习拉回注意力的机会）、上场紧张（肾上腺素帮助专注）；完整对照表见 [references/habit-bad-habit-reframe.md](references/habit-bad-habit-reframe.md)。
+- **轮椅视角**（第10章）："I'm not confined to my wheelchair—I am liberated by it."——换框改变每天的体验。
+- **动机仪式**（第10章，第 229 行）：在难习惯前绑定固定小享受（如作者赛前十分钟拉伸投球、Ed Latimore 写作前戴耳机、三深呼吸+微笑+撸狗），让小享受自动触发进入状态。
 
 ## A2：典型触发场景
 
-- 想戒烟 / 戒酒 / 戒游戏，但心里认定"没有它我就没法放松"
-- 用刷手机、吃甜食、喝咖啡来"顶住"焦虑或无聊
-- 明知熬夜伤身，却觉得"只有夜里这段是自己的"
-- 觉得运动、存钱、早睡都是"牺牲"，不做就更有道理
-- 反复戒了又回，每次都是因为"实在扛不住"那个压力
+- 想戒烟、戒酒、戒游戏，但心里认定「没有它我就没法放松」
+- 一焦虑或无聊就刷手机、吃甜食、喝咖啡来顶住当下情绪
+- 明知熬夜伤身，却觉得「只有深夜这段时间才属于自己」
+- 觉得运动、存钱、早睡都是「牺牲」，一想到就抗拒
+- 反复戒断又复发，每次都在压力大时回到旧解
 
 ## E：执行步骤
 
-### 步骤1：找到表层渴望与深层动机
+1. **拆出表层渴望与深层动机**　输入：坏习惯（`bad_habit`）、自认的好处（`perceived_benefit`）与触发痛点（`underlying_pain`）→ 输出：`surface_vs_deep_motive`（表层渴望 → 深层动机对照，R5、R6、R9）。
+   - 连续追问「做它之前那一刻，我想让自己的感觉发生什么变化」（R9、R10），把具体动作追溯到减压、联结、确定感、掌控感等深层动机，对照 [references/habit-bad-habit-reframe.md](references/habit-bad-habit-reframe.md) 动机映射表。
+   - 🛑 **CHECKPOINT（医疗安全闸）**：若用户描述的是酒精、阿片、安眠药或重度尼古丁的**生理戒断症状**（手抖、幻觉、剧烈心悸、戒断痉挛等）→ 立即停在心理重构之外，先要求规范就医与医疗戒断，本 skill 仅作后续辅助。
+2. **写出触发前的预测链条**　输入：步骤 1 的深层动机 + 常见提示（`associated_cues`）→ 输出：「提示 → 我的预测 → 坏习惯」链条（R8）。
+   - 把隐含预测说出口（例如「一觉得工作失控，我就预测刷 20 分钟短视频能让我松口气」）。
+   - 🔴 **CHECKPOINT**：若用户对「它其实没用」产生强烈抵触 → 停止辩论与说教，改为让用户如实回忆「做完后 10 分钟与次日清晨真实发生了什么」，把判断权交还本人。
+3. **把「缓解」诚实改写为「代价」**　输入：步骤 2 的预测链条 → 输出：`reframe_statement`（一句「你以为它帮你___，其实它___」的重写句，R1、R2、R3、R4）。
+   - 参照 Allen Carr 句式写清机制与真实代价；必须经得起事实检验，不夸大其词。
+   - 🔴 **CHECKPOINT**：若重写滑向自我羞辱（「我真恶心」「我就是个废物」）→ 立即叫停并重写，只描述行为机制与后果，禁止人格审判。
+4. **为同一深层动机匹配可行替代解**　输入：步骤 1 的深层动机 + 备选方案（`substitute_options`）→ 输出：`substitute_solution`（能满足同一动机的 2 分钟低门槛替代动作，R7）。
+   - 按 R7 原则换解（减压换散步/呼吸、联结换发一条语音给朋友、降不确定换写 3 行清单）；若替代解过于理想化，缩至 2 分钟版本（细化转 `habit-starter-design`），并说明须与移除旧提示（`habit-environment-design`）协同。
+5. **用「get to」与动机仪式重构难习惯**　输入：用户觉得在「牺牲」的正向习惯 → 输出：`get_to_reframe`（换词句）与 `motivation_ritual`（前置小享受仪式）+ `cautions`（R11、R12）。
+   - 把「我得」改写为「我能」（R11），突出收益（R12），并配一个 30 秒内可完成的前置小仪式；若用户觉得像强行正能量，明确承认困难真实存在，仅作可选工具先试用一次。
 
-**输入**：用户想改掉的坏习惯；做它之前那一刻他想"买"到什么。
-**输出**：一句"表层渴望 → 深层动机"的拆解。
-方法：连问几次"那又是为了什么？"——想抽根烟（表层）→ 想放松（近层）→ 想缓解焦虑 / 降低不确定（更深处）。
-🔴 **CHECKPOINT — 触发条件：用户描述的其实是物质依赖的生理戒断（酒精、阿片、安眠药、重度尼古丁依赖）**：这是医疗问题，**先就医 / 用规范戒断方案**，本 skill 只做心理层的补充，绝不替代治疗。
-
-### 步骤2：拆出"我以为它给什么"的关联
-
-**输入**：步骤1 的表层渴望。
-**输出**：一条清晰的"提示 → 我预测它会给我什么"的链条。
-照 R8：行为的因是预测。把那个预测说出口——"我一觉得被压力顶住，就预测抽一根能让我缓过来"。
-🔴 **CHECKPOINT — 触发条件：用户一听到"它其实没用"就强烈反感、觉得被否定**：不辩论、不说教。改成让他自己回忆"抽完之后真实发生了什么"——把判断权交还给他自己。
-
-### 步骤3：把"缓解"改写成"代价"
-
-**输入**：步骤2 的预测链条。
-**输出**：一句 book-style 的重写（"你以为它帮你___，其实它___"）。
-参照 Carr 的句式，把"缓解"换成它带来的真实代价——"你以为吸烟让你放松，其实它让神经更紧"。重写要**诚实**，不夸张。
-🔴 **CHECKPOINT — 触发条件：找不到诚实的代价，或重写变质成自我羞辱（"我真是个废物"）**：停。只描述**机制**（这个习惯带来了什么），不做道德审判；一旦变成骂自己，转 B 节失败模式，改用"事实清单"而非骂句。
-
-### 步骤4：给同一个深层动机换一个解
-
-**输入**：步骤1 的深层动机。
-**输出**：一个能满足同一动机的替代动作（减压是散步 / 呼吸，联结是给朋友打电话，确定性是列清单）。
-照 R5：同一个动机有很多解法，你的旧习惯只是学会的一种，不是唯一一种。
-🔴 **CHECKPOINT — 触发条件：替代方案太理想化、用户根本做不到**：缩到两分钟的最小版本（细节走 `habit-starter-design`），先让新解法跑起来，别一上来就要他"冥想四十分钟"。
-
-### 步骤5：用"get to"和动机仪式给难习惯换框
-
-**输入**：用户觉得在"牺牲"的那些该做的事。
-**输出**：一句"get to"重写 + 一个小仪式。
-照 R10/R11：把"我得"换成"我能"；再照 R12，在那个难习惯前固定做一件小享受，让它变成提示（作者：赛前拉伸投球；Ed Latimore：写作前戴耳机）。
-🔴 **CHECKPOINT — 触发条件："get to"听起来像有毒的正能量、用户觉得在自欺**：承认两种说法都真、困难也是真的；把这一句当**工具**而非结论，允许他先只在特定场合试用一次。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 用重构替代生理戒断医疗 | 认为重度酒精/药物依赖「想通了就能硬戒」 | 🛑 立即止步：生理戒断有医学风险，必须先就医，本 skill 仅作心理层补充 |
+| 把降吸引力做成自我羞辱 | 满篇「我真没用」「我太恶心了」 | 🛑 立即删改：重构只针对行为关联与代价（R3），绝不审判人格 |
+| 只改观念不动环境与替代解 | 道理全懂，但旧提示照在、替代动作缺失 | 🛑 必须协同 `habit-environment-design` 移除旧提示，并落实步骤 4 的 2 分钟替代解 |
+| 重构被反向用作合理化 | 「我压力太大所以必须抽这根」 | 🛑 这是把预测当真理（R8），退回「做完后真实发生了什么」的事实对照 |
+| 「get to」变成否认真实痛苦 | 强迫自己一直积极、压抑委屈与疲惫 | 🛑 承认两种说法都真，把 R11 当作可选换框工具而非强制心态 |
+| 伴随严重抑郁或自伤念头 | 出现绝望、不想活或自伤表述 | 🛑 **安全出口**：停止习惯技术流程，做温和陪伴并指向专业心理援助资源 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 用重构否认生理成瘾 | 认为"想通了就能戒"重度物质依赖 | 🛑 生理戒断有医学风险，先就医；本 skill 只做心理层补充，不替代治疗。 |
-| 把"变没吸引力"做成羞辱自己 | 满篇"我真恶心""我真是废物" | 🛑 立刻停。只描述机制，不做人格审判；改用中性的事实清单。 |
-| 只改想法不改行为 | 观念通了，但提示、环境、替代动作照旧 | 🛑 重构要和提示（`habit-environment-design`）、替代动作一起做，否则会回弹。 |
-| 换了"解"却没换"提示" | 新的替代方案总在旧提示出现时被打败 | 🛑 给新解也配一个跳出来的提示，让它出现在旧习惯的触发点上。 |
-| 重构被反向使用 | 变成合理化："我压力大所以必须抽" | 🛑 那是把"预测"当成了真理；回到"做完之后真实发生了什么"。 |
-| "get to"变成否认困难 | 用户被要求一直积极，真实的苦被无视 | 🛑 承认两种说法都真；把它当可选工具，不逼他相信。 |
-| 反复戒、每次因"扛不住压力"回弹 | 一遇高压就回旧解 | 🛑 多半是替代解太弱或没配提示；回到步骤4、5，缩小到能做的版本。 |
-| 伴随抑郁 / 自伤念头 | 提到不想活、绝望 | 🛑 走安全兜底分支，停止技术性工作，做陪伴并指向专业资源。 |
+**如果 X 失败 → Y**：
+- 如果用户只说「就是忍不住」而说不清背后痛点 → 追问最近一次发作前 5 分钟的感受（焦虑、无聊、孤单还是疲惫），定位「想感觉不一样」的具体落差（R9、R10）。
+- 如果用户处于物质成瘾生理戒断期或出现自伤/危机念头 → 立即终止习惯重构，优先转向专业医疗与心理援助（中国大陆 12356；紧急 120 / 110）。
+- 如果重构后用户在旧情境里依然秒破功 → 说明提示层未切断，转 `habit-environment-design` 把旧提示变隐形，或转 `habit-commitment-device` 加物理锁死。
+- 如果坏习惯与身份认同深绑（「我就是靠烟酒社交的人」）→ 转 `habit-identity-votes` 同步处理身份层投票。
+- 如果引用的原书说法在 R1–R12 中未命中 → 回查 `sources/atomic-habits.txt` 第 10 章核验；未载明则明说，不编造出处。
 
-### 边界规则
+**边界规则**：
+1. **心理工具不替代医疗**：物质成瘾戒断必须遵循医生方案，本 skill 仅作心理层补充。
+2. **对事不对人**：重构只拆解预测与代价（R3、R8），禁止任何自我羞辱或替他人定罪。
+3. **诚实优先**：承认坏习惯的短暂即时效果，把焦点放在可验证的真实代价上，不搞虚假洗脑。
+4. **知行协同**：第二定律反演必须配合替代动作（R7）与环境去提示（`habit-environment-design`）。
+5. **安全兜底**：涉就医、用药、戒断、心理危机或自伤时，只做提醒与陪伴，不做诊断，指向专业医疗与当地援助资源（中国大陆 12356；紧急 120 / 110）。
 
-1. **重构是心理层的工具，不是医疗手段**：物质成瘾的戒断必须走专业路径，本 skill 只做补充。
-2. **只描述机制，不做人格审判**：把"缓解"改写成"代价"，改的是关联，不是给人定罪。
-3. **要和行为层配合**：第二定律的反演必须和第一定律的反演（把提示变隐形，`habit-environment-design`）协同，否则观念通了行为也不动。
-4. **诚实优先**：重写要经得起事实检验，不夸张、不洗脑。
-5. **"get to"是可选工具**：允许用户不接受，不把积极心态强加给他。
-6. **安全兜底**：涉及就医、用药、戒断、心理危机、自伤时，只做提醒与陪伴，指向专业人员与当地心理援助资源（中国大陆可拨 12356；紧急拨 120 / 110），不做诊断。
-
-### 用户自查清单
-
-- [ ] 我能说清这个坏习惯的**表层渴望**和背后的**深层动机**
-- [ ] 我能说出一个它给我造成的、**诚实的代价**
-- [ ] 我写了一句**"你以为它帮你___，其实它___"**的重写
-- [ ] 我给同一个深层动机找到了**至少一个替代解**
-- [ ] 我能对一件"该做的事"说出一个**"get to"**版本，并给它配了一个小仪式
-
-**勾选 4+ 项**：重构到位。**≤ 2 项**：多半停在"只改想法不改行为"或"没找到诚实的代价"，回到对应步骤。
+**自查清单**：
+- [ ] 我已拆出坏习惯的表层渴望与背后深层动机（R5、R6）
+- [ ] 我写清了触发前的隐含预测，并核对了做完后的真实结果（R8）
+- [ ] 我写出了一句诚实、不羞辱自己的「你以为它帮你___，其实它___」重写句（R2、R3）
+- [ ] 我为同一深层动机配了至少一个 2 分钟内能做的替代解（R7）
+- [ ] 我为一件难习惯写出了「get to」版本，并配了一个前置小仪式（R11、R12）
 
 ## 📖 练习手册
 
-**缓解 vs 代价两栏表**：左栏写"我以为它给我什么"，右栏写"做完之后真实发生了什么"。连记三天（诚实即可），看两栏差多远。
+1. **三天「缓解 vs 代价」记录**：用 [references/habit-bad-habit-reframe.md](references/habit-bad-habit-reframe.md) 的两栏对照表，连续 3 天记下「做前我预测它给我什么」与「做完 10 分钟后真实发生了什么」。
+2. **借口逐条重写**：挑出你为该习惯最常说的 3 个借口，按 Allen Carr 句式逐条改写为诚实的代价陈述，连读 3 天。
+3. **「get to」换词 + 动机仪式**：选 1 件每天觉得在「牺牲」的正向习惯，改写为「我能……」版本，并在开始前固定做 1 个 30 秒小享受动作，连续测试 7 天。
 
-**逐条重写**：像书里那样，把你这个习惯的每个常见借口写成一句反向陈述，反复念，直到它听起来不再有吸引力。
+## 🚫 反例黑名单（不要做的事）
 
-**get to 换词**：挑三件你今天"不得不"做的事，换成"我能"版本，说出口，感受一下语气的变化。
+1. **拿「想通了就能戒」硬扛物质成瘾生理戒断** —— 存在医疗风险，必须先就医。
+2. **用羞辱性语言骂自己来制造厌恶** —— 攻击人格只会制造新压力，反而把人推回旧坏习惯。
+3. **只写观念重构句，却留着满屋旧提示且不备替代解** —— 回到旧场景立刻复燃。
+4. **把「它完全没用」当口号自我催眠** —— 否认短暂即时缓解会导致内心抗拒，重写必须诚实。
+5. **用「get to」强行否定真实的疲惫与困难** —— 沦为有毒正能量，反而加剧逆反。
+6. **把替代解设计得门槛过高**（如用跑 5 公里替代抽 1 根烟） —— 当下做不到就等于没有替代解。
+7. **拿这套话术去居高临下地宣判伴侣或家人「你在伤害自己」** —— 本 skill 仅用于使用者自我重构。
 
-**动机仪式**：给一件难习惯配一个固定的小享受动作，连做两周，看那个动作是否开始自动带出状态。
+## 灰色地带
 
-## 🚫 反例与黑名单
-
-1. **用"想通就好"打发物质成瘾** → 🛑 生理戒断要就医，重构只是补充。
-2. **把"make it unattractive"做成自我羞辱** → 🛑 重写针对行为与关联，不是攻击使用者本人。
-3. **只重写观念、不动提示和替代动作** → 🛑 那样一回到旧情境就复燃。
-4. **把重构当合理化**（"我压力大所以必须抽"）→ 🛑 这是把预测当真理，方向反了。
-5. **用"get to"强行正能量、否认真实困难** → 🛑 两种说法都真，尊重用户的苦。
-6. **把替代解做得很大很远** → 🛑 做不到的替代解等于没有，缩到能做的版本。
-7. **替别人做"你其实在伤害自己"的宣判** → 🛑 本 skill 只用于使用者自己。
-
-### 灰色地带（需谨慎判断）
-
-8. **坏习惯确实在短期内有效**（抽烟真的让人当下松一口气、刷屏真的短暂逃离）：不否认即时效果，把焦点放在长期代价与替代解上，别说"它完全没用"这种不诚实的话。
-9. **用户处在高压 / 丧失期**：先做支持与陪伴，别急着重构；等处境稍稳再做。
-10. **这个习惯和某个身份绑得很深**（"我是那种靠烟社交的人"）：重构要连带处理身份层面，转 `habit-identity-votes`。
-11. **替代解与原有生活冲突**（如用跑步替代抽烟但膝盖有伤）：换一个能长期维持、且不制造新问题的解。
-12. **正在接受专业治疗 / 用药**：以治疗师与医生的结论为准，本 skill 仅作补充理解。
+- **坏习惯确实有短暂的即时安抚效果**：如抽烟瞬间松口气、刷屏短暂逃离焦虑；直接承认这 3 分钟的即时缓解，把对比拉到 30 分钟后与长期代价，避免不诚实说教。
+- **用户正处在高压、丧亲或急性低谷期**：此时强推戒除与换框容易雪上加霜；优先做情绪承接与状态稳定，待处境缓和后再做重构。
+- **替代解与身体条件或生活作息冲突**：如用跑步减压却膝盖有伤，立刻更换为无冲突、可长期维持的低门槛动作（散步、伸展、呼吸）。
+- **坏习惯深绑身份或社交圈**：单靠认知重写难以对抗群体默认行为，协同 `habit-identity-votes` 与 `habit-social-circle` 同步调整。
+- **用户正在接受专业心理治疗或药物治疗**：严格以主治医生与治疗师方案为准，本 skill 仅作日常理解补充。

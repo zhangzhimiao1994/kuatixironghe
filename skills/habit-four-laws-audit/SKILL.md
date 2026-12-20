@@ -1,183 +1,136 @@
 ---
 name: habit-four-laws-audit
-description: 四定律诊断。当用户有一个「做不到的好习惯」或「戒不掉的坏习惯」——"我坚持不了早起""我就是戒不掉刷手机""为什么我明知道该做却做不动"——时使用。把行为拆成提示-渴望-反应-奖励四环，找出卡住的那一环，给一个最先改的替换动作。
+description: 四定律诊断。当用户有一个「做不到的好习惯」或「戒不掉的坏习惯」——如「我坚持不了早起」「就是戒不掉刷手机」「明知道该做却做不动」「试过靠意志力但总失败」——时使用；基于《Atomic Habits》第3、4、7、15章，先做无评判觉察，再把行为拆成提示-渴望-反应-奖励四环，精准定位断裂环与失守定律，给出本周唯一最先改的替换动作。不替代临床抑郁、自伤或物质成瘾急性戒断的专业医疗。
 input_schema:
   required: [target_behavior, direction, failure_description]
   optional: [attempts_tried, environment_context, emotional_intensity]
 output_schema:
-  primary: {stuck_ring: string, failed_law: string, first_replacement_action: string}
+  primary:
+    stuck_ring: string
+    failed_law: string
+    first_replacement_action: string
   secondary: [awareness_note, cautions, follow_up_prompts]
 ---
 
 # 四定律诊断：把「做不到」拆成提示-渴望-反应-奖励
 
-**来源**：《Atomic Habits》第3章 How to Build Better Habits in 4 Simple Steps、第4章 The Man Who Didn't Look Right、第7章 The Secret to Self-Control、第15章 The Cardinal Rule of Behavior Change | 证据等级：firsthand
+**来源**：`sources/atomic-habits.txt`（《Atomic Habits》第3、4、7、15章）｜证据等级：firsthand｜速查与工作纸：[references/habit-four-laws-audit.md](references/habit-four-laws-audit.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户说"我知道该做，但就是做不动/开始不了"（好习惯建不起来）
-- 用户说"我戒了好多次，就是戒不掉"（坏习惯停不下来）
-- 用户给出一个具体行为（早起、健身、刷短视频、吃夜宵）但说不清卡在哪
-- 用户试过靠打鸡血/靠意志力，失败了，想搞清机制
-- 用户问"为什么别人做得到我做不到"
+- 用户说「我知道该做，但就是做不动 / 开始不了」（好习惯建不起来）
+- 用户说「我戒了好多次，就是戒不掉」（坏习惯停不下来）
+- 用户给出具体行为（早起、健身、刷短视频、吃夜宵）但说不清卡在哪一环
+- 用户试过靠打鸡血或意志力失败，想搞清背后的行为机制
+- 用户问「为什么别人做得到我做不到」
 
 **不应触发**：
-- 用户只是想把模糊愿望变成一个带提示的启动句 → 走 habit-starter-design
-- 用户想从"我想要某个结果"改写成"我想成为哪种人" → 走 habit-identity-votes
-- 用户已经维持了一阵、现在是中断/看不到效果/平台期 → 走 habit-streak-plateau
-- 用户处在抑郁、自伤、成瘾急性期（酒精/药物戒断）→ 先转专业资源，不做四定律拆解
+- 用户只是想把模糊愿望变成一个带提示的启动句 → `habit-starter-design`
+- 用户想从「我要某个结果」改写成「我想成为哪种人」 → `habit-identity-votes`
+- 用户已经维持了一阵，现在卡在中断、看不到效果或平台期 → `habit-streak-plateau`
+- 用户处在抑郁、自伤或成瘾急性期（酒精/药物戒断） → 先转专业资源，不做四定律拆解
 
 ## R：原文锚点
 
-> "Any habit can be broken down into a feedback loop that involves four steps: cue, craving, response, and reward."（第3章，Chapter Summary）（已据原文核）
-
-> "If a behavior is insufficient in any of the four stages, it will not become a habit. Eliminate the cue and your habit will never start. Reduce the craving and you won't experience enough motivation to act. Make the behavior difficult and you won't be able to do it. And if the reward fails to satisfy your desire, then you'll have no reason to do it again in the future. Without the first three steps, a behavior will not occur. Without all four, a behavior will not be repeated."（第3章，The Science of How Habits Work）（已据原文核）
-
-> "The Four Laws of Behavior Change are a simple set of rules we can use to build better habits. They are (1) make it obvious, (2) make it attractive, (3) make it easy, and (4) make it satisfying."（第3章，Chapter Summary）（已据原文核）
-
-> "The process of behavior change always starts with awareness. You need to be aware of your habits before you can change them."（第4章，Chapter Summary）（已据原文核）
-
-> "The Cardinal Rule of Behavior Change: What is immediately rewarded is repeated. What is immediately punished is avoided."（第15章，Chapter Summary）（已据原文核）
-
-> "Self-control is a short-term strategy, not a long-term one. You may be able to resist temptation once or twice, but it's unlikely you can muster the willpower to override your desires every time."（第7章，Chapter Summary）（已据原文核）
+1. "Any habit can be broken down into a feedback loop that involves four steps: cue, craving, response, and reward."（《Atomic Habits》· 第3章 · Chapter Summary，第 103 行）
+2. "If a behavior is insufficient in any of the four stages, it will not become a habit. Eliminate the cue and your habit will never start. Reduce the craving and you won't experience enough motivation to act. Make the behavior difficult and you won't be able to do it. And if the reward fails to satisfy your desire, then you'll have no reason to do it again in the future. Without the first three steps, a behavior will not occur. Without all four, a behavior will not be repeated."（《Atomic Habits》· 第3章 · The Science of How Habits Work，第 91 行）
+3. "You do not crave smoking a cigarette, you crave the feeling of relief it provides."（《Atomic Habits》· 第3章，第 89 行）
+4. "The Four Laws of Behavior Change are a simple set of rules we can use to build better habits. They are (1) make it obvious, (2) make it attractive, (3) make it easy, and (4) make it satisfying."（《Atomic Habits》· 第3章 · Chapter Summary，第 103 行）
+5. "All habits serve you in some way —even the bad ones—which is why you repeat them."（《Atomic Habits》· 第4章，第 117 行）
+6. "The process of behavior change always starts with awareness. You need to be aware of your habits before you can change them."（《Atomic Habits》· 第4章 · Chapter Summary，第 121 行）
+7. "Remove a single cue and the entire habit often fades away."（《Atomic Habits》· 第7章，第 167 行）
+8. "Self-control is a short-term strategy, not a long-term one. You may be able to resist temptation once or twice, but it's unlikely you can muster the willpower to override your desires every time."（《Atomic Habits》· 第7章 · Chapter Summary，第 167 行）
+9. "Make the cues of your good habits obvious and the cues of your bad habits invisible."（《Atomic Habits》· 第7章，第 167 行）
+10. "The Cardinal Rule of Behavior Change: What is immediately rewarded is repeated. What is immediately punished is avoided."（《Atomic Habits》· 第15章 · Chapter Summary，第 309 行）
 
 ## I：核心解释
 
-1. **一个行为＝四个环串起来的一条链**：提示（cue：什么触发了它）→ 渴望（craving：你想通过它换到什么状态）→ 反应（response：你实际做的动作）→ 奖励（reward：做完得到的回报）。四环按固定顺序跑，你几乎察觉不到。（R1）
-2. **缺任何一环，这个行为就不成立**：没有提示它永远不开始；渴望不够你不会动；行为太难你做不到；奖励不解渴你下次没有理由再做。（R2）诊断的关键就是找"哪一环断了"。
-3. **四条定律＝四个环的扳手**：建好习惯用 obvious / attractive / easy / satisfying 拧正；戒坏习惯就把这四个扳手反过来——invisible / unattractive / difficult / unsatisfying。（R3）
-4. **坏习惯和好习惯共用一套框架**，不是两套。所以"戒不掉"和"做不到"是同一个诊断动作，只是改的方向相反。
-5. **"戒不掉"通常不是意志力问题，是环境里的提示问题**：书里明说自制力是短期策略，纪律好的人不是更能忍，而是"spend less time in tempting situations"——把提示从环境里拿掉，比每次硬扛可靠。（R6、第7章）
-6. **最难的一环往往是奖励的即时性**：坏习惯的代价在未来、甜头在当下；好习惯反过来（当下是苦的、回报在未来）。这就是为什么单靠"我知道它对"推不动你。（R5、第15章）
+1. **四环反馈链**：任何习惯都由「提示（cue）→ 渴望（craving）→ 反应（response）→ 奖励（reward）」串成闭环；缺前三环行为不发生，缺全部四环行为不重复（R1、R2）。
+2. **渴望指向状态变化而非物品本身**：人渴望的不是香烟本身，而是它带来的缓解感；即使是坏习惯，当下也在以某种方式替你解决问题（R3、R5）。
+3. **四定律与反演共用一套扳手**：建好习惯用显而易见、有吸引力、简便易行、令人愉悦；戒坏习惯则逐条反演为隐而不见、毫无吸引力、难以执行、令人不满（R4、R9）。
+4. **行为改变必始于无评判觉察**：未看见触发链就急着改方案通常会落空（R6）。
+5. **自制力是短期策略，即时回报决定重复**：长期靠的不是每次硬扛诱惑，而是拿掉坏提示（R7、R8），并解决好习惯回报延迟、坏习惯回报即时的不对称（R10）。
 
-## A1：来源应用 — 书里的两个诊断动作
+## A1：来源应用
 
-书里给出的第一步不是"改"，而是"看见"。两个动作直接照抄：
-
-- **Habits Scorecard（习惯记分卡）**：把一天的日常行为列出来，每条后面标 +（好）/ –（坏）/ =（中性）。书里特别强调：**一开始什么都不要改，只是看**。"The goal is to simply notice what is actually going on. Observe your thoughts and actions without judgment or internal criticism."（第4章，The Habits Scorecard）
-  判断标准用这一问：> "Does this behavior help me become the type of person I wish to be? Does this habit cast a vote for or against my desired identity?"（第4章）
-- **Pointing-and-Calling（指差确认）**：像东京地铁司机那样，把正在做的动作和它即将带来的后果说出声。书里的例子：> "I'm about to eat this cookie, but I don't need it. Eating it will cause me to gain weight and hurt my health."（第4章）出声会把后果变"实"，不让你无意识滑回老路。
-
-书里还给了一份现成的四定律清单（第15/17章附录式小结），诊断时逐条对：建好习惯 1.1 Scorecard、1.2 执行意图、1.3 习惯堆叠、1.4 设计环境；2.1 诱惑捆绑、2.2 加入对的圈子、2.3 动机仪式；3.1 减少摩擦、3.2 预备环境、3.3 掌握决定性时刻、3.4 两分钟规则、3.5 自动化；4.1 即时强化、4.2 让"什么都不做"也爽、4.3 习惯追踪、4.4 绝不连续错过两次。戒坏习惯反着来：1.5 移除提示；2.4 重构心态、2.5 重构坏习惯的期待；3.6 增加摩擦；4.5 找问责伙伴/签习惯契约。
+- **Habits Scorecard（习惯记分卡）**（第4章）：列出一天日常行为并标 `+`（好）/ `–`（坏）/ `=`（中性），只观察、不评判、先不改；完整模板与四定律全菜单见 [references/habit-four-laws-audit.md](references/habit-four-laws-audit.md)。
+- **Pointing-and-Calling（指差确认）**（第4章）：像东京地铁司机那样把即将做的动作与后果说出声（"I'm about to eat this cookie, but I don't need it..."），打断无意识滑行。
+- **四定律正反扳手路由**：第1环（`habit-starter-design` / `habit-environment-design`）、第2环（`habit-temptation-bundling` / `habit-social-circle` / `habit-bad-habit-reframe`）、第3环（`habit-least-effort` / `habit-commitment-device`）、第4环（`habit-streak-plateau` / `habit-accountability-contract`）。
 
 ## A2：典型触发场景
 
-- 说了半年要健身，卡在"下班后就瘫着"
+- 说了半年要健身，每次下班回家就瘫着不动
 - 每晚睡前刷手机两小时，删了 App 又装回来
-- 想每天读书，书买回来了没翻过
-- 戒夜宵/戒烟，撑两天就复吸
-- 明知该早点睡，躺下还是继续刷
+- 买了一堆书想每天读，却从未翻开过
+- 戒夜宵或戒烟撑两天就复发，不知问题卡在哪
+- 明知该早睡，躺下后依然继续刷屏
 
 ## E：执行步骤
 
-### 步骤1：锁定一个具体行为 + 方向
+1. **锁定唯一具体行为与方向**　输入：用户原话（`target_behavior`、`direction`、`failure_description`）→ 输出：可命名的单一具体行为 + 方向判定（建 build / 戒 break）（R1）。
+   - 把笼统愿望压成具体行为（如把「我想健康」改成「每天晚上 11 点刷短视频」或「工作日下班后运动」）。
+   - 🔴 **CHECKPOINT**：若用户给的是一团泛化情绪（「我很丧、什么都坚持不了」）而拿不出具体行为 → 不硬套四环，先追问「最近一次具体是哪件事、哪个时刻」；若仍无法落地或伴随绝望/自伤念头，转 B 节安全分支。
+2. **先做无评判觉察（记分卡 + 指差确认）**　输入：步骤 1 的具体行为 + 环境信息（`environment_context`）→ 输出：`awareness_note`（相关日常片段 `+ / – / =` 标注 + 一句出声指差复述，R5、R6）。
+   - 严禁跳过此步直接给建议；承认坏习惯当下也在替用户缓解某种问题（R5），消除羞耻感。
+3. **逐环拆解四要素**　输入：步骤 2 的觉察片段 → 输出：提示 / 渴望 / 反应 / 奖励四环现状表（R1、R2、R3）。
+   - 依次核问：① 提示：什么时间、地点、情绪或前序动作触发它？② 渴望：想换到什么状态（R3）？③ 反应：动作有几步、多费劲？④ 奖励：做完立刻得到什么（R10）？
+   - 🔴 **CHECKPOINT**：若用户对某一环完全说不上来 → 绝不替其编造；说明「看不见该环本身就是线索」（提示常在无意识中触发），留一个观察任务让其记录一天后再补。
+4. **定位断裂环与失守定律**　输入：步骤 3 的四环现状表 → 输出：`stuck_ring` + `failed_law`（对照 [references/habit-four-laws-audit.md](references/habit-four-laws-audit.md) 四环断点速查表，R2、R4、R9）。
+   - 若多环同时薄弱，只选**最先松动、撬动成本最低**的一环作为本轮主断点，其余留待下一轮。
+5. **输出本周唯一最先改的替换动作并定向路由**　输入：步骤 4 的主断点 → 输出：`first_replacement_action`（限 1 个本周可落地的动作）+ `cautions` + 下一步专精 skill 路由（R7、R8、R10）。
+   - 🛑 **CHECKPOINT（归因与安全闸）**：若用户得出「我就是懒 / 没毅力」的人格结论 → 立刻用 R8 纠偏：自制力只是短期策略，卡住的是结构断点而非人格缺陷；若伴随临床抑郁、自伤或物质戒断急性期，立即终止框架工作并转 B 节安全出口。
 
-**输入**：用户的原话。
-**输出**：一个可命名的行为，方向是"建"还是"戒"。
-
-**输入**：target_behavior；**输出**：direction（build / break）+ 一句话行为定义。
-追问把笼统换成具体：不是"我要健康"，而是"每天晚上刷短视频"或"每天运动"。
-
-🔴 **CHECKPOINT — 触发条件：用户给的是一团情绪（"我就是很丧、什么都坚持不了"）而不是一个行为**：泛化情绪不是习惯问题 → 先追问"最近一次具体是什么行为、什么时刻"。若仍拿不出 → 转 B 节「情绪不落地」分支，不硬套四环。
-
-### 步骤2：先做觉察，不急着改
-
-**输入**：步骤1 的行为。
-**输出**：一份 Habits Scorecard 片段 + 一句指差确认式复述。
-
-照 A1 让用户列出与这个行为相关的日常（提示前后各发生了什么），只标 +/–/=，不改。若用户愿意，用"我正要做 X，它会带给我 Y"出声复述一次。
-
-### 步骤3：逐环拆解，找断点
-
-**输入**：步骤2 的觉察片段。
-**输出**：四环各自的当前内容。
-
-四问（问题按方向调）：
-- **提示 cue**：这个行为被什么触发？（时间、地点、情绪、前一个动作、某个人、某个 App 通知）
-- **渴望 craving**：你想通过它换到什么**状态**？（书里："You do not crave smoking a cigarette, you crave the feeling of relief it provides." —— 第3章）
-- **反应 response**：实际动作是什么？难不难、要几步、累不累？
-- **奖励 reward**：做完立刻得到什么？这个回报是即时的还是延迟的？
-
-🔴 **CHECKPOINT — 触发条件：四问里用户对某一环怎么都想不出答案**：不要替他编。那一环"看不见"本身可能就是关键（提示常常是无意识的，第4章："you don't need to be aware of the cue for a habit to begin"）。留一个提问让用户回去观察一天再答。
-
-### 步骤4：定位卡住的那一环 → 对应哪条定律失守
-
-**输入**：步骤3 的四环内容。
-**输出**：stuck_ring + failed_law。
-
-对照表：
-
-| 断点 | 好习惯"建不起来"的表现 | 坏习惯"戒不掉"的表现 | 失守的定律 |
-|------|----------------------|--------------------|-----------|
-| 提示 | 想不起要做、时间地点没定 | 到处都是触发源（手机、零食柜） | 1st（obvious / 反 invisible） |
-| 渴望 | 觉得这习惯无聊、没吸引力 | 觉得它特别"香"、特别解压 | 2nd（attractive / 反 unattractive） |
-| 反应 | 太难、步骤太多、太累 | 太方便、零摩擦就能做 | 3rd（easy / 反 difficult） |
-| 奖励 | 做完没回报、看不到进展 | 做完马上爽 | 4th（satisfying / 反 unsatisfying） |
-
-书里对应的扳手话术（第7、15章）：建好习惯——"Make the cues of your good habits obvious and the cues of your bad habits invisible"；戒坏习惯——找一个立刻的代价，"make them painful in the moment"。
-
-### 步骤5：给一个最先改的替换动作
-
-**输入**：步骤4 的断点。
-**输出**：first_replacement_action（一个，本周就能做）。
-
-只改**一个**环、只给**一个**动作，别一次上四条定律。从断点选扳手：
-- 断在提示（建）：把行为绑到"我 X 之后"（habit stacking）或定死"周几几点在哪"（执行意图）→ 细节走 habit-starter-design
-- 断在提示（戒）：移除/隐藏触发源（第7章："Remove a single cue and the entire habit often fades away."）
-- 断在渴望：诱惑捆绑——把想做的事和该做的事绑在一起（第8章）
-- 断在反应：把好习惯缩到两分钟内、把坏习惯加摩擦
-- 断在奖励：加一个即时强化（第15章："reinforcement... using an immediate reward to increase the rate of a behavior."）
-
-🔴 **CHECKPOINT — 触发条件：用户说"我知道该怎么做，可我就是控制不住/我就是懒"**：这是把系统问题读成人格问题 → 引 R6 或第1章"the problem isn't you. The problem is your system." 把注意力从自我审判拉回可改的那一环。若用户同时出现情绪极度低落/自伤 → 转 B 节安全分支。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 情绪泛化不落地 | 「我什么都坚持不了、整个人很废」 | 🛑 不硬套四环；追问最近一次具体时刻与动作，持续泛化则评估情绪/抑郁议题 |
+| 把诊断读成人格判决 | 「所以我就是天生没毅力」 | 🛑 用 R8 纠偏：卡住的是提示/摩擦/回报结构，不是人格缺陷 |
+| 一次要求改完四环 | 要求同时改时间、找社群、加惩罚、换环境 | 🛑 拒绝过载：四定律是菜单不是必做清单，本轮只改 1 环 1 动作 |
+| 跳过觉察直接开药方 | 未搞清触发前发生了什么就硬推打卡 | 🛑 回到 R6：先完成 Habits Scorecard 与触发链观察再改动 |
+| 用坏习惯机制羞辱自己 | 「我渴望逃避，我真没用」 | 🛑 引 R5 正常化：每个习惯都在当下解决某个问题，看清它服务什么才能换解 |
+| 成瘾急性期或抑郁自伤 | 酒精/药物戒断反应，或出现「活着没意义」 | 🛑 **安全出口**：停止习惯拆解，温和陪伴并指向专业医疗与心理援助资源 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 情绪不落地 | 用户给不出任何具体行为，只有"我很丧、坚持不了" | 🛑 不硬套四环。先降级为倾听，问"最近一次具体是哪个行为、什么时刻"。持续泛化 → 考虑情绪/抑郁议题而非习惯议题。 |
-| 把诊断当人格判决 | "所以我就是没毅力的人呗" | 🛑 纠偏：引用第1章"the problem isn't you. The problem is your system." 断点是你周围结构的断点，不是你的缺陷。 |
-| 一次想改四条 | 用户要求把四环全改掉 | 🛑 拒绝。一次只改一个环、一个动作，其余留到下一轮。 |
-| 成瘾急性期 | 酒精/药物依赖、严重的赌博/游戏成瘾已影响功能 | 🛑 停止自助拆解，转专业戒断/成瘾治疗资源。 |
-| 拿框架攻击自己 | 用户用"我渴望的是逃避"来羞辱自己 | 🛑 正常化：坏习惯在当下确实在替你解决问题（第4章："All habits serve you in some way—even the bad ones"）。看清它服务什么，才有得换。 |
-| 抑郁/自伤信号 | 出现"活着没意义""不想存在" | 🛑 停止习惯诊断，转 B 节安全分支，给专业资源，做陪伴。 |
+**如果 X 失败 → Y**：
+- 如果用户给不出具体行为只剩笼统情绪 → 先收束为「昨天晚上哪 10 分钟最让你懊恼」，拿到具体动作再入四环；拿不出则不强行诊断。
+- 如果用户同时卡在两个以上环节 → 只锁定最先启动的一环（通常是提示或反应摩擦），明确告知其余环节下一轮再处理。
+- 如果诊断出主断点后需要深度落地 → 按环分流：提示环去 `habit-starter-design` / `habit-environment-design`，渴望环去 `habit-temptation-bundling` / `habit-social-circle` / `habit-bad-habit-reframe`，反应环去 `habit-least-effort` / `habit-commitment-device`，奖励环去 `habit-streak-plateau` / `habit-accountability-contract`。
+- 如果出现临床抑郁、自伤意念或物质成瘾急性戒断 → 立即中止诊断，指向专业医疗与心理援助（中国大陆 12356；紧急 120 / 110）。
+- 如果引用的原书条目在 R1–R10 中未命中 → 回查 `sources/atomic-habits.txt` 对应章节核验；未载明则明说，不编造出处。
 
-### 边界规则
+**边界规则**：
+1. **只拆行为机制，不做医疗/心理诊断**：不替用户下人格结论或临床判断。
+2. **先觉察、后改动**：跳过无评判观察（R6）的方案不予放行。
+3. **一次只动一环**：单轮最多输出 1 个本周可执行的替换动作。
+4. **安全兜底**：出现临床抑郁、自伤、自杀意念或物质依赖急性戒断时，立即停止框架工作，只做陪伴与提醒并指向专业资源（中国大陆 12356；紧急 120 / 110）。
 
-1. **不做诊断，不替代心理/医学评估**：本 skill 只拆行为机制。
-2. **先觉察，后改动**：跳过步骤2直接给方案，通常会失败——书里反复强调行为改变从觉察开始。
-3. **一次只动一环**：四定律是菜单不是清单。
-4. **安全兜底**：出现临床抑郁、自伤、自杀意念、物质依赖急性戒断，**停止**框架工作，明确告知需要专业人员并指向当地心理援助资源（如各地心理援助热线；中国大陆可拨 12356，紧急时拨 120/110）。不做诊断、不保证效果。
-
-### 用户自查清单
-
-- [ ] 我能说出自己卡住的**是一个具体行为**，而不是一团情绪
-- [ ] 我为它做过一次**只观察、不评判**的觉察
-- [ ] 我能逐环说出自己的**提示 / 渴望 / 反应 / 奖励**
-- [ ] 我能指出**断在哪一环**，并说出它对应哪条定律
-- [ ] 我选定了**一个**最先改的动作，且知道它这周怎么落地
-
-**勾选 4+ 项**：诊断到位。**≤2 项**：回到对应步骤重做，或考虑是否需要 B 节分支。
+**自查清单**：
+- [ ] 我已把困扰锁定为一个具体行为与明确方向（建 / 戒）
+- [ ] 我已做过一次只观察、不评判的觉察（R6）
+- [ ] 我能逐环填出提示 / 渴望 / 反应 / 奖励的当前内容（R1）
+- [ ] 我已定位唯一主断点与对应失守定律（R2、R4）
+- [ ] 我只选了 1 个本周就能落地的替换动作，没有贪多
 
 ## 📖 练习手册
 
-**四环拆解卡**：画四个方框（提示-渴望-反应-奖励），把你的行为填进去。再用不同颜色标出哪几环是"帮你的"、哪几环是"卡你的"。
+1. **四环拆解卡**：用 [references/habit-four-laws-audit.md](references/habit-four-laws-audit.md) 工作纸画出提示-渴望-反应-奖励四格，填入你的目标行为，圈出唯一主断点。
+2. **一日习惯记分卡**：挑一天把从起床到入睡的日常动作列出来，逐条标 `+ / – / =`，当天不作任何改动，只练看见（R6）。
+3. **坏习惯反演练习**：选 1 个想戒的坏习惯，把最明显的提示或最顺手的摩擦点反写 1 条，本周只执行这一条（R7、R9）。
 
-**反演练习**：拿一个坏习惯，把四定律逐条反写——原本 obvious 的提示，怎么让它 invisible？原本 easy 的反应，怎么增加摩擦？写不出四条没关系，写出一条就是本周的动作。
+## 🚫 反例黑名单（不要做的事）
 
-（配套练习笔记写到 用户批准的位置。）
+1. **在重度抑郁、自伤或物质依赖急性戒断期硬做四定律拆解** —— 必须先走专业医疗与安全干预。
+2. **把失业、照护过载等纯外部现实困境硬归因成习惯系统问题** —— 先承认现实约束与资源缺口。
+3. **拿「多巴胺」「没自制力」给人格定罪** —— 框架只修行为结构，不做道德审判（R8）。
+4. **把坏习惯骂成纯粹愚蠢** —— 违背 R5，看不清坏习惯当下在服务什么就找不到替代解。
+5. **一次开出覆盖四定律的十条改造清单** —— 过载必然导致全面弃用，一次只动一环。
 
-## 🚫 反例与黑名单
+## 灰色地带
 
-1. **急性精神症状 / 重度抑郁 / 自伤 / 物质依赖戒断期** → 先转专业评估，本框架不适用急性期。
-2. **纯外部困境**（失业、战乱、灾害）→ 习惯诊断不能替代现实援助，先谈资源和处境。
-3. **用四环给人格定罪**（"你就是被多巴胺控制了"）→ 🛑 停止。框架是自助工具，不是道德批判。
-4. **把坏习惯说成纯粹愚蠢** → 违反书里立场：每个习惯都在当下解决了一个问题（第4章）。
-
-### 灰色地带（需谨慎判断）
-
-5. **用户只有一个很模糊的愿望**（"我想活得更有秩序"）→ 先让它落地成一个行为，否则回到步骤1 的 CHECKPOINT。
-6. **断点跨多环**（提示和奖励同时断）→ 只挑**最先松**的那一环先动，说清"其余的我们下一轮再说"，避免过载。
-7. **用户在专业治疗/成瘾康复中** → 优先遵循治疗师方案，本框架仅作补充理解。
+- **用户只给了一个模糊愿望（「我想活得更有秩序」）**：停在步骤 1，先协助具象成一个具体时段的行为，再进入四环拆解。
+- **断点同时横跨提示与奖励两环**：优先动启动成本最低的提示环（R7、R9），让行为先跑起来，下一轮再补即时奖励（R10）。
+- **用户正在接受心理治疗或成瘾康复**：严格遵循医生与治疗师方案，本四定律拆解仅作日常自我观察的辅助视角。
+- **坏习惯偶发而非稳定高频**：先核实触发频率与情境，低频偶发事件不必大动干戈建复杂系统，直接用 `habit-commitment-device` 或单次避开即可。

@@ -1,187 +1,140 @@
 ---
 name: habit-least-effort
-description: 最省力法则。当用户"好习惯太难开始、环境处处添堵、想戒的坏习惯伸手就能做"，因为阻力太大而失败时使用。用 addition by subtraction 减少好习惯的摩擦、给坏习惯制造即刻不便，并把环境预备好，让对的事变成阻力最小的那条路。
+description: 最省力法则与摩擦设计。当用户出现「好习惯太难开始、路径上障碍太多（器材远/要绕路/准备久）、坏习惯伸手就能做（手机/零食/电视）、家里太乱静不下心」时使用；基于《Atomic Habits》第12章（第三定律：make it easy），通过摩擦审计、addition by subtraction 逐点减步骤、预备环境（resetting the room）与坏习惯逐级加摩擦梯子，把对的事变成阻力最小的路。不替代真成瘾治疗，不做道德评判。
 input_schema:
   required: [target_good_habit, friction_points, current_environment]
   optional: [bad_habit_to_block, daily_route, past_failures]
 output_schema:
-  primary: {friction_audit, reduce_steps_plan, prime_environment_plan}
+  primary:
+    friction_audit: string
+    reduce_steps_plan: string
+    prime_environment_plan: string
   secondary: [bad_habit_friction_plan, environment_reset_ritual, cautions]
 ---
 
 # 最省力法则：把对的事变成阻力最小的那条路
 
-**来源**：《Atomic Habits》第12章 The Law of Least Effort ｜ 证据等级：firsthand
+**来源**：`sources/atomic-habits.txt`（《Atomic Habits》第12章 The Law of Least Effort）｜证据等级：firsthand｜速查与工作纸：[references/habit-least-effort.md](references/habit-least-effort.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户说"我知道该做，但每次要开始都太麻烦、太费劲了"
-- 好习惯路径上障碍很多：器材不在手边、要专门绕路、要准备很久
-- 用户说"我想戒的坏习惯，手一伸就能做"（刷手机、零食、电视）
-- 用户抱怨环境太乱、静不下心、家里坐不住
-- 用户问"怎么让好习惯毫不费力地发生、怎么让坏习惯变麻烦"
+- 用户说「我知道该做，但每次要开始都太麻烦、太费劲了」
+- 好习惯路径障碍多：器材不在手边、要专门绕路、准备工作太久
+- 用户说「我想戒的坏习惯，手一伸就能做」（刷手机、零食、电视）
+- 用户抱怨环境太乱、静不下心、坐下来就烦
+- 用户问「怎么让好习惯毫不费力地发生、怎么让坏习惯变麻烦」
 
 **不应触发**：
-- 用户连一个带提示的启动句都还没有，要的是"何时何地开始" → 走 habit-starter-design
-- 用户要的是"哪一环断了"的机制诊断 → 走 habit-four-laws-audit
-- 用户想做一次性锁死未来行为、自动化、让坏习惯不可能 → 走 habit-commitment-device
-- 用户要的是公开代价、找人监督、签契约 → 走 habit-accountability-contract
-- 用户在纠结"该选哪个习惯、哪个赛道" → 走 habit-talent-fit
+- 用户连带提示的启动句都还没有，要的是「何时何地开始」 → `habit-starter-design`
+- 用户要的是「哪一环断了」的机制诊断 → `habit-four-laws-audit`
+- 用户想一次性锁死未来行为、用技术自动化 → `habit-commitment-device`
+- 用户要的是公开代价、找人监督、签习惯契约 → `habit-accountability-contract`
+- 用户在纠结「该选哪个习惯、哪个赛道」 → `habit-talent-fit`
 - 用户处在成瘾急性期或抑郁，只想靠藏东西硬扛 → 先转 B 节安全分支
 
 ## R：原文锚点
 
-> "Energy is precious, and the brain is wired to conserve it whenever possible. It is human nature to follow the Law of Least Effort, which states that when deciding between two similar options, people will naturally gravitate toward the option that requires the least amount of work."（第12章）（已据原文核）
-
-> "Out of all the possible actions we could take, the one that is realized is the one that delivers the most value for the least effort. We are motivated to do what is easy."（第12章）（已据原文核）
-
-> "Trying to pump up your motivation to stick with a hard habit is like trying to force water through a bent hose. You can do it, but it requires a lot of effort and increases the tension in your life. Meanwhile, making your habits simple and easy is like removing the bend in the hose. Rather than trying to overcome the friction in your life, you reduce it."（第12章 · HOW TO ACHIEVE MORE WITH LESS EFFORT）（已据原文核）
-
-> "I like to refer to this strategy as addition by subtraction."（第12章 · HOW TO ACHIEVE MORE WITH LESS EFFORT）（已据原文核）
-
-> "The central idea is to create an environment where doing the right thing is as easy as possible. Much of the battle of building better habits comes down to finding ways to reduce the friction associated with our good habits and increase the friction associated with our bad ones."（第12章）（已据原文核）
-
-> "It is remarkable how little friction is required to prevent unwanted behavior."（第12章 · PRIME THE ENVIRONMENT FOR FUTURE USE）（已据原文核）
-
-> "Redesign your life so the actions that matter most are also the actions that are easiest to do."（第12章）（已据原文核）
+1. "Energy is precious, and the brain is wired to conserve it whenever possible. It is human nature to follow the Law of Least Effort, which states that when deciding between two similar options, people will naturally gravitate toward the option that requires the least amount of work."（《Atomic Habits》· 第12章，第 251 行）
+2. "Out of all the possible actions we could take, the one that is realized is the one that delivers the most value for the least effort. We are motivated to do what is easy."（《Atomic Habits》· 第12章，第 251 行）
+3. "Trying to pump up your motivation to stick with a hard habit is like trying to force water through a bent hose. You can do it, but it requires a lot of effort and increases the tension in your life. Meanwhile, making your habits simple and easy is like removing the bend in the hose. Rather than trying to overcome the friction in your life, you reduce it."（《Atomic Habits》· 第12章 · HOW TO ACHIEVE MORE WITH LESS EFFORT，第 253 行）
+4. "I like to refer to this strategy as addition by subtraction."（《Atomic Habits》· 第12章 · HOW TO ACHIEVE MORE WITH LESS EFFORT，第 255 行）
+5. "The central idea is to create an environment where doing the right thing is as easy as possible. Much of the battle of building better habits comes down to finding ways to reduce the friction associated with our good habits and increase the friction associated with our bad ones."（《Atomic Habits》· 第12章，第 257 行）
+6. "There are many ways to prime your environment so it’s ready for immediate use."（《Atomic Habits》· 第12章 · PRIME THE ENVIRONMENT FOR FUTURE USE，第 259 行）
+7. "It is remarkable how little friction is required to prevent unwanted behavior."（《Atomic Habits》· 第12章 · PRIME THE ENVIRONMENT FOR FUTURE USE，第 261 行）
+8. "The greater the friction, the less likely the habit."（《Atomic Habits》· 第12章 · PRIME THE ENVIRONMENT FOR FUTURE USE，第 261 行）
+9. "These tricks are unlikely to curb a true addiction, but for many of us, a little bit of friction can be the difference between sticking with a good habit or sliding into a bad one."（《Atomic Habits》· 第12章 · PRIME THE ENVIRONMENT FOR FUTURE USE，第 261 行）
+10. "Redesign your life so the actions that matter most are also the actions that are easiest to do."（《Atomic Habits》· 第12章，第 263 行）
 
 ## I：核心解释
 
-1. **人性默认走阻力最小的路**：书里把"面对两个相近选项时自然挑更省力的那个"叫 Law of Least Effort。这不是懒——书里说这是 "a smart strategy, not a dumb one"，能量宝贵，大脑被设计成能省就省。（R1）
-2. **努力越大的行为越不会发生**：每个动作都要耗能，耗能越多越难发生。书里的对比是"每天一百个俯卧撑"和"每天一个俯卧撑"——"the less energy a habit requires, the more likely it is to occur"。（R2）
-3. **习惯本身是障碍，你真正要的是它带来的结果**：节食是健身的障碍，冥想是平静的障碍。摩擦越大，你和想要的结果之间隔得越远，所以要"make your habits so easy that you'll do them even when you don't feel like it"。（R2、R3）
-4. **别去硬顶摩擦，要减掉摩擦**：书里用弯折的水管打比方——你可以拧大阀门硬泵（靠意志力扛），也可以把弯折解开让水自然流（减摩擦）。"Rather than trying to overcome the friction in your life, you reduce it."（R3）
-5. **addition by subtraction**：借日本"lean production"——逐个找出流程里的摩擦点并消掉，减掉浪费反而加出效率和收益。放到生活里就是：去掉消耗你时间和精力的摩擦点，就能"achieve more with less effort"。（R4）
-6. **核心是一句话：把对的事变容易，把错的事变难**：书里把整场仗归结为"reduce the friction associated with our good habits and increase the friction associated with our bad ones"。两头都要动，不是只减不减。（R5）
-7. **很少的摩擦就够挡住一个行为**：把啤酒藏到冰箱深处看不见、把社交 App 删掉，行为就会变。"a little bit of friction can be the difference between sticking with a good habit or sliding into a bad one"。（R6）
-8. **收尾是那句设计问题**：无论个人、家长、教练还是领导，都该问"How can we design a world where it's easy to do what's right?"——把最重要的动作同时变成最容易做的动作。（R7）
+1. **省力是大脑的聪明策略，不是懒**：能量宝贵，人在相近选项间天然走向最省力的那一个；越省力、回报越高的动作越容易真正发生（R1、R2）。
+2. **解开水管的弯折，而非硬拧大阀门**：靠意志力硬顶摩擦只会放大生活紧绷感；真正高明的是用「减法做加法（addition by subtraction）」逐点消掉路径上的阻力（R3、R4）。
+3. **两头都要动**：习惯之战的核心是同时降低好习惯摩擦、提高坏习惯摩擦，把最重要的事变成最顺手的事（R5、R10）。
+4. **预备环境（resetting the room）**：每次收尾不只是收拾，而是为下一次正确动作提前摆好台，让下一次启动零阻碍（R6）。
+5. **微小摩擦即可挡住顺手坏习惯，但不治真成瘾**：多十秒麻烦就能拦住大量无意识坏习惯，但原书明确指出这些小招对真正的临床成瘾无效（R7、R8、R9）。
 
-## A1：来源应用 — 书上给的具体做法
+## A1：来源应用
 
-- **减少好习惯的摩擦**（第12章 · HOW TO ACHIEVE MORE WITH LESS EFFORT）：
-  - 习惯地点选在**你日常动线上**：书里说把健身房选在上班路上，顺路就不算"out of your way"；偏离几个街区，就变成专门绕路。
-  - 先承认很多人**故意在高压摩擦环境里起新习惯**（在饭局上节食、在吵闹的家里写书、边玩手机边专注），书里说"It doesn't have to be this way"。
-  - 英国政府把报税从"给一个可下载表格的网页"改成**直接链到表格**，少一步就把回复率从 19.2% 提到 23.4%。
-- **预备环境**（第12章 · PRIME THE ENVIRONMENT FOR FUTURE USE）：
-  - Oswald Nuckols 的 **"resetting the room"**：看完电视把遥控器放回、靠垫摆好、毯子叠好；下车就丢垃圾；洗澡前趁水热擦马桶。目的不只是收拾，是**为下一个动作做铺垫**。
-  - 妻子把**贺卡按场合预分类**放一盒，要寄时顺手抽一张；作者对照自己"想寄卡却总忘"，差别就在摩擦。
-  - 书里列的一串预备：前一晚把锅、喷油、餐具摆好；把画笔纸本摊在桌上随手可及；把运动服、鞋、包、水壶提前拿出来；周末切好一堆果蔬装盒，工作日随手拿。这些都是"make the good habit the path of least resistance"。
-- **给坏习惯加摩擦**（第12章 · PRIME THE ENVIRONMENT FOR FUTURE USE）：
-  - 书里给了个**逐级加码的梯子**（以看电视为例）：先完全拔掉电源 → 若要再看必须说出节目名；不够就**连遥控器电池也取下来**，多花十秒才能开；再狠就把电视**搬出客厅收进壁橱**，只有真想看才搬出来。"The greater the friction, the less likely the habit."
-  - 作者自己：上午把**手机留在另一个房间**直到午餐，摩擦高到"没有理由就不会去拿"，于是上午能有三四个小时不被打断；不够还可以**请朋友或家人把手机藏起来几个小时**。
-  - 书里还说：把啤酒藏到冰箱深处就少喝；把社交 App 从手机删掉，常常要好几周才会再下回来。
-- **Chapter Summary 的五条清单**（第12章）：① 人天然 follow the Law of Least Effort；② 造一个"对的事尽可能容易"的环境；③ 减少好行为的摩擦，摩擦低习惯就易；④ 增加坏行为的摩擦，摩擦高习惯就难；⑤ 预备环境让未来动作更易。
+- **日常动线减摩擦**（第12章）：把健身房选在上下班顺路沿线而非绕道街区；英国政府把报税网页从「先打开页面再下载表格」改成直链表格，回复率从 19.2% 升至 23.4%。
+- **预备环境（resetting the room）**（第12章）：Oswald Nuckols 看完电视立刻归位遥控器与靠垫；前一晚把锅具餐具摆上灶台、运动服与跑鞋放门口、周末切好果蔬装盒；完整减/加摩擦速查表见 [references/habit-least-effort.md](references/habit-least-effort.md)。
+- **坏习惯逐级加摩擦梯子**（第12章）：电视先拔插头 → 再取遥控器电池 → 再搬进壁橱；作者上午把手机留在另一个房间直到午餐；把啤酒藏冰箱最深处；删除手机社交 App。
 
 ## A2：典型触发场景
 
-- 想晨跑，但跑鞋在柜子最深处、要穿十分钟装备
-- 想做饭，但冰箱里没有处理好的食材，只好点外卖
-- 想读书，但书在另一个房间，手机就在手边
-- 想少刷短视频，却每次解锁先点开 App
-- 书桌堆满东西，坐下来就烦，专注不了
-- 想早睡，但平板就放在床头充电
+- 想晨跑，但跑鞋埋在柜底、换装备要花十分钟
+- 想自己做饭，但冰箱全是未处理食材，顺手点了外卖
+- 想睡前读书，但书在客厅、手机就在枕边
+- 想少刷短视频，但每次解锁拇指自动点开 App
+- 书桌堆满杂物，坐下就心烦，根本进不了状态
 
 ## E：执行步骤
 
-### 步骤1：摩擦审计——找出好习惯路径上的每个摩擦点
+1. **做路径摩擦审计（数步骤）**　输入：目标好习惯（`target_good_habit`）、现有障碍（`friction_points`）与当前环境（`current_environment`）→ 输出：`friction_audit`（从起念 → 找物 → 准备 → 开始 → 完成的逐步骤摩擦表，R1、R2）。
+   - 🔴 **CHECKPOINT**：若路径超过 4 步、或根本找不到清晰起点动作 → 说明习惯粒度过大，先缩成最小入口动作或转 `habit-starter-design` 定带提示启动句，再回来减摩擦。
+2. **执行 addition by subtraction 删减步骤**　输入：步骤 1 的摩擦清单 + 日常动线（`daily_route`）→ 输出：`reduce_steps_plan`（砍掉或合并哪 1–2 步、挪到哪条必经动线上，R3、R4）。
+   - 一次只求减掉 1–2 步，不搞全屋大翻新；若用户还想「逼自己靠毅力顶过去」，用 R3 水管比喻拉回设计层。
+3. **设计「为下一次摆台」的预备动作**　输入：`reduce_steps_plan` → 输出：`prime_environment_plan` 与 `environment_reset_ritual`（前一晚或前一动作结束时顺手做的 1 步预备，参照 [references/habit-least-effort.md](references/habit-least-effort.md)，R6）。
+   - 把预备动作挂到已稳固的既有动作后（如洗完澡顺手把明天运动服摆门口），缩到 1 分钟内完成。
+4. **给要戒的坏习惯搭逐级加摩擦梯子**　输入：待拦截坏习惯（`bad_habit_to_block`）→ 输出：`bad_habit_friction_plan`（从第 1 档拔插头/挪远/退登，到第 2 档藏起/删 App 的具体加码方案，R5、R7、R8）。
+   - 🛑 **CHECKPOINT（成瘾安全闸）**：若用户要戒的是酒精、赌博或强效药物成瘾，或存在戒断风险 → 立即停用摩擦小招，引用 R9 明说环境摩擦不能治真成瘾，转 B 节安全分支并指向专业医疗与心理援助；若需要非成瘾场景的彻底结构锁死，转 `habit-commitment-device`。
+5. **低能量路径验收并防「减摩擦变降目标」**　输入：步骤 2–4 合并方案 → 输出：过审方案与 `cautions`（R3、R10）。
+   - 🔴 **CHECKPOINT**：用两问核验——① 假设此刻极累、毫无动力，这条路径还能走通吗？② 有没有把「减入口摩擦」滑成「取消实质动作」（如每天跑 1 公里缩成只看一眼跑鞋）？减摩擦只轻入口、不砍实质；若需缩目标，转 `habit-starter-design`。
 
-**输入**：用户的目标好习惯，以及它现在的发生方式。
-**输出**：一张"从想做→到真正做完"的分步清单，标出每一步的摩擦。
-
-把行为拆成一步一步：起念 → 找东西 → 准备 → 开始 → 做完。逐条问"这一步会不会让我想放弃、多花力气？"书里的秤是"The more energy required, the less likely it is to occur"。（R2）
-
-🔴 **CHECKPOINT — 触发条件：摩擦点超过三四个，或根本找不到"起点动作"**：说明这个习惯的粒度太大 → 要么先把它压到一个最小动作，要么转 habit-starter-design 先定一个带提示的启动句，再回来减摩擦。
-
-### 步骤2：addition by subtraction——减掉好习惯路径上的步骤
-
-**输入**：步骤1 的摩擦清单。
-**输出**：reduce_steps_plan（少几步、哪几步、怎么少）。
-
-逐条把摩擦点消掉或合并：把习惯放在**日常动线上**（顺路的健身房、上班前顺手做），把要用的东西**放到必经之路上**。一次只求少一步，不是重排人生。
-
-🔴 **CHECKPOINT — 触发条件：用户想全靠意志力把摩擦顶过去（"我就逼自己一下"）**：拉回 R3 的水管比喻——硬泵是增摩擦，越顶越紧；改成减掉那个弯折。摩擦是设计问题，不是毅力问题。
-
-### 步骤3：预备环境——为下一个动作做铺垫
-
-**输入**：reduce_steps_plan。
-**输出**：prime_environment_plan（前一晚、或前一动作做完时，顺手要做的一件预备动作）。
-
-用 resetting the room 的思路：每次动作结束后不是只收尾，而是**为下一步摆好台**（前一晚摆好锅具；出门前把运动包放门口；周末切好果蔬）。让未来那个"开始"变得不费劲。
-
-🔴 **CHECKPOINT — 触发条件：用户觉得"预备太麻烦、我做不到"**：把预备动作**挂到已经会做的动作后面**并缩到一步（洗完澡顺手把明天的衣服拿出来）。若连一步都排不动，先回 habit-starter-design 建"现身"的习惯，或转 B 节看是不是状态问题。
-
-### 步骤4：给要戒的坏习惯加摩擦
-
-**输入**：用户想减少的坏习惯，以及它现在有多顺手。
-**输出**：bad_habit_friction_plan（用加码梯子给一档或几档摩擦）。
-
-用书里的逐级梯子：先加**一点点**摩擦（拔插头、挪远、退出登录），不够再加（取电池、藏起来、搬走）。本 skill 只做**环境摩擦**；若要对行为本身加不可逆的限制，转 habit-commitment-device。
-
-🔴 **CHECKPOINT — 触发条件：要戒的是成瘾性行为（酒精、赌博、强效药物）或出现戒断风险**：停，不靠藏东西硬扛 → 转 B 节安全分支，指向专业支持。书里也明说这些小招"unlikely to curb a true addiction"。（R6）
-
-### 步骤5：用"阻力最小路径"验证
-
-**输入**：以上四步的产出。
-**输出**：过审的方案，或标注还要减哪一处。
-
-实地走一遍：假设你现在最累、最没动力，这条路径还能不能走通？书里的标准是"make your habits so easy that you'll do them even when you don't feel like it"。（R3）
-
-🔴 **CHECKPOINT — 触发条件：用户为了"减摩擦"把要做的事也缩没了（"每天跑一公里"变成"看一眼跑鞋"）**：区分**减摩擦**与**降目标**——减摩擦是把同一件事的入口变轻，不是把事取消。若用户其实需要的是缩小目标，转 habit-starter-design。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 只减好习惯、放任坏习惯 | 运动服摆好了，手机和零食照样伸手就拿 | 🛑 回到 R5：两头都要动，补齐步骤 4 的坏习惯加摩擦梯子 |
+| 把「减摩擦」滑成「降目标」 | 把「每天写 200 字」缩成「打开文档看一眼」 | 🛑 区分入口摩擦与实质行动：入口减到零阻力，实质动作保留；要缩目标转 `habit-starter-design` |
+| 一次重排全屋全流程 | 雄心勃勃大整理两天累垮，全部放弃 | 🛑 回到 R4（addition by subtraction）：一次只砍 1–2 个最大摩擦点 |
+| 拿藏东西硬扛真成瘾 | 靠藏酒、删软件戒除重度酒精/药物/赌博成瘾 | 🛑 **安全出口**：引 R9 明说小招不治真成瘾，转专业医疗与心理服务 |
+| 把省力当道德缺陷自责 | 「连拿双鞋都嫌麻烦，我真懒」 | 🛑 回到 R1：省力是大脑默认聪明策略，去掉道德评判，专注改结构 |
+| 沉迷「布置环境」却不开工 | 折腾三天工具和桌面，实质行为零次 | 🛑 警惕 motion vs. action 陷阱：今天必须用新路径实跑 1 次 |
+| 摩擦降完仍想不起来做 | 东西全在手边，但一天结束才想起来 | 🛑 卡点在提示环而非摩擦环，转 `habit-starter-design` 或 `habit-environment-design` |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 只减好习惯的摩擦，不管坏习惯 | 环境全为好事优化，坏事照样伸手就做 | 🛑 回到 R5/R6：两头都要动。补上步骤4，给坏习惯加摩擦。 |
-| 拿"减摩擦"当借口降低标准 | 目标越缩越小，最后什么也没做 | 🛑 区分减摩擦与降目标：入口可以变轻，事还是要做；要缩目标走 habit-starter-design。 |
-| 想用环境改造一次性解决一切 | 大动干戈重排全屋或全流程，执行不动 | 🛑 回到 addition by subtraction：一次减一步，累积比大改可行。 |
-| 靠摩擦硬扛成瘾 | 想用藏酒、删 App 戒掉真成瘾 | 🛑 书里明说这些小招不能治真瘾 → 转 B 节安全分支，指向专业资源。 |
-| 把摩擦当道德审判 | "连这都嫌麻烦，就是懒" | 🛑 书里说走省力路是聪明的策略，不是懒。去掉评判，只谈设计。 |
-| 环境动了，提示却没变 | 东西摆好了，用户还是想不起来做 | 🛑 这可能是缺提示而非缺摩擦 → 转 habit-starter-design 定执行意图或习惯堆叠。 |
-| 反复优化环境却从不行动 | 一直在"布置"，就是不开始 | 🛑 书里点名的 motion vs. action 陷阱（第11章）：优化是手段，行动才是目的。 |
+**如果 X 失败 → Y**：
+- 如果用户说不出具体摩擦在哪 → 让用户按慢动作复述「从动念到开始之间，手脚要走哪几步、跨哪几道门槛」，立刻显出最大弯折点（R3）。
+- 如果摩擦来自照护、夜班、通勤等现实结构压力而非个人环境 → 先承认外部约束，只在可控缝隙里减 1 步摩擦，绝不归咎用户不努力。
+- 如果坏习惯加了普通摩擦依然秒破功 → 区分「顺手」与「真成瘾」：前者升级到 `habit-commitment-device` 或 `habit-accountability-contract`；后者走专业成瘾评估。
+- 如果出现成瘾戒断风险、严重抑郁或自伤念头 → 立即停止摩擦设计，转专业医疗与心理援助（中国大陆 12356；紧急 120 / 110）。
+- 如果引用的原书条目在 R1–R10 中未命中 → 回查 `sources/atomic-habits.txt` 第 12 章核验；未载明则明说，不编造出处。
 
-### 边界规则
+**边界规则**：
+1. **双端协同**：减好习惯摩擦与加坏习惯摩擦同步落地（R5）。
+2. **逐点减法**：每次只改 1–2 处关键阻力，不搞全盘推翻（R4）。
+3. **减摩擦 ≠ 砍目标**：只消入口障碍，不偷换实质行为。
+4. **摩擦只治顺手，不治成瘾**：真成瘾与戒断风险交由专业医疗资源（R9）。
+5. **安全兜底**：涉就医、用药、成瘾戒断或心理危机时只做提醒与陪伴，不做诊断，指向专业医疗与心理援助（中国大陆 12356；紧急 120 / 110）。
 
-1. **两头都要动**：减少好习惯摩擦 + 增加坏习惯摩擦，缺一不可（第12章）。
-2. **一次减一步**：addition by subtraction 是逐点消摩擦，不是一次重排人生。
-3. **减摩擦不等于降目标**：入口变轻，事照做；要缩小目标走 habit-starter-design。
-4. **摩擦只治"顺手"，不治成瘾**：真成瘾与戒断风险交专业资源。
-5. **不做好坏评判**：省力是人性策略，不做道德指责。
-6. **不越界到自动化与契约**：要一次性锁死未来或让别人监督，分别转 habit-commitment-device / habit-accountability-contract。
-
-### 用户自查清单
-
-- [ ] 我能列出好习惯路径上的**具体摩擦点**，且不超过三四个
-- [ ] 我至少**减掉了其中一步**，或把习惯挪到了日常动线上
-- [ ] 我有一个**前一晚或前一动作就做好的预备动作**
-- [ ] 我给了要戒的坏习惯**至少一档加摩擦**（拔插头、挪远、退出登录）
-- [ ] 假设我此刻最累，这条路径**还能走通**
-- [ ] 我没有把"减摩擦"用成"降目标"
-
-**勾选 5+ 项**：环境已站在你这边。**≤2 项**：多半停在"只想不做"或"只减好事不治坏事"——回对应步骤。
-
-**安全兜底**：涉及就医、用药、成瘾戒断或心理危机时，只做提醒与陪伴，不做诊断。书里明说环境小招"unlikely to curb a true addiction"；遇到真成瘾或戒断风险，指向专业医疗与心理服务。
+**自查清单**：
+- [ ] 我已列出好习惯路径上 ≤4 步的具体摩擦点（R2）
+- [ ] 我已砍掉其中 1–2 步，或把习惯挪到了日常顺路动线上（R4）
+- [ ] 我已定好 1 个前一晚或前一动作顺手完成的预备动作（R6）
+- [ ] 我已给坏习惯加上至少 1 档实操摩擦（拔插头/挪远/退登）（R7、R8）
+- [ ] 我已验证：哪怕今天最累，这条好习惯路径也能走通（R3）
+- [ ] 我没有把「减摩擦」用成「取消实质行动」，也没有用它硬扛真成瘾（R9）
 
 ## 📖 练习手册
 
-1. **数步骤**：把你想做的那个习惯，从"起念"到"做完"数出来几步；每步后面标一个"+"（增加摩擦）或"−"（减少摩擦）。目标是把净摩擦往"−"推。
-2. **resetting the room**：选一个房间，每次做完一件事就顺手为下一件事摆好台（看完电视收遥控、铺毯；洗完澡擦马桶；下车丢垃圾）。坚持一周，体会"proactively lazy"给回的时间。
-3. **加摩擦梯子**：给一个想减少的行为列三档越来越麻烦的做法（拔、取、搬），先从第一档开始。
+1. **数步骤打分**：用 [references/habit-least-effort.md](references/habit-least-effort.md) 把目标习惯从起念到完成拆步，每步标 `+`（添堵）或 `−`（顺手），本周消掉 2 个 `+`。
+2. **7 天 resetting the room**：选 1 个高频房间或桌面，每次用完顺手为下一次好习惯摆好台（R6），连续 7 天记录启动耗时变化。
+3. **搭三级加摩擦梯子**：为 1 个顺手坏习惯写出 3 档逐级加码的麻烦（拔/挪 → 藏/退登 → 隔离），本周先启用第 1 档（R8）。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
-1. **只减好习惯摩擦、给坏习惯一路开绿灯** → 🛑 两头都要动（R5）。
-2. **把"减摩擦"做成"降目标"甚至取消** → 🛑 入口变轻，事照做。
-3. **靠藏东西、删 App 硬戒真成瘾** → 🛑 这些招不治真瘾，转专业资源。
-4. **把省力说成懒、加道德评判** → 🛑 书里说这是聪明策略。
-5. **用"先优化环境"代替真正开始** → 🛑 motion vs. action，优化是手段不是目的。
-6. **一次重排全屋、全流程** → 🛑 一次减一步，累积才可行。
+1. **只给好习惯减摩擦，却让手机零食继续伸手可及** —— 违背 R5 双端原则。
+2. **借「减摩擦」把实质动作缩没** —— 入口变轻但核心动作必须保留。
+3. **拿藏酒、删 App 硬扛临床酒精/药物/赌博成瘾** —— 原书 R9 明确无效，须走专业治疗。
+4. **把大脑趋向省力骂成「懒惰、没出息」** —— 违背 R1，羞耻只会增加阻力。
+5. **一直优化桌面与工具却一次都不开工** —— 陷入用准备代替行动的陷阱。
+6. **一次重排全屋与所有流程** —— 负担过重必然反噬，一次只减 1–2 步。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-7. **摩擦来自现实生活压力而非环境**（照护、夜班、经济压力）→ 先承认约束，只在能动的范围里减摩擦，不把结构性问题说成个人不努力。
-8. **用户想把环境摩擦用于"疑似成瘾"** → 区分"顺手多做了"和"临床成瘾"；后者不靠自己藏东西，交专业评估。
-9. **"减摩擦"与"缩小目标"的界线** → 若某步既是入口又是实质工作（如写书的"打开文档"和"写正文"），减摩擦只动前者，别把后者也削掉。
+- **摩擦来自现实生活重压（照护、夜班、长通勤）**：先承认现实约束，不在可控范围外画大饼，只挑 1 个不增加生活负担的顺手预备动作。
+- **「顺手多做了」与「疑似临床成瘾」交界**：若加了两档摩擦后仍出现强烈戒断焦虑、失控或损害社会功能，停止自助摩擦实验，转专业医学评估（R9）。
+- **入口动作与实质工作高度重叠**：如写作的「打开空白文档」紧邻「写正文」，减摩擦只做「提前建好模板、把光标停在正文区」，不把写作本身削掉。
+- **与家人共用物品导致无法藏匿坏习惯源**：把加摩擦限定在个人设备与个人抽屉（退登账号、放进带锁或高处个人盒），不强行收走家人日用品。

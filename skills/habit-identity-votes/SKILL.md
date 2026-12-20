@@ -1,186 +1,137 @@
 ---
 name: habit-identity-votes
-description: 身份导向。当用户盯着结果却推不动——"我想减肥/想看更多书/想变自律""我要拿到某个结果但坚持不下来"——时使用。把"我想得到某个结果"改写成"我想成为哪种人"，再设计一个每天能做、当天能打勾的小行动（回答要咬住具体行为与时刻，≤800 字）。
+description: 身份导向习惯重塑。当用户盯着结果却推不动——如「我想减肥/多读书/变自律但总回原点」「我天生不是早起的人」「怎么才能真正变成健康/自律的人」——时使用；基于《Atomic Habits》第2、16、20章，先咬住具体行为与时刻，用用户自己的具体事实当场兑现一句可迁移的正面身份陈述，再落到当天能打勾的最小行动（对用户可见正文 ≤800 字，说人话不抖内部隐喻）。不做临床诊断或人格判决，不适用于重度抑郁、自伤或进食障碍急性期。
 input_schema:
   required: [desired_outcome, failed_attempts, current_self_statement]
   optional: [recurring_self_labels, audience, time_horizon]
 output_schema:
-  primary: {identity_statement, daily_vote_action, identity_conflict}
+  primary:
+    identity_statement: string
+    daily_vote_action: string
+    identity_conflict: string
   secondary: [reframe_from_outcome, evidence_log_design, cautions]
 ---
 
 # 身份导向：从「我要某个结果」到「我要成为哪种人」
 
-**来源**：《Atomic Habits》第2章 How Your Habits Shape Your Identity (and Vice Versa)、第16章 How to Stick with Good Habits Every Day、第20章 The Downside of Creating Good Habits | 证据等级：firsthand
+**来源**：`sources/atomic-habits.txt`（《Atomic Habits》第2、16、20章）｜证据等级：firsthand｜速查与工作纸：[references/habit-identity-votes.md](references/habit-identity-votes.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户反复设定一个结果目标（减重、写作、学会某技能）却总是回到原点
-- 用户说"我知道我该坚持，就是坚持不了"并想要一个更稳的抓手
-- 用户说"我就是这种人"（"我不是早起的人""我数学一直很差"）并想改这个自我设定
-- 用户问"怎么才能真的变成自律的人/健康的人"
-- 用户想要一个比"打卡数字"更本质的动机来源
+- 用户反复设定结果目标（减重、写作、学会某技能）却总是回到原点
+- 用户说「我知道我该坚持，就是坚持不了」并想要一个更稳的抓手
+- 用户说「我就是这种人」（「我不是早起的人」「我数学一直很差」）并想改写这个自我设定
+- 用户问「怎么才能真的变成自律 / 健康的人」
+- 用户想要一个比打卡数字更本质的动力来源
 
 **不应触发**：
-- 用户还没把模糊愿望变成一个带提示的可执行动作 → 先走 habit-starter-design
-- 用户已经养成习惯、现在卡在中断/看不到效果/平台期 → 走 habit-streak-plateau
-- 用户要的是"哪一环断了"的机制诊断 → 走 habit-four-laws-audit
-- 用户用身份概念给自己定罪或攻击别人 → 转 B 节灰色地带
+- 用户还没把模糊愿望变成带提示的可执行动作 → 先走 `habit-starter-design`
+- 用户已经养成习惯，现在卡在中断、看不到效果或平台期 → `habit-streak-plateau`
+- 用户要的是「哪一环断了」的机制诊断 → `habit-four-laws-audit`
+- 用户拿身份概念给自己定罪或攻击别人 → 转 B 节灰色地带
 
 ## R：原文锚点
 
-> "There are three levels at which change can occur. ... The first layer is changing your outcomes. ... The second layer is changing your process. ... The third and deepest layer is changing your identity. ... Outcomes are about what you get. Processes are about what you do. Identity is about what you believe."（第2章，Three Layers of Behavior Change）（已据原文核）
-
-> "Behavior that is incongruent with the self will not last. You may want more money, but if your identity is someone who consumes rather than creates, then you'll continue to be pulled toward spending rather than earning."（第2章）（已据原文核）
-
-> "Every action you take is a vote for the type of person you wish to become. No single instance will transform your beliefs, but as the votes build up, so does the evidence of your new identity."（第2章，The Two-Step Process to Changing Your Identity）（已据原文核）
-
-> "It is a simple two-step process: Decide the type of person you want to be. Prove it to yourself with small wins."（第2章）（已据原文核）
-
-> "The goal is not to read a book, the goal is to become a reader. The goal is not to run a marathon, the goal is to become a runner."（第2章）（已据原文核）
-
-> "Your identity emerges out of your habits. ... the word identity was originally derived from the Latin words essentitas, which means being, and identidem, which means repeatedly. Your identity is literally your 'repeated beingness.'"（第2章，The Two-Step Process to Changing Your Identity）（已据原文核）
-
-> "The tighter we cling to an identity, the harder it becomes to grow beyond it."（第20章，Chapter Summary）（已据原文核）
+1. "To understand what I mean, consider that there are three levels at which change can occur. You can imagine them like the layers of an onion."（《Atomic Habits》· 第2章 · Three Layers of Behavior Change，第 57 行）
+2. "Outcomes are about what you get. Processes are about what you do. Identity is about what you believe."（《Atomic Habits》· 第2章 · Three Layers of Behavior Change，第 59 行）
+3. "Behavior that is incongruent with the self will not last. You may want more money, but if your identity is someone who consumes rather than creates, then you'll continue to be pulled toward spending rather than earning."（《Atomic Habits》· 第2章，第 63 行）
+4. "The goal is not to read a book, the goal is to become a reader. The goal is not to run a marathon, the goal is to become a runner."（《Atomic Habits》· 第2章，第 65 行）
+5. "Your identity emerges out of your habits. You are not born with preset beliefs. Every belief, including those about yourself, is learned and conditioned through experience."（《Atomic Habits》· 第2章 · The Two-Step Process to Changing Your Identity，第 69 行）
+6. "Your identity is literally your “repeated beingness.”"（《Atomic Habits》· 第2章 · The Two-Step Process to Changing Your Identity，第 69 行）
+7. "Every action you take is a vote for the type of person you wish to become. No single instance will transform your beliefs, but as the votes build up, so does the evidence of your new identity."（《Atomic Habits》· 第2章 · The Two-Step Process to Changing Your Identity，第 71 行）
+8. "It is a simple two-step process: 1. Decide the type of person you want to be. 2. Prove it to yourself with small wins."（《Atomic Habits》· 第2章，第 73 行）
+9. "You don’t need a unanimous vote to win an election; you just need a majority."（《Atomic Habits》· 第2章，第 73 行）
+10. "The tighter we cling to an identity, the harder it becomes to grow beyond it."（《Atomic Habits》· 第20章 · Chapter Summary，第 403 行）
 
 ## I：核心解释
 
-1. **三层变化，方向决定成败**：结果（你得到什么）、过程（你做什么）、身份（你相信什么）。多数人从结果出发（"我要瘦 40 斤"），书里主张从身份出发（"我要成为哪种人"）——因为方向从内往外的习惯才持久。（R1）
-2. **行为与自我不一致，就撑不久**：这不是道德问题，是机制问题。你不信的自我设定会把你拽回老路。（R2）
-3. **每一票都在积累证据**：一次行动不改变信念，但票数攒起来，你对自己的"证据"就变了。书里用选举比喻——**不需要全票，只要多数**。（R3）
-4. **两步法**：先决定要做哪种人，再用一连串小胜向自己证明。（R4）
-5. **从结果倒推身份**：你可能不知道想成为谁，但你知道想要什么结果。书里给的问句是"**Who is the type of person that could get the outcome I want?**"——从结果倒着推回身份。（第2章）
-6. **身份是习惯喂出来的，不是想出来的**：identity 本义就是"反复的存在"（repeated beingness）。所以改身份，实际路径是改你重复的动作。（R6）
-7. **身份也是双刃剑**：它给你动力，也会把你锁死。书里主张"keep your identity small"，别让单一身份变成脆弱的一整块。（R7）
+1. **三层变化，由内向外才持久**：结果（得到什么）、过程（做什么）、身份（相信什么）；从身份出发的习惯与自我一致，不靠硬撑（R1、R2、R4）。
+2. **与自我冲突的行为撑不久**：嘴上想省钱或早起，内心仍认定自己是「管不住手 / 晚睡型的人」，旧认同会把人拽回原点（R3）。
+3. **身份由重复动作喂出来**：identity 本义是「反复的存在（repeated beingness）」，并非天生定死，靠一次次微小实证累积而成（R5、R6、R7）。
+4. **两步法与多数原则**：先决定想成为哪种人，再用当天可做的小胜向自己证明；不需要全票，只要多数时候做到即可（R8、R9）。
+5. **保持身份小而柔（keep your identity small）**：紧抓单一角色名词（如「运动员」「创业者」）会在角色受挫时崩塌，应写成可迁移的特质形容词（R10）。
 
-## A1：来源应用 — 书里的两个做法
+## A1：来源应用
 
-- **倒推问句**：用户通常只知道想要的结果。用书里的话往下问——"谁，是那种能拿到这个结果的人？"书里的例子：> "'Who is the type of person who could write a book?' It's probably someone who is consistent and reliable. Now your focus shifts from writing a book (outcome-based) to being the type of person who is consistent and reliable (identity-based)."（第2章）
-- **"一个健康的人会怎么做？"**：书里的朋友靠这一问减了 100 多磅。> "Would a healthy person walk or take a cab? Would a healthy person order a burrito or a salad? She figured if she acted like a healthy person long enough, eventually she would become that person. She was right."（第2章）把身份变成一天里反复可用的小问句。
-- **计票（habit tracker）**：书里说追踪不只是打卡，它"provides visual proof that you are casting votes for the type of person you wish to become"（第16章）——把记录当成"我在为这个身份投票"的证据链。
+- **结果倒推身份问句**（第2章）："Who is the type of person that could get the outcome I want?"（能写完一本书的人，是稳定且守信的人）。
+- **日常小决定换问句**（第2章）：书里减重百磅的朋友每遇小事就问「一个健康的人会走路还是打车？会点沙拉还是卷饼？」；完整工作纸与特质改写对照表见 [references/habit-identity-votes.md](references/habit-identity-votes.md)。
+- **可视证据记录**（第16章）：把打卡或回形针记录当作「我正在积累新身份的实证」，而非冰冷考核。
 
 ## A2：典型触发场景
 
-- 减重复胖，反复在节食和暴食之间循环
-- 想写作/做内容，一停就再也没开始
-- 想练琴/练球，练几天就问"有什么用"然后放下
-- 明明想早睡，深夜还是刷手机，第二天自责
-- 总说"我不是那种能坚持的人"
+- 减重后反复复胖，一直在节食与暴食间打转
+- 想写作或做内容，一停更就再也没打开文档
+- 想练琴或运动，练几天觉得没效果就放下
+- 明明想早睡，深夜仍刷手机，次日强烈自责
+- 习惯性说「我就是那种坚持不了的人」
 
 ## E：执行步骤
 
-### 步骤0：先咬住具体行为与具体时刻（防两题同骨架）
+1. **咬住具体行为与时刻，同时落首轮实证身份句**　输入：期望结果（`desired_outcome`）、失败尝试（`failed_attempts`）与当前自我陈述（`current_self_statement`）→ 输出：一句用用户具体事实当场兑现的正面可迁移身份句（`identity_statement`）+ 针对该题的精准细节追问（R2、R4、R8）。
+   - 先咬具体时刻与环节（早起追问前一晚睡太晚、闹钟响后回笼还是起来没事干；刷手机追问几点、躺床还是坐桌前、想躲什么），**不同问题严禁套同一骨架**。
+   - 🔴 **CHECKPOINT（首轮兑现硬闸）**：首轮回复开头必须落一句正面、可迁移的特质型身份陈述（「你是那种……的人」），且**必须用用户给的具体事实当场兑现**（如「你三次都断在第四天——这说明你不是坚持不了，你是那种需要把第一步缩到最小的人」）。凡兑不出具体事实的空泛褒奖（「你这种人往往对自己有要求」「你其实很自律」）一律删掉重写；若出现「我天生就废」式负向判决，先点明身份不是刻在石头上的（R5）。
+2. **把单一角色名词改成可迁移特质**　输入：步骤 1 的身份陈述 → 输出：柔性的特质型身份句 + `reframe_from_outcome`（参照 [references/habit-identity-votes.md](references/habit-identity-votes.md)，R4、R10）。
+   - 用特质而非易碎角色（如把「我是跑者」改写为「我是重视身体、肯长期小步投入的人」），防身份过窄变脆（R10）。
+3. **定位身份冲突与现实兼容点**　输入：新身份句 + 旧自我陈述与日常行为 → 输出：`identity_conflict`（指出哪句旧陈述或习惯在和新身份打架，R3）。
+   - 🔴 **CHECKPOINT**：若新身份与现实必须承担的角色正面相撞（如「自由创作者」vs 必须照护家人）→ 降级为兼容版（「在有限时间里也能守住 10 分钟个人产出的人」），不喊脱离现实的口号。
+4. **设计当天能打勾的最小行动并说人话收尾**　输入：步骤 3 确认的兼容身份 → 输出：`daily_vote_action`（当天能做完划掉的 2 分钟级小事）+ `evidence_log_design` + `cautions`（R6、R7、R8、R9）。
+   - 动作本身须是新身份的直接凭据（写一句、读一页、换上跑鞋；细化启动句可转 `habit-starter-design`），并说明偶尔没做到不影响大局，看多数即可（R9）。
+   - 🛑 **CHECKPOINT（表达红线与安全闸）**：① 对用户可见正文严格控制在 **800 字以内**，结尾落在一个**当天能打勾**的具体动作上；② **只说人话**，禁止对用户抖出「投一票」「计票」「旧设定」「选举」等内部隐喻，改为「今天能做的一件小事」「你原来那句话」「看大多数时候」；③ 若出现临床抑郁、自伤或进食障碍严重信号，立即停止身份工作并转 B 节安全出口。
 
-先给一句**身份落脚**，再补问**具体行为**与**具体时刻**——否则回答会滑成一堆换谁都能套的身份口号，或反过来只剩动作、把身份整体推迟掉。
-
-- 先问断在**哪一环**：早起就问是前一晚睡太晚、闹钟响后睡回去、还是起来没事干。
-- 再问**几点、什么诱因**：刷手机就问一般几点、躺床上还是坐桌前、一拿起是为躲什么。
-- 同一用户的不同问题各咬各的细节，**禁止用同一段骨架换个词复用**。
-
-### 步骤1：从用户真正在盯的结果起步
-
-**输入**：用户的愿望。
-**输出**：一个说清的结果 + 一句他现在的自我陈述。
-
-不要一上来就否定结果导向。接受结果作为**入口**（书里也说先从这里开始没问题），同时把他旧的自我陈述抓出来（"我不是早起的人"）。
-
-🔴 **CHECKPOINT — 触发条件：用户张口就是"我就是这种人"式的负向身份（"我天生就懒""我这辈子就这样"）**：这是身份被当成了判决 → 记下这句作为要改写的对象，并明确说"身份不是刻在石头上的"（第2章："Your identity is not set in stone."）。若伴随严重自我否定/自伤 → 转 B 节安全分支。
-
-### 步骤2：倒推身份（用书里的话术）
-
-**输入**：步骤1 的结果。
-**输出**：一句身份陈述（"我是……的那种人"）。
-
-照抄书里问句：> "Who is the type of person that could get the outcome I want?" 让用户自己回答，再把它压成一句"我是___的人"。
-
-🔴 **硬规则 — 首轮回复必须落一句正面的、可迁移的身份陈述，且这句必须能用用户自己给出的事实当场兑现**（"你是那种……的人"，用形容词/特质而非单一角色名词）。兑现的写法：从用户给的事实里取一条具体的（`failed_attempts` 里试过几次、每次卡在第几天/哪一环，或 `current_self_statement` 里的原话），把它当作身份句的依据，让句子听起来像从他的证据里推出来的结论，而不是一句总结他人的好话——例："你三次都断在第四天——这说明你不是坚持不了，你是那种需要把第一步缩到最小的人"。因为 `failed_attempts` / `current_self_statement` 都是必填输入，**首轮永远有可兑现的素材，不存在"先落口号、等细节再补"的例外**。**凡不能用他的任何一条具体事实兑现的身份句，一律不许写**——那样的句子就是空泛褒奖（"你这种人往往对自己有要求"），见反例黑名单第 7 条。身份落脚与细节追问**并行**推进，不得把身份整体推迟到问诊之后；正文开头就应出现这句，不能只剩动作与"看多数"。
-
-写身份时**尽量用形容词/特质，不用单一角色名词**，因为角色会变、会碎（第20章："I'm an athlete" 改写成 "I'm the type of person who is mentally tough and loves a physical challenge."）。（R7）
-
-### 步骤3：检查身份冲突
-
-**输入**：步骤2 的身份陈述 + 用户的实际行为。
-**输出**：identity_conflict（哪个旧设定在和新设定打架）。
-
-照 R2 找冲突：新身份是"健康的人"，但用户的行为/自我设定是"靠外卖和甜食解压的人"——冲突不解决，光喊口号没用。
-
-🔴 **CHECKPOINT — 触发条件：新身份与用户现实中不得不承担的角色明显冲突**（如"我是自由创作者"vs 必须照顾家人的照护者）：不要把身份写成和现实对撞的口号 → 降级为可兼容的版本（"我是那种在有限时间里也能守住一件小事的人"）。必要时转 B 节灰色地带。
-
-### 步骤4：设计"一票"
-
-**输入**：步骤3 的身份。
-**输出**：daily_vote_action（一个当天就能投的最小动作）。
-
-原则：小到能天天做，且**动作本身就是新身份的凭据**。书里的话：> "Each time you write a page, you are a writer."（第2章）用两分钟规则（第13章）把它缩到最小——"读一页""穿上跑鞋""写下第一句"。细节走 habit-starter-design。
-
-对用户**只说人话**：不出现"投一票""计票""旧设定"这类内部隐喻，就说"今天能做的一件小事""你原来那句自我陈述"；并且这个动作必须**当天能打勾**（写下来、做完划掉）。整段回答正文控制在 **800 字以内**，结尾落在这个动作上。
-
-### 步骤5：计票 + 处理失票
-
-**输入**：步骤4 的动作。
-**输出**：evidence_log_design + 一句关于"不必全票"的说明。
-
-设计一个记录方式（纸上打勾、日历、盒子里的回形针都行，见第16章 Paper Clip Strategy）。同时把书里的选举比喻讲清：> "You don't need a unanimous vote to win an election; you just need a majority."（第2章）投了一两张坏票不会毁掉选举，别用完美主义把整场作废。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 拿空泛褒奖充当身份句 | 「你这种人往往对自己有要求」「你其实很自律」 | 🛑 一律删掉：必须用用户给出的具体事实（试了几次、断在第几天）当场兑现身份句 |
+| 身份变成新完美主义判决 | 「真正自律的人从不断，我又失败了」 | 🛑 用 R7、R9 纠偏：身份靠多数累积，偶尔中断不等于全盘作废 |
+| 身份过窄变脆 | 「我就是个跑者」，一受伤整个人崩塌 | 🛑 按 R10 改写成可迁移特质，保持身份小而柔 |
+| 只喊身份口号不落动作 | 满足于「我是自律的人」却无当天行动 | 🛑 引 R6、R8：身份由重复喂出来，拉回步骤 4 落当天能打勾的一件小事 |
+| 内部隐喻抖给用户 | 回答里冒出「投一票」「计票」「旧设定」「选举」 | 🛑 全部改说人话：「今天能做的一件小事」「原来那句自我陈述」「看多数时候」 |
+| 两题套用同一骨架或超字数 | 换题不问具体时刻、通篇大道理超 800 字 | 🛑 先咬具体行为与时刻再给身份，正文压在 800 字内并收尾在可打勾动作 |
+| 抑郁 / 自伤 / 进食障碍信号 | 「我这种人不配变好」「活着没意义」 | 🛑 **安全出口**：立即停止身份工作，温和陪伴并指向专业心理与医疗资源 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 身份变成新判决 | "我要成为自律的人"，做不到就骂自己"果然不是那块料" | 🛑 纠偏：身份是**累积的证据**不是一次性资格。引 R3——票会投错，只要多数。 |
-| 用身份羞辱自己或他人 | "你就是个失败者体质" | 🛑 立即停止。身份框架是自助工具，不是判决书，也不许用来给他人贴标签。 |
-| 身份太窄变脆 | "我就是个跑者"，受伤后整个人崩掉 | 🛑 按第20章"keep your identity small"，重写成可迁移的特质（"我是那种重视身体、肯长期投入的人"）。 |
-| 只喊身份不动手 | 用户满足于"我是自律的人"的新标签 | 🛑 引 R6/R4：身份由重复喂出来，没有票就没有身份。把落点拉回步骤4的一个动作。 |
-| 拿褒奖充当身份陈述 | 首轮身份句是"你这种人往往对自己有要求""能试三年的人是有要求的人""你其实很自律"这类好话 | 🛑 空泛褒奖不是身份句：它夸的是普遍人性或已经发生的事实，推不出他下一步该成为谁。删掉，改用他给的一条具体事实当场兑现（"你三次都断在第四天——你是那种需要把第一步缩到最小的人"）；兑不出就删，不得用褒奖顶替。 |
-| 结果导向被妖魔化 | 用户以为目标完全没用 | 🛑 正常化：书里说目标是"setting a direction"用的，只是别只盯它（第1章）。 |
-| 抑郁/自伤/严重自我否定 | "我这种人不配变好""活着没意思" | 🛑 停止身份工作，转 B 节安全分支，给专业资源，做陪伴。 |
-| 内部隐喻抖给用户 | 回答里冒出"投一票""旧设定""选举""计票" | 🛑 这些是内部工作语，不得出现在给用户的回答里；一律改说人话（"今天能做的一件小事""你原来那句自我陈述"）。 |
-| 两题一个骨架 | 换人换题，回答开头和结构几乎一样，都是"从结果倒推身份"再喊一句口号 | 🛑 先走步骤0（问清具体行为与时刻）再给身份；不同问题咬不同环节与诱因，禁止复用同一段骨架。 |
-| 回答过长、没落点 | 通篇讲道理，结尾没有一个能打勾的动作 | 🛑 正文压到 800 字以内，结尾必带一个**当天能打勾**的具体动作。 |
+**如果 X 失败 → Y**：
+- 如果用户只给结果愿望而未给任何失败细节 → 追问「最近一次坚持到第几天断的、当时卡在几点钟哪一步」，拿到事实再兑现身份句。
+- 如果用户用身份框架羞辱自己或给家人贴标签（「他就是懒人命」）→ 立即叫停，说明本工具仅用于使用者自我改写，严禁人格定罪。
+- 如果用户已经拿到清晰身份却仍起不来步 → 转 `habit-starter-design` 补时间地点启动句，或转 `habit-least-effort` 降动作摩擦。
+- 如果出现临床抑郁、自伤、自杀意念或严重进食障碍信号 → 立即停止框架工作，转专业医疗与心理援助（中国大陆 12356；紧急 120 / 110）。
+- 如果引用的原书条目在 R1–R10 中未命中 → 回查 `sources/atomic-habits.txt` 第 2、16、20 章核验；未载明则明说，不编造出处。
 
-### 边界规则
+**边界规则**：
+1. **改自我陈述，不做人格判决**：身份是可塑性证据累积（R5、R7），不是终身标签。
+2. **对用户可见回答四红线**：正文 ≤800 字；首轮身份句须用用户事实当场兑现；禁抖内部隐喻；结尾必带当天可打勾动作。
+3. **身份小而柔**：优先使用可迁移特质形容词（R10）。
+4. **安全兜底**：出现临床抑郁、自伤、自杀意念或进食障碍严重信号时立即停做习惯工作，只做提醒与陪伴并指向专业资源（中国大陆 12356；紧急 120 / 110）。
 
-1. **不做诊断，不做人格判决**：本 skill 改写的是**自我陈述**，不是判定用户是什么人。
-2. **身份要小、要柔**：单一身份会脆（第20章）。宁可多留几个可迁移的特质。
-3. **不能停在口号**：身份必须落到每天能做、当天能打勾的一件小事上，否则等于没做。
-4. **安全兜底**：出现临床抑郁、自伤、自杀意念、进食障碍的严重信号，**停止**身份工作，明确告知需要专业人员并指向当地心理援助资源（如各地心理援助热线；中国大陆可拨 12356，紧急时拨 120/110）。不做诊断、不保证效果。
-5. **回答红线（对用户可见文字）**：正文 ≤800 字；结尾必带一个当天能打勾的具体动作；首轮身份句必须用用户给出的一条具体事实当场兑现（禁用"你这种人往往对你有要求"式空泛褒奖）；不出现"投一票""旧设定""计票"等内部隐喻；不同问题不套同一骨架。
-
-### 用户自查清单
-
-- [ ] 我拿到了一句**正面的、可迁移的身份陈述**（"你是那种……的人"），它出现在第一轮回复里
-- [ ] 这句身份句**能用我给出的哪一条具体事实当场兑现**（试了几次、断在第几天、卡在哪一环）？兑不出就删掉重写，不得用"你其实很自律"这类褒奖顶替
-- [ ] 我能说清我原先盯的**结果**是什么
-- [ ] 我能把它倒推成**一句"我是……的人"**
-- [ ] 我能指出**原来的哪句话/哪个行为**在和新身份打架
-- [ ] 我有一个**每天都能做、当天能打勾的最小动作**
-- [ ] 我知道**有几天没做到也没关系**，看多数
-
-**勾选 4+ 项**：身份工作到位。**≤2 项**：回到对应步骤重做，或考虑转 B 节。
+**自查清单**：
+- [ ] 首轮已落一句正面、可迁移的特质型身份陈述，且用我的具体事实当场兑现
+- [ ] 我已分清原先盯的结果与倒推后的身份（R2、R4）
+- [ ] 我已找出哪句旧陈述或旧行为在和新身份打架（R3）
+- [ ] 我有一个今天就能做完划掉的最小具体动作（R8）
+- [ ] 全文 ≤800 字、说人话，且我明白偶尔断一天看多数即可（R9）
 
 ## 📖 练习手册
 
-**身份-证据两栏表**：左栏写"我想成为的人"，右栏写"今天做的那件小事"。连着记一周，周末看哪一栏在长、哪一栏在空。
+1. **一周「想成为的人 vs 今天的小事」两栏表**：用 [references/habit-identity-votes.md](references/habit-identity-votes.md) 连记 7 天，周末看哪一栏在变厚。
+2. **日常小决定换问句**：每天挑 3 个微小岔路口（走还是打车、翻两页书还是刷手机），用「一个＿＿＿的人此刻会怎么做？」替自己做决定。
+3. **单一角色转特质改写**：把自己最怕失去的 1 个角色标签改写成 2 个可迁移特质（R10），测试若角色变动时生活能否稳住。
 
-**换问句练习**：把一天里的几个小决定（走还是打车、看剧还是看两页书）改写成"一个___的人会怎么做？"，用它替你做决定。（这一问法出自第2章，见 A1。）
+## 🚫 反例黑名单（不要做的事）
 
-（配套练习笔记写到 用户批准的位置。）
+1. **在急性精神症状、重度抑郁、自伤或进食障碍期硬推身份重塑** —— 必须先走专业医疗评估。
+2. **用身份框架给伴侣、孩子或父母贴标签定罪** —— 本工具仅用于使用者自己。
+3. **把旧身份当免责声明（「我天生不擅长早起/社交」）** —— 这是第 2 章点名的认知沉睡，须识别并改写而非全盘接受。
+4. **把身份做成新的完美主义苛责（「自律的人绝不断」）** —— 违背 R9 的多数原则。
+5. **对用户抖出「投一票」「计票」「旧设定」「选举」等内部工作语** —— 必须全部翻译成日常人话。
+6. **拿「你这种人对自己有要求」等空泛褒奖顶替身份陈述** —— 凡不能用用户事实当场兑现的一律删除。
+7. **换题不换骨架、通篇讲理超过 800 字却没给当天能打勾的动作** —— 必须咬住具体时刻与动作落地。
 
-## 🚫 反例与黑名单
+## 灰色地带
 
-1. **急性精神症状 / 重度抑郁 / 自伤 / 进食障碍** → 先转专业评估，本框架不适用急性期。
-2. **用身份给别人定罪**（"你妈就是那种人"）→ 🛑 停止。本工具只用于使用者自己。
-3. **把身份当免责声明**（"我这种人不擅长社交"）→ 这是第2章点名的"认知沉睡"（cognitive slumber），要把它识别出来并改写，不是接受。
-4. **拿身份当新的完美主义标准**（"真正自律的人从不断"）→ 违反 R3 的多数原则，降到"多数时候投对"。
-
-5. **把内部隐喻抖给用户**（"投一票""旧设定""选举""计票"）→ 🛑 这些是内部工作语（对应原文 votes / identity conflict），对用户一律说人话；书里的选举比喻不在本 skill 之外复述。
-6. **两题一个骨架**（身份口号换个词就能套给任何人）→ 🛑 不先问具体行为与时刻就上身份模板。早起咬"断在哪一环"，刷手机咬"一般几点、什么诱因"。
-7. **拿褒奖充当身份陈述**（"你这种人往往对自己有要求""能试三年的人是有要求的人""你其实很自律"）→ 🛑 这类句子的共同点：换任何一个试过几次的人都能套上，不依赖他的具体事实，是空泛褒奖而非身份落脚。判定法：这句话能不能用他给的**哪一条具体事实**当场兑现？兑不出就是褒奖，删掉重写。
-
-### 灰色地带（需谨慎判断）
-
-8. **用户的旧身份有真实价值**（"我是顾家的人"）→ 不要求抛弃，而是把新身份设计成与之兼容的更大版本，而非对立面。
-9. **用户在重大转行/身份丧失期**（退役、卖公司、移民）→ 优先做身份重塑的陪伴（第20章的"redefine yourself"），别急着定 KPI 式的动作。
-10. **用户在专业治疗中** → 优先遵循治疗师结论，本框架仅作补充理解。
+- **用户的旧身份承载着真实价值（如「我是顾家的人」）**：不要求推翻旧身份，而是把新身份设计为与旧身份兼容的更大版本。
+- **用户正处退役、离职、卖公司等重大身份丧失期**：优先做身份重塑与情绪承接（第 20 章 redefine yourself），不急着派发高频打卡动作。
+- **用户误以为设定结果目标完全没用**：正常化说明目标用于指明方向，只是日常推进需要靠身份与小动作稳住（R2、R8）。
+- **用户正在接受专业心理治疗**：严格以治疗师判断为准，本 skill 仅作日常理解补充。

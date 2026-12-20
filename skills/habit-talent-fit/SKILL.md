@@ -1,187 +1,136 @@
 ---
 name: habit-talent-fit
-description: 天赋与赛场选择。当用户"在错的方向上硬撑、想知道该把精力押在哪个习惯或领域、怀疑自己天生不行"时使用。先看清基因给的是机会域不是命运，再按性格挑适合自己的习惯，用探索与利用的取舍选对赛场，选不到就自己造一个。
+description: 天赋、性格与赛场选择。当用户出现「在错的方向上硬撑回报极慢、想知道该把精力押在哪个习惯或领域、怀疑自己天生不行、照搬别人方法失败、同时试很多方向不知何时该收」时使用；基于《Atomic Habits》第18章，区分机会域与宿命，按性格挑选适配版本，用探索/利用（80/20）节奏与原书四问收窄方向，选不到则用技能叠加或专精自造赛场。不做任何基于基因或性格的人群优劣歧视判断，不替代心理危机支持。
 input_schema:
   required: [current_pursuit, why_struggling, past_enjoyment]
   optional: [personality_traits, time_available, strengths_evidence]
 output_schema:
-  primary: {field_fit_assessment, personality_aligned_habit, explore_exploit_plan}
+  primary:
+    field_fit_assessment: string
+    personality_aligned_habit: string
+    explore_exploit_plan: string
   secondary: [four_questions_result, create_your_own_game, cautions]
 ---
 
 # 天赋与赛场选择：选对赛场，扬长而不是硬补短
 
-**来源**：《Atomic Habits》第18章 The Truth About Talent (When Genes Matter and When They Don't) ｜ 证据等级：firsthand
+**来源**：`sources/atomic-habits.txt`（《Atomic Habits》第18章 The Truth About Talent）｜证据等级：firsthand｜速查与工作纸：[references/habit-talent-fit.md](references/habit-talent-fit.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户说"我很努力了，就是在这一步怎么都过不去"
-- 用户问"我到底该把精力花在哪个习惯、哪个方向上"
-- 用户说"我是不是天生就不适合这件事"
-- 用户用别人那套方法照搬失败，想知道有没有更适合自己的版本
-- 用户想同时试很多方向，不知道什么时候该收、什么时候该继续试
+- 用户说「我很努力了，就是在这一步怎么都过不去、回报比别人慢很多」
+- 用户问「我到底该把精力花在哪个习惯、哪个方向上」
+- 用户说「我是不是天生就不适合这件事」
+- 用户照搬别人成功的方法总失败，想知道更适合自己的版本
+- 用户同时在试好几个方向，纠结什么时候该收、什么时候该继续探索
 
 **不应触发**：
-- 用户还没开始、要的是"何时何地开始的启动句" → 走 habit-starter-design
-- 用户已经养成、现在卡在中断或看不到效果 → 走 habit-streak-plateau
-- 用户要的是"哪一环断了"的机制诊断 → 走 habit-four-laws-audit
-- 用户要的是降摩擦、给坏习惯加摩擦 → 走 habit-least-effort
-- 用户想用"天赋"给自己定罪、或给别人贴标签 → 转 B 节边界与安全分支
+- 用户还没开始，需要「何时何地开始」的启动句 → `habit-starter-design`
+- 用户已经养成习惯，现在卡在中断或暂时看不到效果 → `habit-streak-plateau`
+- 用户要的是「哪一环断了」的机制诊断 → `habit-four-laws-audit`
+- 用户要的是降好习惯摩擦、加坏习惯摩擦 → `habit-least-effort`
+- 用户想用「天赋/基因」给自己定罪或给他人贴歧视标签 → 转 B 节边界与安全分支
 
 ## R：原文锚点
 
-> "The secret to maximizing your odds of success is to choose the right field of competition."（第18章）（已据原文核）
-
-> "In short: genes do not determine your destiny. They determine your areas of opportunity."（第18章）（已据原文核）
-
-> "The strength of genetics is also their weakness. Genes cannot be easily changed, which means they provide a powerful advantage in favorable circumstances and a serious disadvantage in unfavorable circumstances."（第18章）（已据原文核）
-
-> "The key is to direct your effort toward areas that both excite you and match your natural skills, to align your ambition with your ability."（第18章）（已据原文核）
-
-> "Pick the right habit and progress is easy. Pick the wrong habit and life is a struggle."（第18章）（已据原文核）
-
-> "If you are currently winning, you exploit, exploit, exploit. If you are currently losing, you continue to explore, explore, explore."（第18章 · HOW TO FIND A GAME WHERE THE ODDS ARE IN YOUR FAVOR）（已据原文核）
-
-> "When you can't win by being better, you can win by being different."（第18章）（已据原文核）
-
-> "Our genes do not eliminate the need for hard work. They clarify it. They tell us what to work hard on."（第18章 · HOW TO GET THE MOST OUT OF YOUR GENES）（已据原文核）
+1. "The secret to maximizing your odds of success is to choose the right field of competition."（《Atomic Habits》· 第18章，第 355 行）
+2. "In short: genes do not determine your destiny. They determine your areas of opportunity."（《Atomic Habits》· 第18章，第 357 行）
+3. "The strength of genetics is also their weakness. Genes cannot be easily changed, which means they provide a powerful advantage in favorable circumstances and a serious disadvantage in unfavorable circumstances."（《Atomic Habits》· 第18章，第 355 行）
+4. "The key is to direct your effort toward areas that both excite you and match your natural skills, to align your ambition with your ability."（《Atomic Habits》· 第18章，第 357 行）
+5. "Pick the right habit and progress is easy. Pick the wrong habit and life is a struggle."（《Atomic Habits》· 第18章，第 363 行）
+6. "If you are currently winning, you exploit, exploit, exploit. If you are currently losing, you continue to explore, explore, explore."（《Atomic Habits》· 第18章 · HOW TO FIND A GAME WHERE THE ODDS ARE IN YOUR FAVOR，第 363 行）
+7. "When you can't win by being better, you can win by being different."（《Atomic Habits》· 第18章，第 367 行）
+8. "Our genes do not eliminate the need for hard work. They clarify it. They tell us what to work hard on."（《Atomic Habits》· 第18章 · HOW TO GET THE MOST OUT OF YOUR GENES，第 369 行）
 
 ## I：核心解释
 
-1. **秘密是选对赛场**：书里拿 Phelps 与 El Guerrouj 对比——两人身高差七英寸，却穿同样裤长内缝；一个长躯干适合游泳，一个长腿短上身适合长跑。换项目，两个世界冠军都会被早早淘汰。习惯一样：与你的天性对齐时更容易做、更值得坚持。（R1、R5）
-2. **基因不是命运，是机会域**：书里引 Gabor Mate——"Genes can predispose, but they don't predetermine." 基因决定的是你**在哪些领域更可能有回报**，不是你的结局。（R2）
-3. **基因的强处也是弱处**：它不易改变，所以在有利环境是优势、在不利环境是劣势。七英尺高对扣篮是优势、对体操是难点。"Our environment determines the suitability of our genes"——换环境，决定成败的品质也换。（R3）
-4. **顶层不只是训练有素，还天生适配**：想真正出色，选对焦点很关键。要把努力投向既让你兴奋、又匹配你天赋的地方，"align your ambition with your ability"。（R4）
-5. **读你的性格**：书里用"Big Five"五维（开放性、尽责性、外向性、宜人性、神经质）说习惯应顺着性格建——偏好举铁就举铁，偏好攀岩骑行划船就把运动习惯围绕兴趣来；低尽责性的人更需要靠环境设计。（R4 邻段）
-6. **每个习惯都有一个让你享受的版本**：书里说 "There is a version of every habit that can bring you joy and satisfaction. Find it."——习惯要让人享受才留得住，这是 4th Law 的核心。（R5 邻句）
-7. **选对就易，选错就难**：书里的判断句——"Pick the right habit and progress is easy. Pick the wrong habit and life is a struggle."（R5）
-8. **探索/利用的取舍**：开头一段时间用来探索（恋爱叫约会、大学叫博雅、商业叫拆分测试），找到最优解后转向利用，但偶尔继续试。书里的节奏是"盈利就利用、亏损就探索"，长期大致是 80–90% 利用、10–20% 探索；时间多（职业生涯早期）多探索，时间紧就要开始落地。（R6）
-9. **选不到就自己造一个**：赢不了"更好"就赢"不同"。Scott Adams 把"会画画 + 会写笑话 + 有商业背景"叠起来，竞争面一下子变小。"A good player works hard to win the game everyone else is playing. A great player creates a new game that favors their strengths and avoids their weaknesses." 专精是绕开"坏基因"的有力办法。（R7）
-10. **基因不消解努力，它澄清努力**：书里说基因"clarify"——它告诉你该在哪件事上用力。还没练到和别人一样多，就别拿天赋解释别人的成功。（R8）
+1. **最大化胜率的秘密是选对赛场**：同样顶尖的身体条件，换个赛场就会归零；选对与天性对齐的习惯，进步顺水推舟，选错则处处苦撑（R1、R5）。
+2. **基因决定的是机会域，不是宿命**：基因不易改变，因此在有利环境里是巨大优势、在不利环境里是劣势；关键是把抱负对齐能力（R2、R3、R4）。
+3. **顺着性格挑同一目标的适配版本**：不必照搬别人的固定形式（如大五人格不同倾向对应的运动、阅读、饮食与环境结构不同），每个习惯都有让你享受的版本（R4、R5）。
+4. **探索与利用（Explore / Exploit）的节奏**：当前处于赢面就持续利用，处于输面就继续探索；长期大致 80–90% 利用最优解、10–20% 试新（R6）。
+5. **赢不了「更好」就赢「不同」，且基因不消解努力**：找不到现成好赛场，就把几项前 25% 的能力叠加或专精造出新赛场（R7）；基因只是告诉你该在哪件事上苦练，不是放弃努力的借口（R8）。
 
-## A1：来源应用 — 书上给的具体做法
+## A1：来源应用
 
-- **看清"适配"这件事**（第18章）：书里用 Phelps（6 英尺 4，短腿长躯干，最佳泳姿体格）与 El Guerrouj（5 英尺 9，长腿短上身，理想跑者骨架）说明——同样的天赋，换个赛场就归零。所以"选对赛场"是最大化成功概率的第一步。
-- **按性格选习惯**（第18章 · HOW YOUR PERSONALITY INFLUENCES YOUR HABITS）：书里用"Big Five"看你的稳定倾向，并说习惯要顺着它——喜欢攀岩/骑行/划船就把运动习惯围绕这些兴趣；低脂适合你就别硬套朋友的低碳水；爱读言情就别为读非虚构而不好意思。书里的话是"build habits that work for your personality"。
-- **四个问句收窄方向**（第18章 · HOW TO FIND A GAME WHERE THE ODDS ARE IN YOUR FAVOR）：
-  1. **What feels like fun to me, but work to others?**——"The mark of whether you are made for a task is not whether you love it but whether you can handle the pain of the task easier than most people."（别人抱怨时你在享受，那种"疼得比别人少"的工作就是你的。）
-  2. **What makes me lose track of time?**——进入心流（"in the zone"）时几乎不可能不感到满足。
-  3. **Where do I get greater returns than the average person?**——同样的努力，回报明显比周围人快，就顺着它走。
-  4. **What comes naturally to me?**——先忘掉别人的期待，问"什么时候我觉得自己是真的、是活着的"。
-- **explore / exploit 的节奏**（第18章）：先给一段**探索期**去撒网，再转向最优解但仍偶尔试。书里的操作准则是"赢就利用、输就探索"，长期 80%–90% 利用 + 10%–20% 探索（举 Google 的 80/20 项目制）；时间多少决定偏向。
-- **造自己的赛场**（第18章）：Scott Adams 的"至少几个领域做到前 25%"组合术；作者自己大学时把物理、化学、生物、解剖拼成"biomechanics"专业，避开和顶尖物理/生物学生硬比；用专精（臂力冠军 vs 大力士）绕开天赋劣势。书里的比喻——"Boiling water will soften a potato but harden an egg."同样的你，换个环境结果不同。
+- **Phelps vs. El Guerrouj 体格对比**（第18章）：身高差 7 英寸却穿同样裤长内缝——长躯干适配游泳、长腿适配长跑，互换项目两位冠军都会早早出局。
+- **原书收窄方向的四个问句**（第18章）：① 什么事对别人像苦差对我却像玩（承受该任务的痛苦比别人更轻松）？② 什么事让我忘记时间？③ 我在哪里的回报高于平均人？④ 什么事对我天然顺手、让我觉得像真实的自己？完整四问与大五人格适配表见 [references/habit-talent-fit.md](references/habit-talent-fit.md)。
+- **造自己的赛场**（第18章）：Scott Adams 叠加「画画 + 写笑话 + 商业背景」三项前 25% 技能；作者大学拼出生物力学专业避开单一学科死磕（R7）。
 
 ## A2：典型触发场景
 
-- 用别人的方法照搬失败，方法本身没错，人不对
-- 在一条赛道上拼命追，越追越累、越没成就感
-- 想开始一个新方向，却说不清哪个更适合自己
-- 同时在试好几件事，纠结什么时候该收、什么时候该继续
-- 觉得"我就是没天赋"，正准备彻底放弃
-- 手里有几样都不算顶尖的本事，想看看能不能组合出一条路
+- 照搬别人的自律方法却越做越苦，方法本身没错但人不对
+- 在一条赛道上拼命追，投入不小但回报格外慢、成就感极低
+- 想开启新习惯或新方向，不知该把精力押在哪个选项上
+- 同时尝试好几件事，纠结何时该收口深耕、何时该继续试水
+- 手里有几样都不算顶尖的技能，想看能否叠加出优势赛场
 
 ## E：执行步骤
 
-### 步骤1：先分清"选错赛场"还是别的问题
+1. **排除非天赋原因，确认是否真为赛道错配**　输入：当前追求（`current_pursuit`）、挣扎原因（`why_struggling`）与过往投入 → 输出：`field_fit_assessment`（判定是赛道不匹配，还是缺启动/环境/维持机制，R1、R5）。
+   - 🔴 **CHECKPOINT**：若用户其实是还没定启动句、环境阻力太大，或刚坚持几周进入正常平台期 → 立刻拦截，不贴「没天赋」标签，分别路由至 `habit-starter-design`、`habit-least-effort` 或 `habit-streak-plateau`；仅在「方法对、投入够、回报仍格外慢」时继续本流程。
+2. **顺着性格改写目标习惯的适配版本**　输入：性格倾向（`personality_traits`）与过往愉悦体验（`past_enjoyment`）→ 输出：`personality_aligned_habit`（同一目标下更贴合性格的版本，如把硬扛晨跑改为攀岩/骑行/划船，R4、R5）。
+   - 🔴 **CHECKPOINT**：若用户拿性格当摆烂免罪符（「我尽责性低，天生改不了」）→ 立刻纠偏：性格只是方向性倾向而非宿命（R2），低尽责性更应靠环境设计而非放弃；若滑向人群歧视标签，转 B 节安全出口。
+3. **用探索/利用准则设定当前节奏**　输入：候选方向与可用时间（`time_available`）→ 输出：`explore_exploit_plan`（明确当前处于探索期还是利用期，及大致 80/20 分配比例，R6）。
+   - 按 R6 输赢准则校准：若探索变成无限期拖延（永远在试从不深耕），强制收口到当前回报最高项；若过早关死所有可能，保留 10–20% 试新窗口。
+4. **用原书四问收窄机会域**　输入：过往经历与优势证据（`strengths_evidence`）→ 输出：`four_questions_result`（四问具体回忆与交集方向，参照 [references/habit-talent-fit.md](references/habit-talent-fit.md)，R2、R4）。
+   - 若四问答案冲突或暂时答不上来，绝不硬判，退回步骤 3 借「最近一次忘了时间 / 别人喊苦我没喊」的小样本继续探索。
+5. **需要时用技能叠加或专精自造赛场，并守住努力底线**　输入：步骤 4 交集 + 现有技能 → 输出：`create_your_own_game`（2–3 项前 25% 技能组合或细分专精方案，R7）与 `cautions`（R8）。
+   - 🛑 **CHECKPOINT（反逃避与安全闸）**：① 若用户企图靠「造新赛场 / 怪没天赋」逃避基础苦功 → 引 R8 纠偏：基因不消解努力，只澄清努力方向，未练到足够量前不归因天赋；② 若用户因「我天生不行」陷入严重自我否定、绝望或自伤念头 → 立即停止方向讨论，转 B 节安全出口做情绪陪伴并指向专业心理援助。
 
-**输入**：用户的当前追求、为什么挣扎、过去的投入。
-**输出**：判断——是赛道不匹配，还是缺提示/环境/维持机制。
-
-先排除更常见的原因：如果其实是**没启动**（缺带提示的启动句）或**维持不住**（中断、看不到效果），那不是天赋问题 → 分别转 habit-starter-design / habit-streak-plateau。只有"方法对、投入够、就是回报格外慢"才进入本 skill。
-
-🔴 **CHECKPOINT — 触发条件：用户其实做得很稳、只是暂时看不到效果或断了一下**：这不是选赛道的问题 → 先走 habit-streak-plateau。别把"平台期"误判成"天生不行"。
-
-### 步骤2：读性格，挑与性格相配的习惯版本
-
-**输入**：用户的稳定倾向（可按书里 Big Five 五维梳理）。
-**输出**：personality_aligned_habit（同一目标的、更适合用户的版本）。
-
-书里的做法是：同样的目标，换成顺着你性格的版本——运动换成你喜欢的项目，饮食换成适合你的方案，阅读换成你爱读的题材。"build habits that work for your personality"，偏好低脂就别套别人的低碳水；低尽责性的人更要靠环境设计。
-
-🔴 **CHECKPOINT — 触发条件：用户把"性格"当成不去改变的免罪符（"我天生就这样，改不了"）**：拉回——书里说性格只是"nudge"方向，不是锁死；先换一个更合适的版本，而不是宣布放弃。若进而用它给他人贴标签、做歧视判断，转 B 节。
-
-### 步骤3：explore / exploit——定探索与利用的节奏
-
-**输入**：用户手里的几个方向 + 可用的时间。
-**输出**：explore_exploit_plan（现在该探索还是利用、比例多少）。
-
-按书里两条准则：**输就继续探索、赢就转向利用**；长期大致 80–90% 用你目前最好的方案、10–20% 继续试新东西。时间多（生涯早期）多探索，时间紧就先落地现有最优解。别无限期"再试最后一个"。（R6）
-
-🔴 **CHECKPOINT — 触发条件：探索变成无限拖延（永远在试、从不深耕），或反过来过早收窄（刚试一下就把别的全关掉）**：用书里的输赢准则校准——现在到底是在赢还是在输？按结果决定不该停还是该收，而不是按心情。
-
-### 步骤4：用四个问句收窄方向
-
-**输入**：探索中积累的经验与自省。
-**输出**：four_questions_result（四个问题的答案，指向一个或几个候选方向）。
-
-逐条答书里的四问：哪些事"别人觉得苦我却乐"？什么时候我"忘了时间"？哪里我"回报明显高于平均"？什么"对我天然容易、且让我觉得是真的自己"？答案的交集就是机会域。（R2 邻段、R4）
-
-🔴 **CHECKPOINT — 触发条件：四个问题答案互相冲突、或用户一个都答不上来**：不硬判。冲突说明还在探索期，回到步骤3 扩大探索；答不上来可用"最近一次忘了时间/最近一次别人喊累我没喊"这类具体回忆起步，仍无解就先别下结论。
-
-### 步骤5：选不到就自己造一个（组合或专精）
-
-**输入**：步骤4 的候选方向 + 用户已有的几样技能。
-**输出**：create_your_own_game（一个把优势叠起来、避开弱项的自定义赛场）。
-
-学 Scott Adams：把几个"都到前 25%"的技能叠起来，竞争面会大幅缩小。或用专精：在一个很窄的类别里做到最好，也能赢过天赋更强的人。"When you can't win by being better, you can win by being different."（R7）
-
-🔴 **CHECKPOINT — 触发条件：靠"造新赛场"逃避该下的苦功**：拉回 R8——基因不消除努力，只澄清努力。自定义赛场不是绕过努力的借口；还没练到和别人一样多，就不能拿天赋或怪赛道当解释。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 拿「没天赋」当停止努力的借口 | 「我没这基因，练了也白练」 | 🛑 引 R8：基因澄清努力而非消解努力，未练到足够量前不拿天赋开脱 |
+| 把平台期误判成「天生不行」 | 才做三周不见大变化就断言不适合 | 🛑 回步骤 1，先转 `habit-streak-plateau` 排除延迟回报与维持问题 |
+| 用基因或性格给人贴歧视标签 | 「某类人天生就做不好这件事」 | 🛑 **安全出口**：严禁任何人群优劣宿命推断，性格只是个体方向参考（R2） |
+| 探索沦为无限期拖延 | 半年换六个方向，从不深耕任何一项 | 🛑 引 R6 输赢准则强制收口：锁定当前最优项进入 80% 利用期 |
+| 过早收窄锁死所有新可能 | 刚试一次就彻底拒绝其他更优版本 | 🛑 引 R6 保留 10–20% 探索比例，持续微调适配度 |
+| 照搬别人方法越做越苦 | 硬套他人的运动/饮食/阅读模板 | 🛑 回步骤 2，换成顺着自己性格与兴趣的同目标版本（R4、R5） |
+| 借「换赛道 / 造赛场」逃避瓶颈 | 一遇困难就宣布赛场不对、立刻换题 | 🛑 先排查是否缺提示、摩擦高或需刻意练习，再谈换赛道 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 把"天赋"当停止努力的借口 | "我没这个基因，算了" | 🛑 回 R8：基因澄清努力，不消解努力；先把一件事练到够，再谈适配。 |
-| 把平台期误当"天生不行" | 才做一阵就断言不适合 | 🛑 回步骤1，先走 habit-streak-plateau 排除维持问题。 |
-| 用性格/基因给人贴标签 | "这类人就是做不好这件事" | 🛑 **安全出口**：性格只是方向性 nudge，不是判决书；一旦滑向歧视或定罪，转 B 节。 |
-| 探索变成无限拖延 | 一直在试，从不深耕 | 🛑 用 win/lose 准则收敛，转入利用（R6）。 |
-| 过早收窄 | 刚试一下就把别的可能全关掉 | 🛑 保留 10–20% 继续探索（R6）。 |
-| 把"换赛道"当逃避 | 一遇瓶颈就换方向 | 🛑 先分清是真不适配，还是缺提示/维护/坚持。 |
-| 沿用一个明显不适合自己的方法 | 照搬别人成功的做法，越做越苦 | 🛑 换成为适合自己性格的版本（步骤2）。 |
-| 把成功归因"运气/天赋"就放弃 | "反正比不过天生的人" | 🛑 回 R4/R8：顶层也训练有素；先把自己天赋域里的潜力用到接近极限。 |
+**如果 X 失败 → Y**：
+- 如果用户说不清过去哪些事让自己有心流或高回报 → 用具体回忆触发（「过去半年里，哪件事别人都在抱怨累你却觉得还行？」），先收集 2–3 个真实片段再做四问（R4）。
+- 如果经济或家庭压力等结构性约束限制了可选赛道 → 先承认现实限制，区分「谋生领域」与「个人成长/业余赛场」，在可控范围内做最适配版本，绝不归咎个人选错。
+- 如果用户只是还没跑通日常启动或频繁断链 → 不做天赋评估，先路由至 `habit-starter-design` 或 `habit-streak-plateau`。
+- 如果用户因「我没天赋」陷入重度自我否定、绝望或自伤念头 → 立即停止方向评估，温和陪伴并指向专业心理援助（中国大陆 12356；紧急 120 / 110）。
+- 如果引用的原书条目在 R1–R8 中未命中 → 回查 `sources/atomic-habits.txt` 第 18 章核验；未载明则明说，不编造出处。
 
-### 边界规则
+**边界规则**：
+1. **机会域而非宿命**：基因与性格只提示高概率方向，不做决定论判决（R2）。
+2. **先排除执行与维持问题**：未排除启动、摩擦与平台期前不归因天赋。
+3. **努力不可省略**：选对赛场与自造赛场都必须配合扎实练习（R8）。
+4. **零歧视红线**：严禁任何基于基因、智力或性格的人群优劣判断。
+5. **安全兜底**：涉就医、用药、自伤或心理危机时只做提醒与陪伴，不做诊断，指向专业心理与医疗援助（中国大陆 12356；紧急 120 / 110）。
 
-1. **基因决定的是机会域，不是命运**：不做"天生注定成功/失败"的宿命判断（R2）。
-2. **性格是方向，不是判决**：顺着性格建习惯，但不用它给人定型（B 节）。
-3. **先排除常见原因**：没启动、维持不住、环境不对都不是天赋问题。
-4. **探索要有节奏**：输就探索、赢就利用，长期 80/20（R6）。
-5. **造赛场不是逃避**：自定义赛场仍要下苦功（R8）。
-6. **不做歧视性推断**：任何基于"基因/天赋"的人群优劣判断都不做。
-
-### 用户自查清单
-
-- [ ] 我分清了这是**选错赛场**，还是**没启动/维持不住**
-- [ ] 我把目标换成了**顺着自己性格**的版本
-- [ ] 我的探索与利用有**明确节奏**（输则探、赢则用，大致 80/20）
-- [ ] 我用**四个问句**收窄出了候选方向
-- [ ] 我在优势域里**还没到自己的天花板**，所以不拿天赋当借口
-- [ ] 我没有用"基因/性格"给自己或他人下判决
-
-**勾选 5+ 项**：方向选得有理。**≤2 项**：多半把平台期误当天赋，或陷在无限探索里——回对应步骤。
-
-**安全兜底**：涉及就医、用药、自伤或心理危机时，只做提醒与陪伴，不做诊断。本 skill 不做任何基于基因、智力、性格的人群优劣判断；若用户因"我没天赋"陷入自我否定、绝望或有自伤念头，停止方向讨论，优先做情绪支持并指向专业心理服务。
+**自查清单**：
+- [ ] 我已排除「没启动 / 摩擦大 / 平台期」，确认问题在赛道或版本适配
+- [ ] 我已把目标习惯改写成顺着自己性格的版本（R4、R5）
+- [ ] 我已用赢用输探原则定好当前探索/利用比例（R6）
+- [ ] 我已完成原书四个问句并圈出机会域交集（R2）
+- [ ] 我没有拿「没天赋」逃避努力，也没有用基因/性格给任何人下宿命判决（R8）
 
 ## 📖 练习手册
 
-1. **四问自省**：把书里的四个问句各写一段具体回忆——"别人喊苦我没喊"的事、"忘了时间"的时刻、"回报高于平均"的地方、"天然容易且像真的自己"的场合，圈出交集。
-2. **技能叠加图**：列出你几样"都到前 25%"的本事，试着两两组合，写出一个别人很难同时具备的组合，据此设计一个自定义方向。
-3. **探索账本**：给自己定一个探索窗口（比如三个月），记录每个方向的投入与回报，窗口结束时用 win/lose 准则决定继续探索还是转入利用。
+1. **原书四问自省表**：用 [references/habit-talent-fit.md](references/habit-talent-fit.md) 为四个问句各写 2 个真实具体回忆，圈出重合最多的 1–2 个机会域。
+2. **前 25% 技能叠加图**：列出你已经做到中等偏上的 3 项技能，两两组合写 1 个别人很难同时具备的细分赛场（R7）。
+3. **90 天探索账本**：给自己定一个 3 个月的探索窗口，记录各候选方向的投入与回报，窗口到期按 R6 输赢准则决定收口利用还是继续探索。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
-1. **拿"我没天赋"当停止努力的理由** → 🛑 基因澄清努力，不消解努力（R8）。
-2. **把平台期误判成"天生不行"** → 🛑 先排除维持与启动问题。
-3. **用性格/基因给人贴标签、下判决** → 🛑 它是方向，不是宿命；不搞歧视（B 节）。
-4. **无限期探索、从不深耕** → 🛑 按 win/lose 收敛（R6）。
-5. **一遇瓶颈就换赛道** → 🛑 先分清是真不适配还是缺坚持。
-6. **用"造新赛场"逃避苦功** → 🛑 自定义赛场也要下功夫（R8）。
+1. **拿「我没这基因」当停止练习的借口** —— 基因只指明用力方向，不替代努力（R8）。
+2. **把前几周的潜能潜伏平台期误判成「天生不行」** —— 须先走 `habit-streak-plateau` 核对。
+3. **用性格测试或基因论给自己或他人贴歧视性宿命标签** —— 违背 R2 与安全底线。
+4. **无限期「探索」从不进入深耕利用期** —— 违背 R6，探索必须配合收口期限。
+5. **一遇刻意练习的正常瓶颈就宣布「选错赛道」** —— 分清真错配与正常苦功。
+6. **把「造新赛场」当成绕过基本功的捷径** —— 自定义赛场同样需要长期打磨（R8）。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-7. **经济压力等结构性约束限定了可选赛场** → 先承认现实约束，在能动范围内选最适配的版本；不把结构限制说成个人选错。
-8. **用户正处在失败低谷、比较心态很重** → 先处理情绪与自我否定，再谈方向；书里说与其纠结天赋上限，不如看自己有没有接近自身天花板。
-9. **"适配"与"必须做的事"冲突**（如为生计做一份极不适合的工作）→ 区分"谋生领域"与"自我实现领域"，可在后者里选适配的赛场，别用一套标准硬套所有场景。
+- **经济或照护等结构性约束限制赛道选择**：如为生计必须从事不太适配的工作；明确区分「谋生主业」与「自我实现副业/习惯域」，在后者里选高适配赛场，不拿一套标准苛责现实约束。
+- **用户处于连续受挫低谷、比较心态极重**：先稳住情绪与自我价值，把焦点从「我比不过天才」转回「我是否已把自身优势域用到接近上限」。
+- **四问结果指向两个截然不同的方向**：采用 R6 的 80/20 分配法——主押回报更清晰的 1 个方向，留 20% 时间低成本验证另一个，不强迫二选一撕裂。
+- **用户在接受职业规划或心理咨询**：以专业咨询师评估为主，本 skill 仅作日常习惯与优势盘点的辅助视角。
