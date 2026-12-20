@@ -1,6 +1,6 @@
 ---
 name: liuren-hub
-description: 当用户显式请求大六壬、需要总入口分流到各 liuren-* 子 skill 时使用；负责硬闸门、输入检查、路由与边界；不承诺结果、不替用户做决定。
+description: 当用户显式请求大六壬（含月将加时、四课三传、神煞、会纂各占类等）、需要总入口分流到各 liuren-* 子 skill 时使用；负责硬闸门、输入检查、路由与边界；不承诺结果、不替用户做决定。
 input_schema:
   required: [user_message]
   optional: [question, time_and_place, context]
@@ -143,6 +143,7 @@ output_schema:
 1. 用户没显式点名就自动输出本体系分析。
 2. 缺时间/地点/材料仍排盘或给确定结论。
 3. 把书中断语直接当现实判决，或编造原书没有的操作、出处与应期。
+4. 不得用单一神煞或单一赋文保证结果；不得缺盘硬断；不得跨章补造原句或应期。
 
 ## 灰色地带
 
