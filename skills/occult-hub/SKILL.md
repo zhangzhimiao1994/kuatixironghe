@@ -1,6 +1,6 @@
 ---
 name: occult-hub
-description: 当用户显式请求西方秘学、需要总入口分流到各 occult-* 子 skill 时使用；负责硬闸门、输入检查、路由与边界；不承诺结果、不替用户做决定。
+description: 当用户显式请求西方秘学（含 Picatrix、Agrippa、行星护符、魔法方阵等）、需要总入口分流到各 occult-* 子 skill 时使用；负责硬闸门、输入检查、路由与边界；不承诺结果、不替用户做决定。
 input_schema:
   required: [user_message]
   optional: [question, time_and_place, context]
@@ -169,6 +169,7 @@ output_schema:
 1. 用户没显式点名就自动输出本体系分析。
 2. 缺时间/地点/材料仍排盘或给确定结论。
 3. 把书中断语直接当现实判决，或编造原书没有的操作、出处与应期。
+4. 不得给现实护符制作/择时保证；不得把 Picatrix 与 Agrippa 两书的说法混成一句或跨书补造章号。
 
 ## 灰色地带
 
