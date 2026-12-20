@@ -95,7 +95,7 @@ output_schema:
 3. **定象征星**：问者取 Asc 星座主星（R4），所问之事取其对应宫头星座主星（R8），月亮为共象征星（R5）；若问者/所事另有与主星成相位的行星，按 R10 记为共同象征星（co-significator）。另可按 R9 查该宫宫头星座中尊贵最多的行星（Almuten）。
    🔴 **CHECKPOINT**：宫主、Almuten、共同象征星三者不混写；各自标明取法。
 
-4. **查尊贵与接纳**：分三层逐项列，避免一个长句漏项。
+4. **查尊贵与接纳**：分四层逐项列，避免一个长句漏项。
    - 本质：按 R6 五类（House/Exaltation/Triplicity/Term/Face）与 R27 强弱表；按 R11 查 Peregrine。
    - 接纳：按 R2/R3/R15 查接纳（含三分性/界例证）。
    - 其他状态：按 R16–R26 查 Peregrine、Void of course、Frustration、Combust/Under beams、Hayz、Cazimi、Oriental/Occidental、Besiegement、顺逆行/留。
@@ -103,7 +103,12 @@ output_schema:
 
 5. **收口**：盘题输出「象征星表 + 尊贵/接纳依据 + 缺项」；文本题输出「定义/取法 + R 条件 + 出处 + 缺依据」；将 perspective/insight/action 与条件对照/缺项依次回填；不把一本古籍的断语当现实结论。
 
-**走查样例（假设材料）**：上升白羊、第一宫主火星落摩羯、所事宫主金星落天秤；先列宫主/共同象征星/Almuten 各自取法，再按 R6/R27 列本质尊贵、按 R2/R3 查接纳、按 R7/R12–R14 列偶然尊贵缺口；明确偶然尊贵只给希望，不把单一相位或 OCR 缺值当分值。
+**完整输出样例（假设材料，仅示范）**：
+- perspective：这是象征星与尊贵盘题，R 只给各行星的尊贵/接纳与条件，不能由单一相位断成事。
+- insight：上升白羊、第一宫主火星落摩羯、所事宫主金星落天秤；先分别列宫主/共同象征星/Almuten 取法，再按 R6/R27 列本质尊贵、按 R2/R3 查接纳、按 R7/R12–R14 列偶然尊贵缺口；偶然尊贵只给希望，OCR 缺值不当分值。
+- action：请补两主星宫位、相位与度数；文本题只读 R6/R27/ R2/R3/R7。
+- condition_match：已核宫主身份、本质尊贵与接纳；missing_info：共同象征星/Almuten 取法与相位、偶然尊贵完整表头与 OCR 分值缺。
+（不混写宫主/Almuten/共同象征星。）
 
 ## B：边界与失败模式
 
