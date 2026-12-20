@@ -3,7 +3,7 @@ name: occult-agrippa-squares
 description: 当用户显式点名 Agrippa/阿格里帕/《Three Books of Occult Philosophy》/西方秘学，并问及魔法方阵、行星数字表、行星印章或方阵数字校验时使用；依《Three Books of Occult Philosophy》Book II, ch. XXII 的七行星表原文给读法、条件、数字核对与出处，只做历史文本解读，不承诺超自然效果，不替用户做现实决定。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, planet_or_matrix, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·魔法方阵与行星印章
 
-**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》，1651 年英文 OCR 本）｜证据等级：firsthand（原书原话，保留 OCR 形态）/ inference（推断，须标注）
+**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》，1651 年英文 OCR 本）｜证据等级：firsthand（原书原话，保留 OCR 形态）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-squares.md](references/occult-agrippa-squares.md)
 **本页范围**：Book II, ch. XXII「Of the tables of the Planets, their vertues, forms, and what Divine names, Intelligencies, and Spirits are set over them」。本页只解七行星数字表、表上所列 Divine names / Intelligence / Spirit 与由表数引出的 seals or Characters；不把其它体系的数阵、护符或现代趣味数学混入。
 
 ## 触发条件
@@ -106,36 +106,43 @@ output_schema:
 | 5 组织回答 | 核对结果、R 引文、边界 | perspective／insight／action／condition_match／missing_info |
 | 6 收口自检 | 草稿 | 引文编号、章题、OCR 标注、缺项、边界全过或返工 |
 
-1. **过闸门并分流**：先看是否显式点名 Agrippa／阿格里帕／Three Books／西方秘学，且问题落在七行星方阵、数字表、seals／Characters；没有 → 本 skill 整行不显示。
+1. **过闸门并分流**　输入：用户原话 → 输出：是否进入 + 题型分流（文本题/数字校验题/现实操作请求）。
+   - 先看是否显式点名 Agrippa／阿格里帕／Three Books／西方秘学，且问题落在七行星方阵、数字表、seals／Characters；没有 → 本 skill 整行不显示。
    🔴 **CHECKPOINT 1**：现代幻方题、数独、洛书、数秘、其它体系题一律停在门外。
    - 如果闸门失败 → 不激活本 skill，也不借「方阵」二字补答。
    - 如果只有泛词而对象不明 → 先问一句确认是否指 Agrippa 七行星表；仍不明则按未触发处理。
 
-2. **锁定对象与 R**：把「哪颗行星／全部／某表校验」映射到 R1–R12；只展开所问的对象，不把七表全部倾倒。
+2. **锁定对象与 R**　输入：行星名/用户矩阵/问题 → 输出：对应 R1–R12 编号 + 缺失字段（速查见 [references/occult-agrippa-squares.md](references/occult-agrippa-squares.md) §A–§B）。
+   - 把「哪颗行星／全部／某表校验」映射到 R1–R12；只展开所问的对象，不把七表全部倾倒。
    🔴 **CHECKPOINT 2**：用户只给表不给行星名时，不得倒推成唯一行星；只做逐项校验并标「行星归属需用户确认」。
    - 如果缺阶数、行列或对角线 → 列缺，不猜补。
    - 如果问题超出 R1–R12 → 明说本页未覆盖，回查原书或交给相关 skill，不编造章节。
 
-3. **数字与层级核对**：
+3. **数字与层级核对**　输入：R 中的阶/数/和/名/灵/印 + 用户矩阵 → 输出：五项校验表（填写入 [references/occult-agrippa-squares.md](references/occult-agrippa-squares.md) §C1）与 OCR 异常单列。
    - 表数：逐项核 `阶 × 阶`、`n^2` 个数、每行／列／直径和、总和。遇到 R7 的「four」矛盾，照实标 OCR 内部不一致。
    - 名与灵：只按 R5 述「Divine names + Intelligence to good + spirit to bad」，不扩展成善恶人格或现代灵媒分类。
    - 印：按 R5、R12 述「由同组表数引出」，不自造图形；OCR 图形不全时明说需页图。
-   🔴 **CHECKPOINT 3**：任何数字改写、补图、补灵名都要停手并为「缺依据」。
+   🔴 **CHECKPOINT 3**：任何数字改写、补图、补灵名都要停手并标为「缺依据」。
    - 如果 OCR 与算术不一致 → 原文照录并标「疑 OCR／排版」，给出一致性核对，不静默修正。
    - 如果用户要求画符或施作 → 只解释文本关系，并标「本页不作现实操作」。
 
-4. **隔离现实效果宣称**：用户问功效、幸运、治病、招财、择日时，把 R 中「They say... if...」一类语句放在「书里说法」栏，把「现实结论」留空或写「本页不给出现实效果判断」。
-   🔴 **CHECKPOINT 4**：不得用「一定／必然／科学证明／开光有效」等词；不替用户做医疗、法律、投资或人生决定。
+4. **隔离现实效果宣称**　输入：用户功效/吉凶/操作诉求 → 输出：「书里条件句」与「现实结论留空/边界」分栏。
+   - 用户问功效、幸运、治病、招财、择日时，把 R 中「They say... if...」一类语句放在「书里说法」栏，把「现实结论」留空或写「本页不给出现实效果判断」。
+   🛑 **CHECKPOINT 4**：不得用「一定／必然／科学证明／开光有效」等词；不替用户做医疗、法律、投资或人生决定。
    - 如果用户追问「到底灵不灵」→ 只回答文本主张与证据边界，不对超自然效果背书。
    - 如果出现医疗／危机内容 → 转「边界提示」：只作历史文本说明，现实照护交合格专业人士。
 
-5. **组织回答**：按 frontmatter 的 primary／secondary 输出五项。先给定位，再给所问 R 原文与中译，接着给数字／层级核对或校验结果，最后列 `missing_info`（章号残缺、OCR 疑点、资料缺项）。
+5. **组织回答**　输入：核对结果 + R 引文 + 边界 → 输出：perspective／insight／action／condition_match／missing_info。
+   - 按 frontmatter 的 primary／secondary 输出五项。先给定位，再给所问 R 原文与中译，接着给数字／层级核对或校验结果，最后列 `missing_info`（章号残缺、OCR 疑点、资料缺项）。
    🔴 **CHECKPOINT 5**：`condition_match` 只列已核的 R 编号与条件；未核的 R 不得写进去。
    - 如果回答里出现 R 编号但 R 节无此条 → 删去该指回或补核原句。
 
-6. **收口自检**：逐条对照 B 节失败表与自查清单，确认无编造、无 OCR 擅改、无现实保证后才收束。
+6. **收口自检**　输入：草稿 → 输出：通过自检的终稿（或回退返工）。
+   - 逐条对照 B 节失败表与自查清单，确认无编造、无 OCR 擅改、无现实保证后才收束。
    🔴 **CHECKPOINT 6**：三项必过——引文逐字可回书、Book II Chapter XXII 标注一致、现实效果未越界。
    - 如果任一失败 → 回到第 3 或第 4 步重写后再答。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **如果 X 失败 → Y（本页执行中的通用回退）**：
 - 如果 X = 闸门未过 失败 → Y = 整行不显示，不进入本 skill。
@@ -171,7 +178,7 @@ output_schema:
 
 **边界规则**：
 1. 只给文本条件、数字结构与历史读法；避免「一定／必然／注定」式表述，不作超自然效果保证。
-2. 不替用户做医疗、法律、投资、婚育或职业决定；涉及现实照护时只说明文本边界并建议合格专业人士。
+2. 不替用户做医疗、法律、投资、婚育或职业决定；涉及现实照护时只说明文本边界并交由合格专业人士处理。
 3. OCR 残句、缺章号、数字矛盾一律照实标注；原文未见的图形、名号与步骤不补造。
 
 **自查清单**：

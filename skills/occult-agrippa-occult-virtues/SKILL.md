@@ -3,7 +3,7 @@ name: occult-agrippa-occult-virtues
 description: 当用户显式点名「Agrippa／阿格里帕／Three Books of Occult Philosophy」并问及自然事物的隐藏力量、occult virtues／occult qualities（隐秘属性是什么、从哪来、如何传给草药石头动物与词句、为何强弱不一、为何失灵、人如何得知）时使用；按 Book I ch.10–16、34 逐条给英文原句与卷章，区分书里说法与现代事实，不承诺超验效果、不替用户做决定。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, target_object_or_chapter, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·自然事物的隐藏力量
 
-**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜关联：`skills/occult-agrippa-magic-foundations/SKILL.md`、`skills/occult-hub/SKILL.md`
+**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-occult-virtues.md](references/occult-agrippa-occult-virtues.md)｜关联：`skills/occult-agrippa-magic-foundations/SKILL.md`、`skills/occult-hub/SKILL.md`
 
 ## 触发条件
 
@@ -96,21 +96,21 @@ output_schema:
 | 4 分界与证据标注 | 条件表 | 「书里说法」与「现代事实」分栏；firsthand／inference 标记；版本注 |
 | 5 收口 | 以上 | perspective／insight／action + condition_match／missing_info；一条可核对动作 |
 
-1. **过闸门并复述问题**
+1. **过闸门并复述问题**　输入：用户原话 → 输出：进入/不进入 + 问题五类归属 + 一句中文复述。
    - 操作：判断用户是否显式点名 Agrippa／阿格里帕／原书／occult virtues 等；把问题归入五类之一；用一句中文复述（例如「你要核的是 ch.10 对 occult quality 的定义，不是要现实施法」）。
    - 🔴 **CHECKPOINT**：仅出现泛化词（魔法、占星、能量）→ 不激活本 skill，整行不显示。
    - 如果用户只要现实施法／疗效／剂量／择时开运 → 停在文本解读，把诉求与相关现实专业意见分开；不给现实操作步骤。
    - 如果问题是其他体系（八字、塔罗、现代占星） → 交对应技能；不用 Agrippa 的话术硬套。
    - 如果闸门判定失败 → 不激活本 skill，整行不显示；如果问题属其他体系 → 转对应技能，不用本 skill 硬套。
 
-2. **定位 Book／Chapter 并取原句**
+2. **定位 Book／Chapter 并取原句**　输入：问题类型 → 输出：Book I 章节 + 2–4 条对应 R 编号与原句/缺项（速查见 [references/occult-agrippa-occult-virtues.md](references/occult-agrippa-occult-virtues.md) §A–§B）。
    - 操作：用 A1 对照表落章；从本 skill 的 R 节取 2–4 条最贴近的句子；把英文原句放在前面，中文释义放后面并标「释义」。
    - 🔴 **CHECKPOINT**：每条英文引文必须能在 `sources/agrippa-three-books.txt` 规范化后找到；Book／chapter 与本 skill 的 R 节标注一致；OCR 拼写（`fome`、`celeftiall` 等）原样保留。
    - 如果某条引文找不到或与卷章对不上 → 不在回答中使用该条；回源文件按 Book／chapter 重新取句；缺章号就写「原书目录未给出，仅到 Book」。
    - 如果用户问的细节 R 节没有覆盖（如具体草药的属性表） → 写「本 skill 的 R 节未载」；不凭常识补条目。
    - 如果引文核对失败 → 弃用该条，回源文件按 Book／chapter 重取；缺章号就标「原书目录未给出」。
 
-3. **拆「源头—中介—条件—结果—失灵」条件表**
+3. **拆「源头—中介—条件—结果—失灵」条件表**　输入：已选 R 句 → 输出：带 R 编号的五环节条件表（对照 [references/occult-agrippa-occult-virtues.md](references/occult-agrippa-occult-virtues.md) §C1）。
    - 操作：把所引 R 句拆成表：
 
      | 环节 | 书里说法 | R |
@@ -126,19 +126,21 @@ output_schema:
    - 如果 R 句之间有表面冲突（如 R6 说只能靠神谕 vs R10 说靠经验／猜测） → 两条都保留，标「同一 Book I 内两种认识路径并存，不强行合并」；请用户选择要看哪一条语境。
    - 如果条件表的 R 支撑核对失败 → 删掉无 R 依据的现代因果词并改为「书里说法」；如果两条 R 句互相冲突 → 并列呈现，不强行合并。
 
-4. **分界：书里说法 vs 现代事实**
+4. **分界：书里说法 vs 现代事实**　输入：条件表 + 用户现实诉求 → 输出：「书里说法（firsthand）」与「现代核验（inference）」分栏 + 版本注。
    - 操作：把输出写成两栏／两段：`书里说法（firsthand）` 只放 R 句与贴近原意的释义；`现代核验（inference）` 只放可检验的问题（例如「同种植物个体效力差异在现代药理学中属于哪类研究问题」），并明说「本 skill 不作验证」。
-   - 🔴 **CHECKPOINT**：不把 occult virtues 写成已证实的自然规律；不承诺疗效、开运、护符效果；不替用户做医疗／投资／婚育／职业决定。
-   - 如果用户拿「书里说」来支持现实医疗／投资决定 → 只保留文本说明；建议把具体现实问题交给合格专业人士与可检验证据；给一条核对动作（回读 R2／R3 并写一句「这只是文本条件」）。
+   - 🛑 **CHECKPOINT**：不把 occult virtues 写成已证实的自然规律；不承诺疗效、开运、护符效果；不替用户做医疗／投资／婚育／职业决定。
+   - 如果用户拿「书里说」来支持现实医疗／投资决定 → 只保留文本说明，将具体现实问题交由合格专业人士与可检验证据处理；给一条核对动作（回读 R2／R3 并写一句「这只是文本条件」）。
    - 如果用户要求「你写个能用的配方／咒语」 → 停留在文本条件与出处；把可执行内容落成「读原句—核条件—列缺项」三步，不给现实配方或操作步骤。
    - 如果「书里说法／现代事实」分界检查失败 → 分栏并只保留文本条件；如果用户把文本当作现实医疗／法律／投资依据 → 交合格专业人士与可检验证据。
 
-5. **收口成答**
+5. **收口成答**　输入：条件表 + 分栏结果 → 输出：perspective／insight／action + condition_match／missing_info 与可打勾核对动作。
    - 输出固定四块：`perspective`（这是什么题、边界）／`insight`（R 编号与原句要点）／`action`（一条可核对动作：读哪章哪条 R、核对什么词）／`condition_match`＋`missing_info`（哪些条件满足、哪些缺）。
    - 🔴 **CHECKPOINT**：`action` 必须是可勾的文本核对动作，不用「去做仪式／佩戴／服用」；`missing_info` 只列真正影响读法的缺项（如用户要某具体物而 R 未载）。
    - 如果用户只给时间地点、没有给问题 → `missing_info` 写「问题未给（要核对 Book／Chapter／R？）」；不索要出生盘。
    - 如果是纯术语题 → 直接引定义句 + 出处 + 版本注即可，不硬塞条件表。
    - 如果收口核对失败 → 回退到第 2 步补引或删去无 R 编号的句子；如果用户继续追问操作步骤 → 只给文本核对 action。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **输出样例（假设问：Agrippa 的 occult virtues 是什么？）**：
 - perspective：定义题，范围限 Book I ch.10–15 的文本读法，不当作现代科学或超自然效果承诺。

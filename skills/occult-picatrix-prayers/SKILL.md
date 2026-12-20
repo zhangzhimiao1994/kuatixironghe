@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·祈祷、熏香与灵名
 
-**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）
+**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）｜全表速查与工作纸：[references/occult-picatrix-prayers.md](references/occult-picatrix-prayers.md)
 
 **本册范围**：Book I, ch. 5（造像时的 spoken word 与 intention）；Book III, ch. 6（Perfect Nature / 灵名）；Book III 的行星 invocations 与 incense 段落（源文本这两段未显示章标题，引用只标 Book III）；Book IV, ch. 2（向 Moon 的祷词样例）。
 
@@ -104,7 +104,7 @@ output_schema:
    🔴 **CHECKPOINT·闸门**：仅有「祈祷、许愿、点香、净化、神秘学」等泛词 → 不进入，整行不显示；若用户没点名 Picatrix 却问「阿格里帕 divine names」→ 归阿格里帕册，不占本册。
    如果闸门未过 → 不输出本 skill 分析，按用户实际点名体系转交。
 
-2. **定位段落并取 R（输入：问题＋材料 → 输出：段落＋R 组＋缺项）**：把问题归入：① 念诵/意图地位（R1–R4）；② 灵名/Perfect Nature/Divine Names（R5–R8）；③ 姿态与熏香（R9–R11）；④ 祷词样例与结构（R12）；⑤ 混合/边界（转册）。先写清段落与行星：如 R9–R11 属 Book III 的行星呼请/熏香段，R12 属 Book IV, ch. 2 的 Moon 段。
+2. **定位段落并取 R（输入：问题＋材料 → 输出：段落＋R 组＋缺项）**：把问题归入：① 念诵/意图地位（R1–R4）；② 灵名/Perfect Nature/Divine Names（R5–R8）；③ 姿态与熏香（R9–R11）；④ 祷词样例与结构（R12）；⑤ 混合/边界（转册），详见 [references/occult-picatrix-prayers.md](references/occult-picatrix-prayers.md) §A–§B。先写清段落与行星：如 R9–R11 属 Book III 的行星呼请/熏香段，R12 属 Book IV, ch. 2 的 Moon 段。
    🔴 **CHECKPOINT·取句**：所问要点在对应 R 组没有原句时，回 `sources/picatrix.txt` 查 `prayer`、`incense`、`spiritualit`、`Perfect Nature`、`invoke`；仍无 → 写「所问段落无对应原句」，不拿邻段祷词替代。
    如果问题实际是行星护符总览/行星石头/月亮宿 → 转对应 `occult-picatrix-*` 册。
 
@@ -117,17 +117,9 @@ output_schema:
    如果用户给了具体时间地点并要核对应时条件 → 只按相关 R 列「文本条件」，缺项写缺，不代替现实择时。
 
 5. **生成结构化输出（输入：前四步 → 输出：output_schema 五项）**：`perspective` 写段落/问题类型；`insight` 用 R 引文＋解释（区分书内声称与事实）；`action` 给 2–3 个文本核对动作；`condition_match` 写哪条 R 支持哪点；`missing_info` 写无章标题、异文、缺段落、现实效果不保证。
-   🔴 **CHECKPOINT·交付**：自检：① 明确是 Book I/III/IV 哪段，是否误把一段规则套到所有行星；② 灵名/香方是否按源文拼写；③ 是否把书内「会实现」写成现实承诺；④ 是否编造章号/祷词/发音；⑤ 是否把其他体系混入。任一项失败 → 回对应步骤修正后再输出。
+   🛑 **CHECKPOINT·交付**：自检：① 明确是 Book I/III/IV 哪段，是否误把一段规则套到所有行星；② 灵名/香方是否按源文拼写；③ 是否把书内「会实现」写成现实承诺；④ 是否编造章号/祷词/发音；⑤ 是否把其他体系混入。任一项失败 → 回对应步骤修正后再输出。
 
-**如果 X 失败 → Y（速查）**：
-- 如果用户只给泛化词（祈祷/许愿/熏香）→ 不进入；按用户实际点名体系答复，不写「本轮不激活」。
-- 如果对应段落找不到 R 原句 → 回 `sources/picatrix.txt` 检索关键词；仍无则写「所问段落无对应原句」。
-- 如果引文/灵名转写与源文不一致 → 缩到可核子串或按源文照录；不编「正确拼写/发音」。
-- 如果章标题在源文中缺失 → 只标 `Book III` 并注「该段无章标题」，不补造 ch. 5/7/9。
-- 如果用户要求写有效祷词/现实施术/祈愿保证 → 停在文本层；不生成新仪式文本、不承诺结果。
-- 如果问题落到阿格里帕或其他体系 → 明确转交对应 skill，只保留 Picatrix 的可见段落。
-- 如果用户把不同行星的祈祷混成一套 → 按段落/行星拆开，各引各的 R，不合并香方、姿态或名号。
-- 如果用户索要具体年份/应期或确定结论而资料不全 → 列【缺项：所缺时间地点/原句/段落】，写「原文未给应期」；不猜补年份、不承诺结果。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **完整输出样例（假设问题：《Picatrix》里念诵在造护符时到底是不是必需？）**：
 - perspective：这是 Book I, ch. 5 的「spoken word 在造像术中的地位」问题，不是泛问所有祈祷是否灵验。
@@ -150,6 +142,13 @@ output_schema:
 | 章标题缺失却编章号 | 给 Book III 编出 ch. 5/7/9 或把 R9–R11 标错章 | 只标 Book III +「该段无章标题」；不补造 |
 | 把书内「请求会实现」当现实承诺 | 在结论里写「按此做，你的请求就会实现」 | 改成「源文如此声称」；补现实效果不可核的边界 |
 | 把不同行星的祷词/香方合并 | 把 Saturn 香方、Jupiter 祷词、Moon 名号混成一个万能仪式 | 按段落/行星逐条拆开，各标 R 号与来源；不合并 |
+
+**如果 X 失败 → Y**：
+- 如果闸门未过（只有祈祷/许愿/熏香等泛化词）→ 不进入、整行不显示本 skill，按用户实际点名体系答复。
+- 如果对应段落找不到 R 原句或引文/灵名转写与源文不一致 → 回 `sources/picatrix.txt` 检索并照录原拼写，不编「正确拼写/发音」，仍无则写「所问段落无对应原句」。
+- 如果 Book III 章标题在源文中缺失 → 只标 `Book III` 并注「该段无章标题」，不补造 ch. 5/7/9。
+- 如果用户要求写有效祷词、现实施术、配香疗愈或祈愿保证 → 停在文本层，不生成新仪式文本或用法用量，涉医疗转专业渠道。
+- 如果问题落到阿格里帕或其他体系 → 明确转交对应 `occult-agrippa-*` 或别体系，不把不同行星或两书混成一套。
 
 **边界规则**：
 1. 只给原书条件与文本解释，不写「一定/必然/有效/灵验」，不承诺现实结果。

@@ -3,7 +3,7 @@ name: occult-agrippa-numbers
 description: 当用户显式请求阿格里帕（Agrippa）西方秘学，并问及「数、比例、和谐」——数为万物之根、形式数与口说数之分、行星方阵（magic squares）的阶数与和数、Diapason/Diapente/Diatessaron 等音程、人体与宇宙的数比——时使用；依据《Three Books of Occult Philosophy》Book II 的原文，给出处、条件、算例与边界，把书里的效果声称标为书内说法。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, number_or_square, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·数、比例与和谐
 
-**来源**：`sources/agrippa-three-books.txt`（Henry Cornelius Agrippa《Three Books of Occult Philosophy》1651 年英译 OCR）｜证据等级：firsthand（R 节原句）/ inference（凡推断均标「推断」）
+**来源**：`sources/agrippa-three-books.txt`（Henry Cornelius Agrippa《Three Books of Occult Philosophy》1651 年英译 OCR）｜证据等级：firsthand（R 节原句）/ inference（凡推断均标「推断」）｜速查表与工作纸：[references/occult-agrippa-numbers.md](references/occult-agrippa-numbers.md)
 
 ## 触发条件
 
@@ -100,29 +100,37 @@ output_schema:
 | 5 计算或解释 | 条件表 + 用户数字/句子 | 算式或中译解释；条件化表述 |
 | 6 收口 | 以上全部 | perspective / insight / action + condition_match / missing_info |
 
-1. **过闸门**：确认用户显式点名阿格里帕/Agrippa/Three Books of Occult Philosophy/西方秘学，或直接问本主题词；确认问的是数、比例、和谐、方阵或数比。
+1. **过闸门**　输入：用户原话 → 输出：是否进入 + 命中的显式词。
+   - 确认用户显式点名阿格里帕/Agrippa/Three Books of Occult Philosophy/西方秘学，或直接问本主题词；确认问的是数、比例、和谐、方阵或数比。
    🔴 **CHECKPOINT**：只有「数字、能量、频率、平衡、和谐、魔法、神秘学」这类泛化词吗？是 → 本 skill 整行不显示。
    **如果泛化词单独出现 → 不激活，不输出任何「按阿格里帕」的答复。**
 
-2. **分题型与范围**：把问题归入五类之一；若含择时、命盘、符印、神名、灵体，拆出本 skill 的部分，其余只标章号范围与缺项。
+2. **分题型与范围**　输入：用户问题 → 输出：题型归类（定义/术语/和声/方阵/择时）+ 所需章节范围。
+   - 把问题归入五类之一；若含择时、命盘、符印、神名、灵体，拆出本 skill 的部分，其余只标章号范围与缺项。
    🔴 **CHECKPOINT**：这是纯文本题吗？纯文本题只给问题与文本范围，不索要出生时间、地点或盘面。
    **如果用户要求「直接给一个确定结论和年份」→ 先列缺（时间、地点、盘面/文本依据），明说本 skill 的原文条件不足以定年份，不给猜测值。**
 
-3. **取原文**：从 R 节选 1–4 条最贴近的原句；逐条抄 R 编号与卷章，不现场改写英文，不补引文。R 节没有的句子（如某行星专章、方阵构造细节）只给「Book II, chap. X」的章号线索与查法。
+3. **取原文**　输入：题型归类 → 输出：1–4 条 R1–R12 编号 + Book/chapter（速查见 [references/occult-agrippa-numbers.md](references/occult-agrippa-numbers.md) §A1–§B）。
+   - 从 R 节选 1–4 条最贴近的原句；逐条抄 R 编号与卷章，不现场改写英文，不补引文。R 节没有的句子（如某行星专章、方阵构造细节）只给「Book II, chap. X」的章号线索与查法。
    🔴 **CHECKPOINT**：引文是否是 R 节的逐字内容（含 OCR 的 f、断词与符号）？章号是否与 R 条尾一致？
    **如果找不到对应 R → 明说「本 skill 的 R 节未收该句」，只给章号范围与还缺什么，不造英文句、不造章号。**
 
-4. **拆条件**：每条 R 写成四栏：①书中断言（用「书中说」起句）；②前提/条件（R9 的 if、R7 的 formal 限定、R8 的 follows opportunely 条件）；③书中未说（例如没有给出现代实验、剂量、诊断）；④现代事实状态（未证/历史陈述）。把 R6 的「as well to good asto bad」写成「对善对恶两类效果都声称有效」，不作道德二元读法。
+4. **拆条件**　输入：已选 R 原文 → 输出：四栏条件拆解表（填写入 [references/occult-agrippa-numbers.md](references/occult-agrippa-numbers.md) §C1）。
+   - 每条 R 写成四栏：①书中断言（用「书中说」起句）；②前提/条件（R9 的 if、R7 的 formal 限定、R8 的 follows opportunely 条件）；③书中未说（例如没有给出现代实验、剂量、诊断）；④现代事实状态（未证/历史陈述）。把 R6 的「as well to good asto bad」写成「对善对恶两类效果都声称有效」，不作道德二元读法。
    🔴 **CHECKPOINT**：有没有把「书中声称」写成「事实是」？有没有把 formal number 与口说数字混用？
    **如果用户要求证明超自然效力 → 把回答限定为「可核对部分（原文+章号+算术）」与「书内声称（未证）」两栏，并给出书中自设的条件，不签效果保证。**
 
-5. **计算或解释**：方阵题用公式 n(n²+1)/2 与 n²(n²+1)/2 逐步算，并列出书中数值；单个数字（1–12）题先定位 Book II ch 4–14 的专章（Seven=ch 10、Eight=ch 11、Nine=ch 12、Ten=ch 13、Eleven/Twelve=ch 14），只转述该章实际内容，不凭印象补象征。和声题先复述 R9 的条件，再给 ch 26 的行星—音程对应。
-   🔴 **CHECKPOINT**：数值是否真的算出并复核？是否标了「算术可核」与「效力声称」的差别？
-   **如果是医疗/健康问题 → 只转述 R6、R12 的书中说法并标历史语域，具体诊断、用药与治疗交回合格专业人士；文本本身不构成医疗建议。**
+5. **计算或解释**　输入：条件表 + 用户数字/句子 → 输出：方阵算式（对照 [references/occult-agrippa-numbers.md](references/occult-agrippa-numbers.md) §A2）或中译条件化解释。
+   - 方阵题用公式 n(n²+1)/2 与 n²(n²+1)/2 逐步算，并列出书中数值；单个数字（1–12）题先定位 Book II ch 4–14 的专章（Seven=ch 10、Eight=ch 11、Nine=ch 12、Ten=ch 13、Eleven/Twelve=ch 14），只转述该章实际内容，不凭印象补象征。和声题先复述 R9 的条件，再给 ch 26 的行星—音程对应。
+   🛑 **CHECKPOINT**：数值是否真的算出并复核？是否标了「算术可核」与「效力声称」的差别？
+   **如果是医疗/健康问题 → 只转述 R6、R12 的书中说法并标历史语域，具体诊断、用药与治疗交回合格专业人士；文本本身不构成医疗处方。**
 
-6. **收口**：按 output_schema 输出——**perspective** 一句说明是文本题/计算题与所用卷章；**insight** 2–4 条，每条带（R编号，Book/chapter）；**action** 1–3 个可核对动作（回查原文、算方阵、列缺项）；**condition_match** 写哪条条件对上；**missing_info** 写缺什么。最后过自查清单。
+6. **收口**　输入：条件表 + 计算/解释结果 → 输出：perspective / insight / action + condition_match / missing_info。
+   - 按 output_schema 输出——**perspective** 一句说明是文本题/计算题与所用卷章；**insight** 2–4 条，每条带（R编号，Book/chapter）；**action** 1–3 个可核对动作（回查原文、算方阵、列缺项）；**condition_match** 写哪条条件对上；**missing_info** 写缺什么。最后过自查清单。
    🔴 **CHECKPOINT**：是否只用了 R 节 12 条与标注的章号？是否给了具体年份/终身断语/效果保证？是否把 OCR 当校勘本？
    **如果收口时出现效果保证、具体应期或终身断语 → 整段删去，改成「按书中条件，…；现实效果未证；缺项为…」。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 

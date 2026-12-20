@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·黄道面与度数图像
 
-**范围**：`sources/picatrix.txt` 的 Book I Chapter 3；Book II Chapters 2、11、12；Book III Chapter 3 的 Columns 回指。重点分清三件事：黄道十二面（face/decan，10 度）、黄道度数图像（image of the degrees）、印度学派的十度面体系。
+**范围**：`sources/picatrix.txt` 的 Book I Chapter 3；Book II Chapters 2、11、12；Book III Chapter 3 的 Columns 回指。重点分清三件事：黄道十二面（face/decan，10 度）、黄道度数图像（image of the degrees）、印度学派的十度面体系。｜全表速查与工作纸：[references/occult-picatrix-zodiac-faces.md](references/occult-picatrix-zodiac-faces.md)
 **版本**：Picatrix 用 Source Library AI 英译 v1.0.0（未经人工审校）；R 引文均按该文本逐字回核，卷章按源文标题标注。
 
 ## 触发条件
@@ -98,37 +98,32 @@ output_schema:
 | 4 两表对照与分层 | R、单面描述、Chapter 11/12 属星 | 「问题｜Chapter 11｜Chapter 12｜是否一致｜依据」表 |
 | 5 收口与自查 | 对照表与文本限定 | perspective / insight / action / condition_match / missing_info |
 
-1. **过闸门与分流**：
+1. **过闸门与分流**　输入：用户原话、显式词 → 输出：进入/不进入 + 问题类型（定义题/单面题/印度学派题/度数图像题/版本题/现实边界题）。
    - 有显式词 → 进入；只有泛词 → 不显示本 skill 的维度行。
    - 定义/文本核对题 → 直接按单位与章节定位；要现实护符、起盘或性格/运势判断 → 只答文本分类与条件，不给操作或预测。
-   - 如果「闸门判定」失败（只有泛化词或明确是别体系）→ 不激活，整行不显示本 skill。
    - 🔴 **CHECKPOINT**：用户原话含至少一个显式词；没有就停止，不用“像在问星座”补激活。
 
-2. **定单位与章节**：
+2. **定单位与章节**　输入：问题中的 sign/face/degree、章号或单面名 → 输出：单位（30/10/1 度）+ 采用章节 + 歧义/冲突提示（详见 [references/occult-picatrix-zodiac-faces.md](references/occult-picatrix-zodiac-faces.md) §A–§B）。
    - 先判单位：sign（星座，30 度）／face（10 度）／degree（1 度）／natural degrees（自然等级，不在本 skill 主体内）。
    - 再判章节：单面形象/性质与 Chapter 11 的属星问 Chapter 11；印度 decan 表与用途问 Chapter 12；360 度与 degree images 争议问 Book I, Chapter 3；Columns 回指问 Book III, Chapter 3。
    - 单面题若没有指定章号，默认两章都核：先 Chapter 11 描述与属星，再 Chapter 12 印度表；两章不同则并列。
-   - 如果「单位/章节定位」失败（问题混了 sign、face、degree）→ 拆成两行分别定位；仍不明则列出两种最接近读法与各自章号，不强行合并。
    - 🔴 **CHECKPOINT**：face = 10 度、每宫三面；degree = 1 度；sign 与 degree、face 未混写；单面题已确认两章是否都给表。
 
-3. **取 R 与单面摘述**：
+3. **取 R 与单面摘述**　输入：A1 表、`sources/picatrix.txt` → 输出：1–3 条 R + Book/Chapter + 单面中文摘述（标章）。
    - 通则句只从 12 条 R 取，逐字并标 Book/Chapter；R2 保留 “Another group says” 的转述身份。
    - 单面描述不在 R 内：回源读 Book II, Chapter 11 原段，用中文摘述并标“中文摘述（Book II, Chapter 11；非 R 引文）”；若需英文直引，逐字核对原段并标 Book II, Chapter 11 原句，不给它套 R 编号。
-   - 如果「原句回核」失败（12 条 R 中没有该问的句子）→ 明说“本 skill 的 R 未覆盖”，给应回查的 Book/Chapter；不补造引文、面义、章号或页码。
    - 🔴 **CHECKPOINT**：R 逐字与 `sources/picatrix.txt` 相符；单面摘述未冒充 R 引文；R2 的转述身份已标。
 
-4. **两表对照与分层**：
-   - 涉及属星：建表 `问题/面｜Book II, Chapter 11｜Book II, Chapter 12｜是否一致｜依据`；一致的写“两章相合”，不一致的写“并陈，不裁断”。
-   - 示例检查：Aries 第一面 Mars/Mars 相合；第二面 Venus/Sun 不一致；第三面 Venus/Jupiter 不一致（均见 Book II, Chapters 11–12 对应段）。回答时只列用户所问的面。
-   - 若问题涉及度数图像：分“R1 的 360 度陈述”“R2 的 Another group 转述”“Chapter 11–12 的 10 度面”三行；不把三者拼成一条 360 图录。
-   - 如果「两表对照」失败（把 Chapter 11 与 Chapter 12 的属星合并，或只给一表而不提另一表）→ 拆回两列重列，标明二者不同；不替原书调停。
-   - 如果「外推限度」失败（用面像/属星断言现实性格、命运、职业或效果）→ 撤回该判断，改写为“原书某章的面像描述/属星表”；不落个人结论。
+4. **两表对照与分层**　输入：R、单面描述、Chapter 11/12 属星 → 输出：「问题/面｜Chapter 11｜Chapter 12｜是否一致｜依据」表。
+   - 涉及属星：一致的写“两章相合”，不一致的写“并陈，不裁断”（如 Aries 第一面 Mars/Mars 相合；第二面 Venus/Sun 不一致；第三面 Venus/Jupiter 不一致）。回答时只列用户所问的面。
+   - 涉及度数图像：分“R1 的 360 度陈述”“R2 的 Another group 转述”“Chapter 11–12 的 10 度面”三行；不把三者拼成一条 360 图录。
    - 🔴 **CHECKPOINT**：同一面在两章不一致时两说俱在；单面描述与属星表分栏；没有把 Chapter 12 的用途改写成操作步骤。
 
-5. **收口与自查**：
+5. **收口与自查**　输入：对照表与文本限定 → 输出：perspective / insight / action / condition_match / missing_info。
    - 按 `output_schema` 五栏作答；insight 用“定义/单位 → 图像类别 → 章节表（如涉及单面）→ 限度”的顺序，只展开所问。
-   - 如果「收口检查」失败（出现现实护符步骤、性格断语、运势承诺或未核度数全表）→ 退回文本模式，改为原文定位、两表对照与版本边界。
-   - 🔴 **CHECKPOINT**：无操作步骤；无现实性格/命运判断；无编造面义或 360 全表；与 Agrippa 比较时另标来源。
+   - 🛑 **CHECKPOINT**：无现实护符操作步骤；无现实性格/命运/职业判断；无编造面义或 360 全表；与 Agrippa 比较时另标来源。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **完整输出样例（假设问题：Picatrix 的黄道面与度数图像核心条件是什么、依据在哪？）**：
 - `perspective`：这是定义与文本分层题；先分 face/decan（10 度）与 degree image（1 度）、再分 Book II, Chapters 11 与 12 两套表，不合成一套。
@@ -151,12 +146,33 @@ output_schema:
 | 把 Chapter 12 的用途改写成现实操作 | 把面用途或 R12 回指写成护符制作、择时、改运步骤或效果保证 | 回文本模式：只讲面属星/用途作为原书内容与 R12 的回指关系；不给制作或效果承诺 |
 | 编造章节/面义 | 写未核章号，或给某面编造原文未述的形象、度数或属星 | 只用已核 Book/Chapter 与源文；单面描述只作标注章节的中文摘述；缺口明说 |
 
+**如果 X 失败 → Y**：
+- 如果闸门判定失败（只有星座/占星等泛化词或明确是别体系）→ 不激活，整行不显示本 skill。
+- 如果单位/章节定位失败（混了 sign 30 度、face 10 度、degree 1 度）→ 拆行分别定位并标章号，不强行合并。
+- 如果两表对照失败（漏列 Chapter 11 或 Chapter 12 任一属星表）→ 拆回两列并陈，不替原书裁断谁更对。
+- 如果原句回核失败或索要完整 360 度图录 → 明说「本 skill 的 R 未覆盖 / 原文此二章仅列 10 度面」，给应回查的 Book/Chapter，不补造。
+- 如果用户要求性格/职业判断或护符制作步骤 → 退回文本分类与回指说明，不做现实人格标签或操作承诺。
+
+**边界规则**：
+1. 只给原书单位定义、面像摘述与两表对照，不写「一定/必然/注定」，不把面像描述落到现实人群。
+2. 不替用户做医疗、法律、投资、婚育或职业决定；不把 Chapter 12 的用途改写成现实护符操作步骤。
+3. 章节与引文只取源文本已核处，AI 英译 v1.0.0 歧义照实说明，不补造 360 度图录。
+
+**自查清单**：
+- [ ] 是否过硬闸门，且已分清 sign（30 度）、face（10 度）、degree（1 度）？
+- [ ] 单面属星是否同时核对了 Book II Chapter 11 与 Chapter 12 并陈差异？
+- [ ] 单面摘述是否标为中文摘述（非 R 引文），R2 是否保留了 “Another group says”？
+- [ ] 是否未把古代相术语汇贴给现实个人或群体？
+- [ ] 是否无护符制作步骤、无职业/命运断语、无编造 360 全表？
+
+**安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做历史文本说明与边界提醒，不做诊断或代替专业意见。
+
 ## 📖 练习手册
 
 1. 用 R1 与 R7 写一段不超过 80 字的单位说明，依次写清 sign／face／degree 的度数关系并各标卷章；注明哪一句是 R 原文、哪一句是由三等分推得。
 2. 回答“白羊第二面属哪颗星”：列出 Book II, Chapter 11 与 Chapter 12 各自的属星与依据，并写一句“两表并陈，不合并”的处理规则。再用白羊第三面做同样练习。
 3. 从 Book II, Chapter 11 任选一个面的形象描述，做 3–4 句中文摘述，标“中文摘述（Book II, Chapter 11；非 R 引文）”；检查你是否误把 Chapter 11 的属星当作 Chapter 12 的唯一答案。
-4. 用户要“完整 360 度图像表”。写一段答复：R1/R2 支持什么、Book II, Chapters 11–12 实际给的是哪一层、缺口如何标、建议回查哪卷哪章；不补造表项。
+4. 用户要“完整 360 度图像表”。写一段答复：R1/R2 支持什么、Book II, Chapters 11–12 实际给的是哪一层、缺口如何标、应回查哪卷哪章；不补造表项。
 5. 把 R12 放回 Book III, Chapter 3 的段落，说明它回指的“Columns”与第二卷哪一层内容相接；本 skill 是否应据此给出 Book III 的墨方步骤？写出理由。
 
 ## 🚫 反例黑名单（不要做的事）

@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·音乐、天象与行星力量
 
-**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜关联：`skills/occult-agrippa-numbers/SKILL.md`、`skills/occult-agrippa-images/SKILL.md`、`skills/occult-hub/SKILL.md`
+**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-music-astrology.md](references/occult-agrippa-music-astrology.md)｜关联：`skills/occult-agrippa-numbers/SKILL.md`、`skills/occult-agrippa-images/SKILL.md`、`skills/occult-hub/SKILL.md`
 
 ## 触发条件
 
@@ -100,7 +100,7 @@ output_schema:
 | 4 分界与去操作化 | 表 | 书里说法 vs 现代声学／天文学；不把音乐／择时转成治疗、改运、排盘指令 |
 | 5 收口 | 以上 | perspective／insight／action + condition_match／missing_info；一条文本核对动作 |
 
-1. **过闸门并判题型**
+1. **过闸门并判题型**　输入：用户原话 → 输出：进入/不进入 + 题型五类归属 + 一句中文复述。
    - 操作：确认显式点名 Agrippa／原书；归入五类；一句复述（例如「你要核的是 ch.25 的条件句与 ch.24 的音乐之力，不是让我给你选时辰」）。
    - 🔴 **CHECKPOINT**：仅出现泛化词 → 不激活本 skill，整行不显示；闸门没过时不显示。
    - 如果用户要个人择时／排盘／「今晚几点做什么」 → 只给文本原则与 R 句；具体排盘与择时交相应星盘工具／技能；不承诺结果。
@@ -108,14 +108,14 @@ output_schema:
    - 如果问题是其他体系 → 转对应技能。
    - 如果闸门判定失败 → 不激活本 skill，整行不显示；如果问题属其他体系 → 转对应技能。
 
-2. **定位卷章并取原句**
+2. **定位卷章并取原句**　输入：题型归属 → 输出：Book II 卷章 + 2–4 条对应 R 编号与原句（速查见 [references/occult-agrippa-music-astrology.md](references/occult-agrippa-music-astrology.md) §A–§B）。
    - 操作：用 A1 表落章；取 2–4 条 R 句；英文原句在前，中文释义在后并标「释义」。
    - 🔴 **CHECKPOINT**：每条引文都能在 `sources/agrippa-three-books.txt` 规范化后找到；Book／chapter 与 R 节一致；R4 含「if」前提整句；R7 只归 Jupiter；OCR 原拼写保留。
    - 如果引文找不到或卷章对不上 → 不在回答中使用该条；回源文件重取；缺章号就写「原书目录未给出」。
    - 如果用户问的行星音调／比例细节 R 节未收 → 写「本 skill 的 R 节未收此句」；回 ch.26 另取原句并核；不凭记忆补表。
    - 如果引文核对失败 → 弃用该条，回源按 Book／chapter 重取；如果 R4 被拆开引用 → 回退补成含 if 的整句。
 
-3. **列「主张—前提—条件—依据」表**
+3. **列「主张—前提—条件—依据」表**　输入：已选 R 句 → 输出：带 R 编号的主张/前提/条件/结果对照表（填写入 [references/occult-agrippa-music-astrology.md](references/occult-agrippa-music-astrology.md) §C1）。
    - 操作：把所引 R 句拆成表，参考：
 
      | 主张 | 前提 | 必要条件 | 书里声称的结果 | R |
@@ -139,19 +139,21 @@ output_schema:
    - 如果用户问「音乐能治什么病」 → 只述 R2 的文本声称并标「书里说」；不列适应证、剂量、疗程；健康问题交合格医疗专业人士。
    - 如果条件表核对失败 → 回退补全 R4 的 if 前提；如果出现 R 节未收的行星表 → 删除并写「R 节未载」。
 
-4. **分界与去操作化**
+4. **分界与去操作化**　输入：条件对照表 + 用户现实诉求 → 输出：「书里说法（firsthand）」与「现代读者注（inference）」分栏结果。
    - 操作：两栏：`书里说法（firsthand）` 只放 R 句与贴近原意的释义；`现代读者注（inference）` 说明现代声学／天文学不使用这套「天体影响」与 planetary hours，相关主张需要独立证据。
-   - 🔴 **CHECKPOINT**：不把 R10–R11 变成个人择时指令；不把 R12 变成制作护符／图像的步骤；不替用户做医疗、法律、投资、婚育或职业决定。
+   - 🛑 **CHECKPOINT**：不把 R10–R11 变成个人择时指令；不把 R12 变成制作护符／图像的步骤；不替用户做医疗、法律、投资、婚育或职业决定。
    - 如果用户问「这些在现代还成立吗」 → 把书里主张与现代表述并排；现代栏另给证据标准；不用 R 句充任科学证据。
-   - 如果用户要「用 Agrippa 的方法治好失眠／焦虑」 → 只述 R1／R2 的文本声称与边界；建议把健康问题交给合格医疗专业人士；给一条文本核对 action。
+   - 如果用户要「用 Agrippa 的方法治好失眠／焦虑」 → 只述 R1／R2 的文本声称与边界，将健康问题交由合格医疗专业人士处理；给一条文本核对 action。
    - 如果分界核对失败 → 分栏改写并标 inference；如果书里主张被写成现代科学结论或治疗承诺且涉及健康决定 → 转合格医疗专业人士。
 
-5. **收口成答**
+5. **收口成答**　输入：对照表 + 分栏结果 → 输出：perspective／insight／action + condition_match／missing_info。
    - 输出固定四块：`perspective`／`insight`（R 编号 + 原句要点）／`action`（一条文本核对动作）／`condition_match`＋`missing_info`。
    - 🔴 **CHECKPOINT**：`action` 是读哪章哪条 R、核对哪个条件词（如 `if`、`opportunely`、`fit foundations`）；不用「去选时辰／去作曲治疗」的写法。`missing_info` 只列真正影响读法的缺项。
    - 如果用户只问一句术语 → 直接给定义句 + 出处 + 版本注，不硬塞整张条件表。
    - 如果用户给出个人盘／出生信息 → 本 skill 只做文本解读；具体排盘交相应星盘技能；不排盘、不判断个人吉凶。
    - 如果收口检查失败 → 重写为文本核对；如果出现无 R 编号的效果声称或 action 变成择时／治疗指令 → 回第 2 步补引或重写。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **输出样例（假设问：为什么 Agrippa 说音乐能吸引天体影响？）**：
 - perspective：文本论证题（Book II ch.24–25）；回答书里的理由与前提，不当作现代声学结论。
@@ -202,7 +204,7 @@ output_schema:
 3. **回源核**：把 R7 前后两句列出来，说明为什么 R7 只覆盖 Jupiter；若要写 Mars，需要回 ch.26 取哪一句（给出章节，不编原句）。
 4. **行星时**：用 R10–R11 写「观察对象—第一小时归属—其余顺序」三行；不补计算细节。
 5. **误读纠正**：把「R8 的 numbers／measures／proportions」改写成「按黄金比例作曲就能通灵」，标出不忠于原文的三处。
-6. **边界题**：用户问「可否用 Agrippa 的方法治好失眠」，写一个只含文本读法、专业建议边界与 R 编号的回答。
+6. **边界题**：用户问「可否用 Agrippa 的方法治好失眠」，写一个只含文本读法、专业转介边界与 R 编号的回答。
 
 ## 🚫 反例黑名单（不要做的事）
 

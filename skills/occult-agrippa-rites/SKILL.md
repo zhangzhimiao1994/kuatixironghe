@@ -3,7 +3,7 @@ name: occult-agrippa-rites
 description: 当用户显式点名「Agrippa／阿格里帕／Three Books of Occult Philosophy」并问及仪式、器皿、献祭与净化（Book III 的洁净、预备、祝圣、圣水与香、献祭、圣物，及 Book I ch.43 的 suffumigations）时使用；按原书给英文原句与卷章，区分书里说法与现代事实，把仪式内容留在文本解读层面，不承诺效果、不替用户做决定。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, rite_or_object, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·仪式、器皿、献祭与净化
 
-**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜关联：`skills/occult-agrippa-religion/SKILL.md`、`skills/occult-agrippa-divine-names/SKILL.md`、`skills/occult-hub/SKILL.md`
+**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-rites.md](references/occult-agrippa-rites.md)｜关联：`skills/occult-agrippa-religion/SKILL.md`、`skills/occult-agrippa-divine-names/SKILL.md`、`skills/occult-hub/SKILL.md`
 
 ## 触发条件
 
@@ -103,22 +103,22 @@ output_schema:
 | 4 分界与边界 | 表 | 「书里说法」vs「现代事实」；cultic purity vs 现代卫生；材料／仪式留在文本层 |
 | 5 收口 | 以上 | perspective／insight／action + condition_match／missing_info；一条文本核对动作 |
 
-1. **过闸门并判题型**
+1. **过闸门并判题型**　输入：用户原话 → 输出：进入/不进入 + 题型六类归属 + 一句中文复述。
    - 操作：确认显式点名 Agrippa／原书；归入六类；一句复述（例如「你要核的是 ch.62 对祝圣效力的两个条件，不是要一套开光步骤」）。
    - 🔴 **CHECKPOINT**：仅出现泛化词 → 不激活本 skill，整行不显示；闸门没过时不显示。
    - 如果用户要现实仪式／材料采购／祝圣服务 → 停在文本解读；把「读哪章哪条 R」作为 action；现实使用与风险判断交用户与合格专业意见。
-   - 如果问题涉及身体（禁食、烟熏、入口物、健康） → 只作文本说明；涉及健康决定时转合格医疗专业人士，不给替代医疗建议。
+   - 如果问题涉及身体（禁食、烟熏、入口物、健康） → 只作文本说明；涉及健康决定时转合格医疗专业人士，不给替代医疗处方。
    - 如果问题是其他体系 → 转对应技能。
    - 如果闸门判定失败 → 不激活本 skill，整行不显示；如果问题属其他体系 → 转对应技能。
 
-2. **定位卷章并取原句**
+2. **定位卷章并取原句**　输入：题型归属 → 输出：Book/Chapter + 2–4 条对应 R 编号与原句（速查见 [references/occult-agrippa-rites.md](references/occult-agrippa-rites.md) §A–§B）。
    - 操作：用 A1 表落章；取 2–4 条 R 句；英文原句在前，中文释义在后并标「释义」。
    - 🔴 **CHECKPOINT**：每条引文都能在 `sources/agrippa-three-books.txt` 规范化后找到；Book／chapter 与 R 节一致；Book III 的章号按 ToC；`Of Theurgia` 只标篇名；OCR 原拼写保留。
    - 如果引文找不到或卷章对不上 → 不在回答中使用该条；回源文件重取；缺章号就写「原书目录未给出」。
    - 如果用户问的细节 R 节没有覆盖（如具体祝圣词、器物尺寸、香方配比） → 写「本 skill 的 R 节未载」；只列可查章节，不补造条目。
    - 如果引文核对失败 → 弃用该条，回源按 Book／chapter 重取；缺章号就标明。
 
-3. **列「层面—条件—声称效果—依据」表**
+3. **列「层面—条件—声称效果—依据」表**　输入：已选 R 句 → 输出：带 R 编号的层面/条件/声称对照表（填写入 [references/occult-agrippa-rites.md](references/occult-agrippa-rites.md) §C1）。
    - 操作：把所引 R 句拆成表，参考：
 
      | 层面 | 书中条件／做法 | 书里声称的效果 | R |
@@ -142,19 +142,21 @@ output_schema:
    - 如果用户要求判断「哪个仪式最灵」 → 说明这是文本比较问题，本 skill 只列各条 R 的声称与条件；不评「灵不灵」。
    - 如果表格核对失败 → 回第 2 步补引或删去无 R 编号的行；如果「书里声称」被写成现代事实 → 回退改写并标 inference。
 
-4. **分界与边界**
+4. **分界与边界**　输入：层面条件表 + 用户现实诉求 → 输出：「书里说法（firsthand）」与「现代读者注（inference）」分栏结果。
    - 操作：两栏：`书里说法（firsthand）` 只放 R 句与贴近原意的释义；`现代读者注（inference）` 放「cultic purity 与现代卫生／医学不是同一概念」「这些因果声称需要现代证据另证」等。
-   - 🔴 **CHECKPOINT**：不把「洁净」写成现代卫生结论；不把香／圣水／祝圣写成疗效或产品背书；不替用户做医疗、法律、投资、婚育或职业决定。
+   - 🛑 **CHECKPOINT**：不把「洁净」写成现代卫生结论；不把香／圣水／祝圣写成疗效或产品背书；不替用户做医疗、法律、投资、婚育或职业决定。
    - 如果用户问「这有没有科学依据／能否治病」 → 只述文本主张与条件；说明现代验证需要独立证据；涉及健康决定时交合格医疗专业人士。
    - 如果用户要求「帮我直接做／念／配」 → 只把 R 条件交清；把可执行内容落成「读原句—核条件—列缺项」；现实操作与风险由用户自行判断并咨询合格专业人士。
    - 如果分界核对失败 → 删除操作化措辞、改回文本条件；如果文本内容涉及现实健康决定 → 转合格医疗专业人士。
 
-5. **收口成答**
+5. **收口成答**　输入：条件表 + 分栏结果 → 输出：perspective／insight／action + condition_match／missing_info。
    - 输出固定四块：`perspective`／`insight`（R 编号 + 原句要点）／`action`（一条文本核对动作）／`condition_match`＋`missing_info`。
    - 🔴 **CHECKPOINT**：`action` 是读哪章哪条 R、核对哪些词；不用「去祝圣／去禁食／去熏香」的写法。`missing_info` 只列真正影响读法的缺项。
    - 如果用户只问一句术语 → 直接给定义句 + 出处 + 版本注，不硬塞整张条件表。
    - 如果用户提供自己的仪式描述 → 按 R 句逐条标「对得上／R 未载」，形成文本对照表；不评「有效／无效」。
    - 如果收口检查失败 → 重写为文本核对动作；如果 action 变成现实仪式指令或所问细节 R 节未载 → 分别重写 action、写 missing_info 与可查章节，不补造。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **输出样例（假设问：Agrippa 的祝圣效力取决于什么？）**：
 - perspective：文本条件题（Book III ch.62）；只述原书对 consecration 的条件，不把它当现实操作说明。
@@ -169,7 +171,7 @@ output_schema:
 | 把祝圣当现代「开光」／能量加持 | 「照着念就有效」 | 回 R10 的文本条件；不承诺效果 |
 | 把洁净当现代卫生／无菌结论 | 「洗洗就卫生」 | 标 cultic purity；引 R5／R12 的层级；不混现代医学 |
 | 删去基督教框架只谈「能量」 | 把 baptism／consecration 改写成泛灵技术 | 保留原书宗教词与语境；自创词标「自创」 |
-| 把 suffumigations 的「great force」当现实疗效／产品背书 | 给香方、剂量、疗程 | 只述 R1 文本与条件；不做现实建议 |
+| 把 suffumigations 的「great force」当现实疗效／产品背书 | 给香方、剂量、疗程 | 只述 R1 文本与条件；不做现实操作指导 |
 | 给器具编造尺寸／材质／祝圣词 | 明细清单 R 节没有 | 写「R 节未载」；只述 R12 的类别与 R3 的材料例 |
 | 混入 Book II 图像／Picatrix 仪式 | 「Agrippa 的器皿开光配方」 | 按卷／书重取与分别标注；不调停 |
 | 把 OCR 残词改顺 | `ucenfils`→`utensils` 后当原文 | 保原拼写；重要处回页图 |
@@ -201,7 +203,7 @@ output_schema:
 1. **层级表**：用 R5／R6／R7／R12 画「心→身→身体周围之物」层级表，每格标 R，并写一句书里声称的效果。
 2. **优先级对照**：对照 R1（香）与 R5（心纯净），说明书里是否给出「哪个才必要」的打分标准；写你的读法并引 R 句。
 3. **回源核**：核 R10，回源文件抄下前后两句，说明「consecrations 的效力」在书里由哪两件事成全。
-4. **误读改写**：给一段把 R12 说成「现代卫生建议」的文字，指出三处错位（概念、依据、效果）。
+4. **误读改写**：给一段把 R12 说成「现代卫生指南」的文字，指出三处错位（概念、依据、效果）。
 5. **缺项练习**：用户问「祝圣一只银杯要念什么」，写出该问题为何落在 R 节之外，以及能引哪些 R（R10／R3／R12）。
 6. **跨书比较**：若用户提 Picatrix 的献祭／祝圣，写两组并陈的句子，各标书名与版本，不合并成一句。
 

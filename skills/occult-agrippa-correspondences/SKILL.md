@@ -3,7 +3,7 @@ name: occult-agrippa-correspondences
 description: 当用户显式点名 Agrippa/阿格里帕/《Three Books of Occult Philosophy》/西方秘学，并问及万物对应、相似（similitude）、签名（signatures）、存在之链、比例、数—形—符号或 Character 时使用；依《Three Books of Occult Philosophy》Book I–II 的原句说明对应如何成立、有何条件与限度，只做历史文本解读，不承诺效果，不替用户做现实决定。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, correspondence_pair, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·万物对应、比例与符号
 
-**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》，1651 年英文 OCR 本）｜证据等级：firsthand（原书原话，保留 OCR 形态）/ inference（推断，须标注）
+**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》，1651 年英文 OCR 本）｜证据等级：firsthand（原书原话，保留 OCR 形态）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-correspondences.md](references/occult-agrippa-correspondences.md)
 **本页范围**：Book I, ch. XV、XVI、XXXIII–XXXV、XXXVII 与 Book II, ch. I–II 中「相似—吸引」「星印／签名」「存在之链」「数—比例—图形」的原文。这里只解释 Agrippa 的类比—层级—比例框架，不把它改写成现代「吸引力法则」、心理学投射或科学因果。
 
 ## 触发条件
@@ -99,33 +99,41 @@ output_schema:
 | 5 组织回答 | 层级、R 引文、缺项 | perspective／insight／action／condition_match／missing_info |
 | 6 收口自检 | 草稿 | 引文、章次、条件、边界全过或返工 |
 
-1. **过闸门并归类**：确认用户显式点名 Agrippa／阿格里帕／Three Books／西方秘学；再判问法属于「相似」「签名」「存在之链」「数形比例」「现代比较」「个人判断」哪类。
+1. **过闸门并归类**　输入：用户原话 → 输出：进入与否 + 问法归类（相似/签名/存在之链/数形比例/现代比较/个人判断）。
+   - 确认用户显式点名 Agrippa／阿格里帕／Three Books／西方秘学；再判问法所属类别。
    🔴 **CHECKPOINT 1**：没有 Agrippa 语境的「共振／吸引力法则／能量」泛论不触发；闸门未过整行不显示。
    - 如果闸门失败 → 不激活本 skill，也不把泛「对应」话题强拉进来。
    - 如果问题属于其它体系（八字五行、塔罗牌义）→ 不进入本页，交回原体系。
 
-2. **拆对应两端并定层次**：明确「什么对什么」——如 stones↔herbs、man↔universe、number↔figure；再问它的成立依据是哪一层，避免只贴标签。
+2. **拆对应两端并定层次**　输入：问题中的对象 A 与 B → 输出：对应关系形式与所属四层之一（对照 [references/occult-agrippa-correspondences.md](references/occult-agrippa-correspondences.md) §A）。
+   - 明确「什么对什么」——如 stones↔herbs、man↔universe、number↔figure；再判定成立依据是哪一层，避免只贴标签。
    🔴 **CHECKPOINT 2**：两端缺失或对象不明时，先列缺项，不凭「万物对应」补出关系。
    - 如果用户问的是单颗物（如 Marygold）→ 先查 R5 与该项对应的 R 句，再决定是否旁及层级。
    - 如果用户把现代对象（如「吸引力法则」）混入 → 先标为现代对照，另立一栏。
 
-3. **取 R 并核条件**：按 A1 表取 R1–R12；凡涉「签名」「传递」「混合」「比例」「图形」，分别核原文条件：like harmony、合宜质料、certain proportions、under a certain Constellation、fit matter 与合宜时间。
+3. **取 R 并核条件**　输入：关系类型 + 用户材料 → 输出：对应 R1–R12 编号 + 原文条件表（填写入 [references/occult-agrippa-correspondences.md](references/occult-agrippa-correspondences.md) §C1）。
+   - 按 A1 表取 R1–R12；凡涉「签名」「传递」「混合」「比例」「图形」，分别核原文条件：like harmony（R7）、合宜质料、certain proportions、under a certain Constellation（R8）。
    🔴 **CHECKPOINT 3**：不得把 R7–R8 的条件句删去只留「万物互相吸引」；条件未提即标缺。
    - 如果原文只有例证没有规则 → 标「例证，非普遍规则」。
    - 如果 R 节无对应物 → 明说本页未覆盖，不补造对应表。
 
-4. **分层并隔离现代判断**：把「Agrippa 的文本陈述」放一栏，把「现代科学／心理学／个人判断」另放一栏；不得把哲学史陈述写成实验结论，也不给具体人做健康、婚姻、性格或财务判断。
-   🔴 **CHECKPOINT 4**：不得用「能量」「频率」「高维」等现代词替换 Agrippa 的 virtue、harmony、Character、Intelligence 而不注明是翻译性类比。
+4. **分层并隔离现代判断**　输入：R 原文 + 用户现代类比或现实诉求 → 输出：「书里说法（firsthand）」与「现代对照/边界」分栏结果。
+   - 把「Agrippa 的文本陈述」放一栏，把「现代科学／心理学／个人判断」另放一栏；不得把哲学史陈述写成实验结论，也不给具体人做健康、婚姻、性格或财务判断。
+   🛑 **CHECKPOINT 4**：不得用「能量」「频率」「高维」等现代词替换 Agrippa 的 virtue、harmony、Character、Intelligence 而不注明是翻译性类比；遇到真人诊断、命运或操作请求必须停在文本边界。
    - 如果用户要真人诊断或命运预测 → 只说明文本层级与限度，转回边界，不作个人裁决。
    - 如果用户要操作步骤 → 只述原书条件，不给出现实操作流程或效果承诺。
 
-5. **组织回答**：按「定位—对应两端—所属层次—R 引文与条件—缺项—边界」输出五项；`condition_match` 只列已核 R 与该句条件，`missing_info` 列 OCR、章次、用户材料缺口。
+5. **组织回答**　输入：层级拆解 + R 引文 + 缺项 → 输出：perspective／insight／action／condition_match／missing_info。
+   - 按「定位—对应两端—所属层次—R 引文与条件—缺项—边界」输出；`condition_match` 只列已核 R 与该句条件，`missing_info` 列 OCR、章次、用户材料缺口。
    🔴 **CHECKPOINT 5**：同一问题涉及多层时，逐层标 R，不把多个 R 混成一句伪引文。
    - 如果草稿出现 R 节之外的编号 → 删去或补核。
 
-6. **收口自检**：对照 B 节失败表与自查清单，确认无「万物都对应」式泛化、无现代概念冒充、无个人判断。
+6. **收口自检**　输入：草稿 → 输出：通过自检的终稿（或回退返工）。
+   - 对照 B 节失败表与自查清单，确认无「万物都对应」式泛化、无现代概念冒充、无个人判断。
    🔴 **CHECKPOINT 6**：三项必过——对应两端与层次清楚、条件随引文出现、现代对照已分栏。
    - 如果任一失败 → 回第 2 或第 4 步重写后再答。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **如果 X 失败 → Y（本页执行中的通用回退）**：
 - 如果 X = 闸门未过 失败 → Y = 整行不显示，不进入本 skill。
@@ -161,7 +169,7 @@ output_schema:
 
 **边界规则**：
 1. 只作 1651 年文本的对应论解释；避免「一定／必然／科学证明」式表述，不作现实效果保证。
-2. 不替用户做医疗、心理、法律、投资、婚恋或职业决定；涉及现实照护时建议合格专业人士。
+2. 不替用户做医疗、心理、法律、投资、婚恋或职业决定；涉及现实照护时交由合格专业人士处理。
 3. 原文没列的对应、符号、物项与章号不补造；现代比较须明确标为「现代对照」。
 
 **自查清单**：

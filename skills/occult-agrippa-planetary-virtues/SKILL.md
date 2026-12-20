@@ -3,7 +3,7 @@ name: occult-agrippa-planetary-virtues
 description: 当用户显式请求西方秘学并问及「Agrippa·行星对应与隐秘品德」时使用；依据《Three Books of Occult Philosophy》中七行星对应、行星品德与属性的原书条件作答，只给书里读法、边界与可核对依据，不承诺结果、不替用户做决定。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, planet_or_object, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·行星对应与隐秘品德
 
-**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ reliable-secondary（可靠转述）/ inference（推断，须标注）
+**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ reliable-secondary（可靠转述）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-planetary-virtues.md](references/occult-agrippa-planetary-virtues.md)
 
 ## 触发条件
 
@@ -93,31 +93,27 @@ output_schema:
 | 4 出处与版本 | R 句 | 篇名/OCR 截断/缺章提示 |
 | 5 收口 | 对应表与边界 | 表格/原句/缺项/不操作 |
 
-1. **过闸门**：用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
-   🔴 **CHECKPOINT**：泛化词（行星、魔法、占星）单独出现不激活。
+1. **过闸门**　输入：用户原话 → 输出：是否进入 + 所问行星/恒星/具体事物。
+   - 核对用户是否显式点名 Agrippa/阿格里帕/Three Books of Occult Philosophy/西方秘学；没有 → 整行不显示。
+   🔴 **CHECKPOINT**：泛化词（行星、魔法、占星、星座）单独出现不激活；现代占星本命盘解读不走本 skill。
 
-2. **只做文本对应**：
-- 按 R 的 Saturn/Jupiter/Mars/Sun/Moon/Venus/Mercury 顺序，逐颗列「元素、体液、味道、金属、石头、植物、动物」等对应。
-- 用户只问一颗时只引该行星段，不混其他行星。
-- 可按 R11 说明万物按行星治理分配，并按 R12 查植物各部位归属、按 R13 查美/力及石头属性归属、按 R14 说明地界也分属行星/星座，并按 R15 查具体地域例，按 R16 查太阳/金星/水星地域，按 R17 查月亮/巨蟹地域，按 R18 说明比较行省/星象可获预言性神谕。
-- 按 R19 说明地上动物属天星/星座管辖。
-- 按 R20 查药草按星座/行星归属。
-- 按 R21 查 Hermes/Albertus 行星药草表。
-- 按 R22 查 Hermes/Thebit 恒星 Algol 的宝石/植物。
-- 按 R23 查 Pleiades 的 Crystal/Diacedon/乳香/茴香/水银。
-- 按 R24 查 Aldebaran 的红宝/乳蓟/苦艾等。
-- 按 R25 查小犬星与狮心星的宝石/植物。
-- 按 R26 查小熊尾/乌鸦翼星对应。
-- 按 R27 查 Spica/Alchamech/Elpheia 恒星对应。
-- 按 R28 查 Heart of Scorpion/Falling Vulture/Tail of Capricorn 对应。
-- 按 R29 说明万物受多星共同影响。。
-   🔴 **CHECKPOINT**：不能把行星对应写成现代因果或医疗建议。
+2. **只做文本对应**　输入：行星名/恒星名/具体事物 → 输出：对应 R 段落与门类归属表（速查见 [references/occult-agrippa-planetary-virtues.md](references/occult-agrippa-planetary-virtues.md) §A–§B）。
+   - 按 R 的 Saturn(R4) / Jupiter(R5) / Mars(R6) / Sun(R7) / Moon(R8) / Venus(R9) / Mercury(R10) 顺序，按需逐颗列「元素、体液、味道、金属、石头、植物、动物」对应；只问一颗时只引该行星段，不混其他行星。
+   - 问七智灵/七香料：引 R2（七行星智灵）与 R3（七香料复方）；问多星共治：引 R1、R29（一物常受多星联合影响）。
+   - 问万物分工、植物部位、石头品德与地域：按需引 R11（自然因与元素归属）、R12（植物部位）、R13（美/力与石头品德）、R14–R18（行星与星座对应地域及地域神谕说）。
+   - 问恒星与药草表：按需引 R19（地上动物对应天星）、R20（Apuleius 星座/行星药草表）、R21（Hermes/Albertus 药草表）、R22–R28（Algol、Pleiades、Aldebaran、Goat-Star、大小犬星、狮心、小熊尾、乌鸦翼、Spica、Alchamech、Elpheia、天蝎心、Falling Vulture、摩羯尾等十五恒星对应）。
+   🔴 **CHECKPOINT**：严禁把行星对应写成现代因果、人格诊断或医疗用药指南。
 
-3. **区分性质与意义**：R 给出的是古代自然哲学中的对应与品质；用户问「土星代表什么」时，只列 R 里的 Saturnine 事物与品质，不扩展到 R 没有的心理/命运结论。
+3. **区分性质与意义**　输入：对应结果 → 输出：文本归类表（填写入 [references/occult-agrippa-planetary-virtues.md](references/occult-agrippa-planetary-virtues.md) §C2）+ 边界隔离。
+   - R 给出的是古代自然哲学中的归类与品质；用户问「土星代表什么」时，只列 R4/R11–R13 的 Saturnine 事物与品质，不扩展到 R 没有的心理/命运结论。
 
-4. **出处与版本**：Agrippa 用 1651 OCR 文本，尽量给 Book I + 篇名（无法确认不补造），重要处回页图核；R 缺 Book/Chapter 时说明只到篇名，并保留 OCR 原拼写/截断提示。
+4. **出处与版本标注**　输入：已选 R 句 → 输出：Book I 篇名 + 1651 OCR 拼写/截断提示。
+   - Agrippa 用 1651 OCR 文本，尽量给 Book I + 篇名（无法确认不补造），重要处回页图核；保留 OCR 原拼写（如 `AZars`、`7upiter`、`c/Mcez`）与截断提示。
 
-5. **收口**：给「行星对应表 + 原句 + 缺项」；不提供择时、护符、召唤等现实操作。
+5. **收口成文与边界核查**　输入：对应表 + 原句 + 缺项 → 输出：速览 + 行星对应表 + 原句 + 缺项 + 边界与可打勾行动。
+   🛑 **CHECKPOINT**：用户要求由行星对应推导护符制作、配药剂量、择时开运或召唤智灵时，必须停在文本对应层，绝不提供操作步骤或效果承诺。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **完整输出样例（假设问题：土星对应什么？）**：
 - perspective：这是单一行星对应的文本题，只引 R4 的 Saturnine 段，不展开其他六颗，也不把对应当因果或医疗诊断。
@@ -150,24 +146,31 @@ output_schema:
 **自查清单**：
 - [ ] 是否显式点名 Agrippa/西方秘学？
 - [ ] 是否按所问行星的 R 段落核对（问一颗只展开该段，问七颗才并列）？
-- [ ] 是否不把对应关系当因果或医疗建议？
+- [ ] 是否不把对应关系当因果或医疗用药指南？
 - [ ] 是否标明 OCR 截断、缺 Book/Chapter？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
 
 ## 📖 练习手册
 
-- 从本 skill 的 R 节选一条原句，写出它要求的文本/材料条件，并标出你手上缺哪一项。
-- 找一句书里的断语，改写成「原书在某条件下这样说」，不当作对某人的事实判断。
+1. **单星拆表**：任选一颗行星（如 Mars 或 Venus），从 R6 或 R9 中按「元素 / 体液 / 味道 / 金属 / 石头 / 植物 / 动物」七栏抄录，并补充 R2 智灵与 R3 香料。
+2. **多星共治核对**：读 R1 与 R29，举出两个受两颗以上行星或恒星共同管辖的例子（如 Coriander、Dog、Gold），说明为何不能用「一物唯一属一星」来简答。
+3. **两家药草表对照**：对比 R20（Apuleius）与 R21（Hermes/Albertus）对七行星药草的分配差异，练习「两说并列、各标出处」的写法。
+4. **恒星反查**：从 R22–R28 中找出 Algol、Spica、Heart of the Lyon 各自对应的宝石与植物，标出 1651 OCR 拼写特征。
+5. **误读改写**：把「黑胆汁和铅都属土星，所以土星重的人一定抑郁贫穷」改写成符合本 skill 边界的文本读法。
 
 ## 🚫 反例黑名单（不要做的事）
 
-1. 只抓一个术语/一颗星/一句赋文就下整盘或现实结论。
-2. 把「Agrippa·行星对应与隐秘品德」之外的其他体系（八字、奇门、星座等）混进来解释。
-3. 用古书断语给用户贴标签；编造原书没有的改运方法或出处。
-4. 不得把行星对应当因果或人格/医疗诊断；不得由对应推导护符或择时操作。
+1. 把行星归类表当成现代因果或医疗/人格诊断（「土星导致贫穷/抑郁」「吃火星草药治病」）。
+2. 把七行星对应混搭挪借（如把金星的铜或木星的锡张冠李戴给水星），或漏掉 R1/R29 的多星共治说明。
+3. 将 Apuleius（R20）与 Hermes/Albertus（R21）不同的药草表私自合并或删去其一。
+4. 凭记忆为 R 节未载的现代宝石/草药编造行星归属，不标「R 节未载」。
+5. 由行星香料（R3）、智灵名（R2）或恒星对应（R22–R28）推导出护符制作、焚香召唤或择时操作步骤。
+6. 混入现代心理占星的性格描述、八字五行或 Picatrix 未标出处的对应表。
 
 ## 灰色地带
 
-- 原书同一主题有不同说法时，两说并列并各标篇名/出处，不替原书调停。
-- 用户只给部分资料时，先区分文本题与择时题；只有涉及具体天文时刻且资料不足时才停下要缺项。
+- **同一物品分属多星（如 Gold 兼属土/木/日）**：R4 因重量把金归土星、R5 因中和归木星、R7 因光辉归太阳；回答时按各自理由并列说明，并引 R29 解释多星共治，不强行裁定唯一归属。
+- **Apuleius 与 Hermes/Albertus 药草表不同（R20 vs R21）**：书内本就并列引述不同古家说法；回答时并列呈现并各标源头，不替 Agrippa 选边。
+- **R18 的地域神谕与 R2 的七智灵名**：只作 Book I 文本记载的宇宙对应结构呈现，不扩写为国家命运预测或 Book III 的智灵召唤仪式。
+- **1651 OCR 严重变形字（如 `AZars`、`7upiter`、`c/Mcez`）**：引文保留原 OCR 形态并可在括号内附现代对照拼写，重要判定注明须回页图复核。

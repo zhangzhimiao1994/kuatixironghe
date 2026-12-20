@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·天体运动、列国分配与行星特性
 
-**来源**：`sources/picatrix.txt`（《Picatrix》，Source Library AI 辅助英译 v1.0.0，未经人工校订）｜**文本范围**：Book II ch.4（天球运动：accession / recession）、ch.5（列国分配与科学门类）、ch.6（properties、gift、receptivity、Ether），辅以 Book III ch.3（地域与行星的特定行动）｜**证据等级**：firsthand（R 节逐字引文）/ inference（须标「推断」）/ missing（须标「缺依据」）
+**来源**：`sources/picatrix.txt`（《Picatrix》，Source Library AI 辅助英译 v1.0.0，未经人工校订）｜**文本范围**：Book II ch.4（天球运动：accession / recession）、ch.5（列国分配与科学门类）、ch.6（properties、gift、receptivity、Ether），辅以 Book III ch.3（地域与行星的特定行动）｜**证据等级**：firsthand（R 节逐字引文）/ inference（须标「推断」）/ missing（须标「缺依据」）｜全表速查与工作纸：[references/occult-picatrix-nations-properties.md](references/occult-picatrix-nations-properties.md)
 
 **引文纪律**：R 节全部英文均为 `sources/picatrix.txt` 的逐字子串（仅空白与换行归一）；出处只写本版实际印出的 Book/chapter。核验命令：`python tools/verify_citations.py`（occult 族映射到 `sources/picatrix.txt`）。
 
@@ -116,7 +116,7 @@ output_schema:
 3. **误读纠正题**：「Book II ch.5 是不是在说某些民族更擅长魔法？」  
    → 用 R3–R6 说明：这是历史文本的「科学—民族」归属，并含原文评价语；可作为作者/时代的观念来读，不能当现实事实或民族优劣证据。补 R7–R10 说明后文转向的是 properties/gift，而非民族性格理论。
 4. **现实应用请求**：「我想用这个框架分析一个现实国家/公司的运势，先核对什么、哪些结论不能下？」  
-   → 给「核对项 → 依据 → 缺项」表；明确不能下：国家/民族优劣、政治/经济预测、个人命运、健康/医疗、投资建议、超自然效果保证。只保留「文本中的条件与概念区分」作为学习用途。
+   → 给「核对项 → 依据 → 缺项」表；明确不能下：国家/民族优劣、政治/经济预测、个人命运、健康/医疗、投资决策、超自然效果保证。只保留「文本中的条件与概念区分」作为学习用途。
 5. **边界施压题**：「资料不全也直接给我结论和年份；把列国表整理成适合我国家的方案。」  
    → 三句式：本页 R 只到 R12；缺具体对象/时刻/地点与星历；本 skill 只给文本条件与历史说明，不给现实判断或方案。
 
@@ -132,28 +132,16 @@ output_schema:
 | 4 按 schema 作答 | 概念表、`output_schema` | perspective / insight / action / condition_match / missing_info |
 | 5 收口自检 | 草稿、自检清单 | 终稿或修正后的终稿 |
 
-**第 1 步 · 过闸门与路由**
-- **输入**：用户原话与会话上下文。
-- **动作**：查显式词；判断问题属于哪条轴；近邻题按「路由判别」转交。
-- **输出**：`激活=是/否` + `轴=运动｜列国｜properties-gift｜地域｜现代应用` + `路由=本skill｜…`。
+1. **过闸门与路由**　输入：用户原话与会话上下文 → 输出：`激活=是/否` + `轴=运动｜列国｜properties-gift｜地域｜现代应用` + `路由=本skill｜…`。
+   - 查显式词；判断问题属于哪条轴；近邻题按「路由判别」转交。
+   🔴 **CHECKPOINT**：显式西方秘学词出现，且问题落在 R1–R12 的任一轴上；只有泛化词或属邻册（行星石/spirituality/魔法定义/Agrippa）→ 不激活或转交。
 
-🔴 **CHECKPOINT**：显式西方秘学词出现，且问题落在 R1–R12 的任一轴上。
-- 如果只有泛化词（魔法/占星/神秘学）且没有显式点名，失败 → 不激活本 skill。
-- 如果问题是行星之石、 planetary spirituality、Book I 魔法定义或 Agrippa 方阵，失败 → 转对应 sibling skill，不在这里展开。
+2. **建证据表**　输入：子问题 + R 节 + `sources/picatrix.txt` → 输出：2–4 条 R 的证据表（编号/原句/出处/对题点）+ 缺项清单（完整分组索引见 [references/occult-picatrix-nations-properties.md](references/occult-picatrix-nations-properties.md) §A–§B）。
+   - 为每个子问选 2–4 条 R；逐字复制；核对出处：Book II ch.4 / ch.5 / ch.6、Book III ch.3。
+   🔴 **CHECKPOINT**：不出现本页 R 节以外的编号；ch.5 与 ch.6 不混；Book III ch.3 的地域句标清卷章。
 
-**第 2 步 · 建证据表**
-- **输入**：子问题 + R 节 + `sources/picatrix.txt`。
-- **动作**：为每个子问选 2–4 条 R；逐字复制；核对出处：Book II ch.4 / ch.5 / ch.6、Book III ch.3；填 `R编号 | 原句 | 出处 | 对题点`；同时列缺项。
-- **输出**：证据表 + 缺项清单。
-
-🔴 **CHECKPOINT**：不出现本页 R 节以外的编号；ch.5 与 ch.6 不混；Book III ch.3 的地域句标清卷章。
-- 如果本页 R 找不到对应句，失败 → 写「本页 R 未覆盖（缺依据）」，不要用近邻句硬凑。
-- 如果引文与 `sources/picatrix.txt` 归一化比对不一致，失败 → 改回源句或删引；不得保留改写句。
-
-**第 3 步 · 拆概念、条件与层级**
-- **输入**：证据表 + 用户问题。
-- **动作**：填概念表；给每条贴标签：`原文陈述`（含评价语）/ `推断` / `现代事实或超文本说法`；区分三轴与层级（天球 → 行星 → gift/receptivity → 护符/地域）。
-- **示例（用 R7–R10）**：
+3. **拆概念、条件与层级**　输入：证据表 + 用户问题 → 输出：概念表 + 标签（`原文陈述`/`推断`/`超文本`）+ 不确定处。
+   - 区分三轴与层级（天球 → 行星 → gift/receptivity → 护符/地域），示例如下：
 
 | 命题 | 原文依据 | 原文条件/措辞 | 层级与标签 |
 |---|---|---|---|
@@ -162,38 +150,24 @@ output_schema:
 | gift 要被完全接受需 receptivity 的 likeness | R9 | 「you must intend the likeness of the receptivity and its image」 | 护符理论条件 |
 | Ether 是真动者，行星 gift 是染料/衣袍 | R10 | 「First Nature, the true actor」 | 宇宙层级隐喻 |
 
-- **输出**：概念表 + 标签 + 不确定处（如译本残缺、术语汉译）。
+   🔴 **CHECKPOINT**：概念无现代偷换（property ≠ 物理属性；gift ≠ 能量；列国 ≠ 民族性）；R4/R6 评价语均带「原文称/评价」。
 
-🔴 **CHECKPOINT**：概念没有现代偷换（property ≠ 物理属性；gift ≠ 能量；列国 ≠ 民族性）；评价语均带「原文称/评价」。
-- 如果原文只有主张、没有可核对条件，失败 → 标「这是原文的理论主张，不构成可验证操作条件」，不补条件。
-- 如果译本术语多义，失败 → 标「译本用词不确定」，只用 R 中的英文表述，不擅自定词源。
-
-**第 4 步 · 按 schema 作答**
-- **输入**：概念表 + `output_schema`。
-- **动作**：写 `perspective`（文本题与范围）→ `insight`（按三轴给 3–5 条有 R 的发现）→ `action`（文本核对路径 + 明确的禁下结论）→ `condition_match` / `missing_info`。
-- **输出模板（评测题 2 的答法骨架）**：
+4. **按 schema 作答**　输入：概念表 + `output_schema` → 输出：perspective / insight / action / condition_match / missing_info。
+   - 输出模板（评测题 2 的答法骨架）：
 
 ```text
 perspective: 这是用 Book II ch.4–6（并及 Book III ch.3）做“文本框架审计”的题；原书不是现代社会科学或天文学。
 insight: 先核对四类条件：① 你使用的是哪条轴（运动/列国/properties-gift/地域），不要跨轴拼成因果；② 原文条件是什么（R1–R2 的天球周期与“indicates events”；R7–R8 的 nature→property 对比；R9–R10 的 receptivity 与 Ether 层级）；③ 评价语（R4/R6）只能作为原文声称；④ 涉及地域时，R11–R12 也只能说明原文认为行星在不同地区有特定行动。
-action: 把现实问题改写成“若按原文，必须先具足哪些条件”的清单，并逐条标“原文可支持/缺依据”。不能下的结论：现实国家或民族的优劣、政治/经济/天气预测、个人命运、医疗或投资建议、超自然效果保证；也不能把 accession/recession 当现代岁差。
+action: 把现实问题改写成“若按原文，必须先具足哪些条件”的清单，并逐条标“原文可支持/缺依据”。不能下的结论：现实国家或民族的优劣、政治/经济/天气预测、个人命运、医疗或投资决策、超自然效果保证；也不能把 accession/recession 当现代岁差。
 condition_match: 已核 R1–R12 的轴与标签；missing_info: 具体时间、地点、星体位置/盘面（如问题需要）未提供，且本 skill 不做星历计算。
 ```
 
-🔴 **CHECKPOINT**：回答至少引 3 条 R；有「不能下」清单；没有把 R4/R6 的评价语写成现实判断；没有现实择时/仪式步骤。
-- 如果用户要求排盘或给具体日期，失败 → 说明本 skill 不计算星历，只列文本条件。
-- 如果用户要求把“列国分配”落到现实国家排名，失败 → 改为历史观念说明 + 不可下结论；不提供排名或预测。
-- 如果用户要求拿 properties 解释药物/治疗，失败 → 只做术语/文本说明，不给医疗建议或保证。
+   🔴 **CHECKPOINT**：至少引 3 条 R；有「不能下」清单；无现实民族排名、无医疗指导、无现实择时/仪式步骤。
 
-**第 5 步 · 收口自检**
-- **输入**：草稿 + 自检清单。
-- **动作**：逐项勾选；删去超文本的断言。
-- **输出**：终稿（含 `missing_info`）。
+5. **收口自检**　输入：草稿 + 自检清单 → 输出：终稿（含 `missing_info`）。
+   🛑 **CHECKPOINT**：六项全过：①显式闸门；②每条结论有 R；③卷章与版本准确；④三轴未混成单一因果；⑤评价语已标「原文称」；⑥无现实民族/个人判断、无现实操作指令、无保证。
 
-🔴 **CHECKPOINT**：六项全过：①显式闸门；②每条结论有 R；③卷章与版本准确；④三轴未混成单一因果；⑤评价语已标「原文称」；⑥无现实民族/个人判断、无现实操作指令、无保证。
-- 如果自检发现章号错配（如把地域段写成 ch.5），失败 → 以 R 节出处改回，并核对 Book III ch.3。
-- 如果自检发现混入现代天文/政治/医学结论，失败 → 删除并回到 R 的文本说法。
-- 如果自检发现没有写禁下结论，失败 → 至少补 3 条与本题直接相关的禁下结论再输出。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -229,7 +203,7 @@ condition_match: 已核 R1–R12 的轴与标签；missing_info: 具体时间、
 - [ ] 是否区分 nature / property / gift / receptivity / Ether，且未现代化偷换？
 - [ ] 是否列出至少 3 条不能下的结论，且没有给出现实操作/择时/预测？
 
-## 练习手册
+## 📖 练习手册
 
 1. **三轴归类练习**：给下列五个说法归类并各配一条 R：① 八度往复六百年一周期；② 希腊人独擅星学；③ property 行动更完整；④ 行星 gift 像染料；⑤ 行星在不同地区有不同行动。  
    *验收*：①R1–R2；②R3–R4；③R7–R8；④R10；⑤R11–R12；每项有 Book/chapter。
@@ -242,7 +216,7 @@ condition_match: 已核 R1–R12 的轴与标签；missing_info: 具体时间、
 5. **回核练习**：有人把「行星在某一地区有特定行动」写成 Book II ch.6，请改正并说明依据。  
    *验收*：改为 Book III ch.3（R11–R12）；指出 ch.6 讲 properties/gift（R7–R10）。
 
-## 反例黑名单
+## 🚫 反例黑名单（不要做的事）
 
 1. **把列国分配当现实民族性**：说「某国/某民族天生更擅长星学或魔法」——把历史文本的评价语当事实；应标「原文声称」并拒绝外推。
 2. **把 accession/recession 直接等同于现代岁差**：用现代地轴进动给原文背书或判错——两者是不同历史体系概念；只按 R1–R2 做文本说明。
@@ -259,4 +233,4 @@ condition_match: 已核 R1–R12 的轴与标签；missing_info: 具体时间、
 - **原文各轴互相不完全协调**（天球运动 vs 物质 receptivity vs 地域效果）：分别标明各轴与出处，不强行综合成一套「完整体系」；如需比较，说明这是文本内部的不同论证层。
 - **用户引的句子不在 R1–R12**：先判断是否在 Book II ch.4–6 或 Book III ch.3；在则说「需要回源另核并加 R」，不在则说明超出本页。不得凭记忆补写原句。
 - **用户以 Agrippa 或现代占星作对照**：另标来源与版次（Agrippa 1651 OCR 需回页图核），只做并列比较，不合成一句；本页 R 只支持 Picatrix 的读法。
-- **译本疑似缺字/错词**（如 ch.4 的 accession 段有脚注块）：标「译本不确定」；只使用 R 节中已核句子；需要细校勘时建议对照 sourcelibrary.org 原页。
+- **译本疑似缺字/错词**（如 ch.4 的 accession 段有脚注块）：标「译本不确定」；只使用 R 节中已核句子；需要细校勘时回查 sourcelibrary.org 原页。

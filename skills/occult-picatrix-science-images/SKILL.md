@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·获得此学、天象图像与行星影响
 
-**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）
+**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）｜全表速查与工作纸：[references/occult-picatrix-science-images.md](references/occult-picatrix-science-images.md)
 
 **本册范围**：Book II, ch. 1（By what means one may attain this science）、ch. 2（On celestial images and references to their symbols in the movement of the spheres）、ch. 3（On the influences of the higher planets and the misfortune of the Sun and Moon）。
 
@@ -104,7 +104,7 @@ output_schema:
    🔴 **CHECKPOINT·闸门**：只有「星座、占星、神秘学、能量、images」等泛词 → 不进入，整行不显示；若用户问「阿格里帕的图像/行星影响」→ 转阿格里帕对应册，不借本册作答。
    如果闸门未过 → 不输出分析，也不写「本轮不激活」。
 
-2. **定位问题并取 R（输入：问题＋材料 → 输出：问题类型＋R 组＋缺项）**：把问题分为：① 获得此学的门槛（R1–R4）；② 两类天象图像（R5–R7，第二类配合 ch. 2 文本说明）；③ 符号/Hermes 句（R8–R9）；④ 行星影响争论与 Moon 角色（R10–R12）；⑤ 跨册边界（面/旬、护符实例、行星石等）。纯文本题不索要出生信息；只有用户明确要求核对现实盘面时才记录 `time_and_place` 为所需字段。
+2. **定位问题并取 R（输入：问题＋材料 → 输出：问题类型＋R 组＋缺项）**：把问题分为：① 获得此学的门槛（R1–R4）；② 两类天象图像（R5–R7，第二类配合 ch. 2 文本说明）；③ 符号/Hermes 句（R8–R9）；④ 行星影响争论与 Moon 角色（R10–R12）；⑤ 跨册边界（面/旬、护符实例、行星石等），详见 [references/occult-picatrix-science-images.md](references/occult-picatrix-science-images.md) §A–§B。纯文本题不索要出生信息；只有用户明确要求核对现实盘面时才记录 `time_and_place` 为所需字段。
    🔴 **CHECKPOINT·来源**：对应要点在 R 组无原句时，回 `sources/picatrix.txt` 查 `images`、`symbols`、`Moon`、`Mathematics`、`Ptolemy`；仍无 → 写「Book II 第1–3章无可核原句」，不拿 Book I 的句子顶替。
    如果问题实际落在 zodiac faces、行星石、行星灵或护符实例 → 转对应 `occult-picatrix-*` 册，不用本册的框架句冒充细节。
 
@@ -117,7 +117,9 @@ output_schema:
    如果用户要求用本册条件核一个盘面 → 只列「原句提到的条件」和「用户材料是否给出」；缺字段列缺，不替用户补盘面、不保证结果。
 
 5. **生成结构化输出（输入：前四步 → 输出：output_schema 五项）**：`perspective` 写问题类型（获得此学/图像/符号/影响）；`insight` 给 1–3 条原句依据＋解释；`action` 给 2–3 个文本核对动作；`condition_match` 写匹配的 R；`missing_info` 写缺章、缺概念层、缺现实材料或「书内未说」。
-   🔴 **CHECKPOINT·交付**：自检：① 是否分清 Book II 第1–3章各自的问题；② 是否把第一类固定星图与第二类面/旬图像分开；③ 是否把「They claimed」误写成作者结论；④ 是否把书内宇宙论当现代科学或现实预测；⑤ 是否编造章号/跨册混引。任一失败 → 回对应步骤修正后再输出。
+   🛑 **CHECKPOINT·交付**：自检：① 是否分清 Book II 第1–3章各自的问题；② 是否把第一类固定星图与第二类面/旬图像分开；③ 是否把「They claimed」误写成作者结论；④ 是否把书内宇宙论当现代科学或现实预测；⑤ 是否编造章号/跨册混引。任一失败 → 回对应步骤修正后再输出。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **如果 X 失败 → Y（速查）**：
 - 如果闸门未过（泛词 activation）→ 不进入；按用户实际点名体系处理。
@@ -150,6 +152,13 @@ output_schema:
 | 把符号编码当「任意图都有效」 | 说「画个符号就一定有同样效果」 | 回 R8–R9：符号是理解 actions/gifts 的编码，且系于 degree/alignment；不作效果保证 |
 | 文本题乱索要出生/盘面 | 用户只问两类图像却先要出生时间 | 纯文本题用 R 组；只有用户明确要现实排盘核对才列 `time_and_place`，缺则列缺 |
 | 把现代占星/心理学术语套进原文 | 用「潜意识和宇宙能量」替 R12 的 mediator 作解释 | 先给书内「receives influences... delivers to earthly world」的表述，再标现代词只是类比 |
+
+**如果 X 失败 → Y**：
+- 如果闸门未过（仅有泛化词）→ 不进入、整行不显示本 skill，按用户实际点名体系处理。
+- 如果 R 组找不到对应原句或引文回书核未命中 → 回 `sources/picatrix.txt` 检索或缩到可核子串；仍无则写「Book II 第1–3章无对应原句」，不借 Book I/Agrippa 的句子。
+- 如果用户把 R10「They claimed」当作者定论 → 回 R10 并补 R11–R12 的 Moon 中介读法与多群体分歧，不替原书选边。
+- 如果用户要求实际预测、排盘、择时、科学证明或确定年份 → 停在文本层并列缺项，只核对文本条件与边界，不承诺现实结果。
+- 如果问题落到 zodiac faces、行星石、行星灵或护符实例 → 转对应 `occult-picatrix-*` 子 skill，不越册展开。
 
 **边界规则**：
 1. 只给原书条件与文本解释，不写「一定/必然/科学证明/注定」，不承诺现实预测或效果。

@@ -3,7 +3,7 @@ name: occult-agrippa-magic-foundations
 description: 当用户显式点名 Agrippa/阿格里帕/《Three Books of Occult Philosophy》/西方秘学，并问及魔法的定义、自然魔法／天体魔法／仪式魔法的分科、魔法师资格或《三书》三界基础时使用；依 Book I, ch. I–II 原句说明其历史含义、结构与限度，只做文本解读，不承诺效果，不替用户做现实决定。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, topic_focus, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·魔法的定义、资格与基础
 
-**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》，1651 年英文 OCR 本）｜证据等级：firsthand（原书原话，保留 OCR 形态）/ inference（推断，须标注）
+**来源**：`sources/agrippa-three-books.txt`（《Three Books of Occult Philosophy》，1651 年英文 OCR 本）｜证据等级：firsthand（原书原话，保留 OCR 形态）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-magic-foundations.md](references/occult-agrippa-magic-foundations.md)
 **本页范围**：Book I, ch. I「How Magicians Collect vertues from the three-fold World…」与 ch. II「What Magick is, what are the Parts thereof, and how the Professors thereof must be qualified」的开篇定义、三界—三书结构、三科资格与作者自限。本页不展开具体仪式、灵体、方阵或择时；那些交给相应分题 skill。
 
 ## 触发条件
@@ -99,31 +99,39 @@ output_schema:
 | 5 组织回答 | 引文、解释、缺项 | perspective／insight／action／condition_match／missing_info |
 | 6 收口自检 | 草稿 | 引文、章次、OCR、范围、边界全过或返工 |
 
-1. **过闸门并分类**：确认用户显式点名 Agrippa／阿格里帕／Three Books／西方秘学；再判是定义、三书分科、资格、作者自限，还是「施法／个人能力」请求。
+1. **过闸门并分类**　输入：用户原话 → 输出：进入与否 + 问法归类（定义/分科/资格/自限/操作请求）。
+   - 确认用户显式点名 Agrippa／阿格里帕／Three Books／西方秘学；再判是定义、三书分科、资格、作者自限，还是「施法／个人能力」请求。
    🔴 **CHECKPOINT 1**：舞台魔术、奇幻设定、泛「魔法存在吗」、其它体系都停在门外；闸门未过整行不显示。
    - 如果闸门失败 → 不激活本 skill，不以「魔法」二字强答。
    - 如果请求属于具体仪式、方阵、择时 → 归到相应 skill，不把本页当操作教程。
 
-2. **取 R 并定范围**：按 A1 表取 R1–R10；明确本页只解 Book I, ch. I–II 的定义、三界—三书结构、三科资格与自限，不越界展开 Book II–III 的具体操作。
+2. **取 R 并定范围**　输入：所问类型 → 输出：对应 R1–R10 编号 + 本页覆盖范围或分流去向（速查见 [references/occult-agrippa-magic-foundations.md](references/occult-agrippa-magic-foundations.md) §A–§C1）。
+   - 按 A1 表取 R1–R10；明确本页只解 Book I, ch. I–II 的定义、三界—三书结构、三科资格与自限，不越界展开 Book II–III 的具体操作。
    🔴 **CHECKPOINT 2**：用户问定义时只引 R3–R5，问资格时再引 R6、R8–R10；不把全部 R 一次性倾倒。
    - 如果 R 节无对应句 → 写在「本页覆盖外」，回查原书或转分题，不补造。
 
-3. **拆三界、三书与三科**：按 R1–R2 列「Elementary—Celestial—Intellectual」与「naturall—Celestiall—Ceremoniall」的并行；按 R7 列三层操作论；按 R8–R9 列三科资格与「no work... meerly Magicall」的条件。
+3. **拆三界、三书与三科**　输入：已选 R 句 + 用户问题 → 输出：三界—三书—三科对应表与文本条件。
+   - 按 R1–R2 列「Elementary—Celestial—Intellectual」与「naturall—Celestiall—Ceremoniall」的并行；按 R7 列三层操作论；按 R8–R9 列三科资格与「no work... meerly Magicall」的条件。
    🔴 **CHECKPOINT 3**：不得把三书说成「初中高三级法术课程」，也不得把三科资格降成「只要信／只要天赋」。
    - 如果用户把「naturall Magick」等同于「自然科学生态学」→ 标现代对照，不混用。
 
-4. **隔离现代概念与个人判断**：R5 的「chief Science」、R8 的「Theologie」、R10 的「Universal Church」都按 1651 年语境解释；「现代科学」「现代宗教」另列对照。用户问自己「有没有资格学」时，只述原文三科条件，不作能力或信仰判定。
-   🔴 **CHECKPOINT 4**：避免「有天赋／适合学」「一定有效」式评语；不把文本描述变成现代心理或宗教权威判断。
+4. **隔离现代概念与个人判断**　输入：用户现代类比或个人能力/施法诉求 → 输出：「1651 文本语境」与「现代对照/边界」分栏（对照 [references/occult-agrippa-magic-foundations.md](references/occult-agrippa-magic-foundations.md) §C2）。
+   - R5 的「chief Science」、R8 的「Theologie」、R10 的「Universal Church」都按 1651 年语境解释；「现代科学」「现代宗教」另列对照。用户问自己「有没有资格学」时，只述原文三科条件，不作能力或信仰判定。
+   🛑 **CHECKPOINT 4**：避免「有天赋／适合学」「一定有效」式评语；不把文本描述变成现代心理或宗教权威判断。
    - 如果用户要求施法或改运 → 说明本页不作现实操作与效果承诺，转相应文本解读。
-   - 如果话题转入现实医疗、法律或人生决定 → 只作历史说明，并建议合格专业人士。
+   - 如果话题转入现实医疗、法律或人生决定 → 只作历史说明，并将现实决策交由合格专业人士处理。
 
-5. **组织回答**：先给一句主答，再给相关 R 原文与中译，接着给「条件／限度表」（哪些是文本主张、哪些是 1651 语境、哪些缺项），最后列 `missing_info` 与版本说明。
+5. **组织回答**　输入：引文 + 三界三科拆解 + 缺项 → 输出：perspective／insight／action／condition_match／missing_info。
+   - 先给一句主答，再给相关 R 原文与中译，接着给「条件／限度表」（哪些是文本主张、哪些是 1651 语境、哪些缺项），最后列 `missing_info` 与版本说明。
    🔴 **CHECKPOINT 5**：`condition_match` 只列已核 R；引文与所列条件一一对应。
    - 如果草稿出现 R 节之外的编号 → 删去或补核。
 
-6. **收口自检**：对照 B 节失败表与自查清单，检查有无把 Magick 当舞台魔术／现代科学、有无私改 OCR、有无越界给操作步骤或个人评语。
+6. **收口自检**　输入：草稿 → 输出：终稿（或回退返工）。
+   - 对照 B 节失败表与自查清单，检查有无把 Magick 当舞台魔术／现代科学、有无私改 OCR、有无越界给操作步骤或个人评语。
    🔴 **CHECKPOINT 6**：三项必过——定义与三书分科准确、三科资格与 R10 自限齐全、现实边界守住。
    - 如果任一失败 → 回第 3 或第 4 步重写后再答。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **如果 X 失败 → Y（本页执行中的通用回退）**：
 - 如果 X = 闸门未过 失败 → Y = 整行不显示，不进入本 skill。
@@ -159,7 +167,7 @@ output_schema:
 
 **边界规则**：
 1. 只作 Book I, ch. I–II 的文本解释；避免「一定／必然／现代科学证明」式断语，不作超自然效果保证。
-2. 不替用户做医疗、心理、法律、投资、婚恋或职业决定；涉及现实照护时建议合格专业人士。
+2. 不替用户做医疗、心理、法律、投资、婚恋或职业决定；涉及现实照护时交由合格专业人士处理。
 3. 不得把 Agrippa 的修辞降成个人天赋测试，也不得把「Universal Church」自限写成对现代读者的强制。
 
 **自查清单**：

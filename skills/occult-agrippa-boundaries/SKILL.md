@@ -3,7 +3,7 @@ name: occult-agrippa-boundaries
 description: 当用户显式点名「Agrippa／阿格里帕／Three Books of Occult Philosophy」并问及魔法师的资格、dignification、危险、禁令、保密与文本边界（谁配学、学之前要具备什么、为何说会受骗／有危险、作者自己如何给书设限、灵名能否由人得知）时使用；按 To the Reader、Book I ch.1–2、Book III ch.2–4、24 给英文原句与卷章，只作文本解读，不评断用户或他人的资格与信仰，不承诺效果。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, boundary_layer, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·魔法师的资格、危险与边界
 
-**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜关联：`skills/occult-agrippa-religion/SKILL.md`、`skills/occult-hub/SKILL.md`
+**来源**：`sources/agrippa-three-books.txt`（1651 年英文 OCR 版《Three Books of Occult Philosophy》）｜证据等级：firsthand（原书原话）/ inference（推断，须标注）｜速查表与工作纸：[references/occult-agrippa-boundaries.md](references/occult-agrippa-boundaries.md)｜关联：`skills/occult-agrippa-religion/SKILL.md`、`skills/occult-hub/SKILL.md`
 
 ## 触发条件
 
@@ -102,21 +102,21 @@ output_schema:
 | 4 去个人化、分界 | 表 | 「书里资格清单」与「对具体人的评断」分开；书里说法 vs 现代事实 |
 | 5 收口 | 以上 | perspective／insight／action + condition_match／missing_info；一条核对动作 |
 
-1. **过闸门并分型**
+1. **过闸门并分型**　输入：用户原话 → 输出：进入/不进入 + 六类边界归属 + 一句中文复述。
    - 操作：确认用户显式点名 Agrippa／原书；把问题归入六类之一；一句复述（例如「你要核的是 Book I ch.2 的三科资格，不是让我评你有没有天赋」）。
    - 🔴 **CHECKPOINT**：仅出现泛化词 → 不激活本 skill，整行不显示；闸门没过时不显示。
    - 如果用户问的是「怎么施法／如何获得灵力」 → 把问题收束到「原书对资格／危险怎么说」的文本层面；现实操作诉求交回用户与合格专业意见。
    - 如果问题是其他体系 → 转对应技能；不用 Agrippa 的判词代替。
    - 如果闸门判定失败 → 不激活本 skill，整行不显示；如果问题属其他体系 → 转对应技能。
 
-2. **定位篇卷并取原句**
+2. **定位篇卷并取原句**　输入：边界类型 → 输出：To the Reader 或 Book/Chapter + 2–4 条对应 R 编号与原句（速查见 [references/occult-agrippa-boundaries.md](references/occult-agrippa-boundaries.md) §A–§B）。
    - 操作：用 A1 表落章；取 2–4 条 R 句；英文原句 + 中文释义（标「释义」）。
    - 🔴 **CHECKPOINT**：每条引文都能在 `sources/agrippa-three-books.txt` 规范化后找到；Book／chapter 与 R 节一致；To the Reader 只标篇名；OCR 原拼写保留。
    - 如果引文与章节对不上 → 回源文件重取；缺章号写「原书目录未给出」；不用二手转述补句。
    - 如果用户问的细节 R 节未收（如 ch.3 的 nature／desert／religious art 细分） → 写「本 skill 的 R 节未收此句」；要展开就回 Book III ch.3 另取原句并核对，不凭记忆补。
    - 如果引文核对失败 → 弃用该条，回源按 Book／chapter 重取；缺章号就标明。
 
-3. **拆「条件—警告—依据」表**
+3. **拆「条件—警告—依据」表**　输入：已选 R 句 → 输出：带 R 编号的条件/警告/适用范围对照表。
    - 操作：把 R 句拆成表，示例：
 
      | 文本条件／行为 | 书里警告／后果 | R | 备注 |
@@ -133,19 +133,21 @@ output_schema:
    - 如果用户拿它给他人贴「没资格／不虔敬」标签 → 停止贴标签；只列原书条件，并说明不可据此判人。
    - 如果「条件—警告—依据」表核对失败 → 删掉无 R 编号的后果声称或标为 inference；如果引文条件不全 → 回第 2 步补引原句。
 
-4. **去个人化、分界**
+4. **去个人化、分界**　输入：条件警告表 + 用户评断诉求 → 输出：去个人化三栏对照表（填写入 [references/occult-agrippa-boundaries.md](references/occult-agrippa-boundaries.md) §C1）。
    - 操作：输出三栏：① 原书条件（R 编号）；② 作者自身立场（R1–R3）；③ 现代读者注（inference，明确标出）。
-   - 🔴 **CHECKPOINT**：不评断用户／他人的资格、信仰、灵性状态；不把 occult 资格等同学历或心理测评。
+   - 🛑 **CHECKPOINT**：不评断用户／他人的资格、信仰、灵性状态；不把 occult 资格等同学历或心理测评。
    - 如果用户要求「直接告诉我够不够格」 → 只给自查清单（三科范围 + 书里列的内在条件），把「够不够」留给用户；不给判词。
    - 如果用户要求按其宗教立场选边 → 只述原书 Christian 语境与作者自限；不评断哪种信仰更真。
    - 如果去个人化检查失败 → 改给文本自查清单；如果用户要求给个人下判词或涉及现实心理／医疗困扰 → 分别转文本条件与合格专业意见。
 
-5. **收口成答**
+5. **收口成答**　输入：三栏对照表 + 缺项 → 输出：perspective／insight／action + condition_match／missing_info。
    - 输出固定四块：`perspective`（这是哪种边界题）／`insight`（R 编号 + 要点）／`action`（一条文本核对动作）／`condition_match`＋`missing_info`。
    - 🔴 **CHECKPOINT**：`action` 是读哪章哪条 R、核对哪个词；不用「去拜师／去受洗／去施法」的写法。`missing_info` 只列真正影响读法的缺项。
    - 如果用户提供的是自己的解读 → 按 R 句逐条对照，指出与哪条 R 不合或哪条留白；不给人贴标签。
    - 如果用户只给生辰／时间地点 → 写「本 skill 只做文本解读，不排盘」；`missing_info` 写实际缺的问题。
    - 如果收口检查失败 → 删除对个人的合格判定并改述为原书条件；如果 action 不是文本核对 → 重写 action。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **输出样例（假设问：Agrippa 认为学魔法要什么资格？）**：
 - perspective：文本资格题；回答原书列的条件，不对任何个人作合格／不合格判定。
@@ -172,7 +174,7 @@ output_schema:
 - 如果用户拿 R12 评判他人 → 停止评判；改述为「原书把取名资格系于 divine gift／sacred authority」。
 - 如果引文找不到或章节不明 → 不用该引文；按 Book／chapter 重取；缺章号就标明。
 - 如果用户要现实施法／课程／资格认证 → 只做文本解读；现实路径交合格专业机构与用户自决。
-- 如果用户用生辰要求「看我有没有资格」 → 回到文本；建议改问文本条件，不排盘。
+- 如果用户用生辰要求「看我有没有资格」 → 回到文本，请改问文本条件，不排盘。
 
 **边界规则**：
 1. 只给原书条件与读法，不用「一定／必然／注定」作结，不承诺超验效果。

@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·图像、护符与天体美德
 
-**来源**：`sources/agrippa-three-books.txt`（Henry Cornelius Agrippa《Three Books of Occult Philosophy》1651 年英译 OCR）｜证据等级：firsthand（R 节原句）/ inference（凡推断均标「推断」）
+**来源**：`sources/agrippa-three-books.txt`（Henry Cornelius Agrippa《Three Books of Occult Philosophy》1651 年英译 OCR）｜证据等级：firsthand（R 节原句）/ inference（凡推断均标「推断」）｜速查表与工作纸：[references/occult-agrippa-images.md](references/occult-agrippa-images.md)
 
 ## 触发条件
 
@@ -112,29 +112,37 @@ output_schema:
 | 5 赋灵与证据分级 | R10、R12、R4、R8 | 书中声称 / 原书自限 / 现代证据状态 三栏 |
 | 6 收口 | 以上全部 | perspective / insight / action + condition_match / missing_info |
 
-1. **过闸门**：确认用户显式点名阿格里帕/Agrippa/Three Books of Occult Philosophy/西方秘学，或直接问本主题词；确认问题落在图像、印章、字符、天体美德或赋灵条款。
+1. **过闸门**　输入：用户原话 → 输出：是否进入 + 命中的显式词。
+   - 确认用户显式点名阿格里帕/Agrippa/Three Books of Occult Philosophy/西方秘学，或直接问本主题词；确认问题落在图像、印章、字符、天体美德或赋灵条款。
    🔴 **CHECKPOINT**：只有「护符、符咒、招财、能量、封印、魔法图」这类泛化词吗？是 → 本 skill 整行不显示。
    **如果泛化词单独出现 → 不激活，不输出任何「按阿格里帕」的图像答复。**
 
-2. **定题型与系统**：归入六类之一；再定系统：自然印/字符（Book I ch 33）、黄道图（ch 36）、面像（ch 37）、行星图（ch 38–44）、意愿像（ch 50）、天体字符（ch 51）、象形字符（ch 52）、行星表的印（ch 22）。若用户的目标是具体现实中的招财、治病、报复等，把任务限定为「拆读原书条件与声称」，并标明不落地为个人操作。
+2. **定题型与系统**　输入：用户问题 → 输出：题型六类归属 + 所属图像系统与章号（速查见 [references/occult-agrippa-images.md](references/occult-agrippa-images.md) §A）。
+   - 归入六类之一；再定系统：自然印/字符（Book I ch 33）、黄道图（ch 36）、面像（ch 37）、行星图（ch 38–44）、意愿像（ch 50）、天体字符（ch 51）、象形字符（ch 52）、行星表的印（ch 22）。若用户的目标是具体现实中的招财、治病、报复等，把任务限定为「拆读原书条件与声称」，并标明不落地为个人操作。
    🔴 **CHECKPOINT**：用户问的是哪一套系统？是否把 12 黄道图、36 面像、行星图、恒星图混在一起？
    **如果用户要求针对具体人制作毁害/控制类图像 → 只作文本拆读，说明原书确有此类记载但不给对象化操作；可给「原书章节 + 条件表 + 证据等级」。**
 
-3. **取原文**：按题型选 1–4 条 R；具体图的完整图形/材料若 R 未收，只给章号与该章的叙述，并标「R 节未收」。效果词句照 R 的「They report / signifieth and causeth」保留归属，不合成为「Agrippa proved」。
+3. **取原文**　输入：题型与系统 → 输出：1–4 条 R1–R12 编号 + 卷章（对照 [references/occult-agrippa-images.md](references/occult-agrippa-images.md) §B）。
+   - 按题型选 1–4 条 R；具体图的完整图形/材料若 R 未收，只给章号与该章的叙述，并标「R 节未收」。效果词句照 R 的「They report / signifieth and causeth」保留归属，不合成为「Agrippa proved」。
    🔴 **CHECKPOINT**：引文是否逐字来自 R 节？章号是否与 R 条一致？图样是否声称来自本 OCR 文本（文本无图版，图样须标「需图版」）？
    **如果某句或某图在本 OCR 中查不到 → 标「未见于本 OCR 文本」，给可核章号，不按记忆补图、补句、补章号。**
 
-4. **五槽拆读**：把配方写成五栏表（时刻/材料/图形/程序/赋灵），每格填「有（R#/章）」或「缺（书中未给/本 OCR 未载）」；效果声称另起一栏，写成「ch X 记载的声称」。R6 的效果词（boldness、fortitude、lasciviousness、shamelessness）与 R8 的 invincible、驱虚梦、对热病/瘟疫有效，都只放「声称」栏。
+4. **五槽拆读**　输入：已选 R 原文 + 章内说明 → 输出：五槽拆读表 + 单列效果声称（填写入 [references/occult-agrippa-images.md](references/occult-agrippa-images.md) §C1）。
+   - 把配方写成五栏表（时刻/材料/图形/程序/赋灵），每格填「有（R#/章）」或「缺（书中未给/本 OCR 未载）」；效果声称另起一栏，写成「ch X 记载的声称」。R6 的效果词（boldness、fortitude、lasciviousness、shamelessness）与 R8 的 invincible、驱虚梦、对热病/瘟疫有效，都只放「声称」栏。
    🔴 **CHECKPOINT**：有没有把「声称」写进「条件」栏或「已证」栏？有没有把不同章的 Jupiter/Sun 配方混成一张？
    **如果五槽中有缺槽 → 照实列缺，不凭现代魔法书补材料、时刻或图形；缺槽正是回答的一部分。**
 
-5. **赋灵与证据分级**：任何「有没有用」的问题都必须先给 R10（vivified 条款）与 R12（material/formal 区分），再给 R4/R5 的强表述；最后写证据等级：文本可核（字句/章号/条件对照）、算术可核（若涉及方阵数）、效果未证（超自然/医疗/现实结果）。疾病、瘟疫、热病类内容标为 ch 41 文本声称，现代医疗决定交回合格专业人士。
-   🔴 **CHECKPOINT**：回答里是否出现「一定有效/科学证明/保证发财治病」？是否漏了 R10 或 R12？
-   **如果回答开始承诺效果或给医疗建议 → 改成「书中声称 + 原书自限 + 证据未证」三栏，现实健康问题另给专业求助路径。**
+5. **赋灵与证据分级**　输入：五槽表 + R10/R12/R4/R8 → 输出：「书中声称 / 原书自限 / 现代证据状态」三栏。
+   - 任何「有没有用」的问题都必须先给 R10（vivified 条款）与 R12（material/formal 区分），再给 R4/R5 的强表述；最后写证据等级：文本可核（字句/章号/条件对照）、算术可核（若涉及方阵数）、效果未证（超自然/医疗/现实结果）。疾病、瘟疫、热病类内容标为 ch 41 文本声称，现代医疗决定交回合格专业人士。
+   🛑 **CHECKPOINT**：回答里是否出现「一定有效/科学证明/保证发财治病」？是否漏了 R10 或 R12？
+   **如果回答开始承诺效果或给医疗处方 → 改成「书中声称 + 原书自限 + 证据未证」三栏，现实健康问题另给专业求助路径。**
 
-6. **收口**：按 output_schema 输出——**perspective** 一句说明题型与卷章；**insight** 2–4 条带（R#，卷章）；**action** 1–3 个可核对动作（查章、补齐五槽缺项、核对图版/版本）；**condition_match** 写哪条条件对上；**missing_info** 写缺哪槽或哪一版图样。最后过自查清单。
+6. **收口**　输入：五槽表 + 三栏证据分级 → 输出：perspective / insight / action + condition_match / missing_info。
+   - 按 output_schema 输出——**perspective** 一句说明题型与卷章；**insight** 2–4 条带（R#，卷章）；**action** 1–3 个可核对动作（查章、补齐五槽缺项、核对图版/版本）；**condition_match** 写哪条条件对上；**missing_info** 写缺哪槽或哪一版图样。最后过自查清单。
    🔴 **CHECKPOINT**：是否只用了 R 节与标注章号？是否给了书内效果声称当现实结论？是否把文本拆读写成了个人实操承诺？
    **如果收口处出现「照此做就能…」或把历史声称当现代事实 → 删去，改成「按书中条件，…；赋灵条款为…；现实效果未证；缺项为…」。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 

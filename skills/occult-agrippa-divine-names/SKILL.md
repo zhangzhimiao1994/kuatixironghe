@@ -3,7 +3,7 @@ name: occult-agrippa-divine-names
 description: 当用户显式请求阿格里帕（Agrippa）西方秘学，并问及「神圣名号与言语的力量」——一神多名、十主名/ten Sefirot、四字神名 Tetragrammaton、七十二字母名 Schemhamphores、行星表上的 divine names、名与言的德性及其使用条件——时使用；依据《Three Books of Occult Philosophy》Book II ch 22、69–70 与 Book III ch 10–12、25 的原文，给名号层次、出处、条件与边界。
 input_schema:
   required: [user_message]
-  optional: [question, time_and_place, context]
+  optional: [question, name_or_ledger, context]
 output_schema:
   primary:
     perspective: string
@@ -14,7 +14,7 @@ output_schema:
 
 # Agrippa·神圣名号与言语的力量
 
-**来源**：`sources/agrippa-three-books.txt`（Henry Cornelius Agrippa《Three Books of Occult Philosophy》1651 年英译 OCR）｜证据等级：firsthand（R 节原句）/ inference（凡推断均标「推断」）
+**来源**：`sources/agrippa-three-books.txt`（Henry Cornelius Agrippa《Three Books of Occult Philosophy》1651 年英译 OCR）｜证据等级：firsthand（R 节原句）/ inference（凡推断均标「推断」）｜速查表与工作纸：[references/occult-agrippa-divine-names.md](references/occult-agrippa-divine-names.md)
 
 ## 触发条件
 
@@ -114,29 +114,37 @@ output_schema:
 | 5 拆条件与语言边界 | R6、R7、R9、R10 + ch 11、12 | 条件清单 + 「书中声称/未证」分栏 + 语言立场 |
 | 6 收口 | 以上全部 | perspective / insight / action + condition_match / missing_info |
 
-1. **过闸门**：确认用户显式点名阿格里帕/Agrippa/Three Books of Occult Philosophy/西方秘学，或直接问本主题词；确认问题落在神名层级、名的来源、言与名的效力条件、发音/拼写/翻译之一。
+1. **过闸门**　输入：用户原话 → 输出：是否进入 + 命中的显式词。
+   - 确认用户显式点名阿格里帕/Agrippa/Three Books of Occult Philosophy/西方秘学，或直接问本主题词；确认问题落在神名层级、名的来源、言与名的效力条件、发音/拼写/翻译之一。
    🔴 **CHECKPOINT**：只有「神名、祈祷、真言、咒语、肯定语、能量」这类泛化词吗？是 → 本 skill 整行不显示。
    **如果泛化词单独出现 → 不激活，不输出任何「按阿格里帕」的神名答复。**
 
-2. **定名号层级与题型**：先问「你说的是哪一套」：十主名/ten numerations（ch 10）、72 字母名/Schembamphores（ch 11、25）、Tetragrammaton（ch 11）、由经文抽出的名字（ch 11、25）、行星表上的 divine names（Book II ch 22）、天使/灵体名（ch 24、25，归 spirits）。再定题型：定义、来源、发音/拼写、效力条件、翻译、实操请求。
+2. **定名号层级与题型**　输入：用户问题 → 输出：所属名号账本与题型归属（速查见 [references/occult-agrippa-divine-names.md](references/occult-agrippa-divine-names.md) §A）。
+   - 先问「你说的是哪一套」：十主名/ten numerations（ch 10）、72 字母名/Schembamphores（ch 11、25）、Tetragrammaton（ch 11）、由经文抽出的名字（ch 11、25）、行星表上的 divine names（Book II ch 22）、天使/灵体名（ch 24、25，归 spirits）。再定题型：定义、来源、发音/拼写、效力条件、翻译、实操请求。
    🔴 **CHECKPOINT**：是否把不同层级的名字当成同一张名单？是否把天使名当成神名？是否把现代卡巴拉的名称直接回填给 1651 年文本？
    **如果用户把多套名单混在一起 → 先画层级表拆开；各套名字各标章号，不作合并。**
 
-3. **取原文**：按题型选 1–4 条 R；R 未收的（十主名逐条、行星表名、ch 11 的抽名法细节、ch 25 的 72 名表）只给章号与该章的实际说明，并标「R 节未收」。不补造英文句、不补造希伯来拼写、不补造数值。书内出现的希伯来 OCR 乱码（如 R5 的「Pele N?3」）照录并标「OCR 此处不可辨」。
+3. **取原文**　输入：名号层级与题型 → 输出：1–4 条 R1–R12 编号 + 卷章（对照 [references/occult-agrippa-divine-names.md](references/occult-agrippa-divine-names.md) §B）。
+   - 按题型选 1–4 条 R；R 未收的（十主名逐条、行星表名、ch 11 的抽名法细节、ch 25 的 72 名表）只给章号与该章的实际说明，并标「R 节未收」。不补造英文句、不补造希伯来拼写、不补造数值。书内出现的希伯来 OCR 乱码（如 R5 的「Pele N?3」）照录并标「OCR 此处不可辨」。
    🔴 **CHECKPOINT**：引文是否逐字来自 R 节？章号是否与 R 条一致？有没有把 OCR 乱码当成正确的希伯来文或数字？
    **如果某个名字/数值在本 OCR 里读不清 → 标「不可辨/需校勘本」，给可核章号与查法，不猜补。**
 
-4. **建名号定位表**：每套名字列一行：名称 → 来源（经文/章号）→ 层级（神名/天使名/行星表名/言语）→ 书内机制（从作为、从经文方法、按表数填满）→ 条件 → 证据状态 → R#。至少区分：十主名、72 字母名、Tetragrammaton、行星表名、天使名。把 R3 的「Schembamphores」与 ch 25 的「72 名由三节经文抽出、各带 God 的大名」接上；把 R4 的「真名只有上帝知道」与 ch 11 的「Tetragrammaton 指本质」并排写，标出张力。
+4. **建名号定位表**　输入：已选 R 原文 + 章内说明 → 输出：名号定位与条件核对表（填写入 [references/occult-agrippa-divine-names.md](references/occult-agrippa-divine-names.md) §C1）。
+   - 每套名字列一行：名称 → 来源（经文/章号）→ 层级（神名/天使名/行星表名/言语）→ 书内机制（从作为、从经文方法、按表数填满）→ 条件 → 证据状态 → R#。至少区分：十主名、72 字母名、Tetragrammaton、行星表名、天使名。把 R3 的「Schembamphores」与 ch 25 的「72 名由三节经文抽出、各带 God 的大名」接上；把 R4 的「真名只有上帝知道」与 ch 11 的「Tetragrammaton 指本质」并排写，标出张力。
    🔴 **CHECKPOINT**：表里有没有把「十」「72」「四字」「行星表上的名」混成一栏？有没有把「真名只有上帝知道」抹掉？
    **如果两说在同一章里张力未解 → 两说并列、各标章；如要给结论，只说「原书在此处并存两说」，不替它调停。**
 
-5. **拆条件与语言边界**：把 R6、R7、R9 的条件拆成清单：信（ears purged by faith）、言行纯净、按所交付的方式与次序、合宜的地点/时间、郑重与意图、对象与 matter 合宜；再把 R10 的「言语携带言者效能」与 ch 11 的「力量来自运行在信者心中的神圣力量，不来自词本身」并排。语言问题按 ch 11 的立场标为「原书观点」：保留原语/原字符；本 OCR 希伯来字形损坏处标缺。最后分三栏：书中声称（R5、R7 的「wonderfull things」）、原书条件（R6、R7、R9）、证据未证（现代效力/超自然结果）。
-   🔴 **CHECKPOINT**：是否把「念对名字就行」写成原书立场？是否漏了 R6、R7、R9 的条件或 ch 11 的「不来自词本身」？
+5. **拆条件与语言边界**　输入：R6/R7/R9/R10 + ch 11–12 条件 → 输出：条件清单 + 「书中声称/原书条件/未证」三栏 + 语言立场。
+   - 把 R6、R7、R9 的条件拆成清单：信（ears purged by faith）、言行纯净、按所交付的方式与次序、合宜的地点/时间、郑重与意图、对象与 matter 合宜；再把 R10 的「言语携带言者效能」与 ch 11 的「力量来自运行在信者心中的神圣力量，不来自词本身」并排。语言问题按 ch 11 的立场标为「原书观点」：保留原语/原字符；本 OCR 希伯来字形损坏处标缺。最后分三栏：书中声称（R5、R7 的「wonderfull things」）、原书条件（R6、R7、R9）、证据未证（现代效力/超自然结果）。
+   🛑 **CHECKPOINT**：是否把「念对名字就行」写成原书立场？是否漏了 R6、R7、R9 的条件或 ch 11 的「不来自词本身」？
    **如果用户要求「念哪一句/用哪个名就能保证成功」→ 改成「书中把效力归给神圣力量与使用条件；具体操作见 ch 11/12 的文本，本 skill 不给效果保证」。**
 
-6. **收口**：按 output_schema 输出——**perspective** 一句说明题型与卷章；**insight** 2–4 条带（R#，卷章）；**action** 1–3 个可核对动作（查章、核希伯来字形/校勘本、列缺项）；**condition_match** 写对上哪条条件；**missing_info** 写缺哪一层/哪一种字形/哪一版。最后过自查清单。
+6. **收口**　输入：定位表 + 条件与语言边界 → 输出：perspective / insight / action + condition_match / missing_info。
+   - 按 output_schema 输出——**perspective** 一句说明题型与卷章；**insight** 2–4 条带（R#，卷章）；**action** 1–3 个可核对动作（查章、核希伯来字形/校勘本、列缺项）；**condition_match** 写对上哪条条件；**missing_info** 写缺哪一层/哪一种字形/哪一版。最后过自查清单。
    🔴 **CHECKPOINT**：是否只用了 R 节与标注章号？是否给了具体发音/拼写/数值却无 OCR 依据？是否给了效果保证或把书内声称当事实？
    **如果收口处出现「照着念必然…」或把 OCR 噪声写成希伯来原文 → 删去，改成「按书中条件，…；本 OCR 无该字形/读音；现实效果未证」。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 

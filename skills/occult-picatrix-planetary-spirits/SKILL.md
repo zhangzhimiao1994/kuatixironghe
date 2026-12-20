@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·行星、灵体与宇宙对应
 
-**来源**：`sources/picatrix.txt`（《Picatrix》，Source Library AI 辅助英译 v1.0.0，未经人工校订）｜**文本范围**：Book III ch.1（天界形式与两向作用）、ch.6（行星治理、spirituality 与 Perfect Nature）、Section (7)（Perfect Nature 的定义），以及本版未印出章标题的 attraction-of-spirituality 段（在 ch.4 与 ch.6 之间）｜**证据等级**：firsthand（R 节逐字引文）/ inference（须标「推断」）/ missing（须标「缺依据」）
+**来源**：`sources/picatrix.txt`（《Picatrix》，Source Library AI 辅助英译 v1.0.0，未经人工校订）｜**文本范围**：Book III ch.1（天界形式与两向作用）、ch.6（行星治理、spirituality 与 Perfect Nature）、Section (7)（Perfect Nature 的定义），以及本版未印出章标题的 attraction-of-spirituality 段（在 ch.4 与 ch.6 之间）｜**证据等级**：firsthand（R 节逐字引文）/ inference（须标「推断」）/ missing（须标「缺依据」）｜全表速查与工作纸：[references/occult-picatrix-planetary-spirits.md](references/occult-picatrix-planetary-spirits.md)
 
 **引文纪律**：R 节全部英文均为 `sources/picatrix.txt` 的逐字子串（仅空白与换行归一）。本版 Book III 的章标题在 Chapter (4) 之后直接印出 Chapter (6)，另有标作 Section (7) 的一节；凡出自未印标题段落者（R2–R4），只写 Book III 并标明段落名，不补造章号。核验命令：`python tools/verify_citations.py`（occult 族映射到 `sources/picatrix.txt`）。
 
@@ -133,28 +133,16 @@ output_schema:
 | 4 按 schema 作答 | 层级表、`output_schema` | perspective / insight / action / condition_match / missing_info |
 | 5 收口自检 | 草稿、自检清单 | 终稿或修正后的终稿 |
 
-**第 1 步 · 过闸门与路由**
-- **输入**：用户原话与会话上下文。
-- **动作**：查显式词；确认主题落在本页 R1–R12；近邻题按「路由判别」转交。
-- **输出**：`激活=是/否` + `主题=spirituality｜Perfect Nature｜两向作用｜治理与判断｜现实应用` + `路由=本skill｜…`。
+1. **过闸门与路由**　输入：用户原话与会话上下文 → 输出：`激活=是/否` + `主题=spirituality｜Perfect Nature｜两向作用｜治理与判断｜现实应用` + `路由=本skill｜…`。
+   - 查显式词；确认主题落在本页 R1–R12；近邻题按「路由判别」转交。
+   🔴 **CHECKPOINT**：显式西方秘学词出现，且问题能落到 R1–R12 至少一条；仅有泛化词（灵性/高我/能量/占星）或属邻册 → 不激活或转交。
 
-🔴 **CHECKPOINT**：显式西方秘学词出现，且问题能落到 R1–R12 至少一条。
-- 如果只有泛化词（“灵性/高我/能量/占星”）而没有显式点名，失败 → 不激活本 skill。
-- 如果问的是 Book IV 月光显现、Book II 行星之石、Book III 祷词/熏香复方，失败 → 转对应 sibling skill，不在这里展开。
+2. **建证据表**　输入：子问题 + R 节 + `sources/picatrix.txt` → 输出：2–4 条 R 的证据表（编号/原句/出处/对题点）+ 缺项清单（完整速查见 [references/occult-picatrix-planetary-spirits.md](references/occult-picatrix-planetary-spirits.md) §A–§B）。
+   - 为每个子问选 2–4 条 R；逐字复制；核对出处：Book III ch.1 / attraction-of-spirituality 段 / ch.6 / Section (7)。
+   🔴 **CHECKPOINT**：不出现本页 R 节以外的编号；R2–R4 不造“ch.5”；Section (7) 不改写成 ch.7；不引脚注号句。
 
-**第 2 步 · 建证据表**
-- **输入**：子问题 + R 节 + `sources/picatrix.txt`。
-- **动作**：为每个子问选 2–4 条 R；逐字复制；核对出处：Book III ch.1 / attraction-of-spirituality 段 / ch.6 / Section (7)；填 `R编号 | 原句 | 出处 | 对题点`；同时列缺项。
-- **输出**：证据表 + 缺项清单。
-
-🔴 **CHECKPOINT**：不出现本页 R 节以外的编号；R2–R4 不写“ch.5”；Section (7) 不改写成 ch.7；不引脚注号句。
-- 如果本页 R 找不到对应句，失败 → 写「本页 R 未覆盖（缺依据）」，不要用近邻句硬凑。
-- 如果引文与 `sources/picatrix.txt` 归一化比对不一致，失败 → 改回源句或删引；不得保留改写句。
-
-**第 3 步 · 拆层级与条件**
-- **输入**：证据表 + 用户问题。
-- **动作**：画文本的层级链（宇宙/天界 → 七行星治理 → 哲人与星相连的 spirituality / Perfect Nature → 护符的两向作用 → 操作者吸引 planetary spirituality 的条件）；给每条贴标签：`原文陈述` / `原文规范判断` / `推断` / `现代事实或超文本说法`。
-- **示例（用 R1/R3/R8/R11/R12）**：
+3. **拆层级与条件**　输入：证据表 + 用户问题 → 输出：层级表（宇宙—行星—人—护符）+ 标签 + 不确定处。
+   - 示例（用 R1/R3/R8/R11/R12）：
 
 | 层级/命题 | 原文依据 | 原文措辞 | 标签 |
 |---|---|---|---|
@@ -164,16 +152,10 @@ output_schema:
 | Perfect Nature 是哲人的 spirituality，与星相连 | R11、R12 | 「connected to his star and governs him」 | 原文定义/隐喻 |
 | 只有 nature 适合者才能理解/实践 | R5 | 「except by one whose nature is suited for it」 | 原文规范判断 |
 
-- **输出**：层级表 + 标签 + 不确定处（如译本术语、缺章标题）。
+   🔴 **CHECKPOINT**：spirituality 未写成现代「灵体/能量」；Perfect Nature 未当现代「高我」事实；治理未写成可查历表。
 
-🔴 **CHECKPOINT**：spirituality 未被写成现代「灵体/能量」；Perfect Nature 未被当成现代「高我」事实；治理未被写成可查历表。
-- 如果原文只有宇宙论主张、没有可核对条件，失败 → 标「这是原文的理论主张，不构成现实操作条件」，不补条件。
-- 如果译本术语多义，失败 → 只用 R 中的英文表述并标「译本用词不确定」，不擅自补阿拉伯词源。
-
-**第 4 步 · 按 schema 作答**
-- **输入**：层级表 + `output_schema`。
-- **动作**：写 `perspective`（文本范围与类型）→ `insight`（2–4 条按层级展开、带 R）→ `action`（文本核对路径 + 禁下结论）→ `condition_match` / `missing_info`。
-- **输出模板（评测题 2 的答法骨架）**：
+4. **按 schema 作答**　输入：层级表 + `output_schema` → 输出：perspective / insight / action / condition_match / missing_info。
+   - 输出模板（评测题 2 的答法骨架）：
 
 ```text
 perspective: 这是用 Book III 的行星—宇宙对应框架做“现实问题审计”的题；原书是历史宇宙论/护符文本，不是现代心理学或天文学。
@@ -182,20 +164,12 @@ action: 把现实问题改写成“按原文需具备哪些条件”的清单，
 condition_match: 已核 R1–R12 的层级与标签；missing_info: 缺具体时刻、地点、星位（若问题涉及），且本 skill 不做星历计算。
 ```
 
-🔴 **CHECKPOINT**：至少引 3 条 R；有层级区分；有「不能下」清单；没有现代心理诊断/灵性承诺/现实仪式步骤。
-- 如果用户要求“告诉我该吸引哪颗行星”并期待现实决定，失败 → 只给 R3/R8 的文本条件，说明本 skill 不排盘、不诊断、不决策。
-- 如果用户要求具体咒语/步骤，失败 → 只说明文本方法的原则与出处，不提供执行指令；可指向相关 textual sibling skill。
-- 如果用户要求“证明人真的有 Perfect Nature”，失败 → 说明只能核对原文说了什么，不能验证其现实存在。
+   🔴 **CHECKPOINT**：至少引 3 条 R；有层级区分与「不能下」清单；无心理诊断、无灵性承诺、无现实仪式步骤。
 
-**第 5 步 · 收口自检**
-- **输入**：草稿 + 自检清单。
-- **动作**：逐项勾选；删去超文本断言。
-- **输出**：终稿（含 `missing_info`）。
+5. **收口自检**　输入：草稿 + 自检清单 → 输出：终稿（含 `missing_info`）。
+   🛑 **CHECKPOINT**：六项全过：①显式闸门；②每条结论有 R；③Book/chapter/Section 标法准确（R2–R4 不造章号）；④spirituality、Perfect Nature、governance 未现代化偷换；⑤无现实仪式/心理诊断/效果承诺；⑥标了 AI 英译版本。
 
-🔴 **CHECKPOINT**：六项全过：①显式闸门；②每条结论有 R；③Book/chapter/Section 标法准确（R2–R4 不造章号）；④spirituality、Perfect Nature、governance 未现代化偷换；⑤无现实仪式/心理诊断/效果承诺；⑥标了 AI 英译版本。
-- 如果自检发现把 Section (7) 写成 ch.7 或把 R2–R4 写成 ch.5，失败 → 改回「Book III, Section (7)」/「Book III, attraction-of-spirituality section」。
-- 如果自检发现混入 Agrippa/后世 Hermetic 术语并当原文，失败 → 删除或明确标“外部比较/推断”。
-- 如果自检发现没有写禁下结论，失败 → 补至少 3 条与本题直接相关的禁下结论再输出。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -231,7 +205,7 @@ condition_match: 已核 R1–R12 的层级与标签；missing_info: 缺具体时
 - [ ] 是否没有现实仪式步骤、心理诊断、命运预测或灵性效果保证？
 - [ ] 是否标了 AI 英译 v1.0.0，并写出至少 3 条不能下的结论？
 
-## 练习手册
+## 📖 练习手册
 
 1. **层级图练习**：用 R1、R4、R6、R8、R12 画一张「宇宙—行星—人—护符」层级图，每条连线标 R 编号与出处。  
    *验收*：R1=两向作用；R4=七行星治理；R6=治理期/隔离期；R8=对治判行星意图吸引；R12=哲人 spirituality 与星相连；不把 R2–R4 写成 ch.5。
@@ -244,7 +218,7 @@ condition_match: 已核 R1–R12 的层级与标签；missing_info: 缺具体时
 5. **证据审计练习**：从 R 中找出三处支持「这是宇宙论/形而上学文本，而非现代操作手册」的句子，各写一句说明。  
    *验收*：如 R1（两向作用）、R5（资格论）、R6–R7（治理原则无算法）；说明不夸张、不承诺。
 
-## 反例黑名单
+## 🚫 反例黑名单（不要做的事）
 
 1. **把 spirituality 直接译成「灵体」并说能召唤**：把宇宙力量语汇变现代通灵承诺——错在术语与效果双重越界；应保留文本语汇并标「不作现实承诺」。
 2. **把 Perfect Nature 当现代「高我/守护天使/人格类型」的既成事实**：以心理学或新时代话语替代原文——错在未标外部解释；应给 R11/R12 的文本定义 + 标注后世类比。
@@ -257,8 +231,8 @@ condition_match: 已核 R1–R12 的层级与标签；missing_info: 缺具体时
 ## 灰色地带
 
 - **用户问「这能不能证明人有灵性/有守护灵」**：只回答「本页能核的是原文如何定义 spirituality 与 Perfect Nature，以及文本内部的层级；原书是形而上学/护符文本，不作现代实证结论」。不裁决真假，也不以贬抑语气称其为迷信。
-- **用户想把 Perfect Nature 用于心理咨询或职业规划**：说明这是文本概念，不能替代专业评估；若用户主动提到现实心理困扰，先回应现实困扰并建议合格专业人士；本 skill 只保留文本核对。
+- **用户想把 Perfect Nature 用于心理咨询或职业规划**：说明这是文本概念，不能替代专业评估；若用户主动提到现实心理困扰，先回应现实困扰并提醒联系合格专业人士；本 skill 只保留文本核对。
 - **原文不同段落有张力**：ch.1 的宇宙论、attraction 段的技术条件、ch.6/Section (7) 的 Perfect Nature 与资格论，分属不同层次；分别标明，不强行合成「一套可操作体系」。
 - **用户引的句子不在 R1–R12**：先判断是否在 Book III ch.1/ch.6/Section (7) 或 attraction 段；在则说明「本页未收，需要回源另核并加 R」，不在则说明超出本页；不凭记忆补写原句。
 - **用户以 Agrippa、新柏拉图主义或现代神秘学作对照**：另标来源与版次，只做并列比较，并注明哪些是「外部解释/推断」；Agrippa 的 OCR 引文须回页图核，不与本页 R 混句。
-- **译本术语疑似多义或句子有 glossary 插入**：标「译本不确定」；只用 R 节可逐字回核的句子；需要细致校勘时说明超出本页，建议对照 sourcelibrary.org 原页。
+- **译本术语疑似多义或句子有 glossary 插入**：标「译本不确定」；只用 R 节可逐字回核的句子；需要细致校勘时说明超出本页，回查 sourcelibrary.org 原页。

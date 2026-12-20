@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·造像的比例与天界主题
 
-**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）
+**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）｜全表速查与工作纸：[references/occult-picatrix-talisman-proportions.md](references/occult-picatrix-talisman-proportions.md)
 
 **本册范围**：Book I, ch. 4（On universal proportions and celestial subjects for the construction of talismans）与 Book I, ch. 5（On examples of proportions for placing talismans required for their construction）。
 
@@ -103,7 +103,7 @@ output_schema:
    🔴 **CHECKPOINT·闸门**：只出现泛化词（魔法、仪式、占星、星座、神秘学）而无显式触发词 → 不进入本 skill，整行不显示；若同时点名其他体系，按用户实际体系转交。
    如果闸门未过 → 不生成分析，也不输出「本轮不激活」字样。
 
-2. **定位问题并选 R（输入：问题＋已有材料 → 输出：问题类型＋R 组＋缺项字段）**：把问题归入五类：① 概念定义（R1–R3）；② ch. 4 条件（R3–R7）；③ 死尸/活体类比（R8–R10）；④ ch. 5 实例（R11，按需 R10/R12）；⑤ 版本/隐藏条件（R12＋版本说明）。纯文本题不索要出生信息；只有用户要求核盘且问题确需盘面时，才把 `time_and_place` 列为所需字段。
+2. **定位问题并选 R（输入：问题＋已有材料 → 输出：问题类型＋R 组＋缺项字段）**：把问题归入五类：① 概念定义（R1–R3）；② ch. 4 条件（R3–R7）；③ 死尸/活体类比（R8–R10）；④ ch. 5 实例（R11，按需 R10/R12）；⑤ 版本/隐藏条件（R12＋版本说明），详见 [references/occult-picatrix-talisman-proportions.md](references/occult-picatrix-talisman-proportions.md) §A–§B。纯文本题不索要出生信息；只有用户要求核盘且问题确需盘面时，才把 `time_and_place` 列为所需字段。
    🔴 **CHECKPOINT·来源**：对应 R 组找不到直接原句时，先查 `sources/picatrix.txt` 的 `proportion` / `Book I` 段落；仍无 → 写「本册/所选章节无对应原句」，不拿邻章句子硬凑。
    如果该问题实际落在行星石头/行星灵/月亮宿/阿格里帕 → 转对应 skill，本册不抢答。
 
@@ -116,16 +116,9 @@ output_schema:
    如果用户提供了具体时间地点并明确要核盘 → 只按 R3–R7 列文本条件并标「缺哪项」；缺字段就列缺，不替用户假设盘面。
 
 5. **生成结构化输出（输入：前四步 → 输出：output_schema 五项）**：`perspective` 写文本定位/问题类型；`insight` 给 1–3 条原句依据＋解释；`action` 给 2–3 个可完成的核对动作（只限文本层）；`condition_match` 写匹配/不匹配的 R；`missing_info` 写缺字段、缺章或原书未说。
-   🔴 **CHECKPOINT·交付**：自检五问：① 是否显式触发？② 每句原文是否可回查？③ 是否分清原书陈述、解释、缺项？④ 是否出现现实保证/具体应期/操作步骤？⑤ 是否误造章号或跨册混引？任一项失败 → 回对应步骤修正后再输出。
+   🛑 **CHECKPOINT·交付**：自检五问：① 是否显式触发？② 每句原文是否可回查？③ 是否分清原书陈述、解释、缺项？④ 是否出现现实保证/具体应期/操作步骤？⑤ 是否误造章号或跨册混引？任一项失败 → 回对应步骤修正后再输出。
 
-**如果 X 失败 → Y（速查）**：
-- 如果闸门未过（仅有泛化词）→ 不进入、不显示本 skill，按用户实际点名体系转交。
-- 如果找不到对应 R 原句 → 回 `sources/picatrix.txt` 按关键词检索；仍无则写「所选章节无对应原句」，不造引文。
-- 如果引文与源文本不一致 → 缩到可核子串或删条；不得改字、不得补章号。
-- 如果章号无法确认 → 只标 `Book I`，并注明「章号未显示」，不补造 ch. 6/7/9。
-- 如果用户从文本解释转向实际择时/造像/预测 → 停住，确认只做文本解读；输出仅限文本条件表与边界。
-- 如果用户混入八字、六壬、塔罗、阿格里帕等其他体系 → 本册只答 Book I 第4–5章部分；其余转对应 skill，不合并成一个结论。
-- 如果用户索要具体年份/应期或确定结论而资料不全 → 先列【缺项：所缺盘面/时间/原句】，再说明原文未给应期；不猜补年份、不下确定结论。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **完整输出样例（假设问题：Book I, ch. 4 说的 celestial proportions 只是画图的尺寸比例吗？）**：
 - perspective：这是 Book I, ch. 4 的概念解释题；原书把 proportions 放在造像术 foundation 的位置，不是单纯图形尺寸题。
@@ -147,6 +140,13 @@ output_schema:
 | 把隐藏条件当现实指导 | 教用户「要在日出前、无人看见时操作」 | 只解释 R12 在原文中的位置；现实操作请求停在文本层 |
 | 文本题乱索要出生/盘面 | 用户只问定义，却先要求报出生年月日时 | 纯文本题用 R 组即可；仅当用户明确要核盘才列 `time_and_place` 字段，缺则列缺 |
 | 拉丁本/阿拉伯本混为一句 | 用拉丁本次序改 R11 的实例顺序而不标版本 | 按 `sources/picatrix.txt` 为主；源文注明的版本差异单独说明，不替两本调停 |
+
+**如果 X 失败 → Y**：
+- 如果闸门未过（仅有泛化词）→ 不进入、整行不显示本 skill，按用户实际点名体系转交。
+- 如果找不到对应 R 原句或引文回书核未命中 → 回 `sources/picatrix.txt` 检索或缩到可核子串；仍无则写「所选章节无对应原句」，不造引文。
+- 如果章号无法确认 → 只标 `Book I` 并注「章号未显示」，不补造 ch. 6/7/9。
+- 如果用户从文本解释转向实际择时、造像、预测或索要确定年份 → 停住并列缺项，只输出文本条件表与边界，不承诺结果。
+- 如果用户混入八字、六壬、塔罗或阿格里帕等其他体系 → 本册只答 Book I 第4–5章部分，其余转对应 skill，不合并结论。
 
 **边界规则**：
 1. 只给原书条件与文本解释，不写「一定/必然/注定/有效」，不给具体应期或现实保证。

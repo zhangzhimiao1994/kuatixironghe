@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·植物、动物、矿物的隐秘属性
 
-**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）
+**来源**：`sources/picatrix.txt`（《Picatrix》/ Ghāyat al-Ḥakīm，Source Library AI 英译 v1.0.0，未经人工审校）｜证据等级：firsthand（R 节原书原话）/ inference（本 skill 的推断，正文标明）｜全表速查与工作纸：[references/occult-picatrix-substances.md](references/occult-picatrix-substances.md)
 
 **本册范围**：Book II, ch. 6（On the essence of specific properties, the forms of gifts from the planets, and the manner of receiving their actions）、ch. 8（On the ranks of natural matters and their appendages）、Book III, ch. 1（行星在植物、动物、矿物三界中的 shares/properties）。
 
@@ -106,7 +106,7 @@ output_schema:
    🔴 **CHECKPOINT·闸门**：只有「草药、精油、芳疗、食疗、星座幸运植物」等泛词 → 不进入，整行不显示；若用户问阿格里帕的 elements/occult virtues → 转对应 `occult-agrippa-*` 册。
    如果闸门未过 → 不输出分析，也不写「本轮不激活」。
 
-2. **定位问题并取 R（输入：问题＋材料 → 输出：问题类型＋R 组＋缺项）**：把问题分为：① property vs nature（R1–R3）；② receptivity/造像材料（R4–R5）；③ 具体例证（R5–R7）；④ 三界层级（R8）；⑤ 行星归属（R9–R12＋Book III, ch. 1 原文）；⑥ 现实用药/安全边界（只给文本说明）。纯文本题不索要时间地点；只有用户明确要求按盘面核对行星归属时，才把 `time_and_place` 列为字段，且仍只做文本条件。
+2. **定位问题并取 R（输入：问题＋材料 → 输出：问题类型＋R 组＋缺项）**：把问题分为：① property vs nature（R1–R3）；② receptivity/造像材料（R4–R5）；③ 具体例证（R5–R7）；④ 三界层级（R8）；⑤ 行星归属（R9–R12＋Book III, ch. 1 原文）；⑥ 现实用药/安全边界（只给文本说明），详见 [references/occult-picatrix-substances.md](references/occult-picatrix-substances.md) §A–§B。纯文本题不索要时间地点；只有用户明确要求按盘面核对行星归属时，才把 `time_and_place` 列为字段，且仍只做文本条件。
    🔴 **CHECKPOINT·来源**：对应要点在 R 组无原句时，回 `sources/picatrix.txt` 查 `properties`、`scammony`、`saffron`、`wasp`、`gold`、`specific matters`；仍无 → 写「本册所引段落无对应原句」，不用现代资料或他章句子补成 R。
    如果问题实际落在宝石/金属清单、护符图像、行星灵 → 转 `occult-picatrix-planetary-stones` / `occult-picatrix-talismans` / `occult-picatrix-planetary-spirits`，不越册展开。
 
@@ -119,17 +119,9 @@ output_schema:
    如果用户要求按 Book III 第1章的「rules」列一张现代购物/采集清单 → 只列源文项目并说明物种/用途不确定，不给采集、服用或使用指导。
 
 5. **生成结构化输出（输入：前四步 → 输出：output_schema 五项）**：`perspective` 写问题类型（概念/例证/三界/归属/边界）；`insight` 用 R 引文＋解释（标明译注与现代用法的不可推出项）；`action` 给 2–3 个文本核对动作；`condition_match` 写匹配的 R；`missing_info` 写缺章、物种对应不确定、现代安全/功效不属文本可核范围。
-   🔴 **CHECKPOINT·交付**：自检：① 是否把 property 与 nature 分清；② 是否把例证当例证、没写成疗效；③ 是否把「rules」限在书内对应体系；④ 是否照录源文译名、没伪造物种/章号；⑤ 是否拒绝现实医疗/食用/配药指导。任一项失败 → 回对应步骤修正后再输出。
+   🛑 **CHECKPOINT·交付**：自检：① 是否把 property 与 nature 分清；② 是否把例证当例证、没写成疗效；③ 是否把「rules」限在书内对应体系；④ 是否照录源文译名、没伪造物种/章号；⑤ 是否拒绝现实医疗/食用/配药指导。任一项失败 → 回对应步骤修正后再输出。
 
-**如果 X 失败 → Y（速查）**：
-- 如果闸门未过（仅泛词）→ 不进入；按用户实际点名体系处理。
-- 如果对应 R 原句找不到 → 回 `sources/picatrix.txt` 查关键词；仍无则写「本册所引段落无对应原句」，不借现代药理/农学资料补成原句。
-- 如果引文与源文不一致 → 缩到可核子串或删条；用户近似句只标【转述】。
-- 如果植物/动物译名不能确定现代物种 → 只保留源文英文名并注「译名可能不完全对应现代物种」，不编学名、剂量或药用部位。
-- 如果问题从文本滑向食用/外敷/治疗/驱虫/配药 → 停在文本层；不提供用法用量、功效或安全承诺；真实健康问题转专业医疗渠道。
-- 如果章号/归属段落无法确认 → 只标 `Book II` / `Book III` 并写「章号未显示」，不补造。
-- 如果问题落到宝石/护符实例/行星灵 → 转对应 skill，不越册展开。
-- 如果用户索要具体年份/应期或确定结论而资料不全 → 列【缺项：所缺时间地点/原句/物种译名】，写「原文未给应期」；不猜补年份、不下确定结论。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **完整输出样例（假设问题：《Picatrix》里的 specific property 和 hot/cold/dry/wet 的 nature 有什么区别？）**：
 - perspective：这是 Book II, ch. 6 的概念区分题；先讲「按 nature 行事」与「按 property 行事」，再接接受性，不把它翻成现代化学成分。
@@ -151,6 +143,13 @@ output_schema:
 | 把 ch. 6 例证与 ch. 1 行星表合成唯一总表 | 输出一张「Picatrix 官方植物属性总表」 | 按章节/问题分开列：R1–R7 是 ch. 6，R8 是 ch. 8，R9–R12 是 Book III, ch. 1；不合并成唯一规范 |
 | 把现代健康问题当文本题答 | 用户问「我中毒了吃藏红花行吗」，仍只引 R6 不转医疗 | 立即标医疗边界：不做诊断/用药指导，转专业医疗渠道；文本解释让位于现实安全 |
 | 仅凭泛词激活或混入其他体系 | 用户问「精油配方」也激活；或把阿格里帕元素说当本册 | 闸门未过不进入；阿格里帕部分转对应 `occult-agrippa-*`，不混引 |
+
+**如果 X 失败 → Y**：
+- 如果闸门未过（仅有草药/精油/芳疗等泛化词）→ 不进入、整行不显示本 skill，按用户实际点名体系处理。
+- 如果对应 R 原句找不到或引文与源文不一致 → 回 `sources/picatrix.txt` 检索或缩到可核子串；仍无则写「本册所引段落无对应原句」，不借现代药理补句。
+- 如果植物/动物译名不能确定现代物种 → 照录源文英文名并注「译名不确定」，不编现代学名、药用部位或剂量。
+- 如果用户从文本滑向食用、外敷、治疗、驱虫或配药 → 停在文本层，不提供用法用量或功效承诺；真实健康/中毒问题立即转专业医疗渠道。
+- 如果问题落到宝石清单、护符实例、行星灵或阿格里帕 → 转对应子 skill，不越册展开。
 
 **边界规则**：
 1. 只给原书条件与文本解释，不写「一定/必然/有效/能治」，不把例证变成功效承诺。

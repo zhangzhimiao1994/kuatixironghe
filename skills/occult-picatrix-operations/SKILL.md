@@ -14,7 +14,7 @@ output_schema:
 
 # Picatrix·魔法操作、仪式与混合物
 
-**范围**：`sources/picatrix.txt` 的 Book I Chapter 2、Book II Chapter 7、Book III Chapters 3/5、Book IV Chapter 2。只作历史文本解读与条件核对。
+**范围**：`sources/picatrix.txt` 的 Book I Chapter 2、Book II Chapter 7、Book III Chapters 3/5、Book IV Chapter 2。只作历史文本解读与条件核对。｜全表速查与工作纸：[references/occult-picatrix-operations.md](references/occult-picatrix-operations.md)
 **版本**：Picatrix 用 Source Library AI 英译 v1.0.0（未经人工审校）；R 引文均按该文本逐字回核，卷章按源文标题标注。
 
 ## 触发条件
@@ -65,7 +65,7 @@ output_schema:
 
 | 用户所问 | 先取 R | 卷章 | 回答落点 |
 |---|---|---|---|
-| 择时为何等于造 talisman | R1 | Book I, Chapter 2 | 原书原则句；只作文本说明，不给现实择时建议 |
+| 择时为何等于造 talisman | R1 | Book I, Chapter 2 | 原书原则句；只作文本说明，不给现实择时指导 |
 | 操作成立/失效的一般条件 | R2、R5、R6 | Book II, Chapter 7；Book III, Chapter 3 | “combination / all of these / deficiency or neglect → nullified”的条件链 |
 | 墨、材料与行星亲和 | R3、R4 | Book III, Chapter 3 | 墨是各行星“particular operations”的专属媒介；亲和是同属一个 division 的原则 |
 | 吸引 spirituality 的内外对应 | R7–R9 | Book III, Chapter 5 | 色、味、嗅 → 衣物/香料 → 食物；天时与 planetary line 条件 |
@@ -99,34 +99,29 @@ output_schema:
 | 4 条件对照与分层 | R 条件、用户材料 | 「原文条件｜卷章｜用户已给｜状态/说明」四列表 |
 | 5 收口与自查 | 对照表与文本限定 | perspective / insight / action / condition_match / missing_info |
 
-1. **过闸门与分流**：
+1. **过闸门与分流**　输入：用户原话、显式词 → 输出：进入/不进入 + 问题类型（术语题/条件题/文本核对题/现实应用边界题）。
    - 有显式词 → 进入；只有泛词 → 不显示本 skill 的任何维度行。
    - 问术语/条件/章节 → 文本模式；问现实行动/择日/效果 → 仍只作文本条件核对。
-   - 如果「闸门判定」失败（只有泛化词或明确是别体系）→ 不激活，整行不显示本 skill。
    - 🔴 **CHECKPOINT**：用户原话中至少有一个显式词；没有就停止，不以“看起来像神秘学”补激活。
 
-2. **拆条件槽位**：
+2. **拆条件槽位**　输入：问题关键词与用户已给材料 → 输出：亲和/材料/内外对应/天时/仪式段的槽位表与缺项（详见 [references/occult-picatrix-operations.md](references/occult-picatrix-operations.md) §A–§B）。
    - 按问题实际需要取槽：①行星亲和（R4）②媒介/墨（R3）③吸引 spirituality 的色/味/嗅与衣物/食物（R7–R8）④天时与 line 是否被截（R1、R9）⑤月相与仪式段（R10–R12）⑥一般成立/失效条件（R2、R5–R6）。
    - 纯文本题只填与问题相关的槽，不向用户索取出生、地点或盘面。
-   - 如果「槽位拆分」失败（问题指代不明或横跨两章）→ 先按最接近的 Book/Chapter 给候选读法（最多两条），并注明缺的是哪一段上下文；不硬凑单一答案。
    - 🔴 **CHECKPOINT**：每个槽位都有“已知/未给出/不适用”三态；不得把未给写成了已满足。
 
-3. **取 R 并核卷章**：
-   - 用 A1 表取 1–3 条最贴近的 R；先原句、后解释，卷章写在引句后。
-   - 涉及 “all of these” 或 “this” 时，回同章上下文确认指代，再向用户说明是“中文摘述”还是 R 原句。
-   - 如果「原句回核」失败（12 条 R 中没有对得上的句子）→ 明说“本 skill 的 R 未覆盖”，给出应回查的 Book/Chapter 范围；不补造引文、章号或页码。
+3. **取 R 并核卷章**　输入：A1 对接表与 `sources/picatrix.txt` → 输出：1–3 条相关 R 原句 + Book/Chapter + 版本标注。
+   - 先原句、后解释，卷章写在引句后；涉及 “all of these” 或 “this” 时，回同章上下文确认指代，再说明是“中文摘述”还是 R 原句。
    - 🔴 **CHECKPOINT**：引文与 `sources/picatrix.txt` 对应句一致；卷章为已核的 Book/Chapter；版本标注为 Source Library AI 英译 v1.0.0。
 
-4. **条件对照与分层**：
-   - 建表：`原文条件（R）｜卷章｜用户已给｜状态`；状态只用“满足原文项 / 未给出 / 超出原书”。推断句另标「推断」。
-   - 涉及缺项时，只写“原书在本段说 deficiency or neglect 会使 objective nullified”，不换算成现实后果或必然失败。
-   - 如果「条件对照」失败（用户材料不足以填表）→ 保留空槽并逐项标“未给出”，只答原文条件与缺项；不拿缺项推个人结论。
+4. **条件对照与分层**　输入：已核 R 条件、用户材料 → 输出：「原文条件｜卷章｜用户已给｜状态/说明」四列表。
+   - 状态只用“满足原文项 / 未给出 / 超出原书”；推断句另标「推断」。涉及缺项时，只写原书说 `deficiency or neglect` 会使 `objective nullified`，不换算成现实后果。
    - 🔴 **CHECKPOINT**：表中每一行都能指回 R 或同章上下文；没有把 R12 的献祭条件外推到 Book III 的通则。
 
-5. **收口与自查**：
+5. **收口与自查**　输入：对照表与文本限定 → 输出：perspective / insight / action / condition_match / missing_info。
    - 按 `output_schema` 给五栏；insight 只展开所问，action 给回查与可勾核对项；现实应用题把“行动”写成“核对/回查”而非仪式步骤。
-   - 如果「收口检查」失败（出现现实效果承诺、操作步骤、替用户作决定）→ 退回文本模式，改为“原书条件 + 缺项 + 版本边界”的表述。
-   - 🔴 **CHECKPOINT**：回答未承诺超自然效果；未给现实配方/献祭执行步骤；未混入 Agrippa；未造章节；未把书内评价语落到现实人群。
+   - 🛑 **CHECKPOINT**：回答未承诺超自然效果；未给现实配方/献祭执行步骤；未混入 Agrippa；未造章节；未把书内评价语落到现实人群。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 **完整输出样例（假设问题：Book III 说操作缺项会 nullified，指什么、依据在哪？）**：
 - `perspective`：这是 Book III, Chapter 3 的条件题（R5–R6），不是单一配方题。
@@ -147,6 +142,27 @@ output_schema:
 | 凭空补章号或混入 Agrippa | 写未见过的 “Book IV, Chapter 9” 或把 Agrippa 仪式句并入 Picatrix R | 只用已核 Book/Chapter；Agrippa 另标 “Book/Chapter（1651 OCR）”，两书并陈而不合并 |
 | 把条件描述写成现实保证 | “照做就会看见形体/达成目标” | 标为书内叙述口吻；只作历史文本条件说明，不作现实效果承诺 |
 
+**如果 X 失败 → Y**：
+- 如果闸门判定失败（只有魔法/仪式等泛化词或明确是别体系）→ 不激活，整行不显示本 skill。
+- 如果槽位拆分失败（指代不明或横跨两章）→ 按最接近的 Book/Chapter 给最多两条候选读法并标缺上下文，不硬凑单一答案。
+- 如果原句回核失败（12 条 R 中无对应句或与源文不符）→ 明说「本 skill 的 R 未覆盖」，给应回查的 Book/Chapter，不补造引文或章号。
+- 如果用户要求现实仪式步骤、动物献祭/替代配方或效果保证 → 退回文本条件对照表与边界，不输出执行步骤或承诺结果。
+- 如果用户要求跨体系合解（如混入 Agrippa、八字或现代芳疗）→ 另标书名与版本或转交对应体系，不混入本 skill 的 R。
+
+**边界规则**：
+1. 只给原书条件链与历史文本说明，不写「一定/必然/注定」，不承诺超自然效果。
+2. 不替用户做医疗、法律、投资、婚育或职业决定；不把墨方、熏香、献祭改写成现实执行清单。
+3. 引文与章号只取源文本已核处，AI 英译 v1.0.0 歧义照实说明，不补造章号。
+
+**自查清单**：
+- [ ] 是否过硬闸门，且按问题分清了条件槽位（亲和/墨/内外对应/天时/月相段/缺一失效）？
+- [ ] 是否同时核对 R2、R5、R6 的全项/缺项链，没有只讲单点？
+- [ ] 是否把 R12 的献祭限定在 Book IV Chapter 2 月相仪式段，未外推为全书通则？
+- [ ] 是否保留 “spirituality” 原词，未替换成现代能量或心理暗示？
+- [ ] 是否无现实配方/献祭步骤、无效果承诺、无编造章号？
+
+**安全兜底**：涉及就医、用药、危机、法律、动物伤害或重大财产决定时，只做历史文本说明与边界提醒，不提供现实操作或替代专业意见。
+
 ## 📖 练习手册
 
 1. 指出 R6 的 “this” 在 Book III, Chapter 3 的上下文里回指哪些项；从该章列出至少 8 项，并给 R5/R6 标注卷章。
@@ -160,7 +176,7 @@ output_schema:
 2. 看见 R4 的 “conforms to the nature of the planet” 就断言“用对应行星的物品必然得到某结果”。
 3. 只引 R1 谈择时，隐去 R5–R6 的全项与缺项条件，把择时包装成充分条件。
 4. 把 Book III, Chapter 3 的墨、Book III, Chapter 5 的吸引 spirituality 与 Book IV, Chapter 2 的献祭拼成一套“统一配方”，或造出未核的章号。
-5. 把 R8 的衣物/香料改释为现代芳香疗法、心理暗示或生活方式建议，冒充原书说法。
+5. 把 R8 的衣物/香料改释为现代芳香疗法、心理暗示或生活方式指引，冒充原书说法。
 6. 把 R10–R12 的书内“看见形体”叙述写成对用户的现实承诺。
 
 ## 灰色地带
