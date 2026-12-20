@@ -3,5 +3,5 @@ qimen-zongfu-qili	9.5	9.5	9.5	9.5	9.5	9.5	9.0	9.5	9.5	93.45	94.39	static d1/d5/d
 qimen-sishi-ge-ji	9.5	9.5	9.5	9.5	9.5	9.5	9.5	9.5	9.5	94.05	95.00	static d1/d5/d7/d9 upgraded after description/blacklist/selfcheck cleanup and R11 label fix; d8 fixed 9.5
 qimen-bamen-jiuxing-fu	9.5	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.5	92.60	93.54	static d1/d9 upgraded after description/blacklist/selfcheck cleanup; d8 fixed 9.5
 qimen-bingzhan-fangwei	9.5	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.5	92.60	93.54	static d1/d9 upgraded after description/blacklist/selfcheck cleanup; d8 fixed 9.5
-qimen-xuanji-shang	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R1-R5 combination conditions, missing-Taiyin-fu handling and dedicated failure modes; d8 fixed 9.5
+qimen-xuanji-shang	9.5	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.5	92.60	93.54	static d1/d9 upgraded after description/blacklist/selfcheck cleanup; d8 fixed 9.5
 qimen-hub	9.5	9.5	9.5	9.5	9.5	9.5	9.5	9.4	9.5	93.82	94.77	static d1/d5/d7/d9 upgraded after trigger/blacklist/dedup plus input-output table and selfcheck; d8 fixed 9.4
