@@ -105,6 +105,14 @@ output_schema:
 
 5. **收口**：给「行星对应表 + 原句 + 缺项」；不提供择时、护符、召唤等现实操作。
 
+**完整输出样例（假设问题：土星对应什么？）**：
+- perspective：这是单一行星对应的文本题，只引 R4 的 Saturnine 段，不展开其他六颗，也不把对应当因果或医疗诊断。
+- insight：R4 说 Saturnine 在元素中为 Earth/Water，在体液为 black Choller，在味道为 tart/dead，在金属为 Lead（以及因重量而归入的 Gold）；引文按 1651 OCR 保留原拼写。
+- action：若问现实命运或健康诊断，说明越界；可回查 Book I 与 1651 OCR（重要处回页图核）。
+- condition_match：已核 R4 Saturnine 对应；missing_info：其他行星对应未问，不展开。
+自然语言答段：按 Agrippa 的 R4，Saturnine 包括 Earth、Water、black Choller、tart/dead 味道，以及 Lead 等金属。这是文本对应表，不是土星致贫/致病或人格诊断，也不推出护符/择时操作。
+（不把对应当因果、不补造象征意义。）
+
 ## B：边界与失败模式
 
 | 失败模式 | 长什么样 | 怎么退回去 |
