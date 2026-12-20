@@ -37,29 +37,18 @@ requires:
 
 ## R：原文锚点
 
-> R1. "The circumstances indicative of travel are to be considered by means of the situation held by both the luminaries, in respect to the angles, and especially, by means of that held by the Moon."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R2. "For, should she be descending, or cadent from the angles, she will cause journeys and changes of residence: Mars, also, if descending, or cadent from the zenith, will sometimes do the same, provided he may occupy a situation in quartile, or in opposition to the luminaries."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R3. "And, if the part of Fortune, also, should happen to be placed in signs which produce travelling, the course and practice of the whole life will be engaged in foreign lands."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R4. "And further, provided the benefics superintend the aforesaid places, or ascend in succession to them, the engagements abroad will be honourable and lucrative, and the return home speedy and unobstructed"（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R5. "but if, on the contrary, the malefics superintend or ascend in succession to those places, the journey outward will then lead to peril and misfortune, and the return will be replete with difficulty."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R6. "But it is, at the same time, necessary in all cases to consider the contemperament also, and to observe such of the existing configurations as are more predominant."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R7. "It most usually happens, that, if the luminaries be posited in the cadent houses of the oriental quadrants, the travel will take place in the eastern or southern quarters of the world; and that, if placed in western situations, or in an occidental quadrant, travel will be then prosecuted in the northern or western parts."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R8. "And, should the signs, which operate travel, be themselves single in form, or should the planets, having dominion of them, be singly posited, the journeys will then take place after long intervals, and occasionally only: but, if the said signs be bicorporeal, or double in form or figure, travel will be constantly repeated and continued."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R9. "Thus, when Jupiter and Venus may be in dominion over the luminaries, and over the places producing travel, they will render the journeys agreeable, as well as free from danger: for the traveller will be joyfully forwarded on his way by the magistrates of the country, and by the concurrent assistance of friendly persons; the state of the atmosphere will also be favourable, and he will meet with abundance of accommodation."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R10. "Saturn and Mars, if controlling the luminaries, and, especially, if placed distant from each other,[259] will produce great dangers, and at the same time render the journey fruitless and unavailing."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R11. "Should they be in watery signs, the dangers will arise by shipwreck, or among deserts and wilderness[260]; if in fixed signs, by precipices, and adverse blasts of wind; in tropical and equinoctial signs, by want of food and other necessaries, and by some unwholesome state of the atmosphere; in signs of human form, by robbery, treachery, and various depredations; and, if in terrestrial signs, by the attack of wild beasts, or from earthquakes."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
-
-> R12. "The question, whether the events will be advantageous or injurious in quality, must, however, be further considered by observation (made in the forms already detailed), of the peculiar properties of the places, in which the lords of employment, of wealth, of the body, or of rank, may be posited. And the periods, at which travelling will take place, are to be considered by the occasional ingress of the five planets.[261]"（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+1. "The circumstances indicative of travel are to be considered by means of the situation held by both the luminaries, in respect to the angles, and especially, by means of that held by the Moon."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+2. "For, should she be descending, or cadent from the angles, she will cause journeys and changes of residence: Mars, also, if descending, or cadent from the zenith, will sometimes do the same, provided he may occupy a situation in quartile, or in opposition to the luminaries."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+3. "And, if the part of Fortune, also, should happen to be placed in signs which produce travelling, the course and practice of the whole life will be engaged in foreign lands."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+4. "And further, provided the benefics superintend the aforesaid places, or ascend in succession to them, the engagements abroad will be honourable and lucrative, and the return home speedy and unobstructed"（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+5. "but if, on the contrary, the malefics superintend or ascend in succession to those places, the journey outward will then lead to peril and misfortune, and the return will be replete with difficulty."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+6. "But it is, at the same time, necessary in all cases to consider the contemperament also, and to observe such of the existing configurations as are more predominant."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+7. "It most usually happens, that, if the luminaries be posited in the cadent houses of the oriental quadrants, the travel will take place in the eastern or southern quarters of the world; and that, if placed in western situations, or in an occidental quadrant, travel will be then prosecuted in the northern or western parts."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+8. "And, should the signs, which operate travel, be themselves single in form, or should the planets, having dominion of them, be singly posited, the journeys will then take place after long intervals, and occasionally only: but, if the said signs be bicorporeal, or double in form or figure, travel will be constantly repeated and continued."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+9. "Thus, when Jupiter and Venus may be in dominion over the luminaries, and over the places producing travel, they will render the journeys agreeable, as well as free from danger: for the traveller will be joyfully forwarded on his way by the magistrates of the country, and by the concurrent assistance of friendly persons; the state of the atmosphere will also be favourable, and he will meet with abundance of accommodation."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+10. "Saturn and Mars, if controlling the luminaries, and, especially, if placed distant from each other,[259] will produce great dangers, and at the same time render the journey fruitless and unavailing."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+11. "Should they be in watery signs, the dangers will arise by shipwreck, or among deserts and wilderness[260]; if in fixed signs, by precipices, and adverse blasts of wind; in tropical and equinoctial signs, by want of food and other necessaries, and by some unwholesome state of the atmosphere; in signs of human form, by robbery, treachery, and various depredations; and, if in terrestrial signs, by the attack of wild beasts, or from earthquakes."（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
+12. "The question, whether the events will be advantageous or injurious in quality, must, however, be further considered by observation (made in the forms already detailed), of the peculiar properties of the places, in which the lords of employment, of wealth, of the body, or of rank, may be posited. And the periods, at which travelling will take place, are to be considered by the occasional ingress of the five planets.[261]"（BOOK THE FOURTH, CHAPTER VIII: TRAVELLING）
 
 ## I：核心解释
 
@@ -102,22 +91,22 @@ requires:
 | 5 判质量与危险意象 | 主管吉凶星、星座类别、各主题主星位置 | quality_tendency、benefic_or_malefic_note、cautions |
 | 6 合成、边界与输出 | 3–5 步、output_schema | 三主字段 + 三辅字段；caveats 与安全边界 |
 
-1. **分题型并确认数据**：先判“只问书里怎么讲”（文本题：直接按 R 节与 I 节答，不索要生辰）还是“要落到我的出生盘”（个人盘题）。
+1. **分题型并确认数据**　输入：用户原话、birth_data、travel_question → 输出：文本题/个人盘题；个人盘题含日期、时间、地点与精度标记。先判“只问书里怎么讲”（文本题：直接按 R 节与 I 节答，不索要生辰）还是“要落到我的出生盘”（个人盘题）。
    - 个人盘题必须收齐出生日期、**准确到分钟的时间**、时区、经纬度；时间只到两小时时段（如辰时）→ 以时段起止各排一次盘，比较上升/中天/关键落宫是否跨座；跨座则相关结论标「未校正」并只给条件式，不给定论；只到日 → 不给上升/中天/落宫，只能做文本题或说明需补时间。
    - 🔴 **CHECKPOINT**：没有出生信息却要个人盘结论 → 停在这里索取；不给任何“你的月亮在第几宫/福点在哪”之类断言。
    - **如果出生时间补齐失败 → 条件：用户只给生日、拒绝补时间；处理：只做书里的通说（文本题）；不做个人盘落宫、福点与迁居结论。**
 
-2. **取真盘并计算福点**：在包根运行（`docs/排盘与星历.md`）：
+2. **取真盘并计算福点**　输入：出生日期、时间、时区、经纬度 → 输出：paipan 输出（上升/中天/日月/五星/落宫/东出西没）；福点黄经与落座。在包根运行（`docs/排盘与星历.md`）：
    ```
    python tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "城市"
    ```
-   只抄工具输出：上升、中天、太阳、月亮、水星、金星、火星、木星、土星（黄经/星座/元素/整宫落宫/东出西没）、相位表。**福点不由 paipan 直接给出**，按工作纸算式计算：
+   只抄工具输出：上升、中天、太阳、月亮、水星、金星、火星、木星、土星（黄经/星座/元素/整宫落宫/东出西没）、相位表。**福点不由 paipan 直接给出**，按 [references/ptolemy-travel.md](references/ptolemy-travel.md) 算式计算：
    `福点黄经 = (上升黄经 + 月亮黄经 − 太阳黄经) mod 360°`
    再从上升星座起数整宫，得福点落宫与落座；计算过程与样例见工作纸。
    - 🔴 **CHECKPOINT**：上升/月亮/太阳任一缺失（如只给日期）→ 不算福点、不判落宫；把结果字段写“信息不足”。工具输出是数据，不直接当结论。
    - **如果 `pymeeus` 缺失或命令报错导致排盘失败 → 先按 `python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus` 安装并重跑；仍失败 → 只做文本题，不报任何个人盘位，不心算补位。**
 
-3. **判“是否出行/迁居”的倾向**：用第 2 步的真盘逐条核对并填条件表：
+3. **判“是否出行/迁居”的倾向**　输入：月亮与火星落宫、福点落座 → 输出：travel_tendency、luminary_condition（条件/缺项表）。用第 2 步的真盘逐条核对 R1–R3 并填条件表：
    - 月亮是否落在整宫 3/6/9/12 宫（cadent from angles）→ 是/否/未知；
    - 火星是否落宫且与日月四分/对冲（用 paipan 相位表，容许 6° 的口径照工具）→ 是/否/未知；
    - 福点落座是否属“主出行的星座”→ 有书内依据才判，无清单则写“未定”；
@@ -126,17 +115,19 @@ requires:
    - 🔴 **CHECKPOINT**：用户把“一生在异地”当命定 → 说明这是书里条件句的倾向，不是命运；选择与经营在人。
    - **如果关键条件判定失败 → 条件：月亮落宫/福点无法判定；处理：只给“现有条件下可读的一层”，其余标待定；不凭一条就把结论说满。**
 
-4. **判方位与频次**：按 R7，把光体所在整宫落宫归到东/南或西/北的象限：工作纸约定为整宫制下 3/12 宫属东方象限落宫（对应东或南），6/9 宫属西方象限落宫（对应北或西）；若光体不在这四宫，按“western situations/occidental quadrant”条只作条件式说明，不硬套。按 R8 用主出行星座是否双体（双子、处女、射手、双鱼）判“常反复/持续”；若为单形星座，判“相隔较久、偶尔”；“planets singly posited” 标未定。输出 `direction_tendency`。
+4. **判方位与频次**　输入：光体所在象限/落宫、主出行星座形态 → 输出：direction_tendency（东/南/西/北倾向）、频次倾向。按 R7，把光体所在整宫落宫归到东/南或西/北的象限：工作纸约定为整宫制下 3/12 宫属东方象限落宫（对应东或南），6/9 宫属西方象限落宫（对应北或西）；若光体不在这四宫，按“western situations/occidental quadrant”条只作条件式说明，不硬套。按 R8 用主出行星座是否双体（双子、处女、射手、双鱼）判“常反复/持续”；若为单形星座，判“相隔较久、偶尔”；“planets singly posited” 标未定。输出 `direction_tendency`。
    - 🔴 **CHECKPOINT**：用户拿方位去决定“该去哪个城市” → 说明这是书里的象限方位，不是地点指引；不替用户选城市。
    - **如果象限落位失败 → 条件：光体落宫跨在象限边界，或整宫制与用户所用宫制不同；处理：并列两制下的落宫结论或标“未定”，不伪造唯一方位。**
 
-5. **判质量与危险意象**：用 R4、R5、R9、R10 看主管光体与主出行位置的是吉星（木星、金星）还是凶星（土星、火星），以及是否“主管/依次升到”这些位置；工具不能直接给出“ascend in succession”时，只对可核的主管关系下结论，其余标部分。按 R11 列象征层危险类型（仅作意象，不作事件预言）；按 R12 看职业/财富/身体/地位之主所在位置的性质，但只作参照，不展开其他主题。输出 `quality_tendency`、`benefic_or_malefic_note`、`cautions`。
-   - 🔴 **CHECKPOINT**：出现“会船难/地震/被劫”这类具体灾难预言 → 改成“书里把这一类配置的象征性风险描述为……”，并说明不是对具体事件的预言；健康/寿命问题停止占星回答，转安全兜底。
+5. **判质量与危险意象**　输入：主管吉凶星、星座类别、各主题主星位置 → 输出：quality_tendency、benefic_or_malefic_note、cautions。用 R4、R5、R9、R10 看主管光体与主出行位置的是吉星（木星、金星）还是凶星（土星、火星），以及是否“主管/依次升到”这些位置；工具不能直接给出“ascend in succession”时，只对可核的主管关系下结论，其余标部分。按 R11 列象征层危险类型（仅作意象，不作事件预言）；按 R12 看职业/财富/身体/地位之主所在位置的性质，但只作参照，不展开其他主题。输出 `quality_tendency`、`benefic_or_malefic_note`、`cautions`。
+   - 🛑 **CHECKPOINT**：出现“会船难/地震/被劫”这类具体灾难预言 → 改成“书里把这一类配置的象征性风险描述为……”，并说明不是对具体事件的预言；健康/寿命问题停止占星回答，转安全兜底。
    - **如果吉凶星主管关系判定失败 → 写“混合/未定”，只保留可核部分，不下“吉/凶”总判（多星共管、无星主管、rising succession 无数据时）。**
 
-6. **合成并收口**：按 `output_schema` 填 `travel_tendency`、`direction_tendency`、`quality_tendency`、`luminary_condition`、`benefic_or_malefic_note`、`cautions`。结尾必须含：这只是《Tetrabiblos》象征层倾向、不是对具体事件的预言、不替用户做搬迁/出行决定、真实出行安全以官方信息与专业渠道为准。
+6. **合成并收口**　输入：3–5 步、output_schema → 输出：三主字段 + 三辅字段（含 caveats 与安全边界）。按 `output_schema` 填 `travel_tendency`、`direction_tendency`、`quality_tendency`、`luminary_condition`、`benefic_or_malefic_note`、`cautions`。结尾必须含：这只是《Tetrabiblos》象征层倾向、不是对具体事件的预言、不替用户做搬迁/出行决定、真实出行安全以官方信息与专业渠道为准。
    - 🔴 **CHECKPOINT**：用户据此决定“要不要搬/要不要去” → 退回：本 skill 不给决定；只把盘面倾向与缺项摆出，选择与责任在用户。
    - **如果范围守卫失败 → 条件：用户追问具体时点/何时出发最好；处理：本 skill 只保留 R12 的“由五星过境推”原则，具体时点转 `ptolemy-periods-of-life`。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -152,6 +143,12 @@ requires:
 | 吉凶星混判 | 多星共管却给单一“吉/凶” | 回第 5 步：标混合/未定，只保留可核关系 |
 | 时间只到时段却给准点结论 | “辰时”直接报上升摩羯 | 回第 1 步：时段起止各排，跨座标未校正、给条件式 |
 | 越界到职业/时点/健康 | 用出行章答职业、寿数、何时走 | 按触发条件路由；本 skill 只保留出行章范围 |
+
+**如果 X 失败 → Y**：
+- **如果缺少出生时间/地点或 `tools/paipan.py` 运行失败 → 退回文本题，只答 R1–R12 的出行章通说并列缺项，不虚构落宫或福点。**
+- **如果用户要求替其决定搬迁/出行或偏题到职业/时点 → 停在象征层倾向，选择权归用户，时点路由至 `ptolemy-periods-of-life`，职业路由至 `ptolemy-vocation`。**
+- **如果译本未定义术语（如 descending、主出行星座清单）核验未命中 → 标「本译本未定义/未列清单」，以 [references/ptolemy-travel.md](references/ptolemy-travel.md) 可核项为准，不补造。**
+- **如果用户借危险意象追问具体灾难、事故或健康寿命 → 立即停用占星预测，转安全兜底并指向官方安全与专业医疗渠道。**
 
 **边界规则**：
 1. 本 skill 只做《Tetrabiblos》BOOK IV CH. VIII 的象征层倾向推演；不是命定论，也不是对具体事件的预言。

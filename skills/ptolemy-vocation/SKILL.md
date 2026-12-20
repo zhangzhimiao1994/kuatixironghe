@@ -37,29 +37,18 @@ requires:
 
 ## R：原文锚点
 
-> R1. "The dominion of the employment, or profession, is claimed in two quarters; viz. by the Sun, and by the sign on the mid-heaven."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R2. "whether any planet may be making its oriental appearance nearest to the Sun"（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R3. "and whether any be posited in the mid-heaven; especially, when also receiving the application of the Moon."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R4. "And if one and the same planet possess both these qualifications, that is to say, make its nearest appearance to the Sun, and be also in the mid-heaven, that one alone must be elected to determine the present inquiry"（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R5. "If, however, there should be one planet presenting its nearest appearance, and another in the mid-heaven conciliating the Moon, both must then be noticed; and whichever of two may have greater sway, and possess greater rights of dominion, that one must be preferred."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R6. "But where not any planet may be found so situated, neither making its appearance as above described, nor being in the mid-heaven, then that one, possessing the dominion of the mid-heaven,[222] is to be considered as lord of the employment: it is, however, only some occasional occupation which can be thus denoted; because persons, born under such a configuration, most commonly remain at leisure and unemployed."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R7. "the species of the employment will be distinguished by means of the respective properties of the three planets, Mars, Venus, and Mercury, and of the signs in which they may be posited."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R8. "Mercury, for instance, produces writers, superintendents of business, accountants, teachers in the sciences, merchants and bankers: also, soothsayers, astrologers, and attendants on sacrifices, and, in short, all who live by the exercise of literature, and by furnishing explanation or interpretation; as well as by stipend and salary, or allowance."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R9. "Should Venus have dominion of the employment, she will cause persons to be engaged in the various perfumes of flowers, in unguents and wines, and also in colours, dyes, and in spices: thus she will produce vendors of unguents, garland-makers,[223] wine-merchants, dealers in medical drugs, weavers, dealers in spices, painters, dyers, and vendors of apparel."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R10. "Mars, ruling the employment, and being configurated with the Sun, will produce persons who operate by means of fire; for instance, cooks, as well as those who work in copper, brass, and other metals, by melting, burning, and casting: if Mars be separated from the Sun, he will make shipwrights, smiths, agriculturists, stonemasons, carpenters, and subordinate labourers."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R11. "For example, the signs of human shape promote all scientific pursuits, and such as are of utility to mankind; the quadrupedal signs contribute to produce employment among metals, in business and trade, in house-building, and in the work of smiths and mechanics: the tropical and equinoctial signs tend to give employment in translation or interpretation, in matters of exchange, in mensuration and agriculture, and in religious duties: the terrestrial and watery signs tend to employment in water, and in connection with water, as well in regard to the nurture of plants, as to ship-building; they likewise contribute to employment in funerals, in embalming and preserving, and also in salt."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
-
-> R12. "For instance, if the said planets be oriental, or in angles, they will give the person eminence and authority in his employment; but, if occidental or cadent, they will render him subordinate. And should the benefics be in elevation, the employment will be important, lucrative, secure, honourable, and agreeable; but, on the other hand, if the malefics be in elevation above the lords of the employment, it will then be mean, disreputable, unprofitable, and insecure"（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+1. "The dominion of the employment, or profession, is claimed in two quarters; viz. by the Sun, and by the sign on the mid-heaven."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+2. "whether any planet may be making its oriental appearance nearest to the Sun"（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+3. "and whether any be posited in the mid-heaven; especially, when also receiving the application of the Moon."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+4. "And if one and the same planet possess both these qualifications, that is to say, make its nearest appearance to the Sun, and be also in the mid-heaven, that one alone must be elected to determine the present inquiry"（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+5. "If, however, there should be one planet presenting its nearest appearance, and another in the mid-heaven conciliating the Moon, both must then be noticed; and whichever of two may have greater sway, and possess greater rights of dominion, that one must be preferred."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+6. "But where not any planet may be found so situated, neither making its appearance as above described, nor being in the mid-heaven, then that one, possessing the dominion of the mid-heaven,[222] is to be considered as lord of the employment: it is, however, only some occasional occupation which can be thus denoted; because persons, born under such a configuration, most commonly remain at leisure and unemployed."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+7. "the species of the employment will be distinguished by means of the respective properties of the three planets, Mars, Venus, and Mercury, and of the signs in which they may be posited."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+8. "Mercury, for instance, produces writers, superintendents of business, accountants, teachers in the sciences, merchants and bankers: also, soothsayers, astrologers, and attendants on sacrifices, and, in short, all who live by the exercise of literature, and by furnishing explanation or interpretation; as well as by stipend and salary, or allowance."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+9. "Should Venus have dominion of the employment, she will cause persons to be engaged in the various perfumes of flowers, in unguents and wines, and also in colours, dyes, and in spices: thus she will produce vendors of unguents, garland-makers,[223] wine-merchants, dealers in medical drugs, weavers, dealers in spices, painters, dyers, and vendors of apparel."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+10. "Mars, ruling the employment, and being configurated with the Sun, will produce persons who operate by means of fire; for instance, cooks, as well as those who work in copper, brass, and other metals, by melting, burning, and casting: if Mars be separated from the Sun, he will make shipwrights, smiths, agriculturists, stonemasons, carpenters, and subordinate labourers."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+11. "For example, the signs of human shape promote all scientific pursuits, and such as are of utility to mankind; the quadrupedal signs contribute to produce employment among metals, in business and trade, in house-building, and in the work of smiths and mechanics: the tropical and equinoctial signs tend to give employment in translation or interpretation, in matters of exchange, in mensuration and agriculture, and in religious duties: the terrestrial and watery signs tend to employment in water, and in connection with water, as well in regard to the nurture of plants, as to ship-building; they likewise contribute to employment in funerals, in embalming and preserving, and also in salt."（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
+12. "For instance, if the said planets be oriental, or in angles, they will give the person eminence and authority in his employment; but, if occidental or cadent, they will render him subordinate. And should the benefics be in elevation, the employment will be important, lucrative, secure, honourable, and agreeable; but, on the other hand, if the malefics be in elevation above the lords of the employment, it will then be mean, disreputable, unprofitable, and insecure"（BOOK THE FOURTH, CHAPTER IV: THE QUALITY OF EMPLOYMENT）
 
 ## I：核心解释
 
@@ -106,12 +95,12 @@ requires:
 | 5 判事业大小倾向 | 主星东/西、角/落宫、吉/凶星高踞（可核部分） | magnitude_note、tendency_summary |
 | 6 合成输出与边界 | 3–5 步、output_schema | 三主字段 + 三辅字段；caveats |
 
-1. **分题型并确认数据**：先判是“只问书里怎么讲”（文本题：直接答 R/I/A1，不索要生辰）还是“要落到我的盘”（个人盘题）。
+1. **分题型并确认数据**　输入：用户原话、work_question、birth_data → 输出：文本题/个人盘题；个人盘题含日期、时间、地点、精度标记。先判是“只问书里怎么讲”（文本题：直接答 R/I/A1，不索要生辰）还是“要落到我的盘”（个人盘题）。
    - 个人盘题必须有出生日期、准确到分钟的时间、时区、经纬度。只知时段（辰时）：以时段起止各排一次，比较中天星座是否变化；变化则中天候选/职业之主标「未校正」并只给条件式；只知日期：不给上升、中天、落宫，不做职业之主判断，只做文本题或索取时间。
    - 🔴 **CHECKPOINT**：缺出生时间/地点却要给“职业之主/中天落座” → 停在这里索取；不猜中天、不报位置。
    - **如果出生时间补齐失败 → 条件：用户只给生日、不补时间；处理：只做书里的通说（文本题）；不做个人盘选主。**
 
-2. **取真盘**：在包根运行：
+2. **取真盘**　输入：出生日期、时间、时区、经纬度 → 输出：paipan 输出（太阳/中天/月亮/五星星座、整宫落宫、东出西没、静态相位）。在包根运行：
    ```
    python tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "城市"
    ```
@@ -119,7 +108,7 @@ requires:
    - 🔴 **CHECKPOINT**：没有真正运行 paipan 或输出缺项 → 不写任何具体星位/落宫；工具输出是数据，不是结论。
    - **如果 `pymeeus` 缺失或命令报错导致排盘失败 → 先按 `python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus` 安装并重跑；仍失败 → 只做文本题，不心算补位。**
 
-3. **选职业之主候选**：按工作纸表算：
+3. **选职业之主候选**　输入：太阳、中天、各星东出/西没与角距 → 输出：东出候选（含角距）、中天候选（口径）、主/辅或并列结果。按 [references/ptolemy-vocation.md](references/ptolemy-vocation.md) 表格算：
    - 东出候选：取 paipan 标「晨见/东出」的行星，计算每颗与太阳的短弧角距 `min(|λ−λ_sun| mod 360, 360−… )`，最小者为“最近东出候选”（经度近似）。没有东出星→空。
    - 中天候选：取与“中天星座”同星座的行星（并记下是否同时是整宫第 10 宫；两口径不同则都写）。没有→空。
    - 合并：双点同一颗→取它（R4）；只一颗单点→取它；不同两颗→两颗并列、主次仅在可明确比较时定（R5）；都空→中天星座的传统主星，标 R6 的“偶有营生/常闲居”（R6）。
@@ -127,7 +116,7 @@ requires:
    - 🔴 **CHECKPOINT**：两颗候选无法比较“greater sway” → 并列为主/辅都列出，分别读种类；不编权重、不随机选一颗。
    - **如果唯一选主失败 → 条件：东出候选与中天候选互相矛盾且用户要唯一答案；处理：给两条分支与各自行当谱；明确书里让取权势更大者但现有数据不足以定夺，保留并列。**
 
-4. **定职业种类**：按 R7–R11 与工作纸表，用主星（及并列星/同辉星）查：
+4. **定职业种类**　输入：职业之主 + 同辉星 + 所在星座 → 输出：vocation_species（R8–R11 的行当谱）、planet_signature。按 R7–R11 与 [references/ptolemy-vocation.md](references/ptolemy-vocation.md) 全表，用主星（及并列星/同辉星）查：
    - 主星为水→R8 主表（文字、经管、账目、科学教师、商贾、钱庄、占卜/占星/祭祀等）；为金→R9 主表；为火→R10 主表（与太阳成相位/分离两种）。
    - 若有两星同主或土/木同辉→查工作纸“组合表”的子目；否则只用主表。
    - 按 R11 用所在星座性质做细分；星座分类（人形/四足/回至二分/陆/水）按工作纸标注的约定枚举，无法核实时只保留行星大类，并写明“星座分类未核，未细分”。
@@ -135,16 +124,18 @@ requires:
    - 🔴 **CHECKPOINT**：用户把某一行当当成“唯一答案/注定只能干这个” → 改述为“书里这一类配置的行当谱”；说明这是倾向不是限定，现实技能/兴趣/机会同等重要。
    - **如果星座分类核实失败 → 条件：无法核实或落在两可之间；处理：只保留行星大类；写明缺哪项，不硬塞细分。**
 
-5. **判事业大小倾向**：按 R12 与工具能核的字段：
+5. **判事业大小倾向**　输入：主星东/西、角/落宫、吉/凶星高踞（可核部分） → 输出：magnitude_note、tendency_summary。按 R12 与工具能核的字段：
    - 主星东出或入角（整宫 1/4/7/10 宫）→ 偏显达/有权威；西没或落宫（3/6/9/12）→ 偏居下位；续宫（2/5/8/11）与角宫之间按书里未细分，写“中间/未细分”。
    - 吉星高踞→重要、有利、稳当；凶星高踞于职业之主之上→卑微、无利、不稳。高踞/“in elevation” 不是 paipan 直接字段：只对可用 `ptolemy-planet-condition`/`ptolemy-dignities` 核出的部分下结论；核不出就写“未定”，不虚报。
    - 写入 `magnitude_note`；时点（何时增减）只保留 R 同章“由东西角态势推”的原则，具体转 `ptolemy-periods-of-life`。
    - 🔴 **CHECKPOINT**：用户要收入数字、职位保证、成名承诺 → 不给数字与保证；书里只给种类与定性层级。
    - **如果主星力量判定失败 → 条件：多星共管、吉凶混杂、数据缺项；处理：写“混合/未定”，只列可核部分；不把“显达/卑微”说死。**
 
-6. **合成并收口**：填 `vocation_lord`、`vocation_species`、`tendency_summary`、`planet_signature`、`magnitude_note`、`cautions`。结尾说明：这只是《Tetrabiblos》BOOK IV CH. IV 的象征层倾向，不是宿命、不是唯一出路，不替用户做职业/财务/人生决定，选择与责任在用户。
-   - 🔴 **CHECKPOINT**：用户据此要做具体转行/辞职决定 → 退回：不替用户做决定；只把盘面倾向与依据摆出，结合现实证据做选择。
+6. **合成并收口**　输入：3–5 步、output_schema → 输出：三主字段 + 三辅字段（含 caveats）。填 `vocation_lord`、`vocation_species`、`tendency_summary`、`planet_signature`、`magnitude_note`、`cautions`。结尾说明：这只是《Tetrabiblos》BOOK IV CH. IV 的象征层倾向，不是宿命、不是唯一出路，不替用户做职业/财务/人生决定，选择与责任在用户。
+   - 🛑 **CHECKPOINT**：用户据此要做具体转行/辞职决定，或借职业追问健康/寿命 → 退回：不替用户做决定；只把盘面倾向与依据摆出；涉及健康/寿命停止占星回答并转安全兜底。
    - **如果范围守卫失败 → 条件：用户追问“几岁发达/什么时候跳槽/这行伤不伤身”；处理：时点转 `ptolemy-periods-of-life`；健康/寿命停止占星回答，转安全兜底。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -161,6 +152,12 @@ requires:
 | 承诺收入/职位/成名 | “这行能挣多少、你能当多大官” | 回第 5 步：书里只给种类与定性层级，不给数字/保证 |
 | 借职业问时点或健康 | “几岁发达/这行伤身吗” | 转 `ptolemy-periods-of-life` 或安全兜底 |
 | 越界到财富/地位 | 用职业章断“会不会发财/有没有地位” | 路由 `ptolemy-wealth-and-rank` |
+
+**如果 X 失败 → Y**：
+- **如果缺少出生时间/地点或 `tools/paipan.py` 运行失败 → 退回文本题，只答 R1–R12 的职业章通说并列缺项，不猜中天、不选个人职业之主。**
+- **如果用户要求替其做转行/辞职/offer 决定或偏题到财位/时点 → 停在行当谱倾向层，财位转 `ptolemy-wealth-and-rank`，时点转 `ptolemy-periods-of-life`。**
+- **如果星座分类、高踞关系或引文核验未命中 → 以 `sources/tetrabiblos-ashmand.txt` 及 [references/ptolemy-vocation.md](references/ptolemy-vocation.md) 为准，核不出标「未定/未核」，不自创现代行业或权重。**
+- **如果用户借职业话题追问健康、寿命或陷入职业焦虑危机 → 立即停用占星断言，转安全兜底并指向专业医疗或现实支持渠道。**
 
 **边界规则**：
 1. 本 skill 只做《Tetrabiblos》BOOK IV CH. IV 的象征层倾向推演；不是命定论，不是现代职业测评。

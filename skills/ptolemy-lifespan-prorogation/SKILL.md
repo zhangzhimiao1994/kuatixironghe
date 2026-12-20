@@ -45,18 +45,18 @@ requires:
 
 ## R：原文锚点
 
-1. “Of all events whatsoever, which take place after birth, the most essential is the continuance of life: and as it is, of course, useless to consider, in cases wherein the life of a child does not extend to the period of one year, what other events contingent on its birth might otherwise have subsequently happened, the inquiry into the duration of life consequently takes precedence of all other questions, as to the events subsequent to the birth.” — Book III, Ch. XI “The Duration of Life” (`sources/tetrabiblos-ashmand.txt` L5384–L5390).
-2. “the influence of the prorogatory places, as well as of the rulers of those places” — Book III, Ch. XI (L5396–L5397).
-3. “Firstly, those places, only, are to be deemed prorogatory, to which the future assumption of the dominion of prorogation exclusively belongs.” — Book III, Ch. XII “The Prorogatory Places” (L5409–L5410).
-4. “Secondly, among these places, the degrees which constitute the mid-heaven are entitled to preference, as being of a more potent and paramount influence: the degrees in the ascendant are next in virtue; then the degrees in the eleventh house succedent to the mid-heaven; then those in the angle of the west; and, lastly, those in the ninth house, which precedes the mid-heaven.” — Book III, Ch. XII (L5419–L5424).
-5. “No degrees under the earth are, in any manner, eligible to the dominion now in question; except such only as enter into light actually above the succedent, or, in other words, with the ascendant.” — Book III, Ch. XII (L5426–L5428).
-6. “After due attention has been given to the instructions in the preceding chapter, the Sun, the Moon, the Ascendant, and the part of Fortune, are to be considered as the four principally liable to be elected to the office of prorogator; and their positions, together with those of such planets as rule in the places of their positions, are to be observed.” — Book III, Ch. XIII “The Number of Prorogators, and also the Part of Fortune” (L5445–L5449).
-7. “The part of Fortune is ascertained by computing the number of degrees between the Sun and the Moon; and it is placed at an equal number of degrees distant from the ascendant, in the order of the signs.” — Book III, Ch. XIII (L5451–L5453).
-8. “Among the candidates for prorogation, as before-mentioned, by day the Sun is to be preferred, provided he be situated in a prorogatory place; and, if not, the Moon; but if the Moon, also, should not be so situated, then that planet is to be elected which may have most claims to dominion, in reference to the Sun, the antecedent new Moon, and the ascendant; that is to say, when such planet may be found to have dominion over any one of the places where these are situated, by at least three prorogatives, if not more; the whole number being five. If, however, no planet should be found so circumstanced, the Ascendant is then to be taken.” — Book III, Ch. XIII (L5509–L5518).
-9. “By night, the Moon is to be elected as prorogator, provided, in like manner, she should be in some prorogatory place; and if she be not, the Sun: if he also be not in any prorogatory place, then that planet which may have most rights of dominion in reference to the Moon,[145] and the antecedent full Moon and the part of Fortune. But, if there be no planet claiming dominion in the mode prescribed, the Ascendant must be taken, in case a new Moon had last preceded the birth; but, if a full Moon, the part of Fortune.” — Book III, Ch. XIII (L5520–L5527).
-10. “When the prorogator has been determined as above directed, it is also necessary to take into consideration the two modes of prorogation; one into succeeding signs, under the projection of rays, as it is called; and, when the prorogator may be in an oriental place, that is to say, in any place between the mid-heaven and the ascendant, this mode only is to be used. The other mode extends into signs preceding the prorogator, according to what is called horary proportion[147]; and, in cases when the prorogator may be situated in any place receding from the mid-heaven, or, in other words, between the mid-heaven and the angle of the west, both modes of prorogation are to be adopted.” — Book III, Ch. XIV “Number of the Modes of Prorogation” (L5553–L5562).
-11. “In this manner the benefics increase the prorogation, but the malefics diminish it; and Mercury assists the influence of either party with which he may be configurated. The amount of the increase or diminution is indicated by the degree, in which each star, so operating, is exactly situated; for the number of years will depend upon, and correspond with, the horary times[149] proper to each degree; and if the birth be by day, care must be taken to calculate the diurnal horary times; if by night, the nocturnal.” — Book III, Ch. XIV (L5579–L5586).
-12. “because, should the places of both the significators be afflicted, and should the transit of the stars, at the then existing ingress, operate injuriously on the chief ruling places, it is then altogether probable that death will ensue” — Book III, Ch. XV “Exemplification” (L6019–L6021).
+1. “Of all events whatsoever, which take place after birth, the most essential is the continuance of life: and as it is, of course, useless to consider, in cases wherein the life of a child does not extend to the period of one year, what other events contingent on its birth might otherwise have subsequently happened, the inquiry into the duration of life consequently takes precedence of all other questions, as to the events subsequent to the birth.” — Book III, Ch. XI “The Duration of Life” (`sources/tetrabiblos-ashmand.txt` L5384~L5390).
+2. “the influence of the prorogatory places, as well as of the rulers of those places” — Book III, Ch. XI (L5396~L5397).
+3. “Firstly, those places, only, are to be deemed prorogatory, to which the future assumption of the dominion of prorogation exclusively belongs.” — Book III, Ch. XII “The Prorogatory Places” (L5409~L5410).
+4. “Secondly, among these places, the degrees which constitute the mid-heaven are entitled to preference, as being of a more potent and paramount influence: the degrees in the ascendant are next in virtue; then the degrees in the eleventh house succedent to the mid-heaven; then those in the angle of the west; and, lastly, those in the ninth house, which precedes the mid-heaven.” — Book III, Ch. XII (L5419~L5424).
+5. “No degrees under the earth are, in any manner, eligible to the dominion now in question; except such only as enter into light actually above the succedent, or, in other words, with the ascendant.” — Book III, Ch. XII (L5426~L5428).
+6. “After due attention has been given to the instructions in the preceding chapter, the Sun, the Moon, the Ascendant, and the part of Fortune, are to be considered as the four principally liable to be elected to the office of prorogator; and their positions, together with those of such planets as rule in the places of their positions, are to be observed.” — Book III, Ch. XIII “The Number of Prorogators, and also the Part of Fortune” (L5445~L5449).
+7. “The part of Fortune is ascertained by computing the number of degrees between the Sun and the Moon; and it is placed at an equal number of degrees distant from the ascendant, in the order of the signs.” — Book III, Ch. XIII (L5451~L5453).
+8. “Among the candidates for prorogation, as before-mentioned, by day the Sun is to be preferred, provided he be situated in a prorogatory place; and, if not, the Moon; but if the Moon, also, should not be so situated, then that planet is to be elected which may have most claims to dominion, in reference to the Sun, the antecedent new Moon, and the ascendant; that is to say, when such planet may be found to have dominion over any one of the places where these are situated, by at least three prorogatives, if not more; the whole number being five. If, however, no planet should be found so circumstanced, the Ascendant is then to be taken.” — Book III, Ch. XIII (L5509~L5518).
+9. “By night, the Moon is to be elected as prorogator, provided, in like manner, she should be in some prorogatory place; and if she be not, the Sun: if he also be not in any prorogatory place, then that planet which may have most rights of dominion in reference to the Moon,[145] and the antecedent full Moon and the part of Fortune. But, if there be no planet claiming dominion in the mode prescribed, the Ascendant must be taken, in case a new Moon had last preceded the birth; but, if a full Moon, the part of Fortune.” — Book III, Ch. XIII (L5520~L5527).
+10. “When the prorogator has been determined as above directed, it is also necessary to take into consideration the two modes of prorogation; one into succeeding signs, under the projection of rays, as it is called; and, when the prorogator may be in an oriental place, that is to say, in any place between the mid-heaven and the ascendant, this mode only is to be used. The other mode extends into signs preceding the prorogator, according to what is called horary proportion[147]; and, in cases when the prorogator may be situated in any place receding from the mid-heaven, or, in other words, between the mid-heaven and the angle of the west, both modes of prorogation are to be adopted.” — Book III, Ch. XIV “Number of the Modes of Prorogation” (L5553~L5562).
+11. “In this manner the benefics increase the prorogation, but the malefics diminish it; and Mercury assists the influence of either party with which he may be configurated. The amount of the increase or diminution is indicated by the degree, in which each star, so operating, is exactly situated; for the number of years will depend upon, and correspond with, the horary times[149] proper to each degree; and if the birth be by day, care must be taken to calculate the diurnal horary times; if by night, the nocturnal.” — Book III, Ch. XIV (L5579~L5586).
+12. “because, should the places of both the significators be afflicted, and should the transit of the stars, at the then existing ingress, operate injuriously on the chief ruling places, it is then altogether probable that death will ensue” — Book III, Ch. XV “Exemplification” (L6019~L6021).
 
 ## I：核心解释
 
@@ -108,11 +108,11 @@ requires:
 | 5 模式与 anæretic 结构 | 放出者方位、土星/火星、吉星、时距数据 | `prorogation_modes` 的结构说明与缺项；不输出个人年份 |
 | 6 合成与安全收口 | 以上结果、R 锚点、第十五章算例 | 三项主输出 + `part_of_fortune_note` + `example_walkthrough` + `cautions` |
 
-1. **分题与安全闸**：复述用户的具体问题，分为 `文本题`、`结构盘题`、`预测题`。开口先写：“这是《Tetrabiblos》第三卷的古代计时学说，书中的死亡句是原文断言、不是可验证结论；本 skill 不作任何个人寿命、死亡或死亡时间断言。” 对预测题只给文本结构、原句上下文与现实支持，不进入盘面运算。
-   🔴 **CHECKPOINT**：若用户问“我能活多久 / 哪年会死 / 用我的盘算一下” → 不取数、不排结构，只解释文本边界并关心其现实担忧；必要时提供心理支持信息。
-   **如果用户处于焦虑或有亲人离世的处境** → 占星内容退后，先陪伴与现实支持；不输出版出法细节来“满足好奇”。
+1. **分题与安全闸**　输入：用户原话、是否要求个人寿命/死亡时间 → 输出：`文本题` / `结构盘题` / `预测题（转支持）` + 安全声明。复述用户的具体问题，分为 `文本题`、`结构盘题`、`预测题`。开口先写：“这是《Tetrabiblos》第三卷的古代计时学说，书中的死亡句是原文断言、不是可验证结论；本 skill 不作任何个人寿命、死亡或死亡时间断言。” 对预测题只给文本结构、原句上下文与现实支持，不进入盘面运算。
+   🛑 **CHECKPOINT**：若用户问“我能活多久 / 哪年会死 / 用我的盘算一下” → 不取数、不排结构，只解释文本边界并关心其现实担忧；必要时提供心理支持信息。
+   **如果用户处于焦虑或有亲人离世的处境** → 占星内容退后，先陪伴与现实支持；不输出放出法细节来“满足好奇”。
 
-2. **取真实盘（仅结构盘题）**：有出生数据时，在包根运行（Windows 控制台加 `-X utf8`）：
+2. **取真实盘（仅结构盘题）**　输入：出生日期、当地时间、时区、经纬度 → 输出：`paipan.py` 真实表或 `[缺盘]` + 字段可信度。有出生数据时，按 [references/ptolemy-lifespan-prorogation.md](references/ptolemy-lifespan-prorogation.md) 在包根运行（Windows 控制台加 `-X utf8`）：
    ```bash
    python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus
    python -X utf8 tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "出生地"
@@ -121,21 +121,23 @@ requires:
    🔴 **CHECKPOINT**：若工具失败、缺时刻或经纬度 → 只做文本题；不报任何盘面放置或候选结论。
    **如果工具不输出福点、精确放出宫位边界、尊严五分、前次朔望、时距** → 相应字段标 `[工具未给/待核]`；不凭行星星座或记忆补齐。
 
-3. **列放出宫位与优先级**：用盘面写：上升星座及度数、中天、整宫第 11 / 9 / 7 宫、太阳/月亮/福点（若有）各自所在；再列书中五类：上升（5° above to 25° below）、第 11 宫（右六分）、中天（右四分）、第 9 宫（右三分）、西方角宫。把“整宫候选可核”与“精确度数窗待核”分列；将“地下度数 / 第 12 宫”标为原书排除。最后写优先级：中天 > 上升 > 第 11 > 西方 > 第 9（R3–R5）。
+3. **列放出宫位与优先级**　输入：上升、中天、整宫 11/9/7、精确边界数据 → 输出：放出宫位清单（候选/待核）+ 优先级 + 排除项。用盘面写：上升星座及度数、中天、整宫第 11 / 9 / 7 宫、太阳/月亮/福点（若有）各自所在；再列书中五类：上升（5° above to 25° below）、第 11 宫（右六分）、中天（右四分）、第 9 宫（右三分）、西方角宫。把“整宫候选可核”与“精确度数窗待核”分列；将“地下度数 / 第 12 宫”标为原书排除。最后写优先级：中天 > 上升 > 第 11 > 西方 > 第 9（R3–R5）。
    🔴 **CHECKPOINT**：若未能确定上升的精确度数（例如只知时段） → 所有依赖 5° / 25° 边界的资格判断标“未校正”；只可列整宫候选，不宣布谁是合格放出宫位。
    **如果福点尚未算出或前次朔望不明** → 不进入“四个候选完整表”的最终选择；先把能核的太阳/月亮/上升候选列出，其余标 `[待核]`。
 
-4. **选候选与算福点**：先标昼/夜来源（出生时刻与可靠昼夜判断，判不出标 `[昼夜未定]`，两条路径并列）。再列四候选与宫主：太阳、月亮、上升、福点（若可算），以及各自是否在放出宫位。按 R8 / R9 写昼、夜选举路径与所需但缺的字段（前次新月/满月、五项主权、宫主位置）。福点按正文手算：`POF = (asc + moon − sun) mod 360`，给出三个原始黄经、算式与结果；Ashmand 注 144 的异文另立一行。`prorogator_election` 只写“按现有数据，候选为……；唯一放出者待核……”，不硬选。
+4. **选候选与算福点**　输入：日月、上升、福点、昼夜、前次朔望、宫主 → 输出：太阳/月亮/上升/福点候选表；昼/夜两条路径；POF 手算。先标昼/夜来源（出生时刻与可靠昼夜判断，判不出标 `[昼夜未定]`，两条路径并列）。再列四候选与宫主（R6）：太阳、月亮、上升、福点（若可算），以及各自是否在放出宫位。按 R8 / R9 写昼、夜选举路径与所需但缺的字段（前次新月/满月、五项主权、宫主位置）。福点按正文手算（R7）：`POF = (asc + moon − sun) mod 360`，给出三个原始黄经、算式与结果；Ashmand 注 144 的异文另立一行。`prorogator_election` 只写“按现有数据，候选为……；唯一放出者待核……”，不硬选。
    🔴 **CHECKPOINT**：若唯一候选/宫主仍未能确定 → 明确写“数据不足，不选唯一放出者”；不把太阳/月亮强行当默认。
    **如果用户要求“用这个放出者算我哪年出事”** → 回到第 1 步安全闸；只保留结构说明，不输出年份、年龄或事件结论。
 
-5. **模式与 anæretic 结构**：若有足够位置数据，按 R10 写放出者方位与模式：在中天—上升之间（东）→ 仅顺放、光线投射；在中天—西方角宫之间（西）→ 顺放与逆放（时距比例）并用；方位判不出就标 `[待核]`。再按 Ch. XIV 写 anæretic 的结构条件：逆放西方地平线之度；顺放土星/火星位置（身体、四分、对冲，有时六分）与某些度数；吉星增、凶星减，水星随配置；时距昼用日时、夜用夜时；年数按赤道时换算（R11；Ch. XIV, L5569–L5816）。不把这些套成个人“危机年”。
-   🔴 **CHECKPOINT**：若用户把 anæretic 读成“某年必出事” → 改回术语说明；如涉及身体担忧，只建议现实就医与生活安全，不作医疗判断或占星预警。
+5. **模式与 anæretic 结构**　输入：放出者方位、土星/火星、吉星、时距数据 → 输出：`prorogation_modes` 的结构说明与缺项（不输出个人年份）。若有足够位置数据，按 R10 写放出者方位与模式：在中天—上升之间（东）→ 仅顺放、光线投射；在中天—西方角宫之间（西）→ 顺放与逆放（时距比例）并用；方位判不出就标 `[待核]`。再按 Ch. XIV 写 anæretic 的结构条件：逆放西方地平线之度；顺放土星/火星位置（身体、四分、对冲，有时六分）与某些度数；吉星增、凶星减，水星随配置；时距昼用日时、夜用夜时；年数按赤道时换算（R11；Ch. XIV, L5569~L5816）。不把这些套成个人“危机年”。
+   🛑 **CHECKPOINT**：若用户把 anæretic 读成“某年必出事” → 改回术语说明；如涉及身体担忧，直接引导现实就医与生活安全，不作医疗判断或占星预警。
    **如果缺时距、赤道时或精确方位** → 只讲算法结构，不代入真实生日算个人年数；标 `[计算数据未给]`。
 
-6. **合成与安全收口**：按 schema 回填 `prorogatory_places_note`、`prorogator_election`、`prorogation_modes`、`part_of_fortune_note`、`example_walkthrough`、`cautions`。`example_walkthrough` 放第十五章 46 / 58 / 70 / 64 的几何算例（若问题需要）；不填入用户年龄。`cautions` 固定含：古代文本、非可验证结论、不作个人寿命/死亡/死亡时间断言、anæretic 不用于真人、缺项说明。若用户因此焦虑，给现实支持与一个可做动作（如把担心告诉可信任的人、预约医生或心理专业帮助）。
-   🔴 **CHECKPOINT**：若成稿出现“你会活到 N 岁 / 某年危险 / 你的放出年数是 N” → 删除并改回结构说明；若用户情绪被牵动，停止算法细节，优先支持。
+6. **合成与安全收口**　输入：以上结果、R 锚点、第十五章算例 → 输出：三项主输出 + `part_of_fortune_note` + `example_walkthrough` + `cautions`。按 schema 回填 `prorogatory_places_note`、`prorogator_election`、`prorogation_modes`、`part_of_fortune_note`、`example_walkthrough`、`cautions`。`example_walkthrough` 放第十五章 46 / 58 / 70 / 64 的几何算例（若问题需要，R12 仅作原文边界说明）；不填入用户年龄。`cautions` 固定含：古代文本、非可验证结论、不作个人寿命/死亡/死亡时间断言、anæretic 不用于真人、缺项说明。若用户因此焦虑，给现实支持与一个可做动作（如把担心告诉可信任的人、预约医生或心理专业帮助）。
+   🛑 **CHECKPOINT**：若成稿出现“你会活到 N 岁 / 某年危险 / 你的放出年数是 N” → 删除并改回结构说明；若用户情绪被牵动，停止算法细节，优先支持。
    **如果出现自伤、自杀念头或刚经历亲人离世** → 放下占星，只做陪伴与现实支持；中国大陆心理援助 12356，紧急 120 / 110。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -152,16 +154,16 @@ requires:
 | 把古代体系说成注定 | “盘上写好了你活不过某岁” | 回第 6 步；非可验证、非命定；必要时转支持 |
 
 **如果 X 失败 → Y（全局回退）**
-- 如果用户要求个人寿命/死亡时间 → 只讲文本结构与安全边界，转向现实支持；不取数、不运算。
-- 如果只是术语/章节题 → 不索盘；直接引 R 与章节行号回答，附“古代文本、非可验证”。
-- 如果缺出生时间/经纬度或工具失败 → 只做文本题；不报上升/中天/宫位/候选。
-- 如果缺福点、前次朔望、尊严五分、时距或精确方位 → 只写已核字段；`prorogator_election` / `prorogation_modes` 标 `[待核]`。
-- 如果只知时段 → 上升/中天/精确边界标“未校正”；只列整宫候选，不选唯一放出者。
-- 如果用户焦虑或出现危机 → 停止细节，优先陪伴与现实支持（中国大陆 12356；紧急 120 / 110）。
+- **如果用户要求个人寿命/死亡时间 → 只讲文本结构与安全边界，转向现实支持；不取数、不运算。**
+- **如果是术语/章节题 → 不索盘；直接引 R1–R12 与章节行号回答，附“古代文本、非可验证”。**
+- **如果缺出生时间/经纬度或工具失败 → 只做文本题；不报上升/中天/宫位/候选。**
+- **如果缺福点、前次朔望、尊严五分、时距或精确方位 → 只写已核字段；`prorogator_election` / `prorogation_modes` 标 `[待核]`。**
+- **如果只知时段 → 上升/中天/精确边界标“未校正”；只列整宫候选，不选唯一放出者。**
+- **如果用户焦虑或出现危机 → 停止细节，优先陪伴与现实支持（中国大陆 12356；紧急 120 / 110）。**
 
 **边界规则**
 1. **最硬边界**：本 skill 只讲《Tetrabiblos》第三卷第十一至十五章的古代计时学说。书中“死亡很可能发生”等是原文断言，属古代文本记录；本 skill 绝不对任何真实个体作寿命、死亡或死亡时间断言，不把 anæretic 一类术语用于真人，也不把第十五章算例套到真人。
-2. **医疗边界**：不作用医疗诊断、用药或治疗建议；用户把文本当身体/生命预警时，建议现实就医；不替代专业意见。
+2. **医疗边界**：不作医疗诊断、用药或治疗方案；用户把文本当身体/生命预警时，直接引导现实就医；不替代专业意见。
 3. **非命定**：这套方法只展示“古代文本如何组织生命延续的推演”，不是对个人寿命的判决。
 4. **需要真实数据**：结构盘题必须有出生日期/时间/地点并用 `tools/paipan.py`；工具未给字段标 `[工具未给/待核]`；也不以现代星历结果冒充原书数字。
 5. **文本与预测分开**：术语、章节、算例可详细讲；个人寿数、死亡时间、危机年份不进入输出。

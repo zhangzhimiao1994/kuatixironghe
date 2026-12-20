@@ -44,18 +44,18 @@ requires:
 
 ## R：原文锚点
 
-1. “With regard to men, it is to be observed in what manner the Moon may be disposed” — Book IV, Ch. V “Marriage” (`sources/tetrabiblos-ashmand.txt` L7223–L7224).
-2. “for, in the first place, if she be found in the oriental quadrants, she will cause men either to marry early in life, or, after having over-passed their prime, to marry young women” — Book IV, Ch. V (L7224–L7226).
-3. “but, should she be situated in either of the occidental quadrants, men will then marry either late in life, or to women advanced in age” — Book IV, Ch. V (L7227–L7228).
-4. “Secondly, should she be in a sign of single form, and in application to only one of the planets, she will cause men to marry only once; but, if she be in a bicorporeal or multiform sign, or in application to several planets, she will cause them to be married several times” — Book IV, Ch. V (L7230–L7234).
-5. “For example, if Saturn receive the Moon’s application, the wives whom he will provide will be troublesome and morose; but, if Jupiter receive it, they will be decorous and economical; if Mars, bold and refractory; if Venus, cheerful, handsome, and agreeable; and, if Mercury, sensible, prudent, and clever.” — Book IV, Ch. V (L7237–L7241).
-6. “but, if she be found connected with Mars, they will be irascible, unsteady, and indiscreet.” — Book IV, Ch. V (L7243–L7245), on Venus’s connections.
-7. “But, in the case of women, the Sun must be observed, instead of the Moon” — Book IV, Ch. V (L7256–L7257).
-8. “And should the Sun be in a sign of single form, or configurated with only one oriental planet, he will cause them to enter into matrimony only once; but, if in a bicorporeal or multiform sign, or configurated with several oriental planets, he will then cause them to be often married.” — Book IV, Ch. V (L7261–L7265).
-9. “And Saturn, being configurated with the Sun, will provide husbands steadfast, advantageous, and industrious; Jupiter, such as are honourable and noble-minded; Mars, severe husbands void of affection and intractable; Venus, amiable and handsome husbands; and Mercury, such as are provident and expert in business.” — Book IV, Ch. V (L7265–L7269).
-10. “Whenever both nativities, viz. that of the husband and that of the wife, may exhibit the luminaries configurated together in concord, that is to say, either in trine or in sextile to each other, the cohabitation will most usually be lasting” — Book IV, Ch. V (L7281–L7285).
-11. “If, however, the relative positions of the luminaries be in signs inconjunct, or in opposition, or in quartile, the cohabitation will be speedily dissolved upon slight causes, and the total separation of the parties will ensue.” — Book IV, Ch. V (L7288–L7291).
-12. “And should the configuration of the luminaries, when made in concord, be aspected by the benefics, the cohabitation will continue in respectability, comfort, and advantage; but, on the other hand, it will abound in strife, contention, and misfortune, if the malefics be in aspect to the said configuration.” — Book IV, Ch. V (L7307–L7311).
+1. “With regard to men, it is to be observed in what manner the Moon may be disposed” — Book IV, Ch. V “Marriage” (`sources/tetrabiblos-ashmand.txt` L7223~L7224).
+2. “for, in the first place, if she be found in the oriental quadrants, she will cause men either to marry early in life, or, after having over-passed their prime, to marry young women” — Book IV, Ch. V (L7224~L7226).
+3. “but, should she be situated in either of the occidental quadrants, men will then marry either late in life, or to women advanced in age” — Book IV, Ch. V (L7227~L7228).
+4. “Secondly, should she be in a sign of single form, and in application to only one of the planets, she will cause men to marry only once; but, if she be in a bicorporeal or multiform sign, or in application to several planets, she will cause them to be married several times” — Book IV, Ch. V (L7230~L7234).
+5. “For example, if Saturn receive the Moon’s application, the wives whom he will provide will be troublesome and morose; but, if Jupiter receive it, they will be decorous and economical; if Mars, bold and refractory; if Venus, cheerful, handsome, and agreeable; and, if Mercury, sensible, prudent, and clever.” — Book IV, Ch. V (L7237~L7241).
+6. “but, if she be found connected with Mars, they will be irascible, unsteady, and indiscreet.” — Book IV, Ch. V (L7243~L7245), on Venus’s connections.
+7. “But, in the case of women, the Sun must be observed, instead of the Moon” — Book IV, Ch. V (L7256~L7257).
+8. “And should the Sun be in a sign of single form, or configurated with only one oriental planet, he will cause them to enter into matrimony only once; but, if in a bicorporeal or multiform sign, or configurated with several oriental planets, he will then cause them to be often married.” — Book IV, Ch. V (L7261~L7265).
+9. “And Saturn, being configurated with the Sun, will provide husbands steadfast, advantageous, and industrious; Jupiter, such as are honourable and noble-minded; Mars, severe husbands void of affection and intractable; Venus, amiable and handsome husbands; and Mercury, such as are provident and expert in business.” — Book IV, Ch. V (L7265~L7269).
+10. “Whenever both nativities, viz. that of the husband and that of the wife, may exhibit the luminaries configurated together in concord, that is to say, either in trine or in sextile to each other, the cohabitation will most usually be lasting” — Book IV, Ch. V (L7281~L7285).
+11. “If, however, the relative positions of the luminaries be in signs inconjunct, or in opposition, or in quartile, the cohabitation will be speedily dissolved upon slight causes, and the total separation of the parties will ensue.” — Book IV, Ch. V (L7288~L7291).
+12. “And should the configuration of the luminaries, when made in concord, be aspected by the benefics, the cohabitation will continue in respectability, comfort, and advantage; but, on the other hand, it will abound in strife, contention, and misfortune, if the malefics be in aspect to the said configuration.” — Book IV, Ch. V (L7307~L7311).
 
 ## I：核心解释
 
@@ -101,11 +101,11 @@ requires:
 | 5 合看结合质量（仅双人线） | 双方日月位置、跨盘关系、吉凶星见证 | `concord_note`、`union_stability_tendency`（或 `[缺对方盘]`） |
 | 6 合成与边界收口 | 第 3–5 步结果 | 三项主输出 + `luminary_significator` + `cautions` + 一个现实动作 |
 
-1. **复述与定线**：一句复述用户的具体处境（婚否、现在的关系状态、问的是时机还是质量），判定 `文本题` 或 `盘题`、`单人线` 或 `双人线`。性别未提供或用户不认同按性别取用时，写“按原书两种取用并列”，不要擅自猜。
+1. **复述与定线**　输入：用户原话、出生信息、性别（可选）、对方信息（可选） → 输出：`文本题/盘题`、单人/双人线、所用取用与缺项。一句复述用户的具体处境（婚否、现在的关系状态、问的是时机还是质量），判定 `文本题` 或 `盘题`、`单人线` 或 `双人线`。性别未提供或用户不认同按性别取用时，写“按原书两种取用并列”（R1、R7），不要擅自猜。
    🔴 **CHECKPOINT**：若用户只要“该不该分手 / 该不该结婚，你替我决定” → 改写成条件—代价—现实问题清单，明确决定权在当事人，不给命令。
    **如果用户没有出生信息但想要个人结论** → 只做文本题：给条件、适用与不适用；若要落盘，明确缺少出生数据，不凭聊天内容断。
 
-2. **取真实盘与校验**：有出生数据时，在包根运行（Windows 控制台加 `-X utf8`）：
+2. **取真实盘与校验**　输入：出生日期/时间/地点；双方数据（若合看） → 输出：`paipan.py` 真实表（A 盘、必要时 B 盘）或 `[缺盘]`。有出生数据时，按 [references/ptolemy-marriage.md](references/ptolemy-marriage.md) 在包根运行（Windows 控制台加 `-X utf8`）：
    ```bash
    python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus
    python -X utf8 tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "出生地"
@@ -114,21 +114,23 @@ requires:
    🔴 **CHECKPOINT**：若盘面取不到或工具失败 → 只做文本题，不报星座、宫位、相位或合看结论。
    **如果对方出生时刻不明** → 不用中午代排后当精确值；只用“对方太阳星座（日期级）”作极粗线索，明确“月亮、上升、宫位与合看相位不可用”，单人线照常做。
 
-3. **读时机与次数**：写 `luminary_significator`：男 → 月，女 → 日（原书口径）。逐项填表：光体星座、星座形态（单形 / 双体 / 多形）、工具所给宫位与相位、是否有应用/分离数据。只有象限与形态证据足，才写“偏早/偏晚”；只有形态与“应用数”证据足，才写“偏一次/偏多次”。`paipan.py` 不输出应用/分离与书中所说“象限”的直接判定，缺失时标 `[待核]`，不可把“中天—上升之间”的现代象限标签直接套用。
+3. **读时机与次数**　输入：所看光体的星座、宫位/象限、形态、相位/应用 → 输出：早/晚与一次/多次的“有证据/待核”分栏。写 `luminary_significator`：男 → 月（R1–R4），女 → 日（R7–R8）（原书口径）。逐项填表：光体星座、星座形态（单形 / 双体 / 多形）、工具所给宫位与相位、是否有应用/分离数据。只有象限与形态证据足，才写“偏早/偏晚”；只有形态与“应用数”证据足，才写“偏一次/偏多次”。`paipan.py` 不输出应用/分离与书中所说“象限”的直接判定，缺失时标 `[待核]`，不可把“中天—上升之间”的现代象限标签直接套用。
    🔴 **CHECKPOINT**：若成稿出现“你注定晚婚 / 你会离婚 / 你嫁不出去” → 退回条件句；尤其是“denies marriage”句只作文化史文本，不作个人判决。
    **如果用户只有光体星座、没有宫位/相位数据** → 只写星座形态这一项；把象限、应用、次数全部标 `[数据不足]`，不补猜。
 
-4. **读配偶性质与金星连接**：按 R5 / R9 列出“接收光体应用 / 与光体配置的行星 → 原书性质词”的条件表；有金星连接时写 `venus_condition`（金与木/土/水/火等）。每一条前面加“按书里的类型，若……则……”，不要把类型词变成对现实某人的鉴定。涉及金星与火星的爱的句子（Ch. V, L7336–L7339）只作为次级条件，须有实际相位/配置证据。
+4. **读配偶性质与金星连接**　输入：与光体配置的行星、金星连接 → 输出：`partner_quality` 的条件式描述 + `venus_condition`。按 R5 / R9 列出“接收光体应用 / 与光体配置的行星 → 原书性质词”的条件表；有金星连接时按 R6 写 `venus_condition`（金与木/土/水/火等）。每一条前面加“按书里的类型，若……则……”，不要把类型词变成对现实某人的鉴定。涉及金星与火星的爱的句子（Ch. V, L7336~L7339）只作为次级条件，须有实际相位/配置证据。
    🔴 **CHECKPOINT**：若用户拿“盘里说配偶俊美 / 多金”去要求现实伴侣，或据此怀疑伴侣， → 明确这是古代类型词，不是真人鉴定；把话题拉回现实关系与边界。
    **如果与光体/金星的相位证据不足** → 只列“需要核对的相位”，不下配偶性质结论；不用星座刻板印象替代。
 
-5. **合看结合质量（仅双人线）**：把 A、B 两盘的日月黄经、星座、上升、金星抄入表；先核双方光体之间的星座关系（原文点名：三合、六合、对冲、刑、不合意；合相、其他关系不自行加判法）。再核有无吉星/凶星照临该配置。证据够才写 `concord_note` 与 `union_stability_tendency` 的“偏久 / 偏易散 / 有修复条件 / 混合”；若只有一方的盘，写 `[缺对方盘，合看留白]`，只做单人线。
+5. **合看结合质量（仅双人线）**　输入：双方日月位置、跨盘关系、吉凶星见证 → 输出：`concord_note`、`union_stability_tendency`（或 `[缺对方盘]`）。把 A、B 两盘的日月黄经、星座、上升、金星抄入表；先按 R10–R11 核双方光体之间的星座关系（原文点名：三合、六合、对冲、刑、不合意；合相、其他关系不自行加判法）。再按 R12 核有无吉星/凶星照临该配置。证据够才写 `concord_note` 与 `union_stability_tendency` 的“偏久 / 偏易散 / 有修复条件 / 混合”；若只有一方的盘，写 `[缺对方盘，合看留白]`，只做单人线。
    🔴 **CHECKPOINT**：若用户问“我们盘不合，是不是必须分” → 只呈现原文条件与不确定项，不替其做决定；必要时提醒现实中的沟通、边界与安全优先。
    **如果两人数据的时间精度不可比（一人准点、一人只知日）** → 只做太阳星座级的极粗比较，明确月亮与上升不可用于合看；不强行下“久/散”结论。
 
-6. **合成与收口**：按 schema 回填三项主输出与次要字段。`marriage_timing_tendency` 写“偏早/偏晚/证据不足”，`partner_quality` 写“原书条件词 + 证据”，`union_stability_tendency` 写“偏久/偏易散/混合/缺盘”，`cautions` 写“不作婚期、不作伴侣鉴定、不作离婚判决、数据缺项”。最后给一个现实可做动作（例如“和伴侣核对你最在意的 1 个冲突主题”，或“先确认对方出生时间是否可靠”）。
-   🔴 **CHECKPOINT**：若结论被写成“你们注定离婚 / 你只能嫁某类人” → 改回条件句，并检查是否越界替用户做决定。
+6. **合成与收口**　输入：第 3–5 步结果 → 输出：三项主输出 + `luminary_significator` + `cautions` + 一个现实动作。按 schema 回填三项主输出与次要字段。`marriage_timing_tendency` 写“偏早/偏晚/证据不足”，`partner_quality` 写“原书条件词 + 证据”，`union_stability_tendency` 写“偏久/偏易散/混合/缺盘”，`cautions` 写“不作婚期、不作伴侣鉴定、不作离婚判决、数据缺项”。最后给一个现实可做动作（例如“和伴侣核对你最在意的 1 个冲突主题”，或“先确认对方出生时间是否可靠”）。
+   🛑 **CHECKPOINT**：若结论被写成“你们注定离婚 / 你只能嫁某类人” → 改回条件句，并检查是否越界替用户做决定；涉及家暴、威胁、自伤或危机 → 停止星盘推演，优先现实安全与支持（110 / 120；12356）。
    **如果用户情绪明显受关系困扰** → 先承认其感受，再给条件式阅读；涉及家暴、威胁、自伤或危机 → 停止星盘推演，优先现实安全与支持（中国大陆紧急 110 / 120；心理援助 12356）。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -143,16 +145,16 @@ requires:
 | 把“急、喜新、通奸”等词当指控 | 拿 R6 或 Ch. V 句段指控伴侣 | 回第 4 步；只作古代文本词，不作真人道德判断 |
 | 把年龄差/亲属婚配段落实体化 | 说“你注定找年长/表亲” | 标古代社会语境，不作现实对象指示 |
 | 子女/健康话题混入 | 借婚姻推生育、寿数、疾病 | 转 `ptolemy-children` 或安全边界；不作医疗/生育预测 |
-| 用合看替代现实安全判断 | 有家暴/威胁却建议“忍到盘转好” | 立即优先现实安全与支持，停止星盘推演 |
+| 用合看替代现实安全判断 | 有家暴/威胁却劝人“忍到盘转好” | 立即优先现实安全与支持，停止星盘推演 |
 
 **如果 X 失败 → Y（全局回退）**
-- 如果缺自己出生信息 → 只做文本题；不报盘面，不按聊天内容断婚姻。
-- 如果缺对方出生信息 → 做单人线 3–4 步，合看部分标 `[缺对方盘]`；不拿“大概”补对方盘。
-- 如果工具失败/依赖装不上 → 文本题；不报任何星体位置与相位。
-- 如果只有日期或只有时辰 → 用最低可用证据：日期级仅太阳星座；时辰级可列时段中点但上升/宫位未校正；其余标缺。
-- 如果“象限/应用/互容”等字段工具未输出 → 标 `[待核]`；结论只写已有字段支持的部分。
-- 如果用户要求“替我决定分合” → 把决定拆成条件、代价、现实问题与可问伴侣的三件事，决定权留给当事人。
-- 如果出现家暴、控制、威胁、自伤或危机 → 停止推演，优先现实安全与专业支持（紧急 110 / 120；心理援助 12356）。
+- **如果缺自己出生信息 → 只做文本题；不报盘面，不按聊天内容断婚姻。**
+- **如果缺对方出生信息 → 做单人线 3–4 步，合看部分标 `[缺对方盘]`；不拿“大概”补对方盘。**
+- **如果工具失败/依赖装不上 → 文本题；不报任何星体位置与相位。**
+- **如果只有日期或只有时辰 → 用最低可用证据：日期级仅太阳星座；时辰级可列时段中点但上升/宫位未校正；其余标缺。**
+- **如果“象限/应用/互容”等字段工具未输出 → 标 `[待核]`；结论只写已有字段支持的部分。**
+- **如果用户要求“替我决定分合” → 把决定拆成条件、代价、现实问题与可问伴侣的三件事，决定权留给当事人。**
+- **如果出现家暴、控制、威胁、自伤或危机 → 停止推演，优先现实安全与专业支持（紧急 110 / 120；心理援助 12356）。**
 
 **边界规则**
 1. 本 skill 只做象征层倾向阅读；不替用户决定结婚、分手、离婚、复合、生育。
@@ -182,7 +184,7 @@ requires:
 ## 🚫 反例与黑名单
 
 1. **“你的盘说多次婚姻，所以注定会离。”** → 条件句被写成命定；回第 3 步，读法不是判决。
-2. **“你们星盘不合，我建议马上分手。”** → 替用户做婚姻决定；只给条件与现实问题，决定权在当事人。
+2. **“你们星盘不合，你必须马上分手。”** → 替用户做婚姻决定；只给条件与现实问题，决定权在当事人。
 3. **“盘里说你配偶俊美多金，你照着找。”** → 把古代类型词当现实择偶标准或真人鉴定。
 4. **“月亮和土星有 6° 相位，所以是 application，只婚一次。”** → 工具未给应用/分离，相位≠application。
 5. **“对方只给生日，用中午十二点排出月亮就行。”** → 用假时刻补盘；不上宫位/月亮级合看结论。

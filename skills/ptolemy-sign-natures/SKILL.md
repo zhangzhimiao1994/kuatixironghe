@@ -37,29 +37,18 @@ requires:
 
 ## R：原文锚点
 
-> R1. "The year comprises four seasons; spring, summer, autumn, and winter; of these, the spring partakes chiefly of moisture, for on the dissipation of cold and recommencement of warmth, an expansion of the fluids takes place: the summer is principally hot, owing to the Sun’s nearest approach to the zenith: the autumn is principally dry, because the recent heat has absorbed the moisture: and the winter is chiefly cold, the Sun being then at his farthest distance from the zenith."（BOOK THE FIRST, CHAPTER XII: THE ANNUAL SEASONS）
-
-> R2. "The beginning of the whole zodiacal circle (which in its nature as a circle can have no other beginning, nor end, capable of being determined), is therefore assumed to be the sign of Aries, which commences at the vernal equinox"（BOOK THE FIRST, CHAPTER XII: THE ANNUAL SEASONS）
-
-> R3. "the final period of old age, hastening to dissolution, is principally cold, like the winter."（BOOK THE FIRST, CHAPTER XII: THE ANNUAL SEASONS）
-
-> R4. "The angles are the four cardinal points of the horizon, whence are derived the general names of the winds. With respect to their qualities, it is to be observed that the eastern point, or angle of the ascendant, is chiefly dry in its nature; because, on the Sun’s arrival therein, the damps occasioned by the night begin to be dried up: and all winds blowing from that quarter, under the common name of east winds, are arid and free from moisture."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
-
-> R5. "The southern point, or angle of the mid-heaven, is the most hot; because the Sun’s meridan position, which produces greater warmth and heat, declines (in this part of the earth) towards the south. The winds, therefore, which blow from that quarter, and are commonly called south winds, are hot and rarefying."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
-
-> R6. "The western point, or occidental angle, is moist; because, when the Sun is there, the moisture, which had been overpowered during the day, recommences its operation: and the winds proceeding from thence, and commonly called west winds, are light and damp."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
-
-> R7. "The northern point, or angle of the lower heaven, is the most cold; for the Sun’s meridian position in this part of the earth is far removed from it in declination: and all winds thence proceeding, under the common name of north winds, are cold and frosty."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
-
-> R8. "Among the twelve signs, some are termed tropical, others equinoctial, others fixed, and others bicorporeal. The tropical signs are two: viz. the first thirty degrees after the summer solstice, which compose the sign of Cancer; and the first thirty degrees after the winter solstice, composing the sign of Capricorn."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
-
-> R9. "There are also two equinoctial signs: Aries, the first after the vernal equinox; and Libra, the first after the autumnal equinox: they are so called, because the Sun, when in the first point of either, makes the day and night equal."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
-
-> R10. "Of the remaining eight signs, four are fixed, and four bicorporeal. Those signs, which severally follow immediately after the two tropical and the two equinoctial signs, are termed fixed, because, during the Sun’s presence in them, the cold, heat, moisture or dryness, of the season, which commenced on his arrival in the preceding tropical or equinoctial sign, is then more firmly established: not, however, that the temperament of the season has in itself actually increased in vigour, but, having continued for some time in operation, it then renders all things more strongly affected by its influence."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
-
-> R11. "The bicorporeal signs severally follow the fixed signs; and, being thus intermediately placed between the fixed and the tropical signs, they participate in the constitutional properties of both, from their first to their last degrees."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
-
-> R12. "Again, among the twelve signs, six are called masculine and diurnal, and six feminine and nocturnal. They are arranged in alternate order, one after the other, as the day is followed by the night, and as the male is coupled with the female. The commencement, it has been already said, belongs to Aries; since the moisture of the spring forms an introduction for the other seasons. And, as the male sex governs, and the active principle takes precedence of the passive, the signs of Aries and Libra are consequently considered to be masculine and diurnal. These signs describe the equinoctial circle, and from them proceed the principal variation, and most powerful agitation, of all things. The signs immediately following them are feminine and nocturnal; and the rest are consecutively arranged as masculine and feminine, by alternate order."（BOOK THE FIRST, CHAPTER XV: MASCULINE AND FEMININE SIGNS）
+1. "The year comprises four seasons; spring, summer, autumn, and winter; of these, the spring partakes chiefly of moisture, for on the dissipation of cold and recommencement of warmth, an expansion of the fluids takes place: the summer is principally hot, owing to the Sun’s nearest approach to the zenith: the autumn is principally dry, because the recent heat has absorbed the moisture: and the winter is chiefly cold, the Sun being then at his farthest distance from the zenith."（BOOK THE FIRST, CHAPTER XII: THE ANNUAL SEASONS）
+2. "The beginning of the whole zodiacal circle (which in its nature as a circle can have no other beginning, nor end, capable of being determined), is therefore assumed to be the sign of Aries, which commences at the vernal equinox"（BOOK THE FIRST, CHAPTER XII: THE ANNUAL SEASONS）
+3. "the final period of old age, hastening to dissolution, is principally cold, like the winter."（BOOK THE FIRST, CHAPTER XII: THE ANNUAL SEASONS）
+4. "The angles are the four cardinal points of the horizon, whence are derived the general names of the winds. With respect to their qualities, it is to be observed that the eastern point, or angle of the ascendant, is chiefly dry in its nature; because, on the Sun’s arrival therein, the damps occasioned by the night begin to be dried up: and all winds blowing from that quarter, under the common name of east winds, are arid and free from moisture."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
+5. "The southern point, or angle of the mid-heaven, is the most hot; because the Sun’s meridan position, which produces greater warmth and heat, declines (in this part of the earth) towards the south. The winds, therefore, which blow from that quarter, and are commonly called south winds, are hot and rarefying."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
+6. "The western point, or occidental angle, is moist; because, when the Sun is there, the moisture, which had been overpowered during the day, recommences its operation: and the winds proceeding from thence, and commonly called west winds, are light and damp."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
+7. "The northern point, or angle of the lower heaven, is the most cold; for the Sun’s meridian position in this part of the earth is far removed from it in declination: and all winds thence proceeding, under the common name of north winds, are cold and frosty."（BOOK THE FIRST, CHAPTER XIII: THE INFLUENCE OF THE FOUR ANGLES）
+8. "Among the twelve signs, some are termed tropical, others equinoctial, others fixed, and others bicorporeal. The tropical signs are two: viz. the first thirty degrees after the summer solstice, which compose the sign of Cancer; and the first thirty degrees after the winter solstice, composing the sign of Capricorn."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
+9. "There are also two equinoctial signs: Aries, the first after the vernal equinox; and Libra, the first after the autumnal equinox: they are so called, because the Sun, when in the first point of either, makes the day and night equal."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
+10. "Of the remaining eight signs, four are fixed, and four bicorporeal. Those signs, which severally follow immediately after the two tropical and the two equinoctial signs, are termed fixed, because, during the Sun’s presence in them, the cold, heat, moisture or dryness, of the season, which commenced on his arrival in the preceding tropical or equinoctial sign, is then more firmly established: not, however, that the temperament of the season has in itself actually increased in vigour, but, having continued for some time in operation, it then renders all things more strongly affected by its influence."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
+11. "The bicorporeal signs severally follow the fixed signs; and, being thus intermediately placed between the fixed and the tropical signs, they participate in the constitutional properties of both, from their first to their last degrees."（BOOK THE FIRST, CHAPTER XIV: TROPICAL, EQUINOCTIAL, FIXED, AND BICORPOREAL SIGNS）
+12. "Again, among the twelve signs, six are called masculine and diurnal, and six feminine and nocturnal. They are arranged in alternate order, one after the other, as the day is followed by the night, and as the male is coupled with the female. The commencement, it has been already said, belongs to Aries; since the moisture of the spring forms an introduction for the other seasons. And, as the male sex governs, and the active principle takes precedence of the passive, the signs of Aries and Libra are consequently considered to be masculine and diurnal. These signs describe the equinoctial circle, and from them proceed the principal variation, and most powerful agitation, of all things. The signs immediately following them are feminine and nocturnal; and the rest are consecutively arranged as masculine and feminine, by alternate order."（BOOK THE FIRST, CHAPTER XV: MASCULINE AND FEMININE SIGNS）
 
 ## I：核心解释
 
@@ -101,13 +90,13 @@ requires:
 | 5 叠四轴性质（如问角度） | 上升/中天/下降/下天 | 干/热/湿/冷；与星座之质分开标注 |
 | 6 合成并收口 | 3–5 步结果、输出字段 | sign_nature / seasonal_quality / polarity_read + angular_quality / age_analogue / caveats |
 
-1. **分题型并过适用闸门**：先问自己：用户是在问星座/四轴/季节的**文本性质**，还是要把它落到**自己的出生盘**？
+1. **分题型并过适用闸门**　输入：用户原话、是否给出生信息 → 输出：文本性质题/个人盘题；本 skill 是否适用。先判用户是在问星座/四轴/季节的**文本性质**，还是要把它落到**自己的出生盘**？
    - 文本性质题：直接走第 3–5 步，不索要出生信息（“白羊座本性是什么”不需要生辰）。
    - 个人盘题：走第 2 步；缺出生日期/时间/地点时，只说明“要落到你的盘需要这些资料”，不猜星座、不报上升。
    - 🔴 **CHECKPOINT**：用户问的是行星性质/庙旺/相位/整盘命运 → 停止本 skill，按触发条件路由。
    - **如果个人盘取位失败 → 条件：用户没给出生信息却要求“看看我的上升/太阳”；处理：只答书里的性质通说，并列出需要补的出生日期、时间、地点；不虚构任何星座配置。**
 
-2. **取真位（只对个人盘题执行）**：按 `docs/排盘与星历.md` 的方式，在包根运行：
+2. **取真位（只对个人盘题执行）**　输入：出生日期、时间、时区、经纬度 → 输出：paipan 输出（太阳/月亮/上升/中天星座与度数；精度标记）。按 `docs/排盘与星历.md` 与 [references/ptolemy-sign-natures.md](references/ptolemy-sign-natures.md)，在包根运行：
    ```
    python tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "城市"
    ```
@@ -115,21 +104,23 @@ requires:
    - 🔴 **CHECKPOINT**：没有真正运行 paipan、或输出里没有上升/中天 → 不写任何人的具体星座位置与度数；工具结果只作数据，不把表直接当结论。
    - **如果排盘运行失败 → 先按 `python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus` 安装并重跑（`pymeeus` 缺失或命令报错时）；仍失败则退回文本性质题，不报个人盘位。**
 
-3. **定季节之质与年龄类比**：把目标星座代入 R1、R2：白羊—双子＝春（湿）、巨蟹—处女＝夏（热）、天秤—射手＝秋（干）、摩羯—双鱼＝冬（冷）。需要年龄层时，按 R3 与同章上下文写春＝初年、夏＝壮年、秋＝盛年已过、冬＝老境；标「象征类比」。
-   - 🔴 **CHECKPOINT**：用户用“冬＝老境/消散”追问寿命或病况 → 立即改述为象征阶段，不外推寿数或病况；涉及身体与危机时只做提醒与陪伴，专业问题交给医疗渠道。
+3. **定季节之质与年龄类比**　输入：目标星座（或排盘所得星座） → 输出：湿/热/干/冷 + 季节/年龄类比。把目标星座代入 R1、R2：白羊—双子＝春（湿）、巨蟹—处女＝夏（热）、天秤—射手＝秋（干）、摩羯—双鱼＝冬（冷）。需要年龄层时，按 R3 与同章上下文写春＝初年、夏＝壮年、秋＝盛年已过、冬＝老境；标「象征类比」。
+   - 🛑 **CHECKPOINT**：用户用“冬＝老境/消散”追问寿命或病况 → 立即改述为象征阶段，不外推寿数或病况；涉及身体与危机时只做提醒与陪伴，专业问题交给医疗渠道。
    - **如果单季归类失败 → 条件：同一星座被两种季节说法撕扯，如读者把回至宫当“换季当天”；处理：以 R8–R11 的宫位定义为准：回至宫是至点后的前三十度，固定宫紧随其后，双体宫再随其后；按原文分段，不自行改季。**
 
-4. **定分类与阴阳**：按黄道序号给星座标「回至/二分/固定/双体」；按 R12 自白羊起阳性/阴性交替，并写清“这是书里的默认排法”。若用户明确采用“上升为第一阳性宫”或“四象限分阴阳”的另说，照 R12 记载并列，不替用户选边。
+4. **定分类与阴阳**　输入：目标星座在黄道的位置 → 输出：回至/二分/固定/双体 + 阳性/阴性（含排法说明）。按黄道序号查 [references/ptolemy-sign-natures.md](references/ptolemy-sign-natures.md) 给星座标「回至/二分/固定/双体」（R8–R11）；按 R12 自白羊起阳性/阴性交替，并写清“这是书里的默认排法”。若用户明确采用“上升为第一阳性宫”或“四象限分阴阳”的另说，照 R12 记载并列，不替用户选边。
    - 🔴 **CHECKPOINT**：用户把“阴性宫”等同于女性低劣、或把“阳性宫”当成命运优越 → 更正为昼夜交替的配对名称，不做价值高低判断。
    - **如果性质边界守卫失败 → 条件：用户要断“固定宫＝一定稳定/双体宫＝一定多变”；处理：回 R10/R11：固定只是季节质量更确立，双体只是兼具两类性质；改写成性质倾向，不给人生保证。**
 
-5. **叠四轴性质（仅在问题涉及四轴时）**：输出上升＝干、中天＝热、下降＝湿、下天＝冷（R4–R7）。若用户的盘已有上升/中天星座，分别写出「方位之质」与「星座季节之质」，明确两层不合算。
+5. **叠四轴性质（仅在问题涉及四轴时）**　输入：上升/中天/下降/下天 → 输出：干/热/湿/冷（与星座之质分开标注）。输出上升＝干、中天＝热、下降＝湿、下天＝冷（R4–R7）。若用户的盘已有上升/中天星座，分别写出「方位之质」与「星座季节之质」，明确两层不合算。
    - 🔴 **CHECKPOINT**：出现“上升白羊所以又干又湿、所以性格如何”的合成句 → 退回分层：先写四轴之质，再写星座之质，最后才说两层并看，不把性质相加当结论。
    - **如果个人盘取位失败 → 条件：用户只问“上升重要吗”而没有出生信息；处理：只答 R4 的四轴定义与章节来源，不评个人盘。**
 
-6. **合成并填 output_schema**：依次填 `sign_nature`（季节之质+分类+阴阳的合成）、`seasonal_quality`（春湿/夏热/秋干/冬冷）、`polarity_read`（阳/阴与排法说明）；如涉及四轴填 `angular_quality`，如涉及年龄填 `age_analogue`，`caveats` 写明“象征层、非命运/寿命/病况断言；若为个人盘则标记时间精度”。用「偏向/属于/书里这样说」措辞，不用「一定/必然/注定」。
+6. **合成并填 output_schema**　输入：3–5 步结果、输出字段 → 输出：sign_nature / seasonal_quality / polarity_read + angular_quality / age_analogue / caveats。依次填 `sign_nature`（季节之质+分类+阴阳的合成）、`seasonal_quality`（春湿/夏热/秋干/冬冷）、`polarity_read`（阳/阴与排法说明）；如涉及四轴填 `angular_quality`，如涉及年龄填 `age_analogue`，`caveats` 写明“象征层、非命运/寿命/病况断言；若为个人盘则标记时间精度”。用「偏向/属于/书里这样说」措辞，不用「一定/必然/注定」。
    - 🔴 **CHECKPOINT**：输出前回看是否有具体人的健康、寿命、婚育、职业结论 → 有则删去并改为性质说明；用户追问现实决定时，说明这是象征参照，选择与责任在用户。
    - **如果范围守卫失败 → 条件：用户要求用本 skill 做整盘命运判断；处理：路由到 `ptolemy-nativity-framework` / `ptolemy-prescience-frame`，本 skill 只保留星座与四轴性质部分。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -145,6 +136,12 @@ requires:
 | 工具失败仍报位 | paipan 报错或没装 pymeeus，却写出上升/中天 | 回第 2 步：按镜像装库重跑；仍失败就退回文本题，只给通说 |
 | 时间精度被抹平 | 只知“辰时”却报准确上升/中天 | 以时段中点排盘并标「未校正」；只知日期则不给上升/中天/宫位 |
 | 越界到整盘或他 skill | 用星座性质断职业、婚姻、财运 | 按触发条件路由到对应 `ptolemy-*`，本 skill 只保留性质说明 |
+
+**如果 X 失败 → Y**：
+- **如果缺少出生信息或 `tools/paipan.py` 运行失败 → 退回文本性质题，只答 R1–R12 的星座与四轴通说并列缺项，不虚构个人盘位。**
+- **如果用户偏题到行星性质、庙旺、相位或整盘命运 → 停在性质层，并路由至 `ptolemy-planet-natures` / `ptolemy-dignities` / `ptolemy-aspects` / `ptolemy-nativity-framework`。**
+- **如果引文或译本细节核验未命中 → 以 `sources/tetrabiblos-ashmand.txt` 及 [references/ptolemy-sign-natures.md](references/ptolemy-sign-natures.md) 为准，未列细节标「译本未列」，不补造。**
+- **如果用户借年龄类比追问寿命、病况或危机 → 立即停用占星解释，转安全兜底并指向专业医疗/危机援助渠道。**
 
 **边界规则**：
 1. 本 skill 只回答星座与四轴的性质、分类、季节/年龄类比；不判行星尊贵、相位、宫位主题、具体事件。

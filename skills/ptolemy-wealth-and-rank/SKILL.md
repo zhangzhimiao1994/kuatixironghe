@@ -38,29 +38,18 @@ requires:
 
 ## R：原文锚点
 
-> R1. "Each of these fortunes has a distinct relationship; for instance, that of wealth relates to the body, and that of rank to the mind."（BOOK THE FOURTH, CHAPTER I: PROEM）
-
-> R2. "The circumstances regulating the fortune of wealth are to be judged of from that part alone, which is expressly denominated the Part of Fortune; the position of which is, in all cases, whether arising in the day or in the night, always as far removed from the ascendant as the Sun is distant from the Moon."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
-
-> R3. "When the Part of Fortune has been determined, it must be ascertained to what planets the dominion of it belongs; and their power and connexion, as also the power and connexion of others configurated with them, or in elevation above them, whether of the same or of an adverse condition, are then to be observed"（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
-
-> R4. "for, if the planets which assume dominion of the Part of Fortune be in full force, they will create much wealth, and especially should the luminaries also give them suitable testimony in addition."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
-
-> R5. "Saturn will effect the acquirement of wealth by means of buildings, agriculture, or navigation; Jupiter, by holding some government, or office of trust, or by the priesthood; Mars, by the army and military command; Venus by means of friends, by the dowry of wives, or by other gifts proceeding from women[215]; and Mercury by the sciences and by trade."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
-
-> R6. "And, further, if other stars, of the same condition as those which rule the Part of Fortune, should likewise exhibit testimonies of dominion, the wealth will be permanent: but, on the other hand, if stars of an adverse condition should either be in elevation above the ruling places, or ascend in succession to them, the wealth will not continue."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
-
-> R7. "The disposition of the luminaries and the respective familiarities, exercised by the stars attending them, are to be considered as indicative of the degree of rank or dignity.[217]"（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
-
-> R8. "For example, should the two luminaries be found in masculine signs and in angles, or even if only one of them be in an angle,[218] they being at the same time specially attended by a doryphory[219] composed of all the five planets; the Sun by such as are oriental, but the Moon by occidental, the persons then about to be born will consequently become kings or princes."（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
-
-> R9. "And, if the attendant stars themselves should also be in angles, or configurated with the angle above the earth,[220] the said persons will become great, powerful, and mighty in the world"（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
-
-> R10. "And if the attendant stars, while the luminaries may be situated in the manner last-mentioned, should be neither actually in angles, nor bear any testimony to the angles, the persons then born, although they will still enjoy eminence, will attain only some limited dignity or distinction; such as that of a delegated governor, or commander of an army, or dignitary of the priesthood; and they will not be invested with sovereignty."（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
-
-> R11. "If, however, neither of the luminaries be in an angle, and it happen that most of the attendant stars be either themselves in angles, or configurated with the angles, the persons then born will not attain to any very eminent rank; yet they will take a leading part in ordinary civil and municipal affairs: but, should the attendant stars have no configuration with the angles, they will then remain altogether undistinguished and without advancement"（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
-
-> R12. "For instance, should the benefics, or stars of the same condition, exercise the chief dominion, the dignities to be acquired will be not only important, but also more securely established; and, on the other hand, if the chief dominion be claimed by the malefics, or by stars of an adverse condition, the dignities will be more subordinate, and more dangerous and evanescent. The species of dignity may be inferred by observing the peculiar qualities of the attendant stars. And, if Saturn have chief dominion of the doryphory, the power and authority derived therefrom will lead to wealth and profit: authority proceeding from Jupiter and Venus will be pleasurable, and attended by presents and honours: that proceeding from Mars will consist in commanding armies, in obtaining victories, and in overawing the vanquished: and that proceeding from Mercury will be intellectual, superintending education and study, and directing the management of business."（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
+1. "Each of these fortunes has a distinct relationship; for instance, that of wealth relates to the body, and that of rank to the mind."（BOOK THE FOURTH, CHAPTER I: PROEM）
+2. "The circumstances regulating the fortune of wealth are to be judged of from that part alone, which is expressly denominated the Part of Fortune; the position of which is, in all cases, whether arising in the day or in the night, always as far removed from the ascendant as the Sun is distant from the Moon."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
+3. "When the Part of Fortune has been determined, it must be ascertained to what planets the dominion of it belongs; and their power and connexion, as also the power and connexion of others configurated with them, or in elevation above them, whether of the same or of an adverse condition, are then to be observed"（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
+4. "for, if the planets which assume dominion of the Part of Fortune be in full force, they will create much wealth, and especially should the luminaries also give them suitable testimony in addition."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
+5. "Saturn will effect the acquirement of wealth by means of buildings, agriculture, or navigation; Jupiter, by holding some government, or office of trust, or by the priesthood; Mars, by the army and military command; Venus by means of friends, by the dowry of wives, or by other gifts proceeding from women[215]; and Mercury by the sciences and by trade."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
+6. "And, further, if other stars, of the same condition as those which rule the Part of Fortune, should likewise exhibit testimonies of dominion, the wealth will be permanent: but, on the other hand, if stars of an adverse condition should either be in elevation above the ruling places, or ascend in succession to them, the wealth will not continue."（BOOK THE FOURTH, CHAPTER II: THE FORTUNE OF WEALTH）
+7. "The disposition of the luminaries and the respective familiarities, exercised by the stars attending them, are to be considered as indicative of the degree of rank or dignity.[217]"（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
+8. "For example, should the two luminaries be found in masculine signs and in angles, or even if only one of them be in an angle,[218] they being at the same time specially attended by a doryphory[219] composed of all the five planets; the Sun by such as are oriental, but the Moon by occidental, the persons then about to be born will consequently become kings or princes."（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
+9. "And, if the attendant stars themselves should also be in angles, or configurated with the angle above the earth,[220] the said persons will become great, powerful, and mighty in the world"（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
+10. "And if the attendant stars, while the luminaries may be situated in the manner last-mentioned, should be neither actually in angles, nor bear any testimony to the angles, the persons then born, although they will still enjoy eminence, will attain only some limited dignity or distinction; such as that of a delegated governor, or commander of an army, or dignitary of the priesthood; and they will not be invested with sovereignty."（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
+11. "If, however, neither of the luminaries be in an angle, and it happen that most of the attendant stars be either themselves in angles, or configurated with the angles, the persons then born will not attain to any very eminent rank; yet they will take a leading part in ordinary civil and municipal affairs: but, should the attendant stars have no configuration with the angles, they will then remain altogether undistinguished and without advancement"（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
+12. "For instance, should the benefics, or stars of the same condition, exercise the chief dominion, the dignities to be acquired will be not only important, but also more securely established; and, on the other hand, if the chief dominion be claimed by the malefics, or by stars of an adverse condition, the dignities will be more subordinate, and more dangerous and evanescent. The species of dignity may be inferred by observing the peculiar qualities of the attendant stars. And, if Saturn have chief dominion of the doryphory, the power and authority derived therefrom will lead to wealth and profit: authority proceeding from Jupiter and Venus will be pleasurable, and attended by presents and honours: that proceeding from Mars will consist in commanding armies, in obtaining victories, and in overawing the vanquished: and that proceeding from Mercury will be intellectual, superintending education and study, and directing the management of business."（BOOK THE FOURTH, CHAPTER III: THE FORTUNE OF RANK）
 
 ## I：核心解释
 
@@ -112,30 +101,30 @@ requires:
 | 5 合成倾向 | 3–4 步、R12 稳固度/种类 | tendency_summary、cautions |
 | 6 输出与边界 | output_schema、缺项 | 三主字段 + 四辅字段；缺项与安全边界 |
 
-1. **分题型并确认数据**：先判“只问书里怎么讲”（文本题：直接按 R/I/A1 答，不索生辰）还是“要落到我的盘”（个人盘题）。
+1. **分题型并确认数据**　输入：用户原话、fortune_question、birth_data → 输出：文本题/个人盘题；个人盘题含日期、时间、地点、精度标记。先判“只问书里怎么讲”（文本题：直接按 R/I/A1 答，不索生辰）还是“要落到我的盘”（个人盘题）。
    - 个人盘题必须有出生日期、准确到分钟的时间、时区、经纬度。只知时段（辰时）：以时段起止各排一次，比较上升/中天是否跨座；跨座则福点、落宫、位阶相关结论标「未校正」并只给条件式；只知日期：不给上升、中天、落宫、福点，只做文本题或索取时间。
    - 🔴 **CHECKPOINT**：缺出生时间/地点却要给“福点在哪、日月是否入角、位阶如何” → 停在这里索取；不猜上升、不报位置。
    - **如果出生时间补齐失败 → 条件：用户只给生日、不补时间；处理：只做书里的通说（文本题）；不做个人盘福点/护卫/位阶判断。**
 
-2. **取真盘**：在包根运行：
+2. **取真盘**　输入：出生日期、时间、时区、经纬度 → 输出：paipan 输出（上升/中天/日月五星黄经/星座/整宫落宫/东出西没/静态相位）。在包根运行：
    ```
    python tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "城市"
    ```
-   只抄输出：上升/中天的星座与度数；太阳、月亮、水星、金星、火星、木星、土星各行的黄经、星座、整宫落宫、东出/西没；相位表（容许 6°）。工具不直接给福点、护卫星、庙旺/界/面、赤纬弧；这些要么按工作纸从输出算，要么标未提供。
+   只抄输出：上升/中天的星座与度数；太阳、月亮、水星、金星、火星、木星、土星各行的黄经、星座、整宫落宫、东出/西没；相位表（容许 6°）。工具不直接给福点、护卫星、庙旺/界/面、赤纬弧；这些要么按 [references/ptolemy-wealth-and-rank.md](references/ptolemy-wealth-and-rank.md) 从输出算，要么标未提供。
    - 🔴 **CHECKPOINT**：没有真正运行 paipan 或输出缺项 → 不写任何具体星位/落宫；工具表是数据，不是结论。
    - **如果 `pymeeus` 缺失或命令报错导致排盘失败 → 先按 `python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus` 安装并重跑；仍失败 → 只做文本题，不心算补位。**
 
-3. **财线：算福点、定主星、读来源与持续**：
-   - 公式：`Fortune = (Asc + Moon − Sun) mod 360°`；核对 `(Moon − Fortune) mod 360 == (Sun − Asc) mod 360`。取星座与从上升起的整宫落宫。若上升/月亮/太阳任一缺失 → 不算福点，财线只保留文本读法。
+3. **财线：算福点、定主星、读来源与持续**　输入：上升/月亮/太阳黄经、福点主星、可核强度与相位 → 输出：wealth_reading、wealth_source_planet、stability_note。
+   - 公式（R2）：`Fortune = (Asc + Moon − Sun) mod 360°`；核对 `(Moon − Fortune) mod 360 == (Sun − Asc) mod 360`。取星座与从上升起的整宫落宫。若上升/月亮/太阳任一缺失 → 不算福点，财线只保留文本读法。
    - 定福点星座传统主星；查 R5 得 `wealth_source_planet` 与来源行当。
-   - 力量/连接：列主星东出/西没、整宫落宫、与日月的静态相位（paipan 相位表）；“in full force”需要庙旺/界/面/入相等数据时转 `ptolemy-dignities` / `ptolemy-planet-condition`，核不出则写“部分/未定”，不宣称“财厚”。
+   - 力量/连接（R3–R4）：列主星东出/西没、整宫落宫、与日月的静态相位（paipan 相位表）；“in full force”需要庙旺/界/面/入相等数据时转 `ptolemy-dignities` / `ptolemy-planet-condition`，核不出则写“部分/未定”，不宣称“财厚”。
    - 持续：同条件星 vs 异条件星的主管/高踞/依次上升（R6）；继承条件（同章土+木，未入 R 节）逐项核，缺项标未定。写入 `stability_note`。
    - 🔴 **CHECKPOINT**：用户要“我会不会发财/给我保证” → 不给保证；只给书里条件与倾向，主星力量不齐时明说“无法从现有数据定财厚/财薄”。
    - **如果财线强度判定失败 → 条件：福点主星无法确定，或“in full force”/同条件/异条件数据不足；处理：财线只写可核部分（来源种类可给则给），其余标“未定”；不编数字、不编庙旺。**
 
-4. **位线：列护卫星、对位阶表**：
+4. **位线：列护卫星、对位阶表**　输入：日月星座/落宫、五星同座/下一星座、东出西没、与中天相位 → 输出：doryphory_note、rank_reading。
    - 判日月阳性/阴性星座（白羊、双子、狮子、天秤、射手、水瓶＝阳性；金牛、巨蟹、处女、天蝎、摩羯、双鱼＝阴性）与是否入角（整宫 1/4/7/10 宫）。
-   - 护卫候选（工作纸口径，据 Book III CH. V 与 Book IV CH. III）：对太阳，取“与太阳同星座或紧接下一星座”且晨见/东出的行星；对月亮，取“与月亮同星座或紧接下一星座”且昏见/西没的行星。记录是否五星齐全；缺“face/吉凶倾向”等原文条件时标部分。
+   - 护卫候选（[references/ptolemy-wealth-and-rank.md](references/ptolemy-wealth-and-rank.md) 口径，据 Book III CH. V 与 Book IV CH. III，R7）：对太阳，取“与太阳同星座或紧接下一星座”且晨见/东出的行星；对月亮，取“与月亮同星座或紧接下一星座”且昏见/西没的行星。记录是否五星齐全；缺“face/吉凶倾向”等原文条件时标部分。
    - 对位阶表（R8–R11 及同章“全然隐没”句）：
      * 两光体阳性且入角（或只一个入角）+ 全部五星护卫（日晨见、月昏见）→ 最高档“kings or princes”；随侍星入角/合中天（与中天黄经差在 6° 内为合，60/90/120/180 为其他相位）→ 加强（R9）。
      * 日阳性、月阴性、只一个入角 + 同护卫 → “merely chieftains…主权”档（同章，未入 R 节）。
@@ -145,13 +134,15 @@ requires:
    - 🔴 **CHECKPOINT**：用户把“帝王/显赫”当承诺或炫耀 → 说明这是书里的古代分层与条件句；最高档条件极严，不保证；多数人落在中间或未定，不能把最高档说成保证。
    - **如果多数护卫条件判定失败 → 条件：护卫星候选与“全部五星”/“多数”条件判不清；处理：位阶给“未定/部分”，列已核条件；不把“全部五星”改成“有几颗算几颗”。**
 
-5. **合成稳固度与种类**：按 R12，看护卫主星（主导的随侍星）是吉星/同条件还是凶星/异条件 → 重要且稳固 vs 较低/危险/易逝；再按土→财利、木星/金星→愉悦礼物荣誉、火星→统军获胜威慑、水星→智识督学管理定种类。写入 `tendency_summary` 与 `cautions`。
+5. **合成稳固度与种类**　输入：3–4 步、R12 稳固度/种类 → 输出：tendency_summary、cautions。按 R12，看护卫主星（主导的随侍星）是吉星/同条件还是凶星/异条件 → 重要且稳固 vs 较低/危险/易逝；再按土→财利、木星/金星→愉悦礼物荣誉、火星→统军获胜威慑、水星→智识督学管理定种类。写入 `tendency_summary` 与 `cautions`。
    - 🔴 **CHECKPOINT**：用户追问“具体能赚多少/几岁发迹/一定是哪种结局” → 明确书里只给来源、强度与层级，不给金额与年份；不编具体数字。
    - **如果主导/种类判定失败 → 条件：吉星/凶星主导或种类主星无法确定；处理：写“混合/未定”，只列可核的位阶条件；不强行归到某一类。**
 
-6. **合成输出并收口**：按 `output_schema` 填 `wealth_reading`、`rank_reading`、`tendency_summary`、`wealth_source_planet`、`doryphory_note`、`stability_note`、`cautions`。结尾必须说明：这是《Tetrabiblos》BOOK IV CH. I–III 的象征层倾向，不是命定、不是金额/职位承诺，不替用户做财务/人生决定，选择与责任在用户。
-   - 🔴 **CHECKPOINT**：用户据此要投资、借贷、抵押、辞职等具体决定 → 退回：不替用户做财务/人生决定；只把盘面倾向与依据摆出，现实决策用现实证据与专业意见。
+6. **合成输出并收口**　输入：output_schema、缺项 → 输出：三主字段 + 四辅字段（含缺项与安全边界）。按 `output_schema` 填 `wealth_reading`、`rank_reading`、`tendency_summary`、`wealth_source_planet`、`doryphory_note`、`stability_note`、`cautions`。结尾必须说明：这是《Tetrabiblos》BOOK IV CH. I–III 的象征层倾向，不是命定、不是金额/职位承诺，不替用户做财务/人生决定，选择与责任在用户。
+   - 🛑 **CHECKPOINT**：用户据此要投资、借贷、抵押、辞职等具体决定，或把话题引向健康/寿命 → 退回：不替用户做财务/人生决定；现实决策用现实证据与专业意见；健康/寿命停止占星回答并转安全兜底。
    - **如果范围守卫失败 → 条件：用户把财位话题引到健康/寿命；处理：停止占星回答，转安全兜底；若问发迹年份/破财年份 → 转 `ptolemy-periods-of-life`；若问职业种类 → 转 `ptolemy-vocation`。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -171,8 +162,14 @@ requires:
 | 借财位问健康/寿命 | “财这样是不是活不长” | 转安全兜底；不做健康/寿命断言 |
 | 越界到职业/婚姻/时点 | 用财位章答职业种类、婚姻、发迹年份 | 按触发条件路由到对应 skill |
 
+**如果 X 失败 → Y**：
+- **如果缺少出生时间/地点或 `tools/paipan.py` 运行失败 → 退回文本题，只答 R1–R12 的财位章通说并列缺项，不虚构福点、落宫或位阶。**
+- **如果用户要求金额、年份、发财保证或偏题到职业/时点 → 停在象征层条件句，职业转 `ptolemy-vocation`，时点转 `ptolemy-periods-of-life`。**
+- **如果强度、护卫或引文核验未命中 → 以 `sources/tetrabiblos-ashmand.txt` 及 [references/ptolemy-wealth-and-rank.md](references/ptolemy-wealth-and-rank.md) 为准，缺项标「未定」，不降低最高档门槛。**
+- **如果用户陷入债务/投资危机或追问健康寿命 → 立即停用占星断言，转安全兜底并指向持牌财务/法律或专业医疗渠道。**
+
 **边界规则**：
-1. 本 skill 只做《Tetrabiblos》BOOK IV CH. I–III 的象征层倾向推演；不是命定论，不是预言，不是财务/人生建议。
+1. 本 skill 只做《Tetrabiblos》BOOK IV CH. I–III 的象征层倾向推演；不是命定论，不是预言，不是财务/人生指令。
 2. 只作倾向性推演，选择权在人：不替用户做财务/职业/婚姻/人生决定，不给金额、年份、职位、出名保证。
 3. 财的来源/持续与位的层级/种类只用书里的条件与对照；同章未入 R 节的附加条件（继承、chieftains、全然隐没等）须标“同章原文/未入 R 节”，不冒充逐字 R。
 4. 星位只来自 `tools/paipan.py` 的实际输出；福点按工作纸算式；护卫候选/与中天相位按工作纸从输出计算并标约定；缺数据标未定，不编造。

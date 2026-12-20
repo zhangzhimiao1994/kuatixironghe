@@ -42,18 +42,18 @@ requires:
 
 ## R：原文锚点
 
-1. “care shall be taken to confine the whole doctrine within the limits of natural reason.” — Book II, Ch. I “General Division of the Subject” (`sources/tetrabiblos-ashmand.txt` L2891–L2892).
-2. “The foreknowledge to be acquired by means of Astrology is to be regarded in two great and principal divisions. The first, which may be properly called General, or Universal, concerns entire nations, countries, or cities; and the second, denominated Particular, or Genethliacal, relates to men individually.” — Book II, Ch. I (L2894–L2898).
-3. “In considering these respective divisions, it seems proper to give priority to that which has the more general application and influence” — Book II, Ch. I (L2900–L2902).
-4. “general events are produced by causes greater and more compulsatory than the causes of particular events” — Book II, Ch. I (L2902–L2903).
-5. “natures of more extended potency must invariably control those which are more limited in action” — Book II, Ch. I (L2904–L2905).
-6. “particular events, or individual affections, are comprehended in those of general influence.” — Book II, Ch. I (L2906–L2907).
-7. “It is therefore especially necessary, in desiring to investigate particular events, to treat first of those which are general.” — Book II, Ch. I (L2907–L2909).
-8. “Again, general events are subdivided according to their operation upon entire countries, and upon certain cities or districts: one sub-division being regarded as affecting entire countries, and the other certain cities or districts only.” — Book II, Ch. I (L2913–L2916).
-9. “war, pestilence, famine, earthquakes, inundations, and other similar visitations being dependent on such greater and more important causes, as arise only after considerable periods” — Book II, Ch. I (L2917–L2920).
-10. “while slighter causes, arising more frequently, have reference only to the revolution of the seasons; their greater or less variation in cold and heat; the severity or mildness of the weather; the occasional abundance or scarcity of provisions; and other like occurrences.” — Book II, Ch. I (L2920–L2924).
-11. “the appropriate familiarity of the zodiacal signs and the fixed stars with the several regions which may be concerned” — Book II, Ch. I (L2931–L2933).
-12. “the eclipses of the Sun and Moon, and such transits as may be made by the planets, when matutine, and in their respective stations.” — Book II, Ch. I (L2934–L2936).
+1. “care shall be taken to confine the whole doctrine within the limits of natural reason.” — Book II, Ch. I “General Division of the Subject” (`sources/tetrabiblos-ashmand.txt` L2891~L2892).
+2. “The foreknowledge to be acquired by means of Astrology is to be regarded in two great and principal divisions. The first, which may be properly called General, or Universal, concerns entire nations, countries, or cities; and the second, denominated Particular, or Genethliacal, relates to men individually.” — Book II, Ch. I (L2894~L2898).
+3. “In considering these respective divisions, it seems proper to give priority to that which has the more general application and influence” — Book II, Ch. I (L2900~L2902).
+4. “general events are produced by causes greater and more compulsatory than the causes of particular events” — Book II, Ch. I (L2902~L2903).
+5. “natures of more extended potency must invariably control those which are more limited in action” — Book II, Ch. I (L2904~L2905).
+6. “particular events, or individual affections, are comprehended in those of general influence.” — Book II, Ch. I (L2906~L2907).
+7. “It is therefore especially necessary, in desiring to investigate particular events, to treat first of those which are general.” — Book II, Ch. I (L2907~L2909).
+8. “Again, general events are subdivided according to their operation upon entire countries, and upon certain cities or districts: one sub-division being regarded as affecting entire countries, and the other certain cities or districts only.” — Book II, Ch. I (L2913~L2916).
+9. “war, pestilence, famine, earthquakes, inundations, and other similar visitations being dependent on such greater and more important causes, as arise only after considerable periods” — Book II, Ch. I (L2917~L2920).
+10. “while slighter causes, arising more frequently, have reference only to the revolution of the seasons; their greater or less variation in cold and heat; the severity or mildness of the weather; the occasional abundance or scarcity of provisions; and other like occurrences.” — Book II, Ch. I (L2920~L2924).
+11. “the appropriate familiarity of the zodiacal signs and the fixed stars with the several regions which may be concerned” — Book II, Ch. I (L2931~L2933).
+12. “the eclipses of the Sun and Moon, and such transits as may be made by the planets, when matutine, and in their respective stations.” — Book II, Ch. I (L2934~L2936).
 
 ## I：核心解释
 
@@ -96,23 +96,23 @@ requires:
 | 5 个人落盘（仅 Mixed / Particular） | 出生数据、`tools/paipan.py` 的真实输出 | 个人盘数据摘要；缺盘则留白，不报配置 |
 | 6 收口与交接 | 以上结果 | `layer_split` / `entry_point` / `safety_limit` + 一个下一步 |
 
-1. **识别问题与分层**：先用一句话复述用户给的具体材料（哪一年、哪地、哪个群体、哪个人），再判定 `General`、`Particular` 或 `Mixed`。`Mixed` 必须拆成两条并列问题，不可只说“综合看”。
+1. **识别问题与分层**　输入：用户原问题、对象、已给材料 → 输出：事实复述 + `General` / `Particular` / `Mixed` 判定。先用一句话复述用户给的具体材料（哪一年、哪地、哪个群体、哪个人），再按 R2 判定 `General`、`Particular` 或 `Mixed`。`Mixed` 必须拆成两条并列问题，不可只说“综合看”。
    🔴 **CHECKPOINT**：若用户没有给出任何具体对象，只说“看看大势” → 停在分层框架，输出“需要具体区域与大致时段”，不展开吉凶。
    **如果对象未能判定为群体还是个人** → 把两种读法并列，标明各自所需材料；不替用户选边。
 
-2. **过数据门槛**：通用支至少要有 `[地区]` 与 `[大致时段]`；特定支至少要有出生日期、当地时间、时区与经纬度。逐项写“已给 / 待补”。若用户只要框架，不要求补齐；若要结论，缺项就停。
+2. **过数据门槛**　输入：时段、地区、出生日期/时间/地点（若落个人盘） → 输出：已齐字段与 `[缺…]` 清单。通用支至少要有 `[地区]` 与 `[大致时段]`；特定支至少要有出生日期、当地时间、时区与经纬度。逐项对照 [references/ptolemy-general-particular-scope.md](references/ptolemy-general-particular-scope.md) 写“已给 / 待补”。若用户只要框架，不要求补齐；若要结论，缺项就停。
    🔴 **CHECKPOINT**：若既无地点也无时间锚点 → 只输出框架与需要补的数据，不给任何“某地将如何”的倾向。
    **如果用户只给地区、不给时段** → 可以列出地域亲缘入口，但把时段相关内容标 `[未定]`，不推断具体年份或事件。
 
-3. **说明通用优先**：用原文三条理由写 `priority_note`：更大且更具强制性的原因、更广作用范围支配更小者、个人包含在通用影响中（R4–R6）；再引 R7 说明操作次序是“先通用”。不要把优先说成“个人不重要”或“个人命定”。
+3. **说明通用优先**　输入：第 1–2 步的分层与事实 → 输出：`priority_note`（三条理由，标 R4–R6）。用原文三条理由写 `priority_note`：更大且更具强制性的原因、更广作用范围支配更小者、个人包含在通用影响中（R4–R6）；再引 R3、R7 说明操作次序是“先通用”。不要把优先说成“个人不重要”或“个人命定”。
    🔴 **CHECKPOINT**：若用户把“通用优先”理解成“个人做什么都没用” → 改写为“先看约束条件，再看个人在约束中的位置”；明确这是阅读次序，不是价值排序。
    **如果用户要用个人盘推翻通用层** → 先保留通用层作为约束，再让个人盘说明其具体处境；两层冲突时并列呈现，不互相消音。
 
-4. **通用支落到两小类与两入口**：写两行——`对象层级：整片国土 / 某些城市或地区`；`成因层级：长周期大原因 / 季节等较轻原因`。然后列两个要点：①地区与黄道宫、恒星的亲缘（R11）；②该天区的日月食与行星晨见、留驻过运（R12）。给 `entry_point` 和下游 skill；本步不落笔具体国家性格、不作灾害预言。
+4. **通用支落到两小类与两入口**　输入：对象范围、成因层级、时段与地点 → 输出：对象/成因层级 + `two_essentials` + 下游路由。按 R8–R10 写两行——`对象层级：整片国土 / 某些城市或地区`；`成因层级：长周期大原因 / 季节等较轻原因`。然后列两个要点：①地区与黄道宫、恒星的亲缘（R11）；②该天区的日月食与行星晨见、留驻过运（R12）。给 `entry_point` 和下游 skill；本步不落笔具体国家性格、不作灾害预言。
    🔴 **CHECKPOINT**：若用户直接索要“明年某国会不会战争/饥荒” → 只给层次、入口与所需数据，说明需由专项 skill 核条件；不把古代大原因清单当作现实事件预报。
    **如果既无地区亲缘材料也无天象征象** → `two_essentials` 两项都填 `[缺]`，保留入口，不凭常识补写。
 
-5. **个人落盘（仅 Mixed / Particular，且要具体盘面）**：先确保有出生日期、当地时间、时区、经纬度。在包根运行（Windows 控制台加 `-X utf8`）：
+5. **个人落盘（仅 Mixed / Particular，且要具体盘面）**　输入：出生数据、`tools/paipan.py` 的真实输出 → 输出：个人盘数据摘要（缺盘则留白，不报配置）。先确保有出生日期、当地时间、时区、经纬度。在包根运行（Windows 控制台加 `-X utf8`）：
    ```bash
    python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus
    python -X utf8 tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "出生地"
@@ -121,9 +121,11 @@ requires:
    🔴 **CHECKPOINT**：若缺出生时间、经纬度，或 `paipan.py` 失败 → 不报任何个人盘面配置；只做框架层，并提示装依赖/补数据后重跑。
    **如果工具只返回部分字段** → 用到缺字段的个人判断一律留白；不要把太阳/月亮星座当成上升或宫位。
 
-6. **收口与交接**：按 schema 回填 `layer_split`、`priority_note`、`entry_point`、`two_essentials`、`safety_limit`。写一句“本轮先看哪一层、下一步补什么或进哪个 skill”，再加一条用户可做的核对动作。最后把 `safety_limit` 写成自然理性边界：只作条件与倾向阅读，不作必然结论。
+6. **收口与交接**　输入：步骤 1–5 结果 → 输出：`layer_split` / `entry_point` / `safety_limit` + 一个下一步。按 schema 回填 `layer_split`、`priority_note`、`entry_point`、`two_essentials`、`safety_limit`。写一句“本轮先看哪一层、下一步补什么或进哪个 skill”，再加一条用户可做的核对动作。最后按 R1 把 `safety_limit` 写成自然理性边界：只作条件与倾向阅读，不作必然结论。
    🔴 **CHECKPOINT**：若成稿出现“注定 / 必然 / 逃不掉 / 一定会” → 改回条件句，并检查是否把下游专项结论抢写进本框架。
    **如果用户要求“直接给结论”** → 给可核实的条件清单与最接近的下游 skill；把缺少的输入列出来，不用模糊安慰代替。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -139,11 +141,11 @@ requires:
 | 假造“自然理性”许可 | 用“自然理性”包装灾难预告或必然断语 | 回第 6 步；改成条件、概率与可核数据 |
 
 **如果 X 失败 → Y（全局回退）**
-- 如果对象层级未能判定 → 并列 `General` 与 `Particular` 两种读法，标明各缺什么，不选边。
-- 如果时段或地点缺失 → 只给框架，补数据后再进入下游；不用常识补年份或地域。
-- 如果个人盘数据不足或工具失败 → 只给通用层与所需字段；不猜上升、宫位、相位。
-- 如果用户情绪被“大势”压得焦虑 → 先承认压力，再把“大势”拆成可核条件与个人可控行动；不放大宿命感。
-- 如果问题转入医疗、法律、财务或人生重大决定 → 保留框架说明，现实决定交相应专业意见，不以星盘替代。
+- **如果对象层级未能判定 → 并列 `General` 与 `Particular` 两种读法，标明各缺什么，不选边。**
+- **如果时段或地点缺失 → 只给框架，补数据后再进入下游；不用常识补年份或地域。**
+- **如果个人盘数据不足或工具失败 → 只给通用层与所需字段；不猜上升、宫位、相位。**
+- **如果用户情绪被“大势”压得焦虑 → 先承认压力，再把“大势”拆成可核条件与个人可控行动；不放大宿命感。**
+- **如果问题转入医疗、法律、财务或人生重大决定 → 保留框架说明，现实决定交相应专业意见，不以星盘替代。**
 
 **边界规则**
 1. 本 skill 只管“分层、优先理由、两入口与边界”，不产出地域、天象、年景或个人的具体判词。

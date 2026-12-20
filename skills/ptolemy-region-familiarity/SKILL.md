@@ -38,29 +38,18 @@ requires:
 
 ## R：原文锚点
 
-> R1. "The peculiarities of all nations are distinguished according to entire parallels and entire angles, and by their situation with regard to the Sun and the Ecliptic."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R2. "The climate which we inhabit is situated in one of the Northern Quadrants: but other nations, which lie under more southern parallels, that is to say, in the space between the equinoctial line and the summer tropic, have the Sun in their zenith, and are continually scorched by it."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R3. "Their constitutions, therefore, abound in cold, and are also highly imbued with moisture, which is in itself a most nutritive quality, and, in these latitudes, is not exhausted by heat: hence they are fair in complexion, with straight hair, of large bodies and full stature."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R4. "The nations situated between the summer tropic and the Arctic circle, having the meridian Sun neither in their zenith nor yet far remote from it, enjoy a well-temperated atmosphere."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R5. "the natives of those countries which lie towards the east excel in courage, acting boldly and openly under all circumstances"（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R6. "whence it follows that the inhabitants of the west are milder, more effeminate and reserved."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R7. "And thus, in each particular climate, certain peculiar qualities are to be found, arising from the natural familiarity which it holds with the stars and the twelve signs."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R8. "And although these qualities do not pervade it, in such a manner as to be necessarily exhibited by every individual native, yet they are so far generally distributed as to be of much utility in investigating particular events"（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
-
-> R9. "It has been already stated that there are four triplicities distinguishable in the zodiac. The first, composed of Aries, Leo, and Sagittarius, is the north-west triplicity; and Jupiter has chief dominion over it on behalf of its northern proportion; but Mars also rules with him in reference to the west. The second, consisting of Taurus, Virgo, and Capricorn, is the south-east; and in this triplicity Venus bears chief rule, in consequence of the southern proportion; but Saturn also governs with her in consideration of the east. The third, composed of Gemini, Libra, and Aquarius, is north-east; and Saturn is here the principal lord, in consequence of the eastern proportion; Jupiter, however, governs with him in reference to the north. The fourth triplicity is constituted of Cancer, Scorpio, and Pisces, and is south-west; it owns Mars as its principal ruler, in consideration of its western proportion; and, on behalf of the south, it is also governed by Venus."（BOOK THE SECOND, CHAPTER III: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE TRIPLICITIES AND THE PLANETS）
-
-> R10. "And hence it is evident that each quadrant is in familiarity with two oppositely-placed triplicities, its whole extent being adapted to the one triplicity which governs it as an entire quadrant; but its particular parts, situated about the middle of the earth, and lying, as regards the rest of the quadrant, in a direction contrary to that assigned to the whole quadrant altogether, being adapted to the other triplicity which rules the particular quadrant lying opposite to it. The planets exercising dominion in both these triplicities also hold familiarity with these particular parts; but, with the other more remote parts of any quadrant, only those planets hold familiarity which rule in the single triplicity to which the whole quadrant is allotted. With the said particular parts about the middle of the earth, Mercury also, as well as the other planets in dominion, bears familiarity, in consideration of his meditative condition and common nature."（BOOK THE SECOND, CHAPTER III: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE TRIPLICITIES AND THE PLANETS）
-
-> R11. "In addition to the rules which have been already given, respecting the familiarity of the regions of the earth with the signs and planets, it must be observed, that all fixed stars which may be posited on any line, drawn from one zodiacal pole to the other, through such parts of the zodiac as may be connected with any particular country, are also in familiarity with that particular country."（BOOK THE SECOND, CHAPTER IV: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE FIXED STARS）
-
-> R12. "And, with regard to metropolitan cities, it is necessary to state, that those points or degrees of the zodiac, over which the Sun and Moon were in transit, at the time when the construction of any such city was first undertaken and commenced, are to be considered as sympathizing with that city in an especial manner; and that, among the angles, the ascendant is principally in accordance with it."（BOOK THE SECOND, CHAPTER IV: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE FIXED STARS）
+1. "The peculiarities of all nations are distinguished according to entire parallels and entire angles, and by their situation with regard to the Sun and the Ecliptic."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+2. "The climate which we inhabit is situated in one of the Northern Quadrants: but other nations, which lie under more southern parallels, that is to say, in the space between the equinoctial line and the summer tropic, have the Sun in their zenith, and are continually scorched by it."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+3. "Their constitutions, therefore, abound in cold, and are also highly imbued with moisture, which is in itself a most nutritive quality, and, in these latitudes, is not exhausted by heat: hence they are fair in complexion, with straight hair, of large bodies and full stature."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+4. "The nations situated between the summer tropic and the Arctic circle, having the meridian Sun neither in their zenith nor yet far remote from it, enjoy a well-temperated atmosphere."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+5. "the natives of those countries which lie towards the east excel in courage, acting boldly and openly under all circumstances"（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+6. "whence it follows that the inhabitants of the west are milder, more effeminate and reserved."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+7. "And thus, in each particular climate, certain peculiar qualities are to be found, arising from the natural familiarity which it holds with the stars and the twelve signs."（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+8. "And although these qualities do not pervade it, in such a manner as to be necessarily exhibited by every individual native, yet they are so far generally distributed as to be of much utility in investigating particular events"（BOOK THE SECOND, CHAPTER II: PECULIARITIES OBSERVABLE THROUGHOUT EVERY ENTIRE CLIMATE）
+9. "It has been already stated that there are four triplicities distinguishable in the zodiac. The first, composed of Aries, Leo, and Sagittarius, is the north-west triplicity; and Jupiter has chief dominion over it on behalf of its northern proportion; but Mars also rules with him in reference to the west. The second, consisting of Taurus, Virgo, and Capricorn, is the south-east; and in this triplicity Venus bears chief rule, in consequence of the southern proportion; but Saturn also governs with her in consideration of the east. The third, composed of Gemini, Libra, and Aquarius, is north-east; and Saturn is here the principal lord, in consequence of the eastern proportion; Jupiter, however, governs with him in reference to the north. The fourth triplicity is constituted of Cancer, Scorpio, and Pisces, and is south-west; it owns Mars as its principal ruler, in consideration of its western proportion; and, on behalf of the south, it is also governed by Venus."（BOOK THE SECOND, CHAPTER III: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE TRIPLICITIES AND THE PLANETS）
+10. "And hence it is evident that each quadrant is in familiarity with two oppositely-placed triplicities, its whole extent being adapted to the one triplicity which governs it as an entire quadrant; but its particular parts, situated about the middle of the earth, and lying, as regards the rest of the quadrant, in a direction contrary to that assigned to the whole quadrant altogether, being adapted to the other triplicity which rules the particular quadrant lying opposite to it. The planets exercising dominion in both these triplicities also hold familiarity with these particular parts; but, with the other more remote parts of any quadrant, only those planets hold familiarity which rule in the single triplicity to which the whole quadrant is allotted. With the said particular parts about the middle of the earth, Mercury also, as well as the other planets in dominion, bears familiarity, in consideration of his meditative condition and common nature."（BOOK THE SECOND, CHAPTER III: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE TRIPLICITIES AND THE PLANETS）
+11. "In addition to the rules which have been already given, respecting the familiarity of the regions of the earth with the signs and planets, it must be observed, that all fixed stars which may be posited on any line, drawn from one zodiacal pole to the other, through such parts of the zodiac as may be connected with any particular country, are also in familiarity with that particular country."（BOOK THE SECOND, CHAPTER IV: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE FIXED STARS）
+12. "And, with regard to metropolitan cities, it is necessary to state, that those points or degrees of the zodiac, over which the Sun and Moon were in transit, at the time when the construction of any such city was first undertaken and commenced, are to be considered as sympathizing with that city in an especial manner; and that, among the angles, the ascendant is principally in accordance with it."（BOOK THE SECOND, CHAPTER IV: THE FAMILIARITY OF THE REGIONS OF THE EARTH WITH THE FIXED STARS）
 
 ## I：核心解释
 
@@ -106,19 +95,19 @@ requires:
 | 5 恒星与城市锚点收束 | 步骤4 结果、可选恒星资料 | fixed_star_link / metropolis_link（无数据则明标无） |
 | 6 合成画像并加边界 | 2–5 步、output_schema | climate_temperament / triplicity_reading / region_character / caveat |
 
-1. **分题型并过适用闸门**：是要给**地区/城市**做象征画像，还是问具体人、日月食、年景？具体人 → 个人命盘类；日月食 → `ptolemy-general-event-eclipse`；年景 → `ptolemy-annual-atmosphere`；层次 → `ptolemy-general-particular-scope`。
+1. **分题型并过适用闸门**　输入：用户原话、region_name、是否问具体个人/天象 → 输出：地区画像题/城市锚点题/不适用路由。判断是要给**地区/城市**做象征画像，还是问具体人、日月食、年景？具体人 → 个人命盘类；日月食 → `ptolemy-general-event-eclipse`；年景 → `ptolemy-annual-atmosphere`；层次 → `ptolemy-general-particular-scope`。
    - 🔴 **CHECKPOINT**：用户要的是真实人口学/民族学结论或要贬低某群体 → 不进入“事实断言”模式；只说明本 skill 的象征层材料，并引 R8。
    - **如果补齐地区名与气候带失败 → 条件：用户只给一句“看看这个地方”；处理：先问清地区名与大致纬度/气候带（`region_name`、`climate_band` 是必填），给不出就只做“宽泛气候带”的假设式说明，并标前提不足，不虚构当地画像。**
 
-2. **定气候带与东西轴**：按纬度/气候带写南方带、北方带或温带（R2–R4），再按相对方位写东方/西方（R5、R6）。气候带边界（夏至线/北极圈）用现代近似纬度时标明“工作纸换算”；不把书里的古代族名直接贴到现代国家。
+2. **定气候带与东西轴**　输入：地区名、纬度或气候带、相对方位 → 输出：climate_temperament（南北带+东西轴，带 R8 限定）。按纬度/气候带对照 [references/ptolemy-region-familiarity.md](references/ptolemy-region-familiarity.md) 写南方带、北方带或温带（R2–R4），再按相对方位写东方/西方（R5、R6）。气候带边界（夏至线/北极圈）用现代近似纬度时标明“工作纸换算”；不把书里的古代族名直接贴到现代国家。
    - 🔴 **CHECKPOINT**：出现“某地人天生如何”“低等/野蛮”等事实或贬低表述 → 立即改为“书里这一类说法”，并加 R8“不必然在每个个体”的限定；反歧视硬线生效。
    - **如果唯一归类失败 → 条件：该地跨气候带；处理：写两带的并置（如温带偏南/北方带边缘），标明主次依据；不硬选一个、不把两带特征叠成确定性断言。**
 
-3. **定象限与三方星座**：按 R9 把地区落到四组之一，写主星/同掌星；若该地按 CH. III 属“近地的中央”部分，按 R10 加对面一组与水星，并说明这是叠加而非替代。现代国界与古代地名的对应不确定时，只做“大致方位/气候带”的落位，列出可能的对应并标不确定。
+3. **定象限与三方星座**　输入：地区所属古地理象限、是否近中央 → 输出：triplicity_reading（三方星座、主星、同掌星、主从）。按 R9 把地区落到四组之一，写主星/同掌星；若该地按 CH. III 属“近地的中央”部分，按 R10 加对面一组与水星，并说明这是叠加而非替代。现代国界与古代地名的对应不确定时，只做“大致方位/气候带”的落位，列出可能的对应并标不确定。
    - 🔴 **CHECKPOINT**：地区落在象限边界或两套说法都说得通 → 写两套、标主从（近中央者以对面三方星座为叠加；远离中央者以本象限为主），不混成一句。
    - **如果唯一定位失败 → 条件：用户逼问“到底归哪一组”；处理：书里给的是古代地理框架，现代边界对应本身不确定；给出主读与备选读，并注明需要历史地理资料才能定，不伪造确定归属。**
 
-4. **取真位（只对城市锚点/当政者锚点题执行）**：按 `docs/排盘与星历.md`，在包根运行：
+4. **取真位（只对城市锚点/当政者锚点题执行）**　输入：founding_date 或 ruler_birth + 时区/经纬度 → 输出：paipan 输出（建城盘日月/上升或当政者天顶；否则无锚点）。按 `docs/排盘与星历.md`，在包根运行：
    ```
    python tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "城市"
    ```
@@ -128,13 +117,15 @@ requires:
    - 🔴 **CHECKPOINT**：没有建城日期/时间或当政者出生信息，或无法确认古代历法 → 输出“无城市级锚点”，不补造上升/天顶。
    - **如果 paipan 运行失败 → 先按 `python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus` 安装并重跑（报错/缺 `pymeeus` 时）；仍失败则城市锚点留空，只做气候与三方星座读法，不虚构度数。**
 
-5. **补恒星与城市锚点**：有可靠黄经/恒星资料才按 R11 谈恒星亲缘；没有就写“缺恒星数据，仅保留原书原则”。把第 4 步的日月度数（或 MC）写成 `metropolis_link`，并标清“建城盘/当政者天顶”的来源与精度。
+5. **补恒星与城市锚点**　输入：步骤 4 结果、可选恒星资料 → 输出：fixed_star_link / metropolis_link（无数据则明标无）。有可靠黄经/恒星资料才按 R11 谈恒星亲缘；没有就写“缺恒星数据，仅保留原书原则”。把第 4 步的日月度数（或 MC）写成 `metropolis_link`，并标清“建城盘/当政者天顶”的来源与精度（R12）。
    - 🔴 **CHECKPOINT**：不能用“现代某星在某座”去冒充原书 CH. IV 的恒星亲缘；缺数据就标缺。
    - **如果城市锚点计算失败 → 条件：只有城市名和现代坐标、没有建城资料；处理：只能做气候带/大致方位画像；不编建城盘。**
 
-6. **合成倾向画像并收口**：按 output_schema 填 `climate_temperament`（气候带+东西轴）、`triplicity_reading`（三方星座/主星/同掌/叠加）、`region_character`（书里 CH. III 的倾向词，带 R8 限定）、`fixed_star_link`、`metropolis_link`、`caveat`。用“书里把这一类地区描述为……/象征层倾向”，不用“某地人就是……”。
-   - 🔴 **CHECKPOINT**：最终文本出现对真实群体的贬低、歧视或“天生”断言 → 删改并引 R8；必要时停止画像、只做文本说明。
+6. **合成倾向画像并收口**　输入：2–5 步、output_schema → 输出：climate_temperament / triplicity_reading / region_character / caveat。按 output_schema 填 `climate_temperament`（气候带+东西轴）、`triplicity_reading`（三方星座/主星/同掌/叠加）、`region_character`（书里 CH. III 的倾向词，带 R8 限定）、`fixed_star_link`、`metropolis_link`、`caveat`。用“书里把这一类地区描述为……/象征层倾向”，不用“某地人就是……”。
+   - 🛑 **CHECKPOINT**：最终文本出现对真实群体的贬低、歧视或“天生”断言 → 删改并引 R8；必要时停止画像、只做文本说明。
    - **如果反歧视边界守卫失败 → 条件：用户把画像拿去给具体个人贴标签；处理：拒绝把群体倾向落到个人：说明 R8 的“不必然在每个个体”；个人问题转个人命盘 skill 或停止。**
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
@@ -150,6 +141,12 @@ requires:
 | 工具/历法问题 | 古代日期未换算或 paipan 报错仍报度数 | 回第 4 步：先确认历法与安装 pymeeus；仍失败则不做锚点 |
 | 越界到天象/个人 | 用本 skill 判日月食吉凶或个人命运 | 按触发条件路由；本 skill 只做地区象征画像 |
 | 用古代评价词给现代群体排序 | “文明/野蛮”“优等/劣等” | 更正为历史文本描述，不做价值排序，不制造对立 |
+
+**如果 X 失败 → Y**：
+- **如果缺少地区名、纬度或建城/当政者资料 → 只按宽泛气候带做假设式说明或标「无城市级锚点」，列缺项，不虚构盘位与对应。**
+- **如果用户要求真实人口学/民族学结论或偏题到个人命盘/日月食/年景 → 停在象征层文本读法，并按主题路由至对应 `ptolemy-*` 或事实资料渠道。**
+- **如果引文或古代地名对应回查未命中 → 以 `sources/tetrabiblos-ashmand.txt` 及 [references/ptolemy-region-familiarity.md](references/ptolemy-region-familiarity.md) 为准，核不出则标「不确定/未列」，不补造。**
+- **如果出现族群贬低、歧视或给真实个体贴标签 → 立即触发反歧视硬线，并读 R8 停止群体定性，仅保留历史文本说明。**
 
 **边界规则**：
 1. 本 skill 只做《Tetrabiblos》Book II CH. II–IV 的地区/城市象征读法；不判具体个人、不判天象事件、不判年景。

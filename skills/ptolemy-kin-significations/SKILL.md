@@ -43,18 +43,18 @@ requires:
 
 ## R：原文锚点
 
-1. “In conformity with nature, the Sun and Saturn are allotted to the person of the father; and the Moon and Venus to that of the mother” — Book III, Ch. V “The Parents” (`sources/tetrabiblos-ashmand.txt` L4835–L4836).
-2. “the degree of their fortune and wealth will be indicated by the doryphory” — Book III, Ch. V (L4841–L4842).
-3. “If the luminaries be accompanied (either in the same signs in which themselves are placed, or in the signs next following), by the benefics, and by such stars or planets as are of the same tendency as themselves, a conspicuous and brilliant fortune is presaged” — Book III, Ch. V (L4843–L4846).
-4. “If, however, the luminaries hold no connection with the planets, and be unattended by any doryphory, the adverse fortunes of the parents, their humble state and obscurity, and then denoted; especially, if Saturn and Venus may not be favourably constituted.” — Book III, Ch. V (L4852–L4855).
-5. “But should the part of fortune, as shown by the scheme of the nativity, be found in a favourable position, and in consonance with the doryphory of the Sun and Moon, the estate of the parents will then remain steady and secure.” — Book III, Ch. V (L4861–L4864).
-6. “The probable duration of the lives of the parents is to be inferred by means of other configurations.” — Book III, Ch. V (L4868–L4869).
-7. “and that, by day, the Sun and Venus should be principally observed; and by night, Saturn and the Moon.” — Book III, Ch. V (L4970–L4971).
-8. “it must be observed whether any particular stars possess, in themselves alone, the operative cause, or whether others share dominion with them” — Book III, Ch. V (L4998–L5000).
-9. “Under this head of inquiry, a general and cursory investigation, only, can be performed; and an attempt to dive into minute particulars would be fruitless, and would prove to be merely a vain search after things not open to discovery.” — Book III, Ch. VI “Brothers and Sisters” (L5031–L5034).
-10. “The place, whence inferences are drawn respecting brothers and sisters, is to be considered as being applicable only to children of the same mother, and it is consequently, agreeably to nature, presumed to be the same as the maternal place” — Book III, Ch. VI (L5036–L5039).
-11. “provided this place be configurated with the benefics, there will be several brothers and sisters: the number of them depending upon the number and positions of such benefic stars, whether in bicorporeal signs, or in signs of single form.” — Book III, Ch. VI (L5053–L5056).
-12. “Stars, constituted masculinely, represent brothers; those femininely, sisters. The more oriental stars likewise represent the elder born; and those which are more occidental, the younger.” — Book III, Ch. VI (L5074–L5076).
+1. “In conformity with nature, the Sun and Saturn are allotted to the person of the father; and the Moon and Venus to that of the mother” — Book III, Ch. V “The Parents” (`sources/tetrabiblos-ashmand.txt` L4835~L4836).
+2. “the degree of their fortune and wealth will be indicated by the doryphory” — Book III, Ch. V (L4841~L4842).
+3. “If the luminaries be accompanied (either in the same signs in which themselves are placed, or in the signs next following), by the benefics, and by such stars or planets as are of the same tendency as themselves, a conspicuous and brilliant fortune is presaged” — Book III, Ch. V (L4843~L4846).
+4. “If, however, the luminaries hold no connection with the planets, and be unattended by any doryphory, the adverse fortunes of the parents, their humble state and obscurity, and then denoted; especially, if Saturn and Venus may not be favourably constituted.” — Book III, Ch. V (L4852~L4855).
+5. “But should the part of fortune, as shown by the scheme of the nativity, be found in a favourable position, and in consonance with the doryphory of the Sun and Moon, the estate of the parents will then remain steady and secure.” — Book III, Ch. V (L4861~L4864).
+6. “The probable duration of the lives of the parents is to be inferred by means of other configurations.” — Book III, Ch. V (L4868~L4869).
+7. “and that, by day, the Sun and Venus should be principally observed; and by night, Saturn and the Moon.” — Book III, Ch. V (L4970~L4971).
+8. “it must be observed whether any particular stars possess, in themselves alone, the operative cause, or whether others share dominion with them” — Book III, Ch. V (L4998~L5000).
+9. “Under this head of inquiry, a general and cursory investigation, only, can be performed; and an attempt to dive into minute particulars would be fruitless, and would prove to be merely a vain search after things not open to discovery.” — Book III, Ch. VI “Brothers and Sisters” (L5031~L5034).
+10. “The place, whence inferences are drawn respecting brothers and sisters, is to be considered as being applicable only to children of the same mother, and it is consequently, agreeably to nature, presumed to be the same as the maternal place” — Book III, Ch. VI (L5036~L5039).
+11. “provided this place be configurated with the benefics, there will be several brothers and sisters: the number of them depending upon the number and positions of such benefic stars, whether in bicorporeal signs, or in signs of single form.” — Book III, Ch. VI (L5053~L5056).
+12. “Stars, constituted masculinely, represent brothers; those femininely, sisters. The more oriental stars likewise represent the elder born; and those which are more occidental, the younger.” — Book III, Ch. VI (L5074~L5076).
 
 ## I：核心解释
 
@@ -102,11 +102,11 @@ requires:
 | 5 兄弟姐妹清点 | MC、金星/月亮星座、续宫、吉星/凶星配置 | `sibling_place_reading`（多寡/性别/长幼/亲疏的粗略倾向） |
 | 6 收口与安全核对 | 以上结果、R 锚点、边界 | 完整输出 + 缺项 + `cautions` + 一个可核动作 |
 
-1. **先分文本题与盘题**：用原话复述用户问的是“规则/术语”还是“我的盘/我家情况”。文本题不必索盘；盘题才进入第 2 步。无论哪类，先写安全句：本书的亲属分类只作历史文本阅读，不作对真实亲属的寿命、死亡、疾病或家庭判决。
-   🔴 **CHECKPOINT**：若用户直接问“父母还能活多久 / 会不会去世 / 什么时候走” → 不进入寿命推演；只说明原文 R6 把寿命推给“其他配置”，本 skill 不作寿命或死亡时间断言，并关心其现实担忧。
+1. **先分文本题与盘题**　输入：用户问题、是否给出生信息 → 输出：`文本题` 或 `盘题` + 缺项清单 + 安全边界。用原话复述用户问的是“规则/术语”还是“我的盘/我家情况”。文本题不必索盘；盘题才进入第 2 步。无论哪类，先写安全句：本书的亲属分类只作历史文本阅读，不作对真实亲属的寿命、死亡、疾病或家庭判决。
+   🛑 **CHECKPOINT**：若用户直接问“父母还能活多久 / 会不会去世 / 什么时候走” → 不进入寿命推演；只说明原文 R6 把寿命推给“其他配置”，本 skill 不作寿命或死亡时间断言，并关心其现实担忧。
    **如果用户问的是现代家庭（收养、重组、同父异母）** → 先说明原书“同母所出”口径不覆盖；若仍要比较，只作为历史口径对照，不硬套。
 
-2. **取盘与定昼夜**：有出生数据时，在包根运行（Windows 控制台加 `-X utf8`）：
+2. **取盘与定昼夜**　输入：出生日期、当地时间、时区、经纬度 → 输出：`paipan.py` 真实表 + 昼/夜或 `[未定]` + 证据等级。有出生数据时，按 [references/ptolemy-kin-significations.md](references/ptolemy-kin-significations.md) 在包根运行（Windows 控制台加 `-X utf8`）：
    ```bash
    python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus
    python -X utf8 tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "出生地"
@@ -115,28 +115,30 @@ requires:
    🔴 **CHECKPOINT**：若缺出生时刻/经纬度，或运行失败 → 停在第 1 步的文本题模式，不报任何星体位置、宫位或护卫结果。
    **如果工具没有恒星、福点、精确宫位或面（face）数据** → 相应格填 `[工具未给]`；恒星护卫、精确强弱与另立父母盘都不补猜题。若只有“辰时”，上升/中天不确定性写进结论，不据此断言供养点。
 
-3. **定象征点与清点护卫**：`significators` 写“父：太阳、土星；母：月亮、金星；本盘昼/夜：…”。逐发光体清点同宫、随后一宫的星，标出吉/凶/同倾向、晨出/昏没、是否稳固；能给证据才给“显赫 / 卑微晦暗 / 浮沉 / 证据不足”。没有福点或护卫证据时，`doryphory_reading` 只能写到证据边界，不可补出结果。
+3. **定象征点与清点护卫**　输入：七政星座/宫位、日月、吉凶星、福点、昼夜 → 输出：`significators` + `doryphory_reading`（显赫/卑微/浮沉/证据不足）。按 R1–R4 与 R7 写 `significators`：“父：太阳、土星；母：月亮、金星；本盘昼/夜：…”。逐发光体清点同宫、随后一宫的星，标出吉/凶/同倾向、晨出/昏没、是否稳固；能给证据才给“显赫 / 卑微晦暗 / 浮沉 / 证据不足”。没有福点或护卫证据时，`doryphory_reading` 只能写到证据边界，不可补出结果。
    🔴 **CHECKPOINT**：若只能看到一颗星，或只有“太阳星座、月亮星座”而无宫位/相位 → 只写该星的基本位置，不判荣显或家产。
    **如果多颗星冲突（有吉性护卫也有不合倾向）** → 不强行归入“显赫”一档；列冲突双方，写“按书里属混合配置，需比较强弱”，并标缺哪项强弱证据。
 
-4. **混权与双亲家产**：列所有参与护卫/分权的星及其性质；写清“独掌 / 分权 / 难判”。福点若与日月护卫相合 → 家产“偏稳”；位置不合或凶星组成护卫 → “可能不稳或成负担”；证据不足则留白。`direction_note` 放昼夜主看次序；`mixed_influence_note` 放混权与强弱比较。
+4. **混权与双亲家产**　输入：多条护卫、福点、星之强弱与性质 → 输出：`direction_note` + `mixed_influence_note`。按 R8 列所有参与护卫/分权的星及其性质；写清“独掌 / 分权 / 难判”。按 R5 看福点若与日月护卫相合 → 家产“偏稳”；位置不合或凶星组成护卫 → “可能不稳或成负担”；证据不足则留白。`direction_note` 放昼夜主看次序；`mixed_influence_note` 放混权与强弱比较。
    🔴 **CHECKPOINT**：若用户把“家产不稳”理解成“父母一定破产”或“他们不爱我” → 收回为古代文本的条件读法，不落到现实家庭判决。
    **如果另立父母盘被要求** → 说明这是 Ashmand 注 126 的 Whalley 法；当前工具只排原出生盘，未能据此自动重排宫位，本 skill 不生成该盘，以免伪造宫位。
 
-5. **清点兄弟姐妹位置**：按 R10 先写“仅同母所出”。把 `MC 星座`、`昼：金星星座`、`夜：月亮星座` 列为原文候选母亲位置，再取各自续宫；对照实际盘面，逐候选标：是否与吉星配置、星座是双体还是单形、哪些星落此/续宫、星的性质（阳/阴）与东西出。能在多候选间一致时才写“偏多/偏少、偏兄/偏姐、偏长/偏幼”；不一致就并列候选，不选一个冒充唯一。亲疏只按“给兄弟姐妹的星与宫主是否和谐、是否延伸到福点”给粗略倾向。
+5. **清点兄弟姐妹位置**　输入：MC、金星/月亮星座、续宫、吉星/凶星配置 → 输出：`sibling_place_reading`（多寡/性别/长幼/亲疏的粗略倾向）。按 R10 先写“仅同母所出”。把 `MC 星座`、`昼：金星星座`、`夜：月亮星座` 列为原文候选母亲位置，再取各自续宫；对照实际盘面，按 R11–R12 逐候选标：是否与吉星配置、星座是双体还是单形、哪些星落此/续宫、星的性质（阳/阴）与东西出。能在多候选间一致时才写“偏多/偏少、偏兄/偏姐、偏长/偏幼”；不一致就并列候选，不选一个冒充唯一。亲疏只按“给兄弟姐妹的星与宫主是否和谐、是否延伸到福点”给粗略倾向。
    🔴 **CHECKPOINT**：若用户要“具体是哪一个兄弟姐妹、他会不会出事/早逝” → 按 R9 只给概略；不点具体人，不推生死，不用原文的“short life”句段落人。
    **如果三个候选位置给不同结论** → 说明原文 “or” 的并列/异文，列各候选的结果与缺项；不平均成一句“都差不多”。
 
-6. **收口与安全核对**：按 schema 回填 `significators`、`doryphory_reading`、`sibling_place_reading`、`direction_note`、`mixed_influence_note`、`cautions`。`cautions` 至少包含：古代家庭口径不等于现实判决；不作寿命/死亡/疾病断言；“同母所出”与前文并列候选的歧义；工具未给项。最后给用户一个可核动作（例如向家人核对实际兄弟姐妹数量，或仅把结论当阅读文本）。
-   🔴 **CHECKPOINT**：若成稿出现“你父母会早逝 / 兄弟短命 / 一定和睦 / 注定反目” → 删除并改为 R 节的条件句；涉及健康担忧时只建议现实就医与陪伴。
+6. **收口与安全核对**　输入：以上结果、R 锚点、边界 → 输出：完整输出 + 缺项 + `cautions` + 一个可核动作。按 schema 回填 `significators`、`doryphory_reading`、`sibling_place_reading`、`direction_note`、`mixed_influence_note`、`cautions`。`cautions` 至少包含：古代家庭口径不等于现实判决；不作寿命/死亡/疾病断言；“同母所出”与前文并列候选的歧义；工具未给项。最后给用户一个可核动作（例如向家人核对实际兄弟姐妹数量，或仅把结论当阅读文本）。
+   🛑 **CHECKPOINT**：若成稿出现“你父母会早逝 / 兄弟短命 / 一定和睦 / 注定反目” → 删除并改为 R 节的条件句；涉及健康担忧时直接引导现实就医与陪伴。
    **如果用户情绪被家庭内容明显牵动** → 先停下来处理情绪与现实支持；在中国大陆可提供心理援助热线 12356，紧急情况 120 / 110。占星内容不抢占支持的位置。
+
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
 | 失败模式 | 具体表现 | 处理（回到哪一步） |
 |---|---|---|
 | 把父母章读成寿数 | 用户追问“我爸妈还能活多久”，助手开始套配置 | 回第 1 步安全闸；R6 只说由其他配置推；本 skill 不作寿命/死亡时间断言 |
-| 把“寿命短”句段落真人 | 用 L5061–L5072 的兄弟短命句断某位亲属 | 只作历史文本记录，不用于任何现实的人；涉及健康只建议现实就医 |
+| 把“寿命短”句段落真人 | 用 L5061–L5072 的兄弟短命句断某位亲属 | 只作历史文本记录，不用于任何现实的人；涉及健康直接引导现实就医 |
 | 忽略“同母所出” | 把同父异母、继亲都算进兄弟姐妹清点 | 回第 5 步；先标原书只适用于同母所出，并列现代家庭不覆盖 |
 | 只拿一颗星定双亲 | 只看太阳星座就下父亲荣显/卑微 | 回第 3 步；清点发光体护卫、吉凶、东西出与稳固证据 |
 | 凭愿望选母亲位置 | 三个候选（MC/昼金星/夜月亮）只挑一个 | 回第 5 步；原文并列候选与异文全部列出，不一致就并列结果 |
@@ -146,12 +148,12 @@ requires:
 | 把读法当家庭判决 | “盘说你和家人注定反目” | 回第 6 步；改为条件句，不替用户决定与家人的关系 |
 
 **如果 X 失败 → Y（全局回退）**
-- 如果没有出生信息或工具不可用 → 只做文本题：讲象征星、护卫、母亲位置与两个边界；不报星体位置。
-- 如果只知日期或只知“辰时” → 仅用星座级/时段中点做线索；上升、中天、宫位及依赖它们的护卫结论标“未校正/证据不足”。
-- 如果母亲位置候选冲突 → 列三个候选及各自结果，标“原文并列/异文”，不合成唯一答案。
-- 如果用户追问生死、疾病、父母婚姻结局 → 停占星推演，转到安全句与现实支持；不作预测。
-- 如果用户要精确到具体兄弟姐妹 → 按 R9 给概略；不点人。
-- 如果情绪失控或提到自伤 → 停止分析，优先陪伴并提供现实援助（中国大陆 12356；紧急 120 / 110）。
+- **如果没有出生信息或工具不可用 → 只做文本题：讲象征星、护卫、母亲位置与两个边界；不报星体位置。**
+- **如果只知日期或只知“辰时” → 仅用星座级/时段中点做线索；上升、中天、宫位及依赖它们的护卫结论标“未校正/证据不足”。**
+- **如果母亲位置候选冲突 → 列三个候选及各自结果，标“原文并列/异文”，不合成唯一答案。**
+- **如果用户追问生死、疾病、父母婚姻结局 → 停占星推演，转到安全句与现实支持；不作预测。**
+- **如果用户要精确到具体兄弟姐妹 → 按 R9 给概略；不点人。**
+- **如果情绪失控或提到自伤 → 停止分析，优先陪伴并提供现实援助（中国大陆 12356；紧急 120 / 110）。**
 
 **边界规则**
 1. 本 skill 只转述 Book III Ch. V–VI 的亲属分类；亲属关系不是一张盘判定的，更不是判决。
