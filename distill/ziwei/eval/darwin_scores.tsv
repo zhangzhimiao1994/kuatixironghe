@@ -1,21 +1,21 @@
 commit	skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	eval_mode	notes
-f70eede	ziwei-anming-shiergong	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.2	9.0	85.71	86.58	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.2：安命身步骤/子时边界清楚；R 未收原书闰月条，纯口径题依据断档，收口模板化。
-f70eede	ziwei-anxing-paipan	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-doushu-gusui-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-fugui-pinjian-ju	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-fuxing-wendalun	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-geju-koujue	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-hub	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.7	9.0	86.86	87.74	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.7：闸门/资料核对/读盘顺序清楚；CHECKPOINT 与三要素话术模板感较强，条件展开不够深。
-f70eede	ziwei-jiyi-qianyi-nupu-guandlu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-maode-shideng	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-mingong-fuxing	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-mingong-zhuxing	9.0	9.0	8.5	9.5	8.5	9.5	8.5	7.7	9.0	84.56	85.41	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 7.7：能守边界并列条件；R 缺卯酉宫/破军同度等关键原句，对题证据薄。
-f70eede	ziwei-nvming-gusui-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-shaxing-wendalun	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-tanxing-daxian-liunian	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.5	9.0	86.40	87.27	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.5：大限流年条件与不报具体年份的边界稳；R 缺看命次序首句，理论题依据略薄。
-f70eede	ziwei-tawei-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5	8.2	9.0	85.71	86.58	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 8.2：太微赋条件清楚；R 仅 3 条且缺「同躔」「空劫」直接释义，纯条件题有误停风险，模板感明显。
-f70eede	ziwei-tianzhai-fude-fumu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-xingxing-fu	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-xingyuan-xinfa	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-xiongdi-caibo	9.0	9.0	8.5	9.5	8.5	9.5	8.5		9.0			baseline; static only; dim8 not sampled	未抽样 dim8
-f70eede	ziwei-zhuxing-wendalun	9.0	9.0	8.5	9.5	8.5	9.5	8.5	7.8	9.0	84.79	85.65	baseline; static by main evaluator; dim8 independent-subagent sample (2 prompts/skill)	dim8 7.8：条件清单与边界可靠；R 缺武曲入命、紫微在午等对应原句，易退化为通用边界话术。
+2fefb62	ziwei-anming-shiergong	9.0	9.0	7.8	9.5	8.8	9.5	8.6	8.6	9.0	86.42	87.29	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-anxing-paipan	8.8	8.6	7.5	9.0	6.5	9.5	8.3	7.0	9.0	77.19	77.97	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-doushu-gusui-fu	8.8	8.5	7.5	9.0	7.8	9.5	8.4	7.9	9.0	81.47	82.29	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-fugui-pinjian-ju	8.7	8.5	7.5	9.0	7.3	9.5	8.3	7.7	9.0	79.97	80.78	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-fuxing-wendalun	8.6	8.4	7.2	9.0	6.0	9.5	8.2	6.5	9.0	74.33	75.08	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-geju-koujue	8.6	8.4	7.2	9.0	6.4	9.5	8.2	6.8	9.0	75.70	76.46	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-hub	9.0	8.8	8.0	9.2	8.3	9.5	8.7	8.6	9.2	85.63	86.49	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-jiyi-qianyi-nupu-guandlu	8.8	8.5	7.4	9.0	6.9	9.5	8.3	7.3	9.0	78.32	79.11	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-maode-shideng	8.7	8.4	7.4	9.0	6.8	9.5	8.3	7.5	9.0	78.42	79.21	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-mingong-fuxing	8.6	8.4	7.2	9.0	6.2	9.5	8.2	6.6	9.0	74.90	75.66	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-mingong-zhuxing	8.5	7.8	6.8	8.2	7.0	7.5	7.2	7.3	8.2	73.64	74.38	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-nvming-gusui-fu	8.5	7.8	6.8	8.2	6.7	7.5	6.9	7.3	8.2	72.77	73.51	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-shaxing-wendalun	8.5	7.8	6.8	8.2	6.8	7.5	6.9	7.3	8.2	72.94	73.68	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-tanxing-daxian-liunian	8.5	7.8	6.8	8.2	7.5	7.5	7.4	8.3	8.2	77.03	77.81	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-tawei-fu	8.5	7.8	7.0	8.2	7.7	7.5	7.6	8.5	8.2	78.31	79.10	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-tianzhai-fude-fumu	8.5	7.8	6.8	8.2	7.3	7.5	7.4	8.3	8.2	76.69	77.46	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-xingxing-fu	8.5	7.8	6.8	8.2	6.8	7.5	6.9	7.3	8.2	72.94	73.68	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-xingyuan-xinfa	8.5	7.8	6.8	8.2	6.5	7.5	6.8	7.2	8.2	72.08	72.81	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-xiongdi-caibo	8.5	7.8	6.8	8.2	7.0	7.5	6.9	7.3	8.2	73.28	74.02	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
+2fefb62	ziwei-zhuxing-wendalun	8.5	7.8	6.8	8.2	6.8	7.5	6.7	7.3	8.2	72.70	73.43	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
