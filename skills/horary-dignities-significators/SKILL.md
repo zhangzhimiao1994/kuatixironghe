@@ -57,6 +57,7 @@ output_schema:
 25. Befieging is, when any Planet is placed betwixt the bodies of the two Malevolent Planets 7?: and v as Tj in 15. Vy ; cf in 10. of T, 2 in 13 V : here Venw is befieged by the two - in fortunes, and it represents in queftions, a Man going out of Gods bleiling into the warme Sunne \ I mean if 2 be a fignifi- catrix that time in the figure*（《Christian Astrology》·尊贵、接纳与象征星）
 26. When a Planet moveth forward in the Signe, as going out of 3 3«degr. into 14. and fo along* W hen a Planet goeth backward, as out of 10c degr. into 9, When he moves not at all, as the (uperiours doc not 2,3, or 4, dayes before Retrogradation..（《Christian Astrology》·尊贵、接纳与象征星）
 27. A ready T able whereby to examine the Fortitudes and Debilities of the Planets. Effentiall Dignities. A Planet in bis own: boufe9 or intnu- Uial reception with another Planet by' houfe, pad have Dignities In bis exaltationy or reception by ex¬ altation In bis owne Tr/plicity In bis owne Derm: Decanate or Face Debilities. In bis Detriment 5 ; In bis Fall（《Christian Astrology》·尊贵、接纳与象征星）
+28. vulgarly knowne : fhe finifheth her courfe through the whole twelve Signs in 27 days, 7 hours and 43 min. or thereabouts: her meane motion is 13 degr. 10 min, and 3 6 leconds, but fhe moveth fometimes lefTe and fometimes more, never exceed¬ ing 15 degr. and two min* in 24 hours fpace.（《Christian Astrology》·尊贵、接纳与象征星）
 
 ## I：核心解释
 
@@ -98,7 +99,7 @@ output_schema:
 4. **查尊贵与接纳**：分四层逐项列，避免一个长句漏项。
    - 本质：按 R6 五类（House/Exaltation/Triplicity/Term/Face）与 R27 强弱表；按 R11 查 Peregrine。
    - 接纳：按 R2/R3/R15 查接纳（含三分性/界例证）。
-   - 其他状态：按 R16–R26 查 Peregrine、Void of course、Frustration、Combust/Under beams、Hayz、Cazimi、Oriental/Occidental、Besiegement、顺逆行/留。
+   - 其他状态：按 R16–R26 查 Peregrine、Void of course、Frustration、Combust/Under beams、Hayz、Cazimi、Oriental/Occidental、Besiegement、顺逆行/留；按 R28 查月亮距离/运动。
    - 偶然：按 R7/R12/R13/R14 列角/续/果、顺逆、东西出、月相、离灼、日心、吉星相、十二宫、围困等表头；标「只给希望、不作保证」，无分值且 OCR 失真。R 没有类别时明说缺依据，不补造。
 
 5. **收口**：盘题输出「象征星表 + 尊贵/接纳依据 + 缺项」；文本题输出「定义/取法 + R 条件 + 出处 + 缺依据」；将 perspective/insight/action 与条件对照/缺项依次回填；不把一本古籍的断语当现实结论。
@@ -129,7 +130,7 @@ output_schema:
 **自查清单**：
 - [ ] 是否显式点名卜卦体系？
 - [ ] 是否分清宫主、所事宫主、月亮、共同象征星、Almuten？
-- [ ] 是否按 R 节列本质尊贵/接纳与 Peregrine，并说明偶然尊贵为 R12/R13/R14 表头类别、无分值且 OCR 失真？
+- [ ] 是否按 R 节列本质尊贵/接纳与 Peregrine，按 R28 查月亮运动，并说明偶然尊贵为 R12/R13/R14 表头类别、无分值且 OCR 失真？
 - [ ] 是否不把单一尊贵或相位当保证？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
