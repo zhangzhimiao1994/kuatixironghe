@@ -4,4 +4,4 @@ qimen-sishi-ge-ji	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d
 qimen-bamen-jiuxing-fu	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R5 label handling, original section labels and dedicated selfcheck; d8 fixed 9.5
 qimen-bingzhan-fangwei	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R1-R7 original section labels, main-guest E4 order and military failure modes; d8 fixed 9.5
 qimen-xuanji-shang	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R1-R5 combination conditions, missing-Taiyin-fu handling and dedicated failure modes; d8 fixed 9.5
-qimen-hub	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.4	9.0	91.72	92.65	static d3/d5/d7 upgraded after route/source/selcheck revisions; d8 fixed 9.4
+qimen-hub	9.5	9.5	9.5	9.5	9.5	9.5	9.5	9.4	9.5	93.82	94.77	static d1/d5/d7/d9 upgraded after trigger/blacklist/dedup plus input-output table and selfcheck; d8 fixed 9.4
