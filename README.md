@@ -4,36 +4,47 @@
 
 ## 📦 包含体系
 
-| 维度 | 层 | 入口 | Skill 数量 |
-|------|:--:|------|:---:|
-| **荣格（分析心理学）** | 观察 | `skills/jung-*` | 14 |
-| **弗洛伊德（精神分析）** | 观察 | `skills/freud-*` | 15 |
-| **黄帝内经（中医系统论）** | 观察 | H 节归属 | 23 |
-| **周易（变化哲学）** | 象征 | H 节归属 | 22 |
-| **毛泽东思想（实践论+矛盾论）** | 观察 | H 节归属 | 26 |
-| **决策框架（ProACT 等）** | 观察 | H 节归属 | 6 |
-| **成长型思维（Mindset）** | 观察 | `skills/mindset-*` | 13 |
-| **依恋（Attached）** | 观察 | `skills/attach-*` | 11 |
-| **EFT 情绪聚焦（Hold Me Tight）** | 观察 | `skills/eft-*` | 11 |
-| **习惯（Atomic Habits）** | 观察 | `skills/habit-*` | 12 |
-| **深度工作（Deep Work）** | 观察 | `skills/deepwork-*` | 12 |
-| **超预测校准（Superforecasting）** | 校准 | `skills/forecast-*` | 11 |
-| **精益创业（The Lean Startup）** | 观察 | `skills/lean-*` | 12 |
-| **创业两难（The Founder's Dilemmas）** | 观察 | `skills/founder-*` | 11 |
-| **托勒密星盘（Tetrabiblos）** | 象征 | `skills/ptolemy-*` | 25 |
-| **堪舆择日** | 象征 | `skills/kanyu-*` | 35 |
-| **子平八字** | 象征 | `skills/bazi-*` | 47 |
-| **紫微斗数** | 象征 | `skills/ziwei-*` | 20 |
-| **大六壬** | 象征 | `skills/liuren-*` | 16 |
-| **奇门遁甲** | 象征 | `skills/qimen-*` | 15 |
-| **卜卦占星** | 象征 | `skills/horary-*` | 16 |
-| **西方秘学** | 象征 | `skills/occult-*` | 30 |
-| **婚姻关系（Gottman）** | 观察 | `skills/marriage-*` | 15 |
-| **塔罗（Everyday Tarot / Waite）** | 象征 | `skills/tarot-*` | 11 |
-| **爱的艺术（Fromm）** | 观察 | `skills/love-*` | 6 |
-| **跨体系联动 Hub** | — | `skills/cross-system-hub/` | 1 |
+| 维度 | 层 | 入口 | Skill 数量 | Darwin 均分（100 分制） |
+|------|:--:|------|:---:|:---:|
+| **荣格（分析心理学）** | 观察 | `skills/jung-*` | 14 | **96.21** |
+| **弗洛伊德（精神分析）** | 观察 | `skills/freud-*` | 15 | **96.27** |
+| **黄帝内经（中医系统论）** | 观察 | H 节归属 | 23 | **96.64** |
+| **周易（变化哲学）** | 象征 | H 节归属 | 22 | **96.07** |
+| **毛泽东思想（实践论+矛盾论）** | 观察 | H 节归属 | 26 | **96.62** |
+| **决策框架（ProACT 等）** | 观察 | H 节归属 | 6 | **96.36** |
+| **成长型思维（Mindset）** | 观察 | `skills/mindset-*` | 13 | **96.39** |
+| **依恋（Attached）** | 观察 | `skills/attach-*` | 11 | **95.97** |
+| **EFT 情绪聚焦（Hold Me Tight）** | 观察 | `skills/eft-*` | 11 | **95.93** |
+| **习惯（Atomic Habits）** | 观察 | `skills/habit-*` | 12 | **96.40** |
+| **深度工作（Deep Work）** | 观察 | `skills/deepwork-*` | 12 | **96.39** |
+| **超预测校准（Superforecasting）** | 校准 | `skills/forecast-*` | 11 | **96.83** |
+| **精益创业（The Lean Startup）** | 观察 | `skills/lean-*` | 12 | **96.14** |
+| **创业两难（The Founder's Dilemmas）** | 观察 | `skills/founder-*` | 11 | **96.14** |
+| **托勒密星盘（Tetrabiblos）** | 象征 | `skills/ptolemy-*` | 25 | **95.97** |
+| **堪舆择日** | 象征 | `skills/kanyu-*` | 35 | **95.85** |
+| **子平八字** | 象征 | `skills/bazi-*` | 47 | **96.13** |
+| **紫微斗数** | 象征 | `skills/ziwei-*` | 20 | **96.69** |
+| **大六壬** | 象征 | `skills/liuren-*` | 16 | **96.04** |
+| **奇门遁甲** | 象征 | `skills/qimen-*` | 15 | **96.04** |
+| **卜卦占星** | 象征 | `skills/horary-*` | 16 | **96.77** |
+| **西方秘学** | 象征 | `skills/occult-*` | 30 | **96.71** |
+| **婚姻关系（Gottman）** | 观察 | `skills/marriage-*` | 15 | **96.57** |
+| **塔罗（Everyday Tarot / Waite）** | 观察 | `skills/tarot-*` | 11 | **96.06** |
+| **爱的艺术（Fromm）** | 观察 | `skills/love-*` | 6 | **96.95** |
+| **合计（25 维分析 Skill）** | 观察 15 / 象征 9 / 校准 1 | — | **435** | **96.30** |
+| **跨体系联动 Hub** | — | `skills/cross-system-hub/` | 1 | — |
 
 > 另有 **2 个元工具**（不是维度）：`zhengliu`（把书蒸馏成 skill）、`darwin-skill`（审计与优化 skill）。它们不占维度行、不参与激活扫描，只用于维护这套包。
+
+## 📊 质量验收现状（2026-12-20）
+
+- **全维度达标**：**25/25 个维度全量均分 ≥ 95.00**（范围 **95.85 ~ 96.95**，无抽样代总分），435/435 个分析 skill 算术均分 **96.30**（较 90 分基线 91.73 提升 **+4.57**）。
+- **单 Skill 达标**：**0/435** 低于 90.00，其中 **402/435** 单 skill 直接 ≥ 95.00。
+- **硬门禁全绿**：
+  - `STRICT_SKELETON=1 python tools/dim_check.py`：435/435 骨架完备，**0 个错误，0 个警告**。
+  - `python tools/verify_citations.py`：正文 R 编号指回 23,283 次 0 问题、有源书族回书核 3,901 条 0 未命中、R 节完整性 0 问题（0 挂账）。
+  - 全量静态体检：**435/435 静态零缺陷**（全部配备 `references/<slug>.md` 工作纸、显式输入/输出、显式失败回退分支、检查点与反例黑名单，0 死链、0 AI 腔、0 Runtime 违规）。
+- **验收文档**：[Darwin95分验收细则-v3](docs/Darwin95分验收细则-v3.md) · [全维度95分最终验收报告](docs/全维度95分最终验收报告-20261220.md) · [全量评分覆盖表](docs/全量评分覆盖表-20261220.md) · [全量评分明细 TSV](docs/全量评分明细-95分验收-20261220.tsv)
 
 ## 🚀 使用方式
 
@@ -81,6 +92,8 @@ python tools/dim_check.py      # 0 错才算完
 
 | Tag | 说明 |
 |-----|------|
+| `v4.0.0` | **2026-12-20 全 25 维度（435 Skill）Darwin 95+ 验收达标**：按 `docs/Darwin95分验收细则-v3.md` 对全部 25 个维度逐维升级、补齐 `references/<slug>.md` 工作纸、显式输入/输出、显式失败回退分支、检查点与反例黑名单并执行独立盲评（每 skill 2 题 d8 实测 + A/B 成对比较）。终评 25/25 维均分 ≥ 95.00（95.85–96.95），全包算术均分 **96.30**（+4.57），0/435 单 skill < 90；`STRICT_SKELETON=1 dim_check.py` 0 错 0 警，`verify_citations.py` 合计问题 0 个（同时用 `sources/huangdi-neijing.txt` 清零 `emotion-organ-proxy` 与 `negative-feedback` 历史挂账），全量静态零缺陷 435/435。详见 `docs/全维度95分最终验收报告-20261220.md` |
+| `v3.20.0` | **2026-12-20 扩充至 25 维度（435 Skill）并完成全维 ≥ 90 验收**：新增紫微斗数（20）、大六壬（16）、奇门遁甲（15）、卜卦占星（16）、西方秘学（30）、婚姻关系（15）、塔罗（11，含 `tools/tarot.py`）、爱的艺术（6）共 8 个维度；`sources/INDEX.json` 登记 57 本原书文本；全量 25/25 维均分 ≥ 90（全包均值 91.73）。详见 `docs/全维度90分最终验收报告-20261220.md` |
 | `v2.0.0` | v2.0 升级（当时为 5 个维度） |
 | `v3.0.0` | 维度扩到 13：新增成长型思维/依恋/EFT/习惯/深度工作/超预测校准，托勒密星盘待接入；hub 改为注册表驱动 |
 | `v3.0.1` | 新增 `docs/扩展手册.md`（操作流程），无行为改动 |
