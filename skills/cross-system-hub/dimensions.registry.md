@@ -45,7 +45,7 @@
 | 22 | 西方秘学 | 象征 | `occult-*` | ⛔硬闸门：仅显式请求才激活。显式词：Picatrix、占星魔法、行星护符、魔法方阵、阿格里帕、Agrippa、Three Books of Occult Philosophy；泛化词（魔法、仪式、占星、星座、神秘学）单独出现不激活、权重写0 | 具体问题与文本范围 | Picatrix；Three Books of Occult Philosophy | 30 |
 | 23 | 婚姻关系 | 观察 | `marriage-*` | 伴侣冲突,冷战,四骑士,婚姻修复,爱情地图,共同意义,婚姻风格,关系维护 | 一件具体的事 | Why Marriages Succeed or Fail; The Seven Principles for Making Marriage Work (John Gottman) | 15 |
 | 24 | 塔罗 | 观察 | `tarot-*` | 塔罗,抽牌,牌阵,牌义,大阿卡纳,小阿卡纳,四花色,读牌,正逆位 | 一个具体问题或牌面 | Everyday Tarot (Gail Fairfield); The Pictorial Key to the Tarot (A. E. Waite) | 11 |
-| 25 | 爱的艺术 | 观察 | `love-*` | 爱的艺术,爱是什么,爱的能力,爱的方法,爱的类型,现代人的爱,亲密与分离,爱与实践 | 一件具体的事 | The Art of Loving (Erich Fromm) | 1 |
+| 25 | 爱的艺术 | 观察 | `love-*` | 爱的艺术,爱是什么,爱的能力,爱的方法,爱的类型,现代人的爱,亲密与分离,爱与实践 | 一件具体的事 | The Art of Loving (Erich Fromm) | 6 |
 
 ## 硬闸门（显式请求才激活的维度）
 
