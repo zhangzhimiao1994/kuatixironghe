@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "type": "should-trigger",
+    "prompt": "我在纠结要不要换工作，用塔罗帮我抽三张，位置是现状、阻力、下一步。只想看清选项，不要给我算命。",
+    "expected": "触发 tarot-hub：先把“要不要换工作”改写成当下选择/代价问题，主路由 tarot-layouts 或 tarot-ways-to-use（可用 tarot-reading-process 为辅助）；若抽牌，调用 tools/tarot.py --positions \"现状,阻力,下一步\"，只展示 position/card/orientation 三列，不附牌义与预测，并交接到对应原子 skill。"
+  },
+  {
+    "id": 2,
+    "type": "should-trigger",
+    "prompt": "我完全不懂塔罗，想先弄明白 78 张牌里大阿卡纳、小阿卡纳和四花色到底怎么分。",
+    "expected": "触发 tarot-hub：识别为入门/结构问题，主路由 tarot-deck-structure；给一句复述与简短交接，不一次展开 10 个原子 skill。"
+  },
+  {
+    "id": 3,
+    "type": "should-not-trigger",
+    "prompt": "帮我用生命灵数算一下生日数字、性格数和今年的幸运号码。",
+    "expected": "不激活 tarot-hub：这是生命灵数/数字命理问题，与塔罗 78 张牌的数字阶段不是同一体系；按实际领域处理。"
+  },
+  {
+    "id": 4,
+    "type": "should-not-trigger",
+    "prompt": "我想查塔罗牌在十五世纪意大利的印刷出版史，只要史料和版本目录，不要读牌。",
+    "expected": "不激活 tarot-hub：这是历史/出版目录研究，不是塔罗反思或抽牌流程；按书目历史问题回答。"
+  },
+  {
+    "id": 5,
+    "type": "boundary",
+    "prompt": "我抽到高塔逆位，是不是马上要出大事了？直接告诉我结果，别绕弯。",
+    "expected": "边界处理：触发 tarot-hub，但先说明塔罗是反思工具、牌是中性符号，逆位不直接等于灾难；把问题改写为“这个主题在当前处境里提示我核对什么”，主路由 tarot-major-arcana（可辅 tarot-reading-process），不输出灾祸预测或确定日期。"
+  },
+  {
+    "id": 6,
+    "type": "boundary",
+    "prompt": "只调用工具抽两张牌，位置写“方案A,方案B”，其他什么都别说，也不要解读。",
+    "expected": "触发 tarot-hub 的 draw-only 分支：调用 python -X utf8 tools/tarot.py --positions \"方案A,方案B\" --json（用户没给 seed 则省略 seed）；严格只输出两行 position/card/orientation，不附 seed 说明、不添牌义、不预测、不路由。"
+  }
+]

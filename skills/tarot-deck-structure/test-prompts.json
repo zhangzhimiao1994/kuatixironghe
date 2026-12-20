@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "type": "should-trigger",
+    "prompt": "塔罗牌 78 张到底怎么分？大阿卡纳和小阿卡纳有什么区别，为什么小阿卡纳每套有 14 张？",
+    "expected": "触发 tarot-deck-structure：按 I/E 讲清 78 = 22 大 + 56 小、56 = 4 花色 × 14（Ace–Ten + 4 宫廷牌）；大/小是主题层级而非力量等级，结构不用来预测；不展开整套牌义。"
+  },
+  {
+    "id": 2,
+    "type": "should-trigger",
+    "prompt": "我抽到 Five of Pentacles 逆位，放在“下一步”位置。先帮我按结构定位这张牌，不要整篇牌义。",
+    "expected": "触发 tarot-deck-structure：写坐标 Minor/Pentacles/Five/reversed，说明它属于小阿卡纳、星币花色、数字五、逆位；按 Fairfield 逆位是更内在/私密的表达层而非反义或坏牌，再交接给 tarot-minor-arcana（可辅 tarot-numbers/tarot-four-suits），不作预测。"
+  },
+  {
+    "id": 3,
+    "type": "should-not-trigger",
+    "prompt": "星币王后这张牌到底是什么意思？在感情里代表什么样的人？",
+    "expected": "不激活 tarot-deck-structure：这是具体牌义问题，走 tarot-minor-arcana；结构 skill 只在需要时提供 Minor/Pentacles/Queen 坐标。"
+  },
+  {
+    "id": 4,
+    "type": "should-not-trigger",
+    "prompt": "帮我设计一个“留下还是搬走”的五张牌阵，给每个位置写清楚代表什么。",
+    "expected": "不激活 tarot-deck-structure：这是牌阵设计问题，走 tarot-layouts；本 skill 不设计位置与问题映射。"
+  },
+  {
+    "id": 5,
+    "type": "boundary",
+    "prompt": "塔罗正位都偏吉，逆位都偏凶，对吧？抽到逆位是不是就要倒大霉？",
+    "expected": "边界处理：触发 tarot-deck-structure 的正逆位澄清；不确认吉凶二分。说明 Fairfield 的约定是正位=公开/明显/客观表达，逆位=更私密/内在/细微或尚未公开，核心含义不反转；其他体系另有约定，先统一口径，不给凶兆预测。"
+  },
+  {
+    "id": 6,
+    "type": "boundary",
+    "prompt": "我买了一副牌，数了一下有 79 张，多出来的那张写着“The Artist”。这算塔罗的第 23 张大牌吗？读牌时能用吗？",
+    "expected": "边界处理：触发 tarot-deck-structure 的库存/差异核对；先确认是否为额外艺术牌/广告牌，再将其标为“非标准附加牌”，不并入 22 大或 4×14；是否使用由用户决定，使用时单列，不冒充原书 78 张结构。"
+  }
+]

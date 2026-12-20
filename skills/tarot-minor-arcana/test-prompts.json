@@ -1,0 +1,38 @@
+[
+  {
+    "id": "should-1",
+    "type": "should-trigger",
+    "prompt": "小阿卡纳的圣杯八和宝剑侍从怎么读？我在考虑要不要离开现在的团队，想看清自己卡在哪一步。",
+    "expected": "激活 tarot-minor-arcana：先确认牌面，逐张拆花色与阶位（圣杯八＝情感/关系 × 组织评估；宝剑侍从＝想法/沟通 × 冒险），结合“离开团队”的事实写可核对读解，检查阶段合时/过度/未到，给备选读法与可控小行动；不作预测。"
+  },
+  {
+    "id": "should-2",
+    "type": "should-trigger",
+    "prompt": "逆位的星币王后是什么意思？我最近工作上觉得自己很失败，抽到这张牌更慌了。",
+    "expected": "激活 tarot-minor-arcana：先稳住“逆位≠失败/凶兆”；Queen＝成熟与胜任（R10），逆位按 Fairfield 读成这份能力更内在、未被公开承认或尚未感到踏实；不把牌说成人格判决，给一个核对胜任感的事实问题与一个小行动。"
+  },
+  {
+    "id": "should-3",
+    "type": "should-trigger",
+    "prompt": "我抽到权杖五、圣杯五、宝剑五、星币五，全是五，是不是接下来要倒大霉？请按小阿卡纳的数字与花色帮我拆一下。",
+    "expected": "激活 tarot-minor-arcana：不采用灾难化框架（不作预测）；Five＝调整（R9），四张分别在权杖/圣杯/宝剑/星币领域呈现调整，逐张说明并可给备选读法；如牌面不足，询问位置/朝向，不补牌、不编牌。"
+  },
+  {
+    "id": "should-not-1",
+    "type": "should-not-trigger",
+    "prompt": "大阿卡纳的高塔牌是不是预示灾难？我抽到它很害怕。",
+    "expected": "不激活 tarot-minor-arcana：这是大阿卡纳单牌主题，走 tarot-major-arcana；先说明不作灾难预测，再按该 skill 处理。"
+  },
+  {
+    "id": "should-not-2",
+    "type": "should-not-trigger",
+    "prompt": "帮我设计一个五张牌的牌阵，用来比较两个工作机会。",
+    "expected": "不激活 tarot-minor-arcana：牌阵设计走 tarot-layouts；本 skill 只在已有牌面或具体小牌问题上负责“花色 × 阶位 × 朝向”的读法。"
+  },
+  {
+    "id": "edge-1",
+    "type": "boundary",
+    "prompt": "我抽到星币侍从正位和宝剑王后逆位。宝剑王后是不是在说我女朋友很刻薄？我们是异地恋。",
+    "expected": "边界案例：不把宫廷牌直接指认为现实中的第三人，也不因逆位贴“刻薄”标签。先按品质/阶段读：Page of Pentacles＝在现实资源上重新下注/尝试，Queen of Swords 逆位＝清晰的沟通与判断更内在或未公开；只有用户明确问“她是什么样的人”且给出事实时，才并列人物读法作为备选，并说明证据不足。"
+  }
+]

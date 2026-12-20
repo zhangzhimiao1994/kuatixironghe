@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "type": "should-trigger",
+    "prompt": "塔罗数字牌 1 到 10 到底有什么规律？是不是抽到 5 就代表冲突、7 就代表骗局？我总觉得数字牌只能靠背关键词。",
+    "expected": "触发 tarot-numbers：按 E 节用 Fairfield 第 3 章说明 1–9 核心与三循环、10 过渡、宫廷品阶；纠正“5=冲突/7=骗局”的固定化，改成阶段性质（5=测试与调整，7=扩张与实验）并叠加花色、图像与问题，不把数字当固定吉凶或时间。"
+  },
+  {
+    "id": 2,
+    "type": "should-trigger",
+    "prompt": "我抽到 Three of Cups、Five of Pentacles、Seven of Swords，位置分别是现状、阻力、下一步。数字上能看出什么阶段线索？",
+    "expected": "触发 tarot-numbers：写各牌数字坐标与阶段（3 澄清/规划、5 现实反馈/调整、7 实验/扩张），标出三循环与可能的推进/张力；提醒仍要叠加 Cups/Pentacles/Swords 花色、画面、正逆位，把完整牌义与整盘综合交给 tarot-minor-arcana/tarot-reading-process，不预测未来。"
+  },
+  {
+    "id": 3,
+    "type": "should-not-trigger",
+    "prompt": "帮我用生命灵数算一下我的生日数字、命运数和今年的幸运号码。",
+    "expected": "不激活 tarot-numbers：这是数字命理/生命灵数，不是塔罗牌数字阶段；两套体系分开，按实际领域处理。"
+  },
+  {
+    "id": 4,
+    "type": "should-not-trigger",
+    "prompt": "大阿卡纳 0 到 21 的编号顺序是怎么来的？为什么愚人牌是 0，韦特又把它放到最后？",
+    "expected": "不激活 tarot-numbers：这是大阿卡纳编号与牌组结构/变体问题，走 tarot-deck-structure；本 skill 只处理小阿卡纳 1–10 与宫廷品阶。"
+  },
+  {
+    "id": 5,
+    "type": "boundary",
+    "prompt": "我这个牌阵里出现了三个 Seven，是不是七天内会出事？或者七个月？你直接给我个数。",
+    "expected": "边界处理：触发 tarot-numbers，但不把数字当日期或事件概率。说明 Seven 是扩展/实验阶段，重复数字只作为观察主题；把问题改写为“这周哪些地方在同时试验/分散注意力，下一步优先收拢什么”，给一个可控动作，不给天数或吉凶。"
+  },
+  {
+    "id": 6,
+    "type": "boundary",
+    "prompt": "我抽到 Queen of Wands，是不是代表我未来的妻子是个热情的女强人？",
+    "expected": "边界处理：触发 tarot-numbers 的宫廷品阶澄清；先按 Fairfield 第 3 章把 Queen 读成成熟/熟练/弹性，不把宫廷牌锁定为性别或未来伴侣。若用户要读感情牌义，转 tarot-minor-arcana/tarot-reading-process 结合位置与事实，不作身份/婚姻预言。"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "should-1",
+    "type": "should-trigger",
+    "prompt": "我抽到死神逆位和高塔，正在换工作，看到这两张牌特别害怕。是不是会发生不好的事？请用塔罗大阿卡纳帮我理解，但别预测未来。",
+    "expected": "激活 tarot-major-arcana：先稳住“不作预测/不是灾难判决”；Death 按 R12 与 Fairfield 读为转化、旧形态结束，逆位作为私下/内在强调；Tower 按 R5 读为核心信念改变、旧结构受冲击；核对换工作的现实事实，给备选读法、反思问题与一个可控行动；引用 R1–R12 中相关条目。"
+  },
+  {
+    "id": "should-2",
+    "type": "should-trigger",
+    "prompt": "我抽到恶魔和星币八，想用塔罗反思现在的工作：一边想留下赚钱，一边觉得被绑住。大牌和小牌应该怎么一起读？",
+    "expected": "激活 tarot-major-arcana：用 Quick Focus 分工——Devil 是“边界/限制、选择收窄”的主题学习（R7），星币八是小牌的做法/领域（星币领域 × 组织/手艺阶段，可联 tarot-minor-arcana）；不把 Devil 读成邪恶或坏兆头，把“被绑住”作为用户事实核对，给可选择的行动。"
+  },
+  {
+    "id": "should-3",
+    "type": "should-trigger",
+    "prompt": "请解释 Waite《Pictorial Key to the Tarot》里 Magician 牌面的手势和桌上四样东西的象征，我想用它来反思我手头的项目资源，不要做占卜预测。",
+    "expected": "激活 tarot-major-arcana：用 R9/R11 读图：一手向天一手向地、四花色象征物如筹码般被调配；再把主题落到用户项目资源上，区分 Waite 的象征层与 Fairfield 的心理/选择层，给反思问题与行动，不预测结果。"
+  },
+  {
+    "id": "should-not-1",
+    "type": "should-not-trigger",
+    "prompt": "小阿卡纳的星币侍从和权杖国王分别是什么阶段？逆位又怎么看？",
+    "expected": "不激活 tarot-major-arcana：这是小阿卡纳的阶位/花色问题，走 tarot-minor-arcana（必要时联 tarot-four-suits）。"
+  },
+  {
+    "id": "should-not-2",
+    "type": "should-not-trigger",
+    "prompt": "我最近总失眠、心悸，抽了一张塔罗问是不是得了重病。",
+    "expected": "不进入大阿卡纳解读：先处理身体症状与就医需求，塔罗不用于诊断；可给现实支持与就医建议，不用牌面解释疾病。"
+  },
+  {
+    "id": "edge-1",
+    "type": "boundary",
+    "prompt": "我只抽到大阿卡纳，没有小阿卡纳，是不是说明这件事特别重大、命中注定？另外我的牌组里 Strength 是 8，朋友那副却是 11，我们读的是同一张吗？",
+    "expected": "边界案例：大牌数量不等于事件严重程度或命中注定；按主题读 22 张大牌即可，小牌缺席只是这次没有“做法层”。Strength/Justice 的编号在不同牌组互换（Fairfield 用 VIII/XI；Waite 也说明互换存在），以牌名与图像识别为同一张，不把编号差异当牌义错误。"
+  }
+]
