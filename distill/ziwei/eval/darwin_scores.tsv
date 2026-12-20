@@ -18,4 +18,4 @@ PENDING	ziwei-tianzhai-fude-fumu	8.5	7.8	7.7	8.2	7.8	7.4	7.6	8.3	8.2	78.82	79.62
 PENDING	ziwei-xingxing-fu	8.5	7.8	7.7	8.2	8.0	7.5	7.9	8.5	8.2	80.02	80.83	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z41 improvement: xingxing full sample; d3/d5 raised
 PENDING	ziwei-xingyuan-xinfa	8.5	7.8	7.6	8.2	7.8	7.9	7.7	8.5	8.2	79.48	80.28	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z38 improvement: xingyuan R4/R5 trim to complete clauses; d5/d6/d7 raised
 PENDING	ziwei-xiongdi-caibo	8.5	7.8	7.7	8.2	7.8	7.7	7.7	8.3	8.2	79.06	79.86	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z44 improvement: xiongdi full sample; d5/d7/d8 raised
-PENDING	ziwei-zhuxing-wendalun	8.5	7.8	7.7	8.2	7.9	7.7	7.8	8.3	8.2	79.35	80.15	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z40 improvement: zhuxing-wendalun trim most truncated R; d5/d6/d7 raised
+PENDING	ziwei-zhuxing-wendalun	8.5	7.8	7.7	8.2	8.1	7.8	7.9	8.3	8.2	79.85	80.66	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z46 improvement: zhuxing final R6/R7 trim; d5/d6/d7 raised
