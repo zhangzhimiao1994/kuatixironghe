@@ -97,6 +97,14 @@ output_schema:
 
 5. **收口**：文本题给定义、条件、图像与版本边界；不提供制作、择时、召唤或超自然效果承诺。
 
+**完整输出样例（假设问题：护符/imagem 的条件是什么？）**：
+- perspective：这是文本条件题，R 只讲护符的择时、两向作用与材料；不提供现实制作步骤。
+- insight：R2 说择时后要「act through two directions: one is celestial and the other is terrestrial」；R5 说前文分类与 inks 等材料是「absolute necessity」；只按所问引 R2/R5，不展开 R15–R24 历史操作例。
+- action：若问实际制作，说明越界；可回查 Book III 与 Source Library AI 英译 v1.0.0。
+- condition_match：已核 R2/R5 的条件；missing_info：具体择时时刻与材料清单未给。
+自然语言答段：按 R2，护符要择时并同时有 celestial 与 terrestrial 两向；按 R5，前述分类与 inks 被视为「absolute necessity」。这里只作文本解读，不把 R15–R24 的历史操作例变成现实步骤。
+（不补造章号/不保证效果。）
+
 ## B：边界与失败模式
 
 | 失败模式 | 长什么样 | 怎么退回去 |
