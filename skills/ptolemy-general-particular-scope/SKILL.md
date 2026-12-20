@@ -1,6 +1,6 @@
 ---
 name: ptolemy-general-particular-scope
-description: 通用与特定之分的取舍。当用户问“该先看大势还是先看个人”“国族与时代的大势怎么压过个人”“这层象征分析从哪儿入手”，或想让星盘类象征材料别滑向命定论时使用。按托勒密的分法，先把要分析的对象分成通用（国族、地域、城市）与特定（个人）两支，通用优先；再把通用支落到“地域亲缘”与“日月食等天象”两大要点上，并把整套说法限定在自然理性之内。
+description: 通用与特定之分的取舍。当用户问“该先看大势还是先看个人”“国族与时代的大势怎么压过个人”“这层象征分析从哪儿入手”，或想让星盘类象征材料别滑向命定论时使用。先按《Tetrabiblos》第二卷第一章把对象分成通用（国族、地域、城市）与特定（个人）两支，说明通用优先的三条理由，再把通用支落到“地域亲缘”与“日月食、行星过运”两个要点，并把整套推演限定在自然理性之内。
 input_schema:
   required: [analysis_question, subject_type]
   optional: [time_hint, region_hint]
@@ -14,149 +14,175 @@ requires:
 
 # 通用与特定之分：先定层次，再谈个人
 
-**来源**：《Tetrabiblos》BOOK THE SECOND, CHAPTER I: GENERAL DIVISION OF THE SUBJECT（Ashmand 译本）｜ 证据等级：firsthand
+**主来源**：《Tetrabiblos》Book II, Ch. I “General Division of the Subject”（Ashmand 英译本，`sources/tetrabiblos-ashmand.txt` L2880–L2944）｜**证据等级**：firsthand（R 节原文逐字回书核）。
+
+**配套速查**：[references/ptolemy-general-particular-scope.md](references/ptolemy-general-particular-scope.md)（来源地图、分层记录表、数据与边界核对单）。
+
+**这套口径只做一件事**：先把“通用 / 特定”分层，定下先看哪一层、从哪两个入口下手。具体地域画像、日月食判读、年季气候与个人本命，分别交给下游 skill；本 skill 不越位给具体事件结论。
 
 ## 触发条件
 
+**输入门槛**：框架题只需用户的问题与对象；若要“落盘”到某人的盘，须有出生日期、当地时间、时区、地点（经纬度）。两者分开处理，缺盘面时只做框架分层。
+
 **应该触发**：
-- 用户拿着一份要分析的材料问“这层象征分析该先看什么、从哪儿切入”
-- 用户把“时代／国家／群体的大势”和“某个人的处境”混在一起问，需要先分层
-- 用户问“一个地方、一个时代的大势，是不是压得过个人”
-- 用户在做象征层推演，想先划一条“只谈倾向、不谈命中注定”的边界
-- 用户要判断：某个问题该落到国族／地域／城市，还是落到个人
+- 用户把“今年大环境不好”和“我个人怎么办”揉在一起，问先看哪一层。
+- 用户问“一个地方、一个时代的大势，是不是压得过个人”，想理清主次。
+- 用户手里有国族、地域、城市或时代材料，问“这层象征分析从哪儿入手”。
+- 用户问“general / particular、universal / genethliacal 怎么分”，或要求核对第二卷开篇的原文依据。
+- 用户担心占星推演滑向命定论，要求先立“只谈倾向、不作必然”的边界。
+- 用户要给一份跨体系材料排“先大势、后个人”的阅读顺序。
 
 **不应触发**：
-- 用户已经明确要分析某个地区／民族的性格 → 走 `ptolemy-region-familiarity`
-- 用户拿着一个具体的日月食问细节（地域、时间、种类、性质）→ 走 `ptolemy-general-event-eclipse`
-- 用户问年／季／月的天气与大气状况 → 走 `ptolemy-annual-atmosphere`
-- 用户要某个人的本命盘细节 → 不在本书第二卷范围，走个人命盘类方法
-- 用户只想要一句“这事会不会发生” → 本 skill 只定层次与边界，不给结论
+- 用户要具体地域的性格、体质或风俗画像 → `ptolemy-region-familiarity`。
+- 用户给了一个具体日月食，问落区、时间、性质 → `ptolemy-general-event-eclipse`。
+- 用户问年、季、月天气、冷热、丰歉 → `ptolemy-annual-atmosphere`。
+- 用户只要某个人的本命盘总纲或某主题细节 → `ptolemy-nativity-framework` 或对应主题 skill。
+- 用户只要一句“这事会不会发生 / 哪年发生” → 本 skill 只定层次、入口与边界，应转相应专项。
+- 用户只问“占星准不准”的泛泛争论，没有材料层级问题 → 普通问答，不启动本 skill。
 
 ## R：原文锚点
 
-> "care shall be taken to confine the whole doctrine within the limits of natural reason."（BOOK THE SECOND, CH. I: GENERAL DIVISION OF THE SUBJECT）（已据公版原文核）
-
-> "The foreknowledge to be acquired by means of Astrology is to be regarded in two great and principal divisions."（BOOK THE SECOND, CH. I）（已据公版原文核）
-
-> "The first, which may be properly called General, or Universal, concerns entire nations, countries, or cities; and the second, denominated Particular, or Genethliacal, relates to men individually."（BOOK THE SECOND, CH. I）（已据公版原文核）
-
-> "general events are produced by causes greater and more compulsatory than the causes of particular events"（BOOK THE SECOND, CH. I）（已据公版原文核）
-
-> "particular events, or individual affections, are comprehended in those of general influence."（BOOK THE SECOND, CH. I）（已据公版原文核）
-
-> "It is therefore especially necessary, in desiring to investigate particular events, to treat first of those which are general."（BOOK THE SECOND, CH. I）（已据公版原文核）
-
-> "the appropriate familiarity of the zodiacal signs and the fixed stars with the several regions which may be concerned"（BOOK THE SECOND, CH. I）（已据公版原文核）
-
-> "the eclipses of the Sun and Moon, and such transits as may be made by the planets"（BOOK THE SECOND, CH. I）（已据公版原文核）
+1. “care shall be taken to confine the whole doctrine within the limits of natural reason.” — Book II, Ch. I “General Division of the Subject” (`sources/tetrabiblos-ashmand.txt` L2891–L2892).
+2. “The foreknowledge to be acquired by means of Astrology is to be regarded in two great and principal divisions. The first, which may be properly called General, or Universal, concerns entire nations, countries, or cities; and the second, denominated Particular, or Genethliacal, relates to men individually.” — Book II, Ch. I (L2894–L2898).
+3. “In considering these respective divisions, it seems proper to give priority to that which has the more general application and influence” — Book II, Ch. I (L2900–L2902).
+4. “general events are produced by causes greater and more compulsatory than the causes of particular events” — Book II, Ch. I (L2902–L2903).
+5. “natures of more extended potency must invariably control those which are more limited in action” — Book II, Ch. I (L2904–L2905).
+6. “particular events, or individual affections, are comprehended in those of general influence.” — Book II, Ch. I (L2906–L2907).
+7. “It is therefore especially necessary, in desiring to investigate particular events, to treat first of those which are general.” — Book II, Ch. I (L2907–L2909).
+8. “Again, general events are subdivided according to their operation upon entire countries, and upon certain cities or districts: one sub-division being regarded as affecting entire countries, and the other certain cities or districts only.” — Book II, Ch. I (L2913–L2916).
+9. “war, pestilence, famine, earthquakes, inundations, and other similar visitations being dependent on such greater and more important causes, as arise only after considerable periods” — Book II, Ch. I (L2917–L2920).
+10. “while slighter causes, arising more frequently, have reference only to the revolution of the seasons; their greater or less variation in cold and heat; the severity or mildness of the weather; the occasional abundance or scarcity of provisions; and other like occurrences.” — Book II, Ch. I (L2920–L2924).
+11. “the appropriate familiarity of the zodiacal signs and the fixed stars with the several regions which may be concerned” — Book II, Ch. I (L2931–L2933).
+12. “the eclipses of the Sun and Moon, and such transits as may be made by the planets, when matutine, and in their respective stations.” — Book II, Ch. I (L2934–L2936).
 
 ## I：核心解释
 
-1. **先分两支**：整本书要谈的“预先知道”，被分成两大支——一支叫通用（General／Universal），管国族、国家、城市；一支叫特定（Particular／Genethliacal），管个人的事。任何象征层分析，第一步都先问“这片内容落在哪一支”。（R2、R3）
-2. **通用优先**：书里给了三条理由——通用事件由更大、更具强制性（compulsatory）的原因产生；范围更广、力量更大的本性必然支配范围更小者；而特定事件本身被包含在通用影响之中。所以通用支排在前面。（R4、R5）
-3. **所以先通用、后特定**：想查特定事件，必须先论通用事件。这不是偏好，是书里的操作次序。（R6）
-4. **通用再分两小支**：按作用对象分，有“整片国土”与“某些城市／地区”两小支；按成因分，战争、瘟疫、饥荒、地震、洪水这类由大原因产生、要隔很久才出现；季节寒暑、天气温和或严酷、物产丰歉这类由较轻原因产生、出现得更频繁。（补充：对第 3088–3099 行两处分法的归纳）
-5. **通用支的两大要点**：一是黄道十二宫与恒星同“各地区”的亲缘（familiarity）；二是这些有亲缘的天区里偶发的征象——日月食，以及行星晨见与在留驻（stations）时的过运。（R7、R8）
-6. **自然理性之界**：整套说法要“限定在自然理性之内”。这不是装饰——它意味着后面所有推演都只谈倾向与较可能，不承诺必然。象征层分析必须戴着这条边界说话。（R1）
+1. **先认两支**：全书把占星所能获得的“预知”分为两大支：General / Universal 管整片国族、国家、城市；Particular / Genethliacal 管个人。分层的依据是**对象范围**，不是问题听起来“大不大”（R2）。
+2. **通用优先的三条理由**：①通用事件的原因更大、更具强制性（more compulsatory）；②作用范围更广的本性会支配作用范围更小者；③个人事件被包含在通用影响里（R4–R6）。因此，想查个人事件，操作上先处理通用事件（R3、R7）。
+3. **通用支内部再分两层**：按对象分“整片国土”与“某些城市或地区”；按成因分“战争、瘟疫、饥荒、地震、洪水等大原因、长周期”与“季节寒暑、天气、物产丰歉等较轻原因、较频繁”。范围更大的“整片国土＋大原因”排在前面（R8–R10）。
+4. **通用支的两个入口**：①黄道十二宫、恒星与相关地域的“亲缘 / familiarity”；②在该天区出现的征象：日月食，以及行星晨见（matutine）与留驻（stations）时的过运（R11–R12）。这两项分别交给地域、日月食、年季气候三个下游 skill，不在本 skill 内展开具体读法。
+5. **自然理性是方法边界**：原文要求把整套学说限定在 natural reason 之内。落到输出，就是只谈条件、层次、倾向与较大可能，不给“必然 / 注定 / 逃不掉”的命定语（R1）。
+6. **本 skill 与下游的分工**：本 skill 输出 `layer_split`（两支各是什么）、`priority_note`（为什么通用先）、`entry_point`（下一步进入哪个入口）、`two_essentials`（两项数据是否齐）与 `safety_limit`（边界句）。具体判断在 region / eclipse / atmosphere / nativity 等 skill 中完成。
+7. **缺锚点就停**：谈“大势”至少要有**大致时段**与**地点/区域**；个人落盘至少要有出生日期、时间、地点。缺项时停在框架层，标 `[缺时段]`、`[缺地点]`、`[缺出生时刻/经纬度]`，不拿想象补齐。
 
-## A1：来源应用 — 书上给的具体做法
+## A1：来源应用
 
-- **先置顶通用性更高的一支**：书里明确要求“给了通用支优先”，理由是它管的时间更长、力量更大、且个人被包在其中。（R4、R5、R6）
-- **按对象层级找入口**：先落到“整片国土”，再落到“某些城市或地区”，最后才是个人。（R3）
-- **调查通用事件先立两要点**：其一，查该地区与黄道宫、恒星的亲缘；其二，看该天区里是否发生日月食、行星是否晨见或留驻。（R7、R8）
-- **用自然理性收敛结论**：凡是要下判断的地方，都收在“自然理性”内，不越界成断语。（R1）
+- **做一张分层卡**：把用户原问题拆成“对象 / 时段 / 地区 / 关键句”。对象若同时含群体与个人，就拆成两条：`General: …`、`Particular: …`。不要用一个“整体来看”把两层糊在一起。
+- **写优先理由**：只写书中三条理由（更大且更具强制性的原因；更广作用范围支配更小者；个人包含于通用影响），不要追加“所以个人努力没意义”这类推论。三条理由之外要补充时标“（补充）”。
+- **通用支落两小类**：先问对象是“整片国土”还是“某些城市/地区”，再问所谈现象是“长周期大原因”还是“季节、天气、物产等较轻原因”。输出成两行：`对象层级：…`、`成因层级：…`。
+- **给下游入口**：①地区与宫位/恒星亲缘 → `ptolemy-region-familiarity`；②日月食 → `ptolemy-general-event-eclipse`；③年季气候、寒暑、丰歉 → `ptolemy-annual-atmosphere`；④个人本命 → `ptolemy-nativity-framework`。入口一次列全，但不替下游抢答。
+- **个人落盘前先取真盘**：若问题确实要落到个人盘，先用工具取真实黄经、上升、中天与整宫位置，再交给个人主题 skill。工具输出没有的字段（如福点、恒星、尊贵状态、精确宫位）标 `[工具未给]`，不从记忆补数。
+- **用边界句收口**：最终给一句 `safety_limit`，把结论限定在自然理性与倾向层，不把古代分类升级成现实群体断言。
 
 ## A2：典型触发场景
 
-1. 用户把“今年是不是大环境不好”和“我今年怎么办”揉成一句问出来
-2. 用户拿着一个国家的材料，问“这层象征分析该从哪儿下手”
-3. 用户在写一份跨体系分析，不知道该先写大势还是先写个人
-4. 用户担心象征层分析变成“算命”，想先给它上一条“只谈倾向”的边界
-5. 用户问“一个地区的大势会不会盖过某个人的选择”
+- 用户手里同时有“今年大环境”与“我个人该怎么办”的材料，问先看哪一层。
+- 用户争论“时代的一粒灰，落到个人头上就是一座山”，想把这种关系按占星文本理清。
+- 用户要做一份国家、地区、城市或时代的象征分析，卡在入口：先查地域亲缘，还是先看日月食与行星过运。
+- 用户准备分析自己的本命，却同时想确认“是不是该先看时代大势”；需要排先后并说明两层如何衔接。
+- 用户要求给一份跨体系分析加“只谈倾向、不作必然”的方法边界。
+- 用户的材料只有“看看大势”，没有时间与地点；需要识别前提不足并停在框架层。
 
 ## E：执行步骤
 
-### 步骤1：判定落在哪一支
+**输入 → 输出表**
 
-**输入**：用户的问题 + 分析对象。
-**输出**：一句判定——这是通用支（国族／地域／城市）还是特定支（个人）。
-照 R2、R3，先分清对象是谁。
+| 步骤 | 输入 | 输出 |
+|---|---|---|
+| 1 识别问题与分层 | 用户原问题、对象、已给材料 | 事实复述 + `General` / `Particular` / `Mixed` 判定 |
+| 2 过数据门槛 | 时段、地区、出生日期/时间/地点（若落个人盘） | 已齐字段与 `[缺…]` 清单 |
+| 3 说明通用优先 | 第 1–2 步的分层与事实 | `priority_note`（三条理由，标 R4–R6） |
+| 4 把通用支落到两小类与两入口 | 对象范围、成因层级、时段与地点 | 对象/成因层级 + `two_essentials` + 下游路由 |
+| 5 个人落盘（仅 Mixed / Particular） | 出生数据、`tools/paipan.py` 的真实输出 | 个人盘数据摘要；缺盘则留白，不报配置 |
+| 6 收口与交接 | 以上结果 | `layer_split` / `entry_point` / `safety_limit` + 一个下一步 |
 
-🔴 **CHECKPOINT — 触发条件：对象其实是个人，但用户问的是大势**：先说明“通用优先”，把大势做在前面，再谈个人被大势覆盖的部分；不要跳过通用直接算个人。
+1. **识别问题与分层**：先用一句话复述用户给的具体材料（哪一年、哪地、哪个群体、哪个人），再判定 `General`、`Particular` 或 `Mixed`。`Mixed` 必须拆成两条并列问题，不可只说“综合看”。
+   🔴 **CHECKPOINT**：若用户没有给出任何具体对象，只说“看看大势” → 停在分层框架，输出“需要具体区域与大致时段”，不展开吉凶。
+   **如果对象未能判定为群体还是个人** → 把两种读法并列，标明各自所需材料；不替用户选边。
 
-### 步骤2：通用支再分两小支
+2. **过数据门槛**：通用支至少要有 `[地区]` 与 `[大致时段]`；特定支至少要有出生日期、当地时间、时区与经纬度。逐项写“已给 / 待补”。若用户只要框架，不要求补齐；若要结论，缺项就停。
+   🔴 **CHECKPOINT**：若既无地点也无时间锚点 → 只输出框架与需要补的数据，不给任何“某地将如何”的倾向。
+   **如果用户只给地区、不给时段** → 可以列出地域亲缘入口，但把时段相关内容标 `[未定]`，不推断具体年份或事件。
 
-**输入**：步骤1 判为通用的问题。
-**输出**：对象层级（整片国土／某些城市／某些地区）+ 成因层级（大原因／季节小原因）。
-照第 3088–3099 行的两处分法。（补充：对该处分法的归纳）
+3. **说明通用优先**：用原文三条理由写 `priority_note`：更大且更具强制性的原因、更广作用范围支配更小者、个人包含在通用影响中（R4–R6）；再引 R7 说明操作次序是“先通用”。不要把优先说成“个人不重要”或“个人命定”。
+   🔴 **CHECKPOINT**：若用户把“通用优先”理解成“个人做什么都没用” → 改写为“先看约束条件，再看个人在约束中的位置”；明确这是阅读次序，不是价值排序。
+   **如果用户要用个人盘推翻通用层** → 先保留通用层作为约束，再让个人盘说明其具体处境；两层冲突时并列呈现，不互相消音。
 
-🔴 **CHECKPOINT — 触发条件：用户给不出地区或大致时空信息**：先追问地区与大致时段；若确实给不出，就只停在框架层，不下任何倾向性结论。
+4. **通用支落到两小类与两入口**：写两行——`对象层级：整片国土 / 某些城市或地区`；`成因层级：长周期大原因 / 季节等较轻原因`。然后列两个要点：①地区与黄道宫、恒星的亲缘（R11）；②该天区的日月食与行星晨见、留驻过运（R12）。给 `entry_point` 和下游 skill；本步不落笔具体国家性格、不作灾害预言。
+   🔴 **CHECKPOINT**：若用户直接索要“明年某国会不会战争/饥荒” → 只给层次、入口与所需数据，说明需由专项 skill 核条件；不把古代大原因清单当作现实事件预报。
+   **如果既无地区亲缘材料也无天象征象** → `two_essentials` 两项都填 `[缺]`，保留入口，不凭常识补写。
 
-### 步骤3：立两大要点，指向下游
+5. **个人落盘（仅 Mixed / Particular，且要具体盘面）**：先确保有出生日期、当地时间、时区、经纬度。在包根运行（Windows 控制台加 `-X utf8`）：
+   ```bash
+   python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus
+   python -X utf8 tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "出生地"
+   ```
+   只引用工具返回的上升、中天、七政黄经/星座、整宫位、日月角距、6° 内相位；工具不输出福点、恒星、尊贵或精确象限，写 `[工具未给]`。若只知“辰时”等时段，可用时段中点排盘，但把上升/中天标“未校正”；只知日期则不给上升、中天与宫位。
+   🔴 **CHECKPOINT**：若缺出生时间、经纬度，或 `paipan.py` 失败 → 不报任何个人盘面配置；只做框架层，并提示装依赖/补数据后重跑。
+   **如果工具只返回部分字段** → 用到缺字段的个人判断一律留白；不要把太阳/月亮星座当成上升或宫位。
 
-**输入**：步骤2 定下的地区与层级。
-**输出**：两条入口——①地区亲缘（转 `ptolemy-region-familiarity`）；②天象征象（日月食转 `ptolemy-general-event-eclipse`，年季时令转 `ptolemy-annual-atmosphere`）。
-照 R7、R8。
-
-🔴 **CHECKPOINT — 触发条件：既无地点也无时间锚点**：不推演。明确告诉用户“前提不足”，请其补齐大致时空信息。
-
-### 步骤4：划安全边界
-
-**输入**：前面定下的层次与入口。
-**输出**：一句限定语——“本层只作倾向性推演，限定在自然理性之内，不作必然结论”。
-照 R1。
-
-🔴 **CHECKPOINT — 触发条件：用户要求“必然／一定”或想把结论说成灾难预告**：拒绝命定论措辞，回到倾向性表达；若牵扯天灾／灾异／群体恐慌，按 B 节安全兜底处理。
+6. **收口与交接**：按 schema 回填 `layer_split`、`priority_note`、`entry_point`、`two_essentials`、`safety_limit`。写一句“本轮先看哪一层、下一步补什么或进哪个 skill”，再加一条用户可做的核对动作。最后把 `safety_limit` 写成自然理性边界：只作条件与倾向阅读，不作必然结论。
+   🔴 **CHECKPOINT**：若成稿出现“注定 / 必然 / 逃不掉 / 一定会” → 改回条件句，并检查是否把下游专项结论抢写进本框架。
+   **如果用户要求“直接给结论”** → 给可核实的条件清单与最接近的下游 skill；把缺少的输入列出来，不用模糊安慰代替。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
-
-| 情况 | 表现 | 怎么处理 |
+| 失败模式 | 具体表现 | 处理（回到哪一步） |
 |---|---|---|
-| 把框架当结论用 | 只做了分层，就给出“某国将如何” | 🛑 本 skill 只定层次与入口，具体判断转下游三个 skill |
-| 通用结论直接套到个人 | 用“某地区的人如何”去断言某个具体人 | 🛑 通用支只谈倾向与群体分布，个人要另走个人命盘类方法 |
-| 缺时空锚点硬推 | 只有一句“看看大势”就下断语 | 🛑 回到步骤2、3 的 CHECKPOINT，先问清地区与大致时段 |
-| 写成命定论 | 用“注定／必然／逃不掉” | 🛑 回到步骤4，改用 R1 的自然理性措辞 |
-| 层次越做越细却停不下来 | 在通用与特定之间反复切换 | 🛑 按“通用优先”一次性排序：先通用支全部做完，再落个人 |
-| 把古代的群体成见当事实 | 把书里的民族描述当作真实人群的断言 | 🛑 见 `ptolemy-region-familiarity` 的边界规则：那是象征素材，不是事实判断 |
+| 把框架当结论 | 只做了分层，就写“某国明年必乱” | 回第 4 步；具体判断交下游专项，并核数据 |
+| 通用结论硬套个人 | 用“某地区的人都如何”断言某个具体人 | 回第 1、5 步；通用层只作约束与背景，个人须另看其盘 |
+| 缺时空锚点硬推 | 只有“看看大势”就开始断吉凶 | 回第 2 步；只列框架与 `[缺地区]` `[缺时段]` |
+| 把优先次序说成命定 | “大势压过一切，个人努力没用” | 回第 3 步；用 R4–R6 说明次序，不作价值判断 |
+| 抢答下游专项 | 在本 skill 里写具体地域性格、日月食落区或年景 | 回第 4 步；只给入口与路由 |
+| 编造盘面配置 | 无盘却写“你上升在某座、某星在第几宫” | 回第 5 步；跑 `tools/paipan.py` 或留白 |
+| 把古代地域描述当现实事实 | 用古书的民族/气候描述评价真实群体 | 回第 4 步；地区画像仅作文本象征，转 region skill 并保留边界 |
+| 假造“自然理性”许可 | 用“自然理性”包装灾难预告或必然断语 | 回第 6 步；改成条件、概率与可核数据 |
 
-### 边界规则
+**如果 X 失败 → Y（全局回退）**
+- 如果对象层级未能判定 → 并列 `General` 与 `Particular` 两种读法，标明各缺什么，不选边。
+- 如果时段或地点缺失 → 只给框架，补数据后再进入下游；不用常识补年份或地域。
+- 如果个人盘数据不足或工具失败 → 只给通用层与所需字段；不猜上升、宫位、相位。
+- 如果用户情绪被“大势”压得焦虑 → 先承认压力，再把“大势”拆成可核条件与个人可控行动；不放大宿命感。
+- 如果问题转入医疗、法律、财务或人生重大决定 → 保留框架说明，现实决定交相应专业意见，不以星盘替代。
 
-1. **本 skill 只管“分层与边界”**：不含任何地域、天象、气候的具体读法，那些在下游三个 skill。
-2. **通用优先是操作次序**，不是价值判断：不代表个人不重要，只代表先看大势再看个人。
-3. **必须留白**：给不出时空信息就不推，宁缺勿假。
-4. **与相邻 skill 分工**：地区画像 → `ptolemy-region-familiarity`；日月食等全体性事件 → `ptolemy-general-event-eclipse`；年季时令与天象 → `ptolemy-annual-atmosphere`。
-5. **安全兜底**：本层是象征层的推演，不替代任何专业判断。涉及就医、用药、心理危机时，只做提醒与陪伴，不做诊断；涉及天灾、灾异、群体性内容时，只作倾向性推演，不作预言、不引起恐慌。
+**边界规则**
+1. 本 skill 只管“分层、优先理由、两入口与边界”，不产出地域、天象、年景或个人的具体判词。
+2. 通用优先是**操作次序**（先看约束条件），不是“个人无足轻重”的价值判断。
+3. 所有结论只到条件与倾向层；涉及群体灾难、疫情、战争等，只作历史文本的框架说明，不作现实预言或恐慌传播。
+4. 数据不足就留白；工具未输出的字段标 `[工具未给]`，不用记忆补齐。
+5. 隐私：不把用户的地点、出生信息或健康信息当公开材料转述；输出只写分析必需字段。
 
-### 用户自查清单
-
-- [ ] 我说清了这个问题落在通用支还是特定支
-- [ ] 我按“通用优先”排了次序，没有跳过通用直接算个人
-- [ ] 我要么能给出地区与大致时段，要么明确说明前提不足
-- [ ] 我没有把框架里的分层当成具体结论
-- [ ] 我给结论加上了“只谈倾向、不作必然”的限定
-
-**勾选 4+ 项**：层次与边界到位。**≤ 2 项**：多半是拿框架当结论，或忽略了前提，回到对应步骤。
+**用户自查清单**
+- [ ] 我先复述了用户的具体问题，并分清通用 / 特定 / 混合？
+- [ ] 我用书里三条理由说明通用优先，没有把它说成命定？
+- [ ] 通用支落到了“对象/成因”两小类与“地域亲缘 / 天象”两入口？
+- [ ] 时空锚点或出生数据不足时，我停在框架层并标缺项？
+- [ ] 我没抢写下地域、日月食、年景或个人的具体结论？
+- [ ] 结尾有自然理性与“只谈倾向”的边界句？
 
 ## 📖 练习手册
 
-**两分练习**：写三个你最近想问的问题，逐个判定它落在通用支还是特定支，并说明理由。
-
-**优先次序练习**：拿一个“国族大势”与“个人处境”混在一起的问题，按书里三条理由（更大原因、更强本性支配、个人被包含）写一句话说明谁优先。
-
-**边界句练习**：给你的分析写一句收尾限定语，把结论限定在“自然理性之内”。
+1. **三题分层**：写三个真实问题（例如“今年行业景气如何、我该不该跳槽”“这座城市的性格”“明年某次日食”），逐个标 `General` / `Particular` / `Mixed`，并写出缺哪个锚点。
+2. **三条理由改写**：把“通用先看”改写成三句条件句，每句对应 R4、R5、R6；删掉所有“注定、必然、逃不掉”。
+3. **入口配对**：给六个问题分别配 `region`、`eclipse`、`atmosphere`、`nativity` 或“暂不进入”的下游，说明为什么。
+4. **数据对照**：用 `tools/paipan.py` 跑 `docs/排盘与星历.md` 的示例盘，只抄回工具字段，列出“工具未给但某下游可能需要的三项数据”。
 
 ## 🚫 反例与黑名单
 
-1. **拿分层框架去下具体结论** → 🛑 框架只负责定位，判断归下游 skill。
-2. **把通用结论直接安到某个具体人头上** → 🛑 群体倾向 ≠ 个人命运。
-3. **写成命定论（注定／必然／逃不掉）** → 🛑 违背“限定在自然理性之内”。
-4. **没有时空锚点也照推** → 🛑 前提不足时停在框架层。
-5. **把古代的民族描述当成对真实人群的事实断言** → 🛑 见 region skill 的灰区处理。
+1. **“大环境不好，所以你一定找不到工作。”** → 把通用层直接套成个人结论；个人须回到自身条件与盘面，且只谈倾向。
+2. **“书里说战争、瘟疫由大原因产生，所以明年必有灾难。”** → 把古代成因分类当现实预报；本 skill 只给入口，不作事件断言。
+3. **“没有年份没有地点，先随便说个大势。”** → 缺锚点硬推；回到数据门槛。
+4. **“通用优先，所以个人努力没有意义。”** → 把操作次序说成价值判断或命定论。
+5. **不跑盘却写“你的上升、宫位、福点如何”。** → 编造配置；要么运行工具并只抄真实字段，要么标缺。
+6. **把古书的民族 / 气候描述当对现实群体的鉴定。** → 古代象征文本不是现实人群事实；转 region skill 也须保留此边界。
+7. **借“自然理性”之名给灾难预告。** → 边界词不给预测许可；回到条件句与可核数据。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-1. **“一个企业／一个球队”算通用还是特定**：书里只分了“整片国土／某些城市”与“个人”。介于两者之间的团体，按“它影响的范围更接近群体还是更接近个人”来归支（补充）。
-2. **一个人同时被大势与个人因素影响**：先做通用支，再把它对个人的覆盖作为特定支的约束，不要反过来让个人结论去推翻大势。
-3. **用户只想要一句安慰性的“吉凶”**：说明本层只定层次、不给吉凶结论，把具体问题导向对应下游 skill。
+- **企业、球队、社团算通用还是特定**：书里只列“国族/地区/城市”与“个人”。可按“它影响的范围更接近整片群体还是单个人”归支，并在输出中标“（补充：对象层级类推）”；不要硬说原书有“公司”一类。
+- **一份材料同时含时代大势与个人选择**：先做通用层约束，再做个人层；两层结论并列，遇到方向冲突不强行合成一句。
+- **用户只要一句安慰**：可以共情，但仍只给层次、入口与可核条件；具体吉凶不在本 skill 范围。
+- **现代“全球化”“行业周期”等概念**：可作为“大原因/较轻原因”的类比，但必须标“（补充）”，不冒充原书术语。
+- **地区材料来自现代统计**：统计只作事实背景；与古代地域亲缘并读时，两者分层呈现，不把古书象征当统计结论，也不把统计当占星验证。
+
+**关联下游**：`ptolemy-region-familiarity`（地域亲缘）、`ptolemy-general-event-eclipse`（日月食）、`ptolemy-annual-atmosphere`（年季气候）、`ptolemy-nativity-framework`（个人本命总纲）。

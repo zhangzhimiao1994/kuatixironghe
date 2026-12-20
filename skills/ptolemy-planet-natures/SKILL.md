@@ -12,140 +12,220 @@ requires:
   commands: [python3]
 ---
 
-# 行星的性质：热冷湿干、吉凶、阴阳、昼夜
+# 行星的性质：热冷湿干、吉凶、阴阳、昼夜与太阳相位修正
 
-**来源**：《Tetrabiblos（四书）》BOOK THE FIRST，CHAPTER IV THE INFLUENCES OF THE PLANETARY ORBS / CHAPTER V BENEFICS AND MALEFICS / CHAPTER VI MASCULINE AND FEMININE / CHAPTER VII DIURNAL AND NOCTURNAL / CHAPTER VIII THE INFLUENCE OF POSITION WITH REGARD TO THE SUN ｜ 证据等级：firsthand
+**来源**：《Tetrabiblos（四书）》BOOK THE FIRST，CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」、CHAPTER V「BENEFICS AND MALEFICS」、CHAPTER VI「MASCULINE AND FEMININE」、CHAPTER VII「DIURNAL AND NOCTURNAL」、CHAPTER VIII「THE INFLUENCE OF POSITION WITH REGARD TO THE SUN」｜证据等级：firsthand（R 节 12 条均逐字取自 `sources/tetrabiblos-ashmand.txt`，已按统一归一化核对）
+
+- **配套速查**：[references/ptolemy-planet-natures.md](references/ptolemy-planet-natures.md)（来源地图、七政本性表、月相/行星阶段修正表、昼夜与取数核对表）
 
 ## 触发条件
 
+**硬闸门**：本 skill 只定「行星自身的性质与当下状态」——热/冷/湿/干、吉/凶/中性、阳/阴、昼/夜，以及随太阳相对位置（月相盈亏、晨昏、留）产生的修正。它不判庙旺界等权柄归属、不判盘中处境强弱、不判相位类别、不判具体主题结果；只问这些相邻主题时走对应 skill。**主题命中即进入**；要落到个人盘面判断时须有完整出生信息或可靠盘面，缺则先索取缺项，不报配置；只问某星的一般脾性可先作文本回答。
+
 **应该触发**：
-- 用户给了出生信息，问"我这颗水星到底算什么性子""土星是不是就是坏的"
-- 用户想知道某颗行星当下偏湿还是偏干、偏热还是偏冷，好配合要看的主题
-- 用户问某颗行星是吉星还是凶星、是阳性还是阴性、是昼星还是夜星
-- 用户看到自己的月亮处在盈/亏、或某行星是晨星/昏星、或正在逆行、或处在留，问这会怎么改它的性质
-- 用户要按《四书》给某行星一个"脾性"的读法，用来和它的星座/相位合参
+- 用户给了出生信息，问「我这颗水星/土星到底是什么性子」「土星是不是生来就带灾」。
+- 用户问某行星在某时偏湿还是偏干、偏热还是偏冷，想和要看的主题合参。
+- 用户问某行星是吉星还是凶星、阳性还是阴性、昼星还是夜星，以及太阳/水星为何「中性」。
+- 用户看到月亮在盈/亏、某行星是晨星/昏星、正在逆行或处在留，问这会怎样改它的性质。
+- 用户要把行星本性与其星座/相位合看，先要一个《Tetrabiblos》口径的「脾性」读法。
 
 **不应触发**：
-- 用户没给出生信息 → 不激活，先索取
-- 用户要的是星座本身的性质 → 走 `ptolemy-sign-natures`
-- 用户要的是行星在盘中"强不强"（入庙入旺、向东南西北、快慢） → 走 `ptolemy-dignities`、`ptolemy-planet-condition`
-- 用户要的是行星之间成什么相位 → 走 `ptolemy-aspects`
-- 用户要的是恒星的作用 → 走 `ptolemy-fixed-stars`
-- 用户问的是"我该不该信星象、是不是注定" → 走 `ptolemy-prescience-frame`
+- 用户只给零散信息（无完整出生信息或盘面）却要求个人盘面判断 → 不做个人化判断，先索取缺项；只问某星一般脾性可作文本回答。
+- 用户要的是星座本身的性质 → 走 `ptolemy-sign-natures`。
+- 用户要的是行星在盘中「强不强」（入庙入旺、向东西、快慢、面/车等）→ 走 `ptolemy-dignities`、`ptolemy-planet-condition`。
+- 用户要的是行星之间成什么相位 → 走 `ptolemy-aspects`。
+- 用户要的是恒星的作用 → 走 `ptolemy-fixed-stars`。
+- 用户问「该不该信星象、是不是注定」→ 走 `ptolemy-prescience-frame`。
 
 ## R：原文锚点
 
-> "his approach to the zenith of any part of the earth creates a greater degree of heat in that part and proportionately disposes its inhabitants after his own nature"（BOOK THE FIRST・CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」）（已据公版原文核）
+以下 12 条为 Ashmand 英译本原句（逐字，未改写）。
 
-> "The Moon principally generates moisture"（BOOK THE FIRST・CHAPTER IV）（已据公版原文核）
+1. "His magnitude, and the changes which he so evidently makes in the seasons, render his power more plainly perceptible than that of the other heavenly bodies; since his approach to the zenith of any part of the earth creates a greater degree of heat in that part and proportionately disposes its inhabitants after his own nature."（BOOK THE FIRST, CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」）
 
-> "Saturn produces cold and dryness, for he is most remote both from the Sun's heat and from the earth's vapours."（BOOK THE FIRST・CHAPTER IV）（已据公版原文核）
+2. "The Moon principally generates moisture; her proximity to the earth renders her highly capable of exciting damp vapours, and of thus operating sensibly upon animal bodies by relaxation and putrefaction."（BOOK THE FIRST, CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」）
 
-> "Mars chiefly causes dryness, and is also strongly heating, by means of his own fiery nature"（BOOK THE FIRST・CHAPTER IV）（已据公版原文核）
+3. "Saturn produces cold and dryness, for he is most remote both from the Sun’s heat and from the earth’s vapours."（BOOK THE FIRST, CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」）
 
-> "Jupiter revolves in an intermediate sphere between the extreme cold of Saturn and the burning heat of Mars, and has consequently a temperate influence"（BOOK THE FIRST・CHAPTER IV）（已据公版原文核）
+4. "Mars chiefly causes dryness, and is also strongly heating, by means of his own fiery nature"（BOOK THE FIRST, CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」）
 
-> "To Venus also the same temperate quality belongs, although it exists conversely"（BOOK THE FIRST・CHAPTER IV）（已据公版原文核）
+5. "Jupiter revolves in an intermediate sphere between the extreme cold of Saturn and the burning heat of Mars, and has consequently a temperate influence"（BOOK THE FIRST, CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」）
 
-> "Mercury sometimes produces dryness, and at other times moisture, and each with equal vigour."（BOOK THE FIRST・CHAPTER IV）（已据公版原文核）
+6. "Mercury sometimes produces dryness, and at other times moisture, and each with equal vigour."（BOOK THE FIRST, CHAPTER IV「THE INFLUENCES OF THE PLANETARY ORBS」）
 
-> "two of the planets, on account of their temperate quality, and because heat and moisture are predominant in them, are considered by the ancients as benefic, or causers of good"（BOOK THE FIRST・CHAPTER V「BENEFICS AND MALEFICS」）（已据公版原文核）
+7. "two of the planets, on account of their temperate quality, and because heat and moisture are predominant in them, are considered by the ancients as benefic, or causers of good"（BOOK THE FIRST, CHAPTER V「BENEFICS AND MALEFICS」）
 
-> "But Saturn and Mars are esteemed of a contrary nature, and malefic, or causers of evil"（BOOK THE FIRST・CHAPTER V）（已据公版原文核）
+8. "But Saturn and Mars are esteemed of a contrary nature, and malefic, or causers of evil"（BOOK THE FIRST, CHAPTER V「BENEFICS AND MALEFICS」）
 
-> "The Moon and Venus are therefore said to be feminine, since their qualities are principally moist."（BOOK THE FIRST・CHAPTER VI「MASCULINE AND FEMININE」）（已据公版原文核）
+9. "The Sun and Mercury are deemed of common influence, and productive either of good or evil in unison with whatever planets they may be connected with."（BOOK THE FIRST, CHAPTER V「BENEFICS AND MALEFICS」）
 
-> "the Moon and Venus are esteemed to be nocturnal; the Sun and Jupiter, diurnal; and Mercury, common"（BOOK THE FIRST・CHAPTER VII「DIURNAL AND NOCTURNAL」）（已据公版原文核）
+10. "The Moon and Venus are therefore said to be feminine, since their qualities are principally moist."（BOOK THE FIRST, CHAPTER VI「MASCULINE AND FEMININE」）
 
-> "The Moon, during her increase, from her first emerging to her first quarter, produces chiefly moisture; on continuing her increase from her first quarter to her full state of illumination, she causes heat; from her full state to her third quarter she causes dryness; and from her third quarter to her occultation she causes cold."（BOOK THE FIRST・CHAPTER VIII「THE INFLUENCE OF POSITION WITH REGARD TO THE SUN」）（已据公版原文核）
+11. "the Moon and Venus are esteemed to be nocturnal; the Sun and Jupiter, diurnal; and Mercury, common"（BOOK THE FIRST, CHAPTER VII「DIURNAL AND NOCTURNAL」）
 
-> "The planets, when matutine, and from their first emerging until they arrive at their first station, are chiefly productive of moisture"（BOOK THE FIRST・CHAPTER VIII）（已据公版原文核）
+12. "The Moon, during her increase, from her first emerging to her first quarter, produces chiefly moisture; on continuing her increase from her first quarter to her full state of illumination, she causes heat; from her full state to her third quarter she causes dryness; and from her third quarter to her occultation she causes cold."（BOOK THE FIRST, CHAPTER VIII「THE INFLUENCE OF POSITION WITH REGARD TO THE SUN」）
 
 ## I：核心解释
 
-1. **每颗行星自带一套热冷湿干的脾性**：太阳产热与适度干燥；月亮主湿，也因借太阳之光而带一点热；土星又冷又干（离太阳与地气都最远），产冷多于产干；火星主干且强热；木星处土星之冷与火星之热之间，故温和，兼促温暖与湿润；金星同为温和，但方向相反，湿多于热；水星时而干时而湿，两样都强。（R1–R7）
-2. **吉凶来自那套脾性，不是道德评判**：热与湿是滋养、繁殖的，属吉；干与冷是耗损、消散的，属凶。所以木星与金星（加月亮）为吉，土星与火星为凶；太阳与水星性质中性，与谁在一起就助谁。（R8、R9）
-3. **阳阴由湿干定，也随位置变**：湿者属阴（月、金星），干者属阳（日、土、木、火），水星两可；行星又按与太阳的位置分——晨星（先于太阳升起）为阳，昏星（随太阳后落）为阴；再按与地平线的关系分四个象限。（R10）
-4. **昼夜性有"反配"的巧思**：月、金星为夜，日、木星为昼，水星两可；凶星里，土星配给白天、火星配给夜晚，不是让同类相加，而是让相反的质去中和——土星之冷压白天之热，火星之干压夜晚之湿，从而趋于温和。（R11）
-5. **同一颗行星的性质会随与太阳的相对位置而变**：月亮自初现到上弦主湿，上弦到满月致热，满月到下弦致干，下弦到隐没致冷；行星从初现到第一次留主湿，第一次留到夜升致热，夜升到第二次留致干，第二次留到隐没致冷。（R12、R13）
-6. **所以读一颗行星，要"本性 × 当下相位"两层叠加**，并记住它们彼此混合还会生出更多变化。（R12、R13）
+1. **先看本性（热/冷/湿/干）**。太阳产热而适度干燥；月亮主湿，且因借太阳之光而带适度之热；土星又冷又干、冷多于干（离太阳之热与地气都最远）；火星主干且强热（自身火性，又近太阳）；木星处土星之冷与火星之热之间，故温和，同时促暖与湿，但暖为主；金星同为温和，方向相反——由近太阳所得之热，不如由自身光量与吸收地湿所生之湿多；水星时而干、时而湿，两者都强。（R1–R6；金星「conversely」见第四章，R 节未单列）
 
-## A1：来源应用
+2. **吉凶来自本性，不是道德或命运**。热与湿是滋养、繁殖、凝聚的；干与冷是耗损、消散的。因此木星、金星与月亮（因热湿占优）被列为吉星/善因；土星（过冷）与火星（过干）被列为凶星/恶因；太阳与水星为「共同影响」，与什么星相连就助什么——太阳可因同伴而偏吉或偏凶，水星随同伴而吉或凶。这里的 benefic/malefic 是自然作用的分类，不是「好人/坏人」或「命好/命坏」的判词。（R7–R9）
 
-书里给的具体做法（不是我的发挥）：
+3. **阴阳有两层：本性 + 相对位置**。本性上，月与金星因主湿为阴；太阳、土星、木星、火星为阳；水星两可（时而干、时而湿，比例相等）。位置上，行星若晨出（先于太阳）为阳/ masculine，若昏没（随太阳后）为阴/ feminine；再按地平象限：从上升至中天、从西方地平至下中天为阳（东出象限），另两个象限为阴（西没象限）。（R10；第六章）
 
-- **先定本性**：按 CHAPTER IV 的表给每颗行星定热/冷/湿/干（日热而略干、月湿、土冷干、火干热、木温和偏暖湿、金温和偏湿、水干湿两可）。（R1–R7）
-- **再判吉凶**：以"热湿为滋养、干冷为耗损"为标准分吉星（木、金、月）与凶星（土、火），太阳与水星按同伴定吉凶。（R8、R9）
-- **定阳阴与昼夜**：按湿干定基础阳阴，再按"晨星/昏星"与地平线象限调整；昼星/夜星照 CHAPTER VII 分派，注意土火是被"反配"到相反时段以中和。（R10、R11）
-- **叠加太阳相对位置**：用月相（初现—上弦—满月—下弦—隐没）和行星阶段（初现—第一次留—夜升—第二次留—隐没）把性质再调向湿/热/干/冷。（R12、R13）
-- **记混合**：书里提醒行星间相互混合会生出更多性质变化，所以单个本性只是主调，还要看与之同处的其他天体。
+4. **昼夜性有「反配」的用意**。月与金星为夜星；太阳与木星为昼星；水星两可（晨出为昼，昏没为夜）。凶星中，土星配昼、火星配夜，不是「同类相加」，而是让相反的质去中和：土星之冷去平衡白昼之热，火星之干去平衡夜晚之湿，使二者受制而趋于温和。这条是「为什么土星昼、火星夜」的关键，不能讲反。（R11；第七章）
+
+5. **月相盈亏改性质**。以月亮从初现到隐没的增亏分四段：初现→上弦主湿；上弦→满月致热；满月→下弦致干；下弦→隐没致冷。若按日月角距（月−日 mod 360°）操作化：0°–90° 主湿，90°–180° 主热，180°–270° 主干，270°–360° 主冷；正落在 90°/180°/270° 边界时，两段交接要标注，不硬取一边。（R12）
+
+6. **行星自身的阶段也改性质**。书里说：行星晨见后至第一次留主湿；第一次留至夜升（rising at night）主热；夜升至第二次留主干；第二次留至隐没主冷。脚注提醒：这些位置并非都适用于金星与水星（它们不会在日落时「夜升」），所以对这两颗星不能机械套四段，须注明分段不适用或改用其会合/大距位置另述。（第八章）
+
+7. **混合会生出更多变化**。书里提醒：行星彼此混合，会由其他与之成相的天体的力量，令其固有性质「或多或少被改变」。所以读一颗星时，先定本性，再看同伴/相位对它的修正；单看本性只是主调，不是全部。（第八章）
+
+8. **读法次序与限制**。按「①本性 → ②吉凶/中性 → ③阴阳/昼夜 → ④太阳相位/月相/行星阶段 → ⑤混合与主题」逐层叠读，别把不同层的标签互相替代。`paipan.py` 能提供行星黄经、星座、整宫位、日月角距、东出/西没的简化标签与相位；它不直接给逆行/留/速度、精确可见性、黄纬或昼夜自动判断。缺的层要标「未核」，不得编造；也不把热冷湿干直接翻译成疾病诊断。
+
+## A1：来源应用 — 书里给的做法与可执行版本
+
+- **定本性**：太阳→热+适度干；月亮→湿+适度热；土星→冷+干（冷为主）；火星→干+强热；木星→温和（暖为主，兼湿）；金星→温和（湿多于热）；水星→干湿两可、等量。写下目标行星的本性主调。（R1–R6；金星第四章）
+- **分吉凶**：木、金、月为吉星；土、火为凶星；日、水为中性/共同影响，须看同伴。不要把「凶星」直接翻成「坏人/坏命」。（R7–R9）
+- **定阴阳/昼夜**：按本性湿干、晨出/昏没（对太阳前后）、地平象限、所属昼夜与反配（土昼、火夜）逐层写；水星不强行归一边。（R10、R11）
+- **读月相**：用日月角距分四段（0–90 湿、90–180 热、180–270 干、270–360 冷）；月相为盈/亏、初现/上弦/满月/下弦时，注明边界与日期。
+- **读行星阶段**：若有可靠星历的留/晨见/夜升/隐没日期，按「初现→第一次留=湿；第一次留→夜升=热；夜升→第二次留=干；第二次留→隐没=冷」修正；金星/水星须注明脚注的不适用提醒；没有数据不编。
+- **合参**：先定本性主调，再看同伴/相位如何混合改动；最后才与星座、宫位、主题合读（星座性质走 `ptolemy-sign-natures`，力度走 `ptolemy-planet-condition`）。
+- **守边界**：不把任何性质直接当疾病、寿数、道德或命运结论；健康问题只作提醒，不替代就医。
 
 ## A2：典型触发场景
 
-- 用户问"我的土星是不是就是个坏东西"，想知道凶星是不是等于灾难
-- 用户看到盘里月亮在盈/亏，问这会不会改它的含义
-- 用户问某行星是晨星还是昏星，为什么有时强有时弱
-- 用户想知道木星、金星"吉"在哪、和太阳水星的中性有什么不同
-- 用户要按《四书》给某行星一个性子，用来和它的星座/相位合起来读
+- 「我是 1988 年 11 月 2 日早上 8 点生的，我的土星是不是就是个坏东西、天生带灾？」
+- 「月亮在盈的阶段，它主湿还是主热？会不会改变性质？」
+- 「水星到底是吉星还是凶星？为什么有人说它中性？」
+- 「木星和金星都温和，为什么一个偏暖一个偏湿？」
+- 「我的火星是晨星还是昏星、逆行时性质会变吗？」
+- 「我想按《四书》给某颗星一个脾性读法，用来和它的星座/相位合参。」
 
 ## E：执行步骤
 
-1. **确认出生信息与要看的那颗行星**　输入：出生信息 + 目标行星（或光体/交点）。→ 输出：明确的对象与要看的主题。
-   🔴 **CHECKPOINT — 触发条件：无出生信息**：不激活，先索取。
+**数据获取（要报具体盘面时，先做这一步）**
 
-2. **定这套脾性**　输入：目标天体。→ 输出：一句热/冷/湿/干的定性（照 CHAPTER IV）。
-   🔴 **CHECKPOINT — 触发条件：用户把凶星直接等同"必出事"**：说明吉凶只是脾性分类，不是道德或命运的判词，转 `ptolemy-prescience-frame` 做校准。
+1. 安装依赖（国内镜像）：`python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus`。
+2. 在包根目录运行：`python -X utf8 tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz 8 --lat LAT --lon LON --place "出生地"`。Windows 控制台若报编码错误，保留 `-X utf8`。
+3. 从输出读：目标行星/太阳/月亮的黄经、星座、整宫位、东出/西没（工具按黄经差的简化标签）、日月角距（月−日 mod 360°）、主要相位。**不手填、不猜位置**。工具不输出：逆行/留/速度/夜升日期、黄纬、精确可见性、自动昼夜判断；这些要用相隔一日的两次排盘、可靠星历或下方昼夜判据另核，缺则标「未核」。
+4. 缺出生时间地点/只到日期时，按 `docs/排盘与星历.md` 降级；无盘时只讲一般本性，不报个人配置。
 
-3. **定吉凶**　输入：脾性与同伴。→ 输出：吉/凶/中性（日、水星视同伴）。照 R8/R9。
+**输入→输出表**
 
-4. **定阳阴与昼夜**　输入：湿干 + 与太阳先/后 + 地平线象限。→ 输出：阳/阴、昼/夜。照 R10/R11。
-   🔴 **CHECKPOINT — 触发条件：涉及土星/火星的昼夜反配**：提醒这是"异质相配以中和"，不是随便分派。
+| 步骤 | 输入 | 输出 |
+|---|---|---|
+| 1 过闸门与取数 | 出生信息/盘面、目标天体、问题 | 是否进入；目标行星与日月的盘面行；时间精度/缺项 |
+| 2 本性 | 目标天体 | 热/冷/湿/干主调（含「适度」「为主」限定） |
+| 3 吉凶/中性 | 本性 + 同伴（若有） | 吉/凶/中性；日、水的同伴依赖；非命运类说明 |
+| 4 阴阳与昼夜 | 湿干、对太阳前后、地平象限、昼夜盘 | 阳/阴、昼/夜/两可；昼盘/夜盘判定与未核项 |
+| 5 相位/阶段修正 | 日月角距、行星留/晨昏资料、同伴相位 | 月相四段或行星阶段修正；不适用/未核；混合修正 |
+| 6 合成与输出 | 前五步表、用户问题 | 主调 + 修正 + 合读建议（附依据/不确定性）+ 边界 |
 
-5. **叠加当下相位**　输入：月相盈亏或行星阶段（初现/留/夜升/隐没）。→ 输出：主调偏湿/热/干/冷哪一端。照 R12/R13。
-   🔴 **CHECKPOINT — 触发条件：主调涉及身体（如湿致松弛腐化、冷致耗损）**：转安全兜底 🆘/🏥，不作健康判断。
+1. **过闸门并取数**。确认用户问的是行星本性/当下状态，而不是庙旺、力度、相位类别或主题结果；相邻主题路由。要个人判断时先按数据路径排盘，取目标天体与日、月的黄经、星座、整宫位、东出/西没标签、日月角距。只问一般脾性（如「土星是什么性质」）可作文本回答。
+   - 🔴 **CHECKPOINT**：没完整出生信息、没有可靠盘面，或只给「大概的感觉」→ 不做个人盘面判断；先答可答的一般脾性并索取缺项（尤其是出生地/经纬度）；不报个人配置。
+   - **如果排盘失败 →** 先加 `-X utf8`；缺依赖用国内镜像安装；仍失败 → 用用户提供的可靠盘面（注明来源）或只讲一般脾性，不报位置。
+   - **如果时间只到时段 →** 行星落座可谨慎使用；上升/中天/宫位/昼夜若因此不稳，标「未校正」并不做硬性象限判断。
+
+2. **定本性主调**。直接按七政本性写：太阳热+适度干；月亮湿+适度热；土星冷干（冷为主）；火星干热（热强）；木星温和（暖为主、兼湿）；金星温和（湿多于热）；水星干湿交替（等量）。不要把「适度」「为主」「交替」这些限定词删掉，否则会把原书讲成单一标签。
+   - 🔴 **CHECKPOINT**：把「凶星/冷干」直接等同「命坏/带灾/坏人」→ 说明这是自然脾性分类，非道德或命运判词；转 `ptolemy-prescience-frame` 校准。
+   - **如果用户追问「土星是不是坏东西」→** 先答其本性（冷干、凶星类），再说明吉凶是作用分类；不要用「坏东西」作为结论。
+   - **如果目标天体不是七政（如交点、小行星），无法按本章本性判断（失败）→** 说明本书本章未给该对象的本性，不编造七政式属性。
+
+3. **定吉凶/中性**。木、金、月→吉星（滋养、凝聚）；土、火→凶星（耗损、消散）；日、水→共同影响，需看与什么行星相连（有同伴资料才判偏向）。吉/凶是自然作用倾向，不是事件保证。
+   - 🔴 **CHECKPOINT**：无同伴资料却要把日或水硬归吉/凶 → 保持「中性/随同伴」，说明缺资料不能定向；若用户要「吉星就一定好运」→ 转校准，不给保证。
+   - **如果无同伴资料、无法给日或水定向（失败）→** 保持「中性/随同伴」并标未定向，不硬判。
+   - **如果用户把「凶星」理解为道德评价或歧视 →** 明确原书 benefic/malefic 指热湿/干冷的作用分类，不评价人。
+   - **如果吉凶与本性看似冲突（月亮既阴/夜又吉）→** 说明这是不同层面的标签（湿→阴/夜；热湿滋养→吉），按图层并列，不互相取消。
+
+4. **定阴阳与昼夜**。① 阴/阳：月、金为阴；日、土、木、火为阳；水星两可；并按晨出/昏没与地平象限加注。② 昼夜星：月、金为夜星；日、木为昼星；水星两可（晨出昼、昏没夜）；土星昼、火星夜是「反配中和」。③ 判定个人盘的昼夜：若已知当地日出日落，以太阳在地平上为昼盘；否则可用 `paipan.py` 的太阳整宫位近似（太阳在 7–12 宫为地平上=昼，1–6 宫为地平下=夜），但太阳落 1/7 宫或时间不准时标「昼夜未核」。
+   - 🔴 **CHECKPOINT**：涉及土星/火星昼夜反配 → 说明是异质中和，不是随意分派；不能说「土星该配夜才顺」。
+   - **如果昼夜盘无法判定（无日出时间、太阳近地平、时间只到时段）→** 同时给出昼/夜两种条件下的修正，或标「未核」，不硬选。
+   - **如果水星该归昼还是夜失败 →** 保持「两可」，按晨出/昏没分别说明；不要强行一边。
+
+5. **叠加月相/行星阶段与混合**。① 月相：用日月角距（月−日 mod 360°）分四段——0–90° 湿、90–180° 热、180–270° 干、270–360° 冷；边界 90/180/270 附近注明交接。② 行星阶段：若有可靠的留/夜升/晨见/隐没资料，按「初现→第一次留=湿；第一次留→夜升=热；夜升→第二次留=干；第二次留→隐没=冷」修正；金星/水星注明脚注提醒，不机械套用。③ 混合：看目标星与何星成相/同处，说明其固有性质被加强、减弱或混入哪一端；没有相位/同伴资料就不编。`paipan.py` 不输出留/逆行/速度，需两次排盘或可靠星历；否则阶段层标「未核」。
+   - 🔴 **CHECKPOINT**：月相/阶段修正与本性有冲突（如土星冷干但阶段主湿）→ 分「本性主调」与「当下修正」两层并列，不把其中一层说成另一层；若用户用「水逆=倒霉」→ 说明逆行属处境/运动修正，不等于本 skill 的脾性改判，更不能直接推出吉凶。
+   - **如果缺少留/晨昏资料导致阶段层算不下去（失败）→** 只做月相与本性层，标「行星阶段未核」；不得用「可能逆行」补位。
+   - **如果涉及身体（湿致松弛腐化、冷致耗损等）→** 只作象征层描述，立即转安全兜底，不作医疗判断或诊断。
+
+6. **合成与输出**。给一张小表：本性主调 / 吉凶（含中性） / 阴阳与昼夜 / 月相或阶段修正 / 混合修正；再用 2–3 句回答用户具体问题（先直接回答「它是什么脾性、当下偏哪端」，再说修正与不确定性）。若缺数据，明确「个人化时辰/盘面不足，只能讲一般脾性」。最后一句边界：这是象征层的性质读法，不是道德、命运或医疗诊断；要落到具体主题需与盘面/主题 skill 合读。
+   - 🔴 **CHECKPOINT**：如果回答把凶星等同灾难、把湿冷直接说成病症、或把吉星说成必然好运 → 重写；涉及健康/寿命/危机 → 安全兜底与陪伴（急救 120、心理援助 12356）。
+   - **如果用户要求「直接说我这颗星会不会让我得病」→** 不接疾病判断；说明只能谈性质倾向，健康以医生为准，必要时给就医/支持资源。
+   - **如果数据不完整导致「完整星盘性质」做不下去（失败）→** 输出一般本性 + 已核月相/位置，并标未核的留/晨昏/混合层。
 
 ## B：边界与失败模式
 
-| 失败模式 | 长什么样 | 怎么退回去 |
+| 失败模式 | 典型表现 | 退回动作 |
 |---|---|---|
-| 把凶星当道德/命运判词 | "你土星重，所以命不好" | 🛑 吉凶只是脾性分类（R8/R9），改讲性质，转 `ptolemy-prescience-frame` 校准。 |
-| 只取本性，忘了当下相位 | 忽略月相/留/晨昏就给死结论 | 🛑 回到步骤5 叠加相位（R12/R13）。 |
-| 缺出生信息硬算 | 没出生信息也出行星性子 | 🛑 回到步骤1，不激活。 |
-| 把湿/冷直接说成病症 | "你湿气重所以要生病" | 🛑 走安全兜底，不作医疗判断。 |
-| 忽略混合 | 孤立读一颗星、不看同伴 | 🛑 照 R12/R13 补上与之同处的其他天体。 |
-| 昼夜反配被讲反 | 说土星"该配夜晚才顺" | 🛑 照 CHAPTER VII，土星配昼、火星配夜以中和。 |
+| 把凶星当道德/命运判词 | 「你土星重，所以命不好/是坏人」 | 吉凶只是脾性分类（R7–R9）；改讲性质，转 `ptolemy-prescience-frame` |
+| 只取本性，忘当下修正 | 忽略月相/晨昏/留就给死结论 | 回到步骤 5 叠月相/阶段/混合；缺资料标未核 |
+| 把湿/冷直接说成病症 | 「你湿气重，所以会得病」 | 安全兜底：只谈性质倾向，不作医疗判断，不替代就医 |
+| 缺出生信息硬算个人盘 | 只说「我感觉」就报行星状态 | 回到步骤 1；缺数据只讲一般脾性 |
+| 忽略混合 | 孤立读一颗星、不看同伴 | 照第八章补同伴/相位修正；无资料则标不完整 |
+| 昼夜反配讲反 | 说土星该配夜、火星该配昼 | 第七章：土星配昼、火星配夜以中和 |
+| 日/水硬归吉凶 | 无同伴资料就断言水星吉/凶 | 保持中性/共同影响；有同伴再定向 |
+| 把月亮的阴/夜/吉混成矛盾 | 认为月亮标签互相打架 | 分层并列：湿→阴/夜；热湿滋养→吉；不互相取消 |
+| 单次盘报逆行/留 | `paipan.py` 不输出却报「某星逆行」 | 两次排盘或可靠星历；否则标未核 |
+| 用简化东出/西没冒充完整晨昏 | 把工具标签当精确偕日升 | 注明工具按黄经差简化；不绝对断言可见性 |
+| 性质标签替代主题判断 | 「土星凶，所以你事业必败」 | 性质只是一层；主题细节走对应 skill，不给命运结论 |
+| 月相边界硬取一边 | 恰在上弦/满月/下弦不注明 | 标交接/边界，给相邻两段的可能 |
+
+**如果 X 失败 → Y**（速查）：
+- 如果没出生信息/盘面 → 只讲一般脾性，不报个人状态。
+- 如果时间只到时段/日期 → 行星落座谨慎用；角点/昼夜/象限不稳则标未校正。
+- 如果缺留/速度/月相资料 → 对应修正层标未核，只用已核层。
+- 如果用户把凶星/湿冷/逆行当命运或疾病 → 转 `ptolemy-prescience-frame` / 安全兜底。
+- 如果日/水无同伴资料 → 保持中性，不硬判。
+- 如果昼夜盘不确定 → 给两分支或标未核。
 
 **边界规则**：
-1. 本 skill 只定"行星自身的性质与当下状态"，不判入庙入旺/强弱（走 `ptolemy-dignities`、`ptolemy-planet-condition`）。
-2. 吉凶是脾性分类，不是道德或命运判决。
-3. 需要出生信息才能用；没有出生信息不激活。
-4. 任何涉及身体/疾病的推论，只谈倾向，不作诊断、不替代就医。
+1. 只定「行星本性 + 当下状态修正」；庙旺界/力度走 `ptolemy-dignities`、`ptolemy-planet-condition`；星座性质走 `ptolemy-sign-natures`；相位类别走 `ptolemy-aspects`；主题细节走对应 skill。
+2. 吉凶是自然作用分类，不是道德、人格或命运判决。
+3. 需要出生信息/可靠盘面才做个人化判断；缺数据不虚构位置、不编逆行/留。
+4. 一切结论用倾向语；不把象征层的热冷湿干直接翻成疾病或寿数。
+5. `paipan.py` 只给黄经/星座/整宫位/简化东出西没/日月角距/相位；缺的层按可靠资料另核并注明。
+6. 涉及身体、疾病、寿命、心理危机 → 安全兜底，只作提醒与陪伴，不作诊断或寿数断言（急救 120、心理援助 12356）。
 
 **自查清单**：
-- [ ] 我确认过出生信息
-- [ ] 我给出了这颗行星的热/冷/湿/干定性
-- [ ] 我按热湿滋养、干冷耗损定了吉凶
-- [ ] 我定了阳阴与昼夜，并留意土火的反配
-- [ ] 我叠加了月相/行星阶段，没只取本性
-
-**安全兜底**：🆘/🏥 凡涉及身体、疾病、寿命，只做提醒与陪伴，不作医疗判断、不做寿命断言、不替代就医；健康问题一律以医生为准（急救 120、心理援助 12356）。
+- [ ] 确认了出生信息/盘面与时间精度，注明哪些层未核
+- [ ] 给了目标天体的本性主调（含「适度/为主/交替」等限定）
+- [ ] 吉凶按热湿滋养、干冷耗损分；日、水保持中性或有同伴依据
+- [ ] 阴阳与昼夜分层写，土星昼/火星夜的反配没讲反
+- [ ] 月相按四段（或行星阶段按四段）叠加，边界注明；金星/水星脚注提醒
+- [ ] 看了混合/同伴修正，缺资料未编
+- [ ] 没有把凶星、湿冷、逆行直接说成灾病或命运
+- [ ] 缺出生信息时未报个人状态
+- [ ] 健康/寿命问题已转安全兜底
 
 ## 📖 练习手册
 
-1. **本性速记**：不看原文，默写七颗天体各自的热/冷/湿/干与吉凶，再回 R 节核对。
-2. **相位改性质**：挑一颗你自己的行星，写下它在满月/新月、晨星/昏星时性质会怎样变。
-3. **反配演练**：解释为什么土星配白天、火星配夜晚反而更"温和"。
+1. **本性速记**：不看原文，默写七政各自的热/冷/湿/干与吉凶，再回 R 节核对；特别检查太阳的「适度干」、土星的「冷多于干」、金星的「湿多于热」是否都写了。
+2. **月相改性质**：用 `tools/paipan.py` 排一张盘，读出日月角距（月−日 mod 360°），判断落在湿/热/干/冷哪一段；若恰在 90/180/270 附近，写出为什么要标交接。
+3. **反配演练**：用 2–3 句解释为什么土星配昼、火星配夜反而更「温和」，并指出它不是「同类相加」。
+4. **分层读一颗星**：任选一星写五层：本性 / 吉凶 / 阴阳昼夜 / 当下月相或阶段 / 混合修正；每层缺数据就写「未核」，不硬填。
+5. **边界改写**：把「你土星冷干，所以会生病/命不好」改写成含本性、吉凶分类与边界的 2 句话。
 
-## 🚫 反例黑名单（不要做的事）
+## 🚫 反例与黑名单
 
-1. 说"你是凶星所以命坏/是坏人"。
-2. 不管月相与行星阶段，只凭本性下结论。
-3. 把湿/冷直接翻成病症。
-4. 无出生信息也硬读。
-5. 把昼夜反配讲成"随便分的"。
+1. **「你是凶星重，所以命坏/是坏人。」** → 凶星是作用分类，不是人格或命运判词。
+2. **「不管月相、晨昏、留，这颗星本性如此，所以一定怎样。」** → 只取本性漏了当下修正；缺资料标未核。
+3. **「你湿气重/土星冷，所以要得病。」** → 不作医疗判断，不以象征层替代就医。
+4. **「没给出生信息，我先按感觉说你这颗水星逆行。」** → 缺数据不激活个人判断，不编位置/运动。
+5. **「土星应该配夜晚才顺，火星配白天才对。」** → 第七章反配：土星昼、火星夜，以异质中和。
+6. **「月亮既属阴、属夜又是吉星，这书自相矛盾。」** → 不同层面标签（湿→阴/夜；热湿滋养→吉），并列不矛盾。
+7. **「木星温和偏暖，金星也一样照着套就行。」** → 金星「conversely」：湿多于热，不能照搬木星。
+8. **「水星肯定是吉星/凶星，不用看同伴。」** → 日、水为共同影响；无同伴资料保持中性。
+9. **「单看一张盘就知道你火星留/逆行。」** → `paipan.py` 不输出留/逆行；需两次排盘或可靠星历。
+10. **「月相边界就取湿/热一边，不用说明。」** → 90/180/270 边界要注明交接，给相邻两段可能。
 
 ## 灰色地带
 
-- **水星的吉凶**：太阳与水星被书里定为"中性、随同伴定吉凶"，遇到水星时不要单独下吉凶，必须看它同处的行星。
-- **金星"方向相反"的温和**：金星温和但湿多于热，与木星"暖多于湿"方向不同；读金星时别照搬木星。
-- **月亮的双重身份**：月亮既主湿、属阴、为夜星，又在吉星之列；出现冲突说法时以"①本性 → ②吉凶 → ③阴阳昼夜 → ④当下相位"的顺序逐层叠读，别混为一谈。
+- **月亮的多重标签**：湿→阴/夜；热湿滋养→吉；借太阳之光带适度热；又在第七章被列为夜星。这些是不同层面的描述，按「本性→吉凶→阴阳昼夜→当下修正」逐层读，不互相取消。
+- **日/水的中性**：太阳与水星被列为「共同影响」，水星随同伴而吉/凶；没有同伴/相位资料时不硬定向，宁可说「中性、随同伴」。
+- **金星的「conversely」**：金星同属温和，但湿多于热；不要照搬木星「暖为主、兼湿」的写法。
+- **月相/阶段边界**：上弦、满月、下弦、留/夜升/隐没都在分段交界；日期按可靠星历确认，边界附近给相邻两段可能，不硬取一边。
+- **行星阶段对金/水的适用性**：原书脚注明说四段位置并非都适用于金星、水星；读这两颗星时不能机械套「夜升」等段，应注明局限或改用其会合/大距位置另述。
+- **昼夜盘判定**：`paipan.py` 不输出日出日落。可用太阳整宫位近似（7–12 宫昼、1–6 宫夜），但太阳在 1/7 宫或出生时间只到时段时容易错，须标未核或并列昼夜两条件。
+- **简化东出/西没**：工具按行星−太阳黄经差给「东出/西没」标签，不是完整可见性/偕日升；读「晨星/昏星」时注明这一口径，别把标签当作必然肉眼可见。
+- **「凶星」的现代感受**：用户听到「malefic」容易以为被贴坏标签；先翻译为「干/冷、耗散倾向」，再说明不是人的好坏或命运。
+- **身体与情绪话题**：用户把湿冷连接到病症或情绪时，先守安全边界；只谈象征性质，不诊断、不替代就医。

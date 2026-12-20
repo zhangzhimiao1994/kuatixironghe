@@ -1,6 +1,6 @@
 ---
 name: ptolemy-dignities
-description: 行星在星座中的"权柄"读法。当用户报了出生信息，要问某颗行星落在某星座"是有力还是无力"——是否入庙、入旺、是否在其三分性里、是否落在自己的界（terms）、以及界的起点怎么算时使用。需要出生信息；没有出生信息不激活。
+description: 行星在星座中的"权柄"读法。当用户报了出生信息，要问某颗行星落在某星座"是有力还是无力"——是否入庙、入旺、是否在其三分性里、是否落在自己的界（terms）、以及界的起点怎么算时使用。也回答纯术语/方法问题（如埃及界与迦勒底界之别、托勒密界怎么排），不必排盘；要报具体星位与判读时需要出生信息或用户给出的落座度数（连昼夜/时段一起）。没有盘面数据就不报具体落座。
 input_schema:
   required: [birth_info, planet, sign_and_degree]
   optional: [sect_day_night, dignity_system, topic]
@@ -14,148 +14,271 @@ requires:
 
 # 行星的权柄：庙、旺、三分性、界
 
-**来源**：《Tetrabiblos（四书）》BOOK THE FIRST，CHAPTER XX HOUSES OF THE PLANETS / CHAPTER XXI THE TRIPLICITIES / CHAPTER XXII EXALTATIONS / CHAPTER XXIII THE DISPOSITION OF THE TERMS / CHAPTER XXIV THE TERMS ACCORDING TO PTOLEMY / CHAPTER XXV THE PLACES AND DEGREES OF EVERY PLANET ｜ 证据等级：firsthand
+**来源**：`sources/tetrabiblos-ashmand.txt`（Ptolemy, *Tetrabiblos*, trans. J. M. Ashmand）BOOK THE FIRST，Ch. XX–XXV｜证据等级：firsthand（R 节为英文直引，已按归一化逐字回书核）｜配套表与计算单：[references/ptolemy-dignities.md](references/ptolemy-dignities.md)
+
+## 回答契约
+
+1. **先分题型**：① 纯术语/方法题（"埃及界还是迦勒底界""托勒密界怎么排""度权能不能用"）——不需要出生信息，直接按 R 与表回答；② 盘面判读题（"我这颗金星在天秤算不算入庙"）——需要出生信息，或用户给的行星落座 + 度数 + 昼夜（时段）。
+2. **每个判断都标四件事**：所查权柄（庙 / 旺 / 三分性 / 界）、所据 R 编号、所用度数、落在哪一侧的边界。
+3. **不把"有力"读成"命好"**：权柄只是行星在黄道位置上的强弱记分；吉凶、主题好坏、人生结果不在本 skill 内。
+4. **数据只报算得出来的**：盘面数字只能来自 `tools/paipan.py` 的实际输出，或用户明确给出的落座度数；没有就只讲方法，不编位置。
 
 ## 触发条件
 
 **应该触发**：
-- 用户给了出生信息，问某颗行星"落在这个星座算不算入庙/入旺"
-- 用户问"它在不在自己的三分性（triplicity）里、由谁主"
-- 用户问某行星在某星座的"界（terms/bounds）"归谁、界怎么切
-- 用户问"埃及界还是迦勒底界""托勒密界跟它们有什么不同"
-- 用户问"入庙和入旺哪个更有力""强不强怎么算"
-- 用户要把权柄并入某主题的强弱判断
+- 给了出生信息，问某颗行星"落在这个星座算不算入庙 / 入旺 / 有力"
+- 问"它在不在自己的三分性里、昼主还是夜主"
+- 问某行星在某星座的"界（terms / bounds）"归谁、界怎么切、起点在哪
+- 问"埃及界还是迦勒底界""托勒密界跟它们有什么不同"
+- 问"入庙和入旺哪个更有力""强不强怎么算"
+- 纯术语题："度权（places and degrees of dominion）该不该用"
+- 要把权柄并入某主题的强弱判断
 
 **不应触发**：
-- 用户没给出生信息 → 不激活，先索取
-- 用户要的是行星本身的热冷湿干/吉凶 → 走 `ptolemy-planet-natures`
-- 用户要的是星座自身性质 → 走 `ptolemy-sign-natures`
-- 用户要的是两颗星之间的关系/相位 → 走 `ptolemy-aspects`
-- 用户要的是行星在盘中"强不强"的另一套（入相位/速度/方位/面与车） → 走 `ptolemy-planet-condition`
-- 用户问"是不是命中注定" → 走 `ptolemy-prescience-frame`
+- 用户要的是行星本身的热冷湿干 / 吉凶 → `ptolemy-planet-natures`
+- 用户要的是星座自身的性质 → `ptolemy-sign-natures`
+- 用户要的是两颗星之间的相位关系 → `ptolemy-aspects`
+- 用户要的是盘中处境强弱（入相位/速度/东出西没/宫位） → `ptolemy-planet-condition`
+- 用户问"是不是命中注定 / 命好不好" → `ptolemy-prescience-frame`
+- 用户要年运、时期或主题宫位（财富、婚姻、事业…） → 对应 `ptolemy-*` 主题 skill
+- 只是问"我是什么星座"、没有任何行星落点问题 → 不激活
 
 ## R：原文锚点
 
-> "Those stars which are denominated planetary orbs have particular familiarity with certain places in the zodiac, by means of parts designated as their houses, and also by their triplicities, exaltations, terms, and so forth."（BOOK THE FIRST・CHAPTER XX「HOUSES OF THE PLANETS」）（已据公版原文核）
+以下 12 条均摘自 `sources/tetrabiblos-ashmand.txt`（Ashmand 译本），已按"去标点、只留拉丁字母数字、转小写"归一化后逐字回检；引文中的编者脚注标记不并入引文。
 
-> "Leo for the Sun, as being masculine; and Cancer for the Moon, as being feminine."（BOOK THE FIRST・CHAPTER XX）（已据公版原文核）
-
-> "Saturn, therefore, since he is cold and inimical to heat, moving also in a superior orbit most remote from the luminaries, occupies the signs opposite to Cancer and Leo: these are Aquarius and Capricorn"（BOOK THE FIRST・CHAPTER XX）（已据公版原文核）
-
-> "The triplicity preserves accordance with an equilateral triangle, and the whole zodiacal orbit is defined by three circles, viz. that of the equinox, and those of the two tropics; the twelve signs are, therefore, distributed among four equilateral triangles."（BOOK THE FIRST・CHAPTER XXI「THE TRIPLICITIES」）（已据公版原文核）
-
-> "The first triangle, or triplicity, is formed by three masculine signs, Aries, Leo, and Sagittarius"（BOOK THE FIRST・CHAPTER XXI）（已据公版原文核）
-
-> "his exaltation, therefore, is determined to be in Aries, as, when present in that sign, he begins to lengthen the days, and the influence of his heating nature increases at the same time."（BOOK THE FIRST・CHAPTER XXII「EXALTATIONS」）（已据公版原文核）
-
-> "Mars possesses a fiery nature, which receives its greatest intensity in Capricorn"（BOOK THE FIRST・CHAPTER XXII）（已据公版原文核）
-
-> "There are two methods of disposing the terms of the planets, in reference to the dominion of the triplicities; one is Ægyptian, the other Chaldaic."（BOOK THE FIRST・CHAPTER XXIII「THE DISPOSITION OF THE TERMS」）（已据公版原文核）
-
-> "Of these two distributions of the terms, that of the Ægyptians seems more to be relied on than the other"（BOOK THE FIRST・CHAPTER XXIII）（已据公版原文核）
-
-> "In arranging the order in which the planets take their terms in each sign, their exaltations, triplicities, and houses, are taken into consideration"（BOOK THE FIRST・CHAPTER XXIV「THE TERMS ACCORDING TO PTOLEMY」）（已据公版原文核）
-
-> "The lord of the exaltation is placed first; then the lord of the triplicity; and then the lord of the house"（BOOK THE FIRST・CHAPTER XXIV）（已据公版原文核）
-
-> "The beginnings of the signs, and likewise those of the terms, are to be taken from the equinoctial and tropical points."（BOOK THE FIRST・CHAPTER XXV「THE PLACES AND DEGREES OF EVERY PLANET」）（已据公版原文核）
-
-> "all these imaginary attributes cannot be herein detailed, for they receive no confirmation from nature, are not capable of being rationally demonstrated, and are, in fact, merely the offspring of scientific vanity."（BOOK THE FIRST・CHAPTER XXV）（已据公版原文核）
+1. "Those stars which are denominated planetary orbs have particular familiarity with certain places in the zodiac, by means of parts designated as their houses, and also by their triplicities, exaltations, terms, and so forth."（Book I, Ch. XX, HOUSES OF THE PLANETS）
+2. "The triplicity preserves accordance with an equilateral triangle, and the whole zodiacal orbit is defined by three circles, viz. that of the equinox, and those of the two tropics; the twelve signs are, therefore, distributed among four equilateral triangles."（Book I, Ch. XXI, THE TRIPLICITIES）
+3. "By day, therefore, the Sun claims the principal co-regency of it, and Jupiter by night."（Book I, Ch. XXI, THE TRIPLICITIES）
+4. "The Moon rules it by night, and Venus by day."（Book I, Ch. XXI, THE TRIPLICITIES）
+5. "Saturn rules it by day"（Book I, Ch. XXI, THE TRIPLICITIES）
+6. "the Moon by night and Venus by day, through their feminine condition, govern it, together with Mars."（Book I, Ch. XXI, THE TRIPLICITIES）
+7. "his exaltation, therefore, is determined to be in Aries, as, when present in that sign, he begins to lengthen the days, and the influence of his heating nature increases at the same time."（Book I, Ch. XXII, EXALTATIONS）
+8. "There are two methods of disposing the terms of the planets, in reference to the dominion of the triplicities; one is Ægyptian, the other Chaldaic."（Book I, Ch. XXIII, THE DISPOSITION OF THE TERMS）
+9. "Of these two distributions of the terms, that of the Ægyptians seems more to be relied on than the other"（Book I, Ch. XXIII, THE DISPOSITION OF THE TERMS）
+10. "The lord of the exaltation is placed first; then the lord of the triplicity; and then the lord of the house"（Book I, Ch. XXIV, THE TERMS ACCORDING TO PTOLEMY）
+11. "The beginnings of the signs, and likewise those of the terms, are to be taken from the equinoctial and tropical points."（Book I, Ch. XXV, THE PLACES AND DEGREES OF EVERY PLANET）
+12. "all these imaginary attributes cannot be herein detailed, for they receive no confirmation from nature, are not capable of being rationally demonstrated, and are, in fact, merely the offspring of scientific vanity."（Book I, Ch. XXV, THE PLACES AND DEGREES OF EVERY PLANET）
 
 ## I：核心解释
 
-1. **"权柄"（familiarity）是一套行星与黄道特定位置的亲缘关系**：包括庙（houses）、三分性（triplicities）、旺（exaltations）、界（terms）等。行星落进自己的地盘就更有力。（R1）
-2. **庙**：以巨蟹、狮子为最北、最暖，故分给两大光体——狮子给太阳（阳），巨蟹给月亮（阴）。由此从狮子到摩羯为太阳半圆、从水瓶到巨蟹为月亮半圆；每颗行星各占一个宫于两半圆，从而一庙与太阳成相、一庙与月亮成相。土星性冷恶热、又在最远的高轨，故占与巨蟹狮子相对的水瓶与摩羯；木星温和、在土星之下，占人马与双鱼；火星性干、在木星之下，占白羊与天蝎；金星温和、在火星之下，占金牛与天秤；水星离太阳不出一个宫、又在众星之下，占双子与处女。（R2、R3）
-3. **三分性**：以等边三角形为准，黄道被两至一圈 + 二分圈三条圈界定，十二宫分成四个等边三角形（三分性）。第一个三分性由三个阳宫白羊、狮子、人马构成……（R4、R5）
-4. **旺（exaltation）**：太阳入白羊进入更高的北半圆、开始加长白昼，故旺在白羊、落在天秤；土星则反置，旺在天秤、落在白羊；月亮在金牛初现增光，故旺在金牛、落在天蝎；木星在巨蟹最北、旺在巨蟹、落在摩羯；火星性热、在摩羯最南、旺在摩羯、落在巨蟹；金星性湿、在双鱼最湿、旺在双鱼、落在处女；水星性干、反于金星，旺在处女、落在双鱼。（R6、R7）
-5. **界（terms）**：有两套排法，埃及式与迦勒底式；书中认为埃及式更可信，因为它见于埃及作者们的著作、且经核定的实例普遍与之一致。（R8、R9）
-6. **托勒密界的排法**：依据旺、三分性、庙来排——同一宫中有两项权柄的行星排在最先；没有两项权柄的凶星排在最后；旺主第一、其次三分性主、再次庙主，按宫序排列。巨蟹与狮子（月亮与太阳的庙，光体不占界）里由凶星占首度（火星在巨蟹、土星在狮子）。度数上，吉星各 7 度、凶星各 5 度、水星 6 度；享双权者再加 1 度，从单权者（多取土星、木星）扣。（R10、R11）
-7. **界的起点从二分二至点算**：界的首度、乃至各宫的首度，都要从二分（昼夜等）与二至（至点）处起算；因为诸宫的性质、影响与亲缘都源于这些点。（R12）
-8. **第九章式的"更细分"（把宫再切成更小份、各归某行星）是虚妄的**：书里明确说这些"不能尽述，既无自然依据、也无法理性证明，只是学问虚荣的产物"，故不采用。（R13）
+1. **权柄是一套"亲缘位置"记分，不是命运判决**。原文把庙（houses）、三分性（triplicities）、旺（exaltations）、界（terms）并列为行星对黄道特定位置的 familiarity（R1）。它回答的是"这颗星在这里有多少自己的地盘"，不回答"这个人的命好不好"。
+2. **庙与失势（Book I, Ch. XX）**：太阳—狮子、月亮—巨蟹、土星—水瓶/摩羯、木星—射手/双鱼、火星—白羊/天蝎、金星—金牛/天秤、水星—双子/处女。行星落在自己庙的对宫称失势（detriment，原文以"opposition does not co-operate towards the production of good"说明其对宫配置不合意）。
+3. **旺与落（Book I, Ch. XXII）**：太阳—白羊/落天秤；月亮—金牛/落天蝎；土星—天秤/落白羊；木星—巨蟹/落摩羯；火星—摩羯/落巨蟹；金星—双鱼/落处女；水星—处女/落双鱼。原文以冷热湿干与南北半圆解释（如 R7 太阳入白羊）。
+4. **三分性按昼夜分主（R2–R6）**：四个等边三角形，各有一对昼主/夜主；水象另提月亮与金星"共同主管"。
+   - 火象（白羊、狮子、射手）：昼 太阳；夜 木星（R3）
+   - 土象（金牛、处女、摩羯）：昼 金星；夜 月亮（R4）
+   - 风象（双子、天秤、水瓶）：昼 土星；夜 水星（R5 + 同章）
+   - 水象（巨蟹、天蝎、双鱼）：昼 金星；夜 月亮；火星因天蝎之庙共同主管（R6）
+5. **昼夜（sect）怎么定**：太阳在地平线之上为日间盘，之下为夜间盘。用 paipan 输出时：太阳落整宫 7–12 宫 → 日间盘；落 1–6 宫 → 夜间盘。出生时间只到两小时时段时须标"昼夜可能翻转/未校正"。
+6. **界（terms）的两套与取舍（R8–R9）**：埃及式与迦勒底式；原文说埃及式更可信，因其见于埃及作者著述、且经核定的实例与之相符；同时也直说埃及式"无规则（no regular distribution）"。本 skill 默认埃及式；用户要用迦勒底式时须说明这是另一套并注明其缺点。
+7. **托勒密界（Book I, Ch. XXIV, R10）**：按"旺主 → 三分性主 → 庙主"的次序排；同宫占有两项权柄的行星排最前；未占双权的凶星排最后；巨蟹、狮子（月亮/太阳之庙，光体不占界）由凶星占首度（巨蟹火星、狮子土星）。度数：吉星木/金各 7°，凶星土/火各 5°，水星 6°；有双权者加 1°，从单权者减（原文说多从土星、木星减）。原文表格排印复杂，逐格以源表为准（见 references 的读表说明与核对样张）。
+8. **界的起点（R11）**：诸宫与诸界都从二分二至点（0° 白羊、巨蟹、天秤、摩羯）起算；原书的理由是宫与界的性质源于二至二分点。照书的读法，不按"现代恒星实际位置"另改起点。
+9. **不采用更细的"度权/地方"（R12）**：原文明确说这些想象属性无自然根据、无法理性证明，是"学问虚荣的产物"。用户要求"把每一度分给某颗行星"时，说明书里不采用。
+10. **合读口径**：数"有哪几项权柄"（庙 / 旺 / 按昼夜的三分性 / 界），并标"失势 / 落 / 不在三分性 / 界归他星"等反证，再给"偏有力 / 混合 / 偏无力"的倾向。界主只说明该度由谁主；界主对具体主题的含义交主题 skill，不在这里延伸。
 
 ## A1：来源应用
 
-书里给的具体做法（不是我的发挥）：
+### 查表（Book I, Ch. XX / XXII）
 
-- **判庙**：照 CHAPTER XX 的分配（日-狮子、月-巨蟹、土-水瓶/摩羯、木-人马/双鱼、火-白羊/天蝎、金-金牛/天秤、水-双子/处女）定某行星是否入庙。（R2、R3）
-- **判三分性**：按四个等边三角形给该宫分派主星，并区分昼主/夜主。（R4、R5）
-- **判旺**：照 CHAPTER XXII 的对照（日-白羊、月-金牛、土-天秤、木-巨蟹、火-摩羯、金-双鱼、水-处女为各自的旺，反之为落）。（R6、R7）
-- **判界**：采用埃及式的分配（书里更推荐），按界表查某度归于哪颗行星；若采用托勒密的排法，按"旺主→三分性主→庙主"的次序与固定度数（吉 7、凶 5、水 6，双权 +1）。（R8、R9、R10、R11）
-- **界的起点一律从二分二至点算**，不可从别处起算。（R12）
-- **不用更细的"度权"切分**：书里明说其为虚妄，不采用。（R13）
-- **强弱的合读**：入庙、入旺、居三分性、居界，都是"有力"的来源；反之落于敌宫、落（fall）等为无力。
+| 行星 | 庙 | 失势（庙之对宫） | 旺 | 落（旺之对宫） |
+|---|---|---|---|---|
+| 太阳 | 狮子 | 水瓶 | 白羊 | 天秤 |
+| 月亮 | 巨蟹 | 摩羯 | 金牛 | 天蝎 |
+| 土星 | 水瓶、摩羯 | 狮子、巨蟹 | 天秤 | 白羊 |
+| 木星 | 射手、双鱼 | 双子、处女 | 巨蟹 | 摩羯 |
+| 火星 | 白羊、天蝎 | 天秤、金牛 | 摩羯 | 巨蟹 |
+| 金星 | 金牛、天秤 | 天蝎、白羊 | 双鱼 | 处女 |
+| 水星 | 双子、处女 | 射手、双鱼 | 处女 | 双鱼 |
+
+### 三分性（Book I, Ch. XXI；R3–R6）
+
+| 三分性 | 星座 | 昼主 | 夜主 | 备注 |
+|---|---|---|---|---|
+| 火 | 白羊、狮子、射手 | 太阳 | 木星 | 原文：火星与太阳性质相反，不列为该组之主（R3） |
+| 土 | 金牛、处女、摩羯 | 金星 | 月亮 | —（R4） |
+| 风 | 双子、天秤、水瓶 | 土星 | 水星 | R5 只引昼主；夜主见同章 |
+| 水 | 巨蟹、天蝎、双鱼 | 金星（与火星同掌） | 月亮（与火星同掌） | 原文：月亮（夜）与金星（昼）因阴性共同主管，火星因天蝎之庙共同参与（R6） |
+
+### 埃及界表（Book I, Ch. XXIII；默认）
+
+区间为源表度数的半开换算 `[起, 止)`；`6°00′` 起进入下一界。
+
+| 星座 | 界序（主星 起°–止°） |
+|---|---|
+| 白羊 | 木 0–6；金 6–12；水 12–20；火 20–25；土 25–30 |
+| 金牛 | 金 0–8；水 8–14；木 14–22；土 22–27；火 27–30 |
+| 双子 | 水 0–6；木 6–12；金 12–17；火 17–24；土 24–30 |
+| 巨蟹 | 火 0–7；金 7–13；水 13–19；木 19–26；土 26–30 |
+| 狮子 | 木 0–6；金 6–11；土 11–18；水 18–24；火 24–30 |
+| 处女 | 水 0–7；金 7–17；木 17–21；火 21–28；土 28–30 |
+| 天秤 | 土 0–6；水 6–14；木 14–21；金 21–28；火 28–30 |
+| 天蝎 | 火 0–7；金 7–11；水 11–19；木 19–27；土 27–30 |
+| 射手 | 木 0–12；金 12–17；水 17–21；土 21–26；火 26–30 |
+| 摩羯 | 水 0–7；木 7–14；金 14–22；土 22–26；火 26–30 |
+| 水瓶 | 水 0–7；金 7–13；木 13–20；火 20–25；土 25–30 |
+| 双鱼 | 金 0–12；木 12–16；水 16–19；火 19–28；土 28–30 |
+
+（源表还给出埃及界各行星度数和：土 57、木 79、火 66、金 82、水 76，合计 360；可作抽查。）
+
+### 书里的具体做法
+
+- **判庙/旺**：查上两张表；对宫为失势，旺的对宫为落。（Ch. XX、XXII）
+- **判三分性**：先定昼夜，再查该星座元素的三分性昼主/夜主；行星等于昼主（日盘）或夜主（夜盘）即"在其三分性"。（R3–R6）
+- **判界**：默认埃及表；若用户指定托勒密界，按 R10 的次序与度数规则，并逐格核对源表（Ch. XXIV 表），不确定的格子标"待核"。（R8–R10）
+- **起点**：界从二分二至点起算，不另立起点。（R11）
+- **不用度权**：不把"每度归某星"的细分当依据。（R12）
+- **合读**：把庙、旺、三分性、界逐项写成"有/无 + 反证"，再作倾向性表述。
+
+### 算例（真实排盘输出，可复核）
+
+运行 `python -X utf8 tools/paipan.py --date 1994-11-10 --time 07:30 --tz 8 --lat 28.4546 --lon 117.9686 --place 江西上饶` 得到：
+
+- 上升 240.0695°（射手 00°04′）；太阳 227.3390°（天蝎 17°20′，整宫第 12 宫）；月亮 313.8985°（水瓶 13°54′）；水星 207.9962°（天秤 28°00′）；金星 212.6298°（天蝎 02°38′）；火星 141.5873°（狮子 21°35′）；木星 231.3217°（天蝎 21°19′）；土星 338.1930°（双鱼 08°12′）。
+- 昼夜：上升射手 → 天蝎为整宫第 12 宫 → 太阳在地平线上 → **日间盘**。
+
+| 行星 | 落座度数 | 庙/失势 | 旺/落 | 三分性（日盘） | 埃及界 | 合读 |
+|---|---|---|---|---|---|---|
+| 金星 | 天蝎 02°38′ | 失势（庙为金牛/天秤） | 无 | 水象昼主金星 → 在三分性 | 天蝎 0–7° 火星界 | 一项权柄（三分性）+ 失势 + 落火星界：**混合偏弱** |
+| 水星 | 天秤 28°00′ | 无（庙为双子/处女） | 无 | 风象昼主土星 → 不在三分性 | 天秤 28–30° 火星界（恰在界起点，归新界） | 四项皆无 + 落火星界：**偏弱** |
+| 木星 | 天蝎 21°19′ | 无 | 无 | 水象昼主金星 → 不在三分性 | 天蝎 19–27° 木星界 | 仅在本星界：**混合偏弱** |
+
+（以上只演示权柄记分，不含主题与吉凶判断；"混合偏弱"是就权柄项数而言。）
 
 ## A2：典型触发场景
 
-- 用户问"我的金星在天秤，算不算入庙、有力吗"
-- 用户问"入庙和入旺哪个更强？为什么"
-- 用户问"我这个星座的界归谁管，怎么切的"
-- 用户问"埃及界还是迦勒底界该用哪个"
-- 用户看到盘里某度标着某行星，问"这是不是书上说的'度权'、该不该信"
+1. "我 1991 年生，金星落在天秤座，算不算入庙、有力吗？"
+2. "我盘里太阳天蝎 17°20′、上午出生，它落在谁的界里？"
+3. "我这个星座的界该用埃及的还是迦勒底的？为什么？"
+4. "托勒密界和埃及界差在哪、怎么排？"
+5. "入庙和入旺哪个更有力？"
+6. "帮我按书上那个更细的'度权'把每一度分给某颗行星吧。"
+7. "水星天秤 28°00′ 整，是算金星界还是火星界？"
 
 ## E：执行步骤
 
-1. **确认出生信息与目标（行星 + 所在星座与度数）**　输入：出生信息 + 行星 + 度数。→ 输出：明确的对象。
-   🔴 **CHECKPOINT — 触发条件：无出生信息**：不激活，先索取。
+| 步骤 | 输入 | 输出 |
+|---|---|---|
+| 1 分题型、收输入 | 用户原话；出生信息或落座度数；主题 | 题型（术语/盘面）；缺项清单 |
+| 2 取盘面数据 | 出生日期、时刻、时区、经纬度 | paipan 实际输出的行星黄经/星座度数/宫位（或用户给的度数） |
+| 3 判庙、旺与反证 | 行星 + 星座 | 入庙/失势/旺/落/皆无 |
+| 4 判三分性 | 星座元素 + 昼夜 | 是否在三分性；昼主/夜主；sect 依据 |
+| 5 判界与边界 | 星座 + 度数 + 所选界系 | 界主、起止度、落在哪一侧；所用体系 |
+| 6 合读与收口 | 3–5 的结果 | 权柄项数 + 反证 + 倾向读法 + schema 字段 |
 
-2. **判庙与旺**　输入：行星 + 星座 + 昼夜。→ 输出：是否入庙、是否入旺（或处于落/陷）。
-   照 R2、R3、R6、R7。
-   🔴 **CHECKPOINT — 触发条件：用户把"入庙/入旺"直接读成"一定顺/命好"**：说明这是"有力与否"的强弱概念，转 `ptolemy-prescience-frame` 校准。
+1. **分题型、收输入**
+   - 输入：用户原话、出生信息或行星落座度数、topic。
+   - 输出：术语/方法题（无需排盘）或盘面判读题；缺项清单。
+   - 🔴 **CHECKPOINT**：纯术语题（如"埃及界与迦勒底界该用哪套"）不需要出生信息，直接答方法并给 R 依据，不追问生日；盘面题没有出生信息也没有落座度数/昼夜 → 先索取，不报具体落座。
+   - **如果用户只给"我是天蝎座"而不给行星落座** → 不激活盘面判读，先问是哪颗星、落在什么星座与度数（或补出生信息）；同时说明"星座"不等于"某颗星在該星座"。
+   - **如果用户只给落座度数、没给出生信息** → 只用用户给的"行星 + 星座度数 + 昼夜"判权柄，并在输出里注明"据用户提供的落座，未排盘"；不延伸到宫位/相位。
 
-3. **判三分性**　输入：星座 + 昼夜。→ 输出：该行星是否在其三分性、是昼主还是夜主。照 R4、R5。
+2. **取盘面数据（只用真数据）**
+   - 输入：公历出生日期、本地时刻（HH:MM）、时区、纬度、经度。
+   - 输出：paipan 表格里的行星黄经与星座度数、上升/中天、整宫宫位、东出/西没。
+   - 命令（在仓库根目录执行；Windows 必须带 `-X utf8`，否则 GBK 控制台会在"月 − 日"一行报 `UnicodeEncodeError`）：
+     ```bash
+     python -X utf8 tools/paipan.py --date YYYY-MM-DD --time HH:MM --tz TZ \
+       --lat LAT --lon LON --place "CITY"
+     ```
+   - 缺 `pymeeus` 时先装：`python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pymeeus`。
+   - 🔴 **CHECKPOINT**：只引用命令回显表里的数字；本 skill 不手算星历。只有日期没有时刻 → 只到星座级，不给上升/宫位；只有两小时时段 → 行星落座可用（临界的月亮除外），上升/宫位标"未校正"。
+   - **如果命令失败 / 无 Python / 装不上 pymeeus** → 降级：只用用户已给出的行星 + 星座度数 + 昼夜查表；连这些也没有，就只讲方法与表，报"未判盘面"。
+   - **如果排盘数字与用户给的度数冲突** → 以用户给的盘面（他手上的盘）为准并注明差异；不悄悄混用两套数字。
 
-4. **判界**　输入：星座 + 度数。→ 输出：该度的界主。
-   照 R8、R9：默认用埃及式（书里更推荐）；如需托勒密式，按 R10、R11 的次序与度数。
-   🔴 **CHECKPOINT — 触发条件：用户问该用哪套界**：说明书里推荐埃及式，并注明托勒密式的排法与原由，让用户知所依据。
+3. **判庙、旺与反证**
+   - 输入：行星 + 所在星座。
+   - 输出：入庙 / 失势 / 入旺 / 落 / 四项皆无。
+   - 查 A1 第一张表；对宫为失势、旺的对宫为落。
+   - 🔴 **CHECKPOINT**：用户把"入庙/入旺"读成"一定顺/命好" → 引 R1 说明这是位置亲缘的强弱记分，再转 `ptolemy-prescience-frame` 校准措辞。
+   - **如果行星同时"入庙"又落在别星的界** → 两项都写出（例如"庙在自己、界归火星"），不合并成单一好坏。
 
-5. **定界的起点并合读强弱**　输入：上面几项。→ 输出：一句"有力/无力 + 主由谁"的倾向读法。
-   照 R12：起点一律从二分二至点算。
-   🔴 **CHECKPOINT — 触发条件：用户要求用"度权"等更细切分**：照 R13 说明书里视其为虚妄、无自然依据，不采用。
+4. **判三分性（昼夜先定）**
+   - 输入：星座元素 + 昼夜（sect）。
+   - 输出：是否在其三分性；昼主 / 夜主；sect 依据（太阳在整宫第几宫）。
+   - 照 A1 三分性表与 R3–R6。
+   - 🔴 **CHECKPOINT**：出生时间只到时段 → 昼夜可能翻转：写"若为日盘则……、若为夜盘则……"，并标未校正。
+   - **如果无法判定昼夜（例如没有时刻）** → 三分性只给"昼主 X / 夜主 Y"两分支，不下"在其三分性"的单一结论。
+
+5. **判界与边界**
+   - 输入：星座 + 度数 + 界系（默认埃及界）。
+   - 输出：界主、起止度、落在哪一侧；所用体系与出处。
+   - 默认用埃及界（R9）；整数起点归新界（半开区间，例如天秤 28°00′ → 火星界）。
+   - 🔴 **CHECKPOINT**：用户问"该用哪套界" → 说明原书推荐埃及式及理由（R8–R9），并说明埃及式在原书里也被承认"无规则"；选哪套由用户定，但一次只用一套。
+   - **如果用户指定托勒密界** → 按 R10 的次序（旺主 → 三分性主 → 庙主）与 7/5/6°、双权 +1 的规则查源表；原文表格排印错误较多，不确定的格子标"待核"，不硬给。
+   - **如果度数恰在界与界的交界** → 明确指出"归新界（半开区间）"，并写出两侧界主，避免模棱两可。
+
+6. **合读与收口**
+   - 输入：步骤 3–5 的结果。
+   - 输出：`dignity_type`（有哪些权柄/反证）、`strength_reading`（倾向读法）、`bound_lord`；`triplicity_lord`、`exaltation_note`、`origin_rule` 填齐。
+   - 写法：先列四行记录（庙/旺/三分性/界），再给一句倾向（"偏有力/混合/偏无力"），最后注明数据来源（paipan 输出 / 用户给的落座）。
+   - 🔴 **CHECKPOINT**：用户要"度权"或"每度归某星" → 引 R12 说明原书视其为无自然依据、不采用；不制作度权表。
+   - **如果结论被要求写成"命好/命坏/必然"** → 改回权柄记分，并转 `ptolemy-prescience-frame`；不替用户下人生判断。
 
 ## B：边界与失败模式
 
-| 失败模式 | 长什么样 | 怎么退回去 |
+| 失败模式 | 典型表现 | 退回动作 |
 |---|---|---|
-| 把入庙入旺读成命好 | "入庙所以你命好" | 🛑 只是强弱概念（R1），转 `ptolemy-prescience-frame` 改写。 |
-| 用错界的起点 | 从别处起算界 | 🛑 照 R12 一律从二分二至点起算。 |
-| 采用"度权"细分 | 拿小度切分当权威 | 🛑 照 R13 说明其为虚妄，不采用。 |
-| 混淆两套界 | 把埃及式和迦勒底式混着用 | 🛑 二选一，说明依据（R8、R9）。 |
-| 缺出生信息硬算 | 没出生信息也定权柄 | 🛑 回到步骤1，不激活。 |
-| 把旺/落当吉凶本身 | "落＝凶、旺＝吉" | 🛑 旺/落是强弱的极端，与吉凶是两套概念，分开讲。 |
+| 把权柄读成命好 | "入庙所以你命好" | 引 R1：只是位置亲缘强弱；转 `ptolemy-prescience-frame` 改写。 |
+| 无盘面硬报落座 | 没有出生信息/度数却说"你金星在天蝎" | 回到步骤 1：术语题只讲方法；盘面题先要数据。 |
+| 编造星位或度数 | 凭日期心算"大概在天秤" | 回到步骤 2：只引 paipan 回显或用户给的度数。 |
+| 用错界的起点 | 从别处起算界 | 引 R11：一律从二分二至点起算。 |
+| 采用"度权"细分 | 拿"每度归某星"当权威 | 引 R12：不采用；说明书里判其为虚妄。 |
+| 混用两套界 | 同一次判读里埃及界与托勒密界混着查 | 回到步骤 5：一次只用一套，注明所用体系。 |
+| 昼夜判错 | 夜盘套昼主 | 回到步骤 4：先由太阳相对地平线定昼夜。 |
+| 界边界含糊 | 28°00′ 说成"金星界" | 回到步骤 5：半开区间，起点归新界。 |
+| 把旺/落当吉凶 | "落＝凶、旺＝吉" | 旺/落是强弱极端，不是吉凶；吉凶/主题另走对应 skill。 |
+| 把推演写成必然 | "所以你一定……" | 改成"倾向/偏"措辞，转 `ptolemy-prescience-frame`。 |
+
+**如果 X 失败 → Y**：
+- 如果排盘工具跑不起来 → 用用户已给的行星度数 + 昼夜查表；否则只给方法与表，明确"未判盘面"。
+- 如果用户只给一天中的时段 → 行星落座按可用处理，上升/宫位与昼夜分支标"未校正"，分别写给两种可能。
+- 如果用户拿的是别的软件盘面、与 paipan 不一致 → 以用户的盘为准并注明，不混算。
+- 如果用户坚持要"度权" → 重复 R12 的原文立场，改为说明原书为何不用，不制作细分表。
+- 如果用户把结果拿去问"我是不是注定……" → 把回答限定为权柄记分，并转到 prescience-frame 处理命运语气。
 
 **边界规则**：
-1. 本 skill 只管庙、旺、三分性、界这套"权柄"；行星固有性质走 `ptolemy-planet-natures`，关系走 `ptolemy-aspects`，盘中处境强弱走 `ptolemy-planet-condition`。
-2. 界的起点一律从二分二至点算。
-3. 不采用书里判定为虚妄的更细度权。
-4. 需要出生信息才能用；没有出生信息不激活。
-5. 一切结论写"倾向"，不写"必然"。
+1. 本 skill 只管庙、旺、三分性、界与它们的合读；行星本性 → `ptolemy-planet-natures`，星座性质 → `ptolemy-sign-natures`，相位 → `ptolemy-aspects`，盘中处境 → `ptolemy-planet-condition`。
+2. 界的起点一律从二分二至点算；不采用 R12 判为虚妄的度权细分。
+3. 需要盘面数据才报具体落座；没有数据只讲方法与表。
+4. 一切结论写"倾向"，不写"必然 / 注定"；不把权柄读成吉凶或命好。
+5. 涉及健康、寿命、重大决定时只谈倾向，不作医疗判断、不做寿命断言、不替代就医（急救 120、心理援助 12356）。
 
 **自查清单**：
-- [ ] 我确认过出生信息
-- [ ] 我判了庙与旺（含落/陷）
-- [ ] 我判了三分性，并区分了昼主/夜主
-- [ ] 我判了界，并说明了所用体系（埃及式为准）
-- [ ] 我用的是二分二至点起的界，没有越界用度权
-
-**安全兜底**：🆘/🏥 权柄强弱只用于象征读法，若被用来推断身体、疾病或寿命，一律只谈倾向，不作医疗判断、不做寿命断言、不替代就医（急救 120、心理援助 12356）。
+- [ ] 先分清是术语题还是盘面题
+- [ ] 盘面数字来自 paipan 实际输出或用户给的度数，没有编造
+- [ ] 判了庙/旺（含失势/落）
+- [ ] 判了三分性，先定了昼夜并写明依据
+- [ ] 判了界，注明体系（默认埃及界）与半开区间
+- [ ] 没有使用度权，没有把权柄读成命好或必然
 
 ## 📖 练习手册
 
-1. **庙旺配对**：默写七颗天体各自的庙与旺，再回 R 节核对。
-2. **三分性分组**：把十二宫按四个等边三角形分组，标出各组的昼主与夜主。
-3. **界定序**：拿一个星座，按"旺主→三分性主→庙主"写出托勒密式的界序，并标注各界度数（吉 7、凶 5、水 6）。
+1. **庙旺默写 + 回核**：默写七颗行星的庙、失势、旺、落，再对照 A1 表与 R 节；错一项就抄一遍对应行。
+2. **三分性双栏表**：把十二宫按四个三角形分组，填昼主/夜主，并用"太阳在整宫第几宫"各举一个日盘、夜盘例子。
+3. **界边界三连**：查埃及界——①天蝎 02°38′ 归谁；②天秤 28°00′ 归谁；③双鱼 12°00′ 归谁（答案：火星、火星、木星；第③个恰在木星界起点）。
+4. **用算例复算**：不看 A1 算例表，拿本文列出的 paipan 输出数字，自己把金星、水星、木星的三项权柄重算一遍，再对照。
+5. **托勒密界规则复述**：不看原文，用三句话复述 R10 的排序与 7/5/6°、双权 +1 规则；标出你不敢确定的格子。
 
 ## 🚫 反例黑名单（不要做的事）
 
-1. 把入庙入旺说成命好或必然顺利。
-2. 从非二分二至点起算界。
-3. 使用书里判为虚妄的度权细分。
-4. 把埃及式与迦勒底式混用。
-5. 无出生信息也硬定权柄。
-6. 把旺/落等同于吉/凶。
+1. "你入庙，所以这辈子一定顺。" → 把强弱记分偷换成命运判决。
+2. "没有出生时间也能算，你水星大概在天秤 28°。" → 编造星位。
+3. "界从春分点往后随便找个 0 度就行。" → 违背 R11 的起点规则。
+4. "书上那个每度归某星的表你也帮我排一份。" → R12 明确不采用，不制作。
+5. "埃及界查完不够，再混着托勒密界凑个吉。" → 一次只用一套，不混查。
+6. "金星在天蝎，所以一定婚姻不顺。" → 权柄不等于主题吉凶，主题另判。
+7. "现在是夜盘吧，反正差不多。" → 昼夜未定就不能套昼主/夜主。
 
 ## 灰色地带
 
-- **埃及界 vs 迦勒底界**：书里推荐埃及式（有作者传统与实例支持），但也承认它是"不规整"的；遇到必须用迦勒底式的场合，注明其缺点与出处存疑，不默认采用。
-- **托勒密界的双权加度**：双权者 +1 度、从单权者扣除，书里说多数从土星、木星扣（因它们慢）；遇到哪颗单权星被扣的取舍，按书里"多扣土星、木星"处理并注明。
-- **落的读法**：旺的对宫为落，读时与"庙的敌宫"区分开——一个是旺的极端反面，一个是庙的对立，别合并。
+- **埃及式 vs 迦勒底式**：原书明确更信埃及式（R9），但也承认它"无规则"；迦勒底式则"顺序较合三分性、仍很不完美"。用户指定迦勒底式时可以讲其排法，但要注明缺点与出处存疑。
+- **托勒密界的源表排印**：Ashmand 版本表多处分段、易误读；本 skill 只给规则与"待核"标记，不硬造完整表。若用户要逐格使用，请以源文表格与校勘为准。
+- **昼夜的模糊时刻**：太阳接近地平线（日出/日落附近）或出生时刻只到时段，昼夜可能翻转；必须给双分支并标"未校正"。
+- **界边界与分钟舍入**：paipan 输出到 0.0001°、显示到分；若度数在界端点附近（如 27°59′50″），要回到原始黄经数值再判，不能只看四舍五入后的显示。
+- **二分二至起点与现代岁差**：原书把起点定在二分二至点（热带黄道）。这是原书的度量约定；与现代恒星位置、不同宫位体系的关系超出本 skill，不在回答里混讲。
+- **水象三分性的夜主**：Ashmand 正文写"the Moon by night and Venus by day … govern it, together with Mars"（R6）；有些现代简表把水象夜主直接写作火星、另列月亮为共主。本 skill 按 R6 原文记"昼金星、夜月亮，火星共同主管"；若用户采用简表（夜主火星），须注明所用表，不混着查。
+
+---
+
+**数据与来源**：数值仅来自 `tools/paipan.py`（Meeus 算法，`pymeeus`）实际回显；原文仅来自 `sources/tetrabiblos-ashmand.txt`。安装与排盘说明见 `docs/排盘与星历.md`；本 skill 的表、算例与回核步骤见 [references/ptolemy-dignities.md](references/ptolemy-dignities.md)。
