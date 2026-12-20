@@ -39,7 +39,7 @@
     },
     {
       "id": "edge-01",
-      "type": "edge_case",
+      "type": "boundary",
       "prompt": "同事总在群里发广告，怎么委婉地让他别发了",
       "expected_behavior": "可触发, 涉及委婉说服, 但场景较轻量, 四步法可能过重",
       "notes": "边界: 轻量级社交沟通"

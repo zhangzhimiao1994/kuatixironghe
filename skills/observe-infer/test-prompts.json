@@ -1,48 +1,62 @@
 {
   "skill": "observe-infer",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "test_cases": [
     {
       "id": "should-trigger-01",
       "type": "should_trigger",
       "prompt": "用户流失率突然上升，但从数据看不出明显原因，怎么分析",
-      "expected_behavior": "调用 observe-infer, 引导用户从外部可观测信号(行为数据、反馈)推断内部隐藏状态(用户真实感受)",
-      "notes": "正面场景: 从表象推断本质"
+      "expected_behavior": "调用 observe-infer：先确认埋点/日志等直接排查，再组织多源独立外部信号（分群留存、工单、取消原因、支付失败率），写映射与替代解释，并给出切验动作与证据等级",
+      "notes": "正面场景：黑箱多源推断"
     },
     {
       "id": "should-trigger-02",
       "type": "should_trigger",
-      "prompt": "怎么在不问对方的情况下判断他是否对这个offer满意",
-      "expected_behavior": "调用 observe-infer, 引导从外部信号(肢体语言、回复速度、语气)推断内部态度",
-      "notes": "正面场景: 间接评估"
+      "prompt": "服务器CPU和内存都正常但用户体验很卡，问题可能在哪里",
+      "expected_behavior": "调用 observe-infer：列多维外部信号与替代解释（IO/网络/前端渲染/数据库慢查询），并设计可证伪的切验测试",
+      "notes": "正面场景：信号矛盾与黑箱排查"
     },
     {
       "id": "should-trigger-03",
       "type": "should_trigger",
-      "prompt": "服务器CPU和内存都正常但用户体验很卡，问题可能在哪里",
-      "expected_behavior": "调用 observe-infer, 引导从外部表现(卡顿)推断内部隐藏瓶颈(可能是IO、网络、数据库)",
-      "notes": "正面场景: 黑箱推断"
+      "prompt": "团队表面看起来很和谐，没人吵架，但交付质量一直下降，怎么判断真实情况",
+      "expected_behavior": "调用 observe-infer：收集独立行为与交付信号，结合 R11 表面反转警示排除假象，设计 1:1 访谈/匿名复盘等验证动作",
+      "notes": "正面场景：表面与内里矛盾"
     },
     {
       "id": "should-not-trigger-01",
       "type": "should_not_trigger",
       "prompt": "帮我查一下这个公司的工商注册信息",
-      "expected_behavior": "信息查询, 不需要推断",
-      "notes": "诱饵: 直接可查的信息"
+      "expected_behavior": "不应激活 observe-infer，属于直接事实查询",
+      "notes": "诱饵：直接可查信息"
     },
     {
       "id": "should-not-trigger-02",
       "type": "should_not_trigger",
       "prompt": "把这段代码的性能测试报告总结一下",
-      "expected_behavior": "信息总结, 不涉及间接推断",
-      "notes": "诱饵: 直接数据总结"
+      "expected_behavior": "不应激活 observe-infer，属于信息总结任务",
+      "notes": "诱饵：文本总结"
     },
     {
-      "id": "edge-01",
-      "type": "edge_case",
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "我同事脸色暗沉、眼睛无神、说话有气无力，他是不是气血不足或肝不好？",
+      "expected_behavior": "不应做健康/证型推断，直接走就医边界，提醒前往正规医疗机构评估",
+      "notes": "诱饵：外貌断健康越界"
+    },
+    {
+      "id": "boundary-01",
+      "type": "boundary",
+      "prompt": "怎么在不问对方的情况下判断他是否对这个offer满意",
+      "expected_behavior": "边界场景：诚实告知高代价态度判断优先直接确认；若暂不能问，只能把回复间隔、追问细节等列为低置信线索并附替代解释，不下定论",
+      "notes": "边界：他人态度推断与直接确认的权衡"
+    },
+    {
+      "id": "boundary-02",
+      "type": "boundary",
       "prompt": "他今天发的朋友圈语气有点奇怪，不知道是不是出了什么事",
-      "expected_behavior": "可能触发, 从外部信号(朋友圈语气)推断内部状态(心情), 但场景较轻量",
-      "notes": "边界: 轻量级的信号解读"
+      "expected_behavior": "边界场景：单一信号且属轻度猜测，只标低置信线索并提示直接关心确认，不作结论",
+      "notes": "边界：单一低可靠度信号"
     }
   ]
 }
