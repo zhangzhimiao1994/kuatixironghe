@@ -6,6 +6,11 @@
 - `sources/hanlongjing.txt` — 撼龍經／疑龍經／葬法倒杖（唐楊筠松，四庫本，含倒杖十二法、二十四砂葬法）
 - `sources/yilongjing.txt` — 疑龍經（維基文庫本，有标点，作**互校**用；冲突以四庫本为准）
 - `sources/xieji.txt` — 欽定協紀辨方書（三十六卷，四庫本）
+- `sources/dili-bianzheng.txt` — 地理辨正（蔣大鴻；卷一、卷二；卷三至卷五由下列補文補）
+- `sources/tianyujing-siku.txt` — 天玉經（四庫全書本；補卷三）
+- `sources/dutian-baozhao-jing.txt` — 都天寶照經（補卷四）
+- `sources/pingsha-yuchi-bianwei.txt` — 平砂玉尺辨僞（補卷五）
+- `sources/xuexin-fu.txt` — 雪心賦（形巒來源）
 
 规矩：`distill/kanyu/STYLE.md`；骨架：`templates/skill-template/SKILL.md`；范例：`skills/hexagram-situation-diagnosis/SKILL.md`。
 

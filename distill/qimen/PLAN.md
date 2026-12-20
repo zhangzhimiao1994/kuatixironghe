@@ -1,7 +1,7 @@
 # 蒸馏计划 · 奇门遁甲（qimen）
 
 维度：**奇门遁甲**（象征层）｜前缀 `qimen-*`｜入口 skill `qimen-hub`
-来源：`sources/qimen-dunjia-tongzong.txt`（只准从这里抄引文）
+来源：`sources/qimen-dunjia-tongzong.txt`（只准从这里抄引文）；`sources/yanbo-diaosou-ge.txt`（煙波釣叟歌，文本補充來源）；卷四至卷九掃描 PDF 待完整到件
 规矩：`distill/qimen/STYLE.md`；骨架：`templates/skill-template/SKILL.md`。
 说明：本 PLAN 的引文清单由源文本按主题关键词筛出 3 条候选并回书核验；行号是 1-based 源行号，供内部核对，不写出处。
 

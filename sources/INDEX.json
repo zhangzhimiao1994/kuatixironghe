@@ -143,6 +143,266 @@
    "chars": 1150189,
    "lines": 13333,
    "sha256": "7473fbad6e2dee50ea4559394fdac3358da8d6c25dd20889204c01e4963ae0de"
+  },
+  {
+   "slug": "bingjian",
+   "title": "冰鑒",
+   "edition": "七章＋跋（維基文庫；完整）",
+   "file": "bingjian.txt",
+   "chars": 3051,
+   "lines": 65,
+   "sha256": "d70045472ccb2b5aff9ecbec358fcb6152fb746e1487c741392d0a4d5c7898b6",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/bingjian.txt"
+  },
+  {
+   "slug": "daodejing",
+   "title": "道德經（王弼本）",
+   "edition": "王弼注本＋陸德明音義（維基文庫；完整）",
+   "file": "daodejing.txt",
+   "chars": 28265,
+   "lines": 4089,
+   "sha256": "0e78b0db56a89fa8254f9b80ebdd1440db4ee9810716ac3228f3e166cd47ad31",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/daodejing.txt"
+  },
+  {
+   "slug": "dili-bianzheng",
+   "title": "地理辨正",
+   "edition": "蔣大鴻；維基文庫（卷一、卷二全文；卷三至卷五缺本文，由 tianyujing-siku／dutian-baozhao-jing／pingsha-yuchi-bianwei 補）",
+   "file": "dili-bianzheng.txt",
+   "chars": 11649,
+   "lines": 187,
+   "sha256": "7cad0b4a4c2e7a1a205c492c081a35c219c19218bbc3b41ce9e09bf7c8a0f1e1",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/dili-bianzheng.txt"
+  },
+  {
+   "slug": "huangdi-neijing",
+   "title": "黃帝內經",
+   "edition": "素問二十四卷＋靈樞十二卷（維基文庫，162篇；完整）",
+   "file": "huangdi-neijing.txt",
+   "chars": 188139,
+   "lines": 7839,
+   "sha256": "6dda488dbfd802b541961c90bd116dc8548e4957e3b0323fed1c8996ad6dc3bb",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/huangdi-neijing.txt"
+  },
+  {
+   "slug": "huozhulin",
+   "title": "火珠林",
+   "edition": "八十四節（維基文庫；完整）",
+   "file": "huozhulin.txt",
+   "chars": 20807,
+   "lines": 1294,
+   "sha256": "3e698aa7a9a12a8e66f5be71f6ef6e43067c0b6247aa621b647d2405c85c2cc4",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/huozhulin.txt"
+  },
+  {
+   "slug": "liuren-daquan",
+   "title": "六壬大全（四庫全書本）",
+   "edition": "四庫全書本十二卷（OCR；完整）",
+   "file": "liuren-daquan.txt",
+   "chars": 196451,
+   "lines": 10715,
+   "sha256": "0ba8871d452f18c84cd86a430a9db0fd4b44905061dcfb6d605e9584fe94bc03",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/liuren-daquan.txt"
+  },
+  {
+   "slug": "meihua-yishu",
+   "title": "梅花易數",
+   "edition": "邵雍；序＋三卷126節（維基文庫；完整）",
+   "file": "meihua-yishu.txt",
+   "chars": 41099,
+   "lines": 1733,
+   "sha256": "7dd94fb9a7528bc4a6cf077e118d6fd46a563ae7b826cad2ba9df7a858e7c068",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/meihua-yishu.txt"
+  },
+  {
+   "slug": "nanjing",
+   "title": "難經",
+   "edition": "八十一難（維基文庫；保留校勘記）",
+   "file": "nanjing.txt",
+   "chars": 15008,
+   "lines": 678,
+   "sha256": "0dc5bb5b5d2eb5039f0f82fd14d67ede34ed09dc69da376cd852d4cf1f8d206c",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/nanjing.txt"
+  },
+  {
+   "slug": "shenfeng-tongkao",
+   "title": "神峰通考",
+   "edition": "張楠；全書單頁（維基文庫簡體本；完整）",
+   "file": "shenfeng-tongkao.txt",
+   "chars": 148389,
+   "lines": 6047,
+   "sha256": "515495466e5d349898d3a547370c0163e9df14d92f72bcaef2914d5ea0ebb80f",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/shenfeng-tongkao.txt"
+  },
+  {
+   "slug": "sunzi-bingfa",
+   "title": "孫子兵法",
+   "edition": "十四篇（維基文庫；完整）",
+   "file": "sunzi-bingfa.txt",
+   "chars": 10224,
+   "lines": 210,
+   "sha256": "b7957ce95aa0117fc10af42efe3ee7df9736f3a3ae213d629fcca4b1c4bc59bf",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/sunzi-bingfa.txt"
+  },
+  {
+   "slug": "tetrabiblos-ashmand",
+   "title": "Ptolemy's Tetrabiblos (Ashmand)",
+   "edition": "J. M. Ashmand 英譯本（Gutenberg #70850；4 books＋前言、注、附錄含 Centiloquy；完整）",
+   "file": "tetrabiblos-ashmand.txt",
+   "chars": 423983,
+   "lines": 9321,
+   "sha256": "a1de8fa697924c4f6a106b4578dcce0e9ede33d0fcded2d1ddd6035ebffe90af",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/tetrabiblos-ashmand.txt"
+  },
+  {
+   "slug": "tianyujing-siku",
+   "title": "天玉經（四庫全書本）",
+   "edition": "四庫全書本（卷一至卷三＋外編；OCR；完整）",
+   "file": "tianyujing-siku.txt",
+   "chars": 11407,
+   "lines": 415,
+   "sha256": "04c2c43c2099706ea2fbaccf48062d7280dd2688c8f8a419f740ad0186dd6e10",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/tianyujing-siku.txt"
+  },
+  {
+   "slug": "yanbo-diaosou-ge",
+   "title": "煙波釣叟歌",
+   "edition": "全篇歌訣（維基文庫；含校勘異文）",
+   "file": "yanbo-diaosou-ge.txt",
+   "chars": 1894,
+   "lines": 223,
+   "sha256": "1e1ab52c9440a23fd3ca08302d2fa98f7dd05b861e591c0ac5e9258066a37e67",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/yanbo-diaosou-ge.txt"
+  },
+  {
+   "slug": "yichuan-yizhuan-siku",
+   "title": "伊川易傳（四庫全書本）",
+   "edition": "程頤；提要＋御製題＋序＋四卷（四庫 OCR；完整）",
+   "file": "yichuan-yizhuan-siku.txt",
+   "chars": 130922,
+   "lines": 8721,
+   "sha256": "641076662ebaefc68c52b08fcc2ab6b440c4594c19f393574167a2f4a87a5eb3",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/yichuan-yizhuan-siku.txt"
+  },
+  {
+   "slug": "yuanhai-ziping",
+   "title": "淵海子平",
+   "edition": "維基文庫版（標註未完成；約72節；早期版本，由 yuanhai-ziping-supplemented 增補）",
+   "file": "yuanhai-ziping.txt",
+   "chars": 55946,
+   "lines": 4964,
+   "sha256": "8d73c931ae8ebab05f1d9a44fd991ca965f4c97c22c2d6d7c3dd3f872015c783",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/yuanhai-ziping.txt"
+  },
+  {
+   "slug": "zengshan-buyi",
+   "title": "增刪卜易",
+   "edition": "野鶴老人；序＋卷一至卷四（維基文庫，含今人錄入者言，引用需區分）",
+   "file": "zengshan-buyi.txt",
+   "chars": 123605,
+   "lines": 6733,
+   "sha256": "a08322f90429d10aa3b263ccb9709a2058405a69fcaed1d870b12620e98cc4f1",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/zengshan-buyi.txt"
+  },
+  {
+   "slug": "zhangguo-xingzong",
+   "title": "張果星宗",
+   "edition": "十八卷（維基文庫簡體橫排；完整）",
+   "file": "zhangguo-xingzong.txt",
+   "chars": 191199,
+   "lines": 1670,
+   "sha256": "ec79aa2e1df715ae35a901d96ccc18a670109e933ee46222de14940f3d1c529f",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/zhangguo-xingzong.txt"
+  },
+  {
+   "slug": "zhouyi-jijie-siku",
+   "title": "周易集解（四庫全書本）",
+   "edition": "李鼎祚；提要＋序＋十七卷（四庫 OCR；完整）",
+   "file": "zhouyi-jijie-siku.txt",
+   "chars": 126814,
+   "lines": 8971,
+   "sha256": "7712607ad6ae5c429fa79e6e111d604488bce9aa695c03cbbb538da9c280bf5c",
+   "source_document": "kuatixironghe-missing-books.zip -> missing-books/zhouyi-jijie-siku.txt"
+  },
+  {
+   "slug": "bazhai-mingjing-selected-text",
+   "title": "八宅明鏡（古文選讀）",
+   "edition": "清·箬冠道人；部分選讀本，非全本（常先·易古籍書庫）",
+   "file": "bazhai-mingjing-selected-text.txt",
+   "chars": 16631,
+   "lines": 525,
+   "sha256": "29197000784cfbed2f967745fbd1c21ef367241c80d5e4f3f9472dad9b83b5fb",
+   "source_document": "kuatixironghe-part2-texts.zip -> bazhai-mingjing-selected-text.txt"
+  },
+  {
+   "slug": "bushi-zhengzong",
+   "title": "卜筮正宗",
+   "edition": "清·王洪緒；十四卷（常先·易古籍書庫；完整，取原貌字形）",
+   "file": "bushi-zhengzong.txt",
+   "chars": 135347,
+   "lines": 8192,
+   "sha256": "2a8d1e6f05274094eb8fbb3a17ef17d7bc8d16a83f612d024bc1a5fe1f7b779f",
+   "source_document": "kuatixironghe-part2-texts.zip -> bushi-zhengzong.txt"
+  },
+  {
+   "slug": "dutian-baozhao-jing",
+   "title": "都天寶照經",
+   "edition": "舊題唐·楊筠松；蔣大鴻注、范宜賓附按；上中下三篇（常先·易古籍書庫；完整）",
+   "file": "dutian-baozhao-jing.txt",
+   "chars": 4138,
+   "lines": 155,
+   "sha256": "40ef01de1108c6332a3c453c2207ff990ef3d8d394a91674f6dd39f66820ed91",
+   "source_document": "kuatixironghe-part2-texts.zip -> dutian-baozhao-jing.txt"
+  },
+  {
+   "slug": "liuren-zhinan-guben-juan1-2",
+   "title": "六壬指南（純古本卷一至卷二）",
+   "edition": "明·陳公獻；序＋卷一注釋心印賦＋卷二注釋指掌賦（維基文庫；缺卷三、卷四；與 liuren-zhinan 同書異版）",
+   "file": "liuren-zhinan-guben-juan1-2.txt",
+   "chars": 23776,
+   "lines": 1482,
+   "sha256": "e19c637d5d7060872c420c6eb4173d7dc6e9c5d5a32673807332b94342391bd4",
+   "source_document": "kuatixironghe-part2-texts.zip -> liuren-zhinan-guben-juan1-2.txt"
+  },
+  {
+   "slug": "mingli-yueyan",
+   "title": "命理約言",
+   "edition": "清·陳之遴；古文部分99節（常先·易古籍書庫；已刪現代按語；非十卷全本）",
+   "file": "mingli-yueyan.txt",
+   "chars": 41860,
+   "lines": 356,
+   "sha256": "89bc2bac866445913a0e1fb4f2de1b4f1b1625c7cfeae4a9010f6a418a7f5ce5",
+   "source_document": "kuatixironghe-part2-texts.zip -> mingli-yueyan.txt"
+  },
+  {
+   "slug": "pingsha-yuchi-bianwei",
+   "title": "平砂玉尺辨僞",
+   "edition": "清·蔣平階；辨僞總論至總論後（維基文庫；完整）",
+   "file": "pingsha-yuchi-bianwei.txt",
+   "chars": 9162,
+   "lines": 49,
+   "sha256": "ca870a877b3a690d3e2afeb27a61821dff94c692fb6719c7e36c98beab4f1dd3",
+   "source_document": "kuatixironghe-part2-texts.zip -> pingsha-yuchi-bianwei.txt"
+  },
+  {
+   "slug": "xuexin-fu",
+   "title": "雪心賦",
+   "edition": "舊題唐·卜應天；五章（GitHub youngzs/xuanxue；完整）",
+   "file": "xuexin-fu.txt",
+   "chars": 6597,
+   "lines": 405,
+   "sha256": "2af4842278ff270953f3fb8f8370de0e692fa2b26f2142b2c505b6973e629256",
+   "source_document": "kuatixironghe-part2-texts.zip -> xuexin-fu.txt"
+  },
+  {
+   "slug": "yuanhai-ziping-supplemented",
+   "title": "淵海子平（增補本）",
+   "edition": "維基文庫前版＋補入詩訣、格局篇（增補主本；與 yuanhai-ziping 同書異版）",
+   "file": "yuanhai-ziping-supplemented.txt",
+   "chars": 72128,
+   "lines": 5542,
+   "sha256": "242b9da9a551081a284538568e91a2aa1937a33d4a4b0eb3c601d4a6b53f4fac",
+   "source_document": "kuatixironghe-part2-texts.zip -> yuanhai-ziping-supplemented.txt"
   }
  ]
 }

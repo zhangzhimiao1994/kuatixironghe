@@ -5,6 +5,8 @@
 - `sources/zhouyi-jing.txt` — 周易（經文，維基文庫本，4.9 万字）
 - `sources/zhouyi-benyi.txt` — 周易本義（宋朱熹，四庫全書本，14.9 万字）
 - `sources/zhouyi-zhengyi.txt` — 周易正義（唐孔穎達等，十三經注疏本，30.0 万字）
+- `sources/zhouyi-jijie-siku.txt` — 周易集解（四庫全書本，李鼎祚；17卷）
+- `sources/yichuan-yizhuan-siku.txt` — 伊川易傳（四庫全書本，程頤；4卷）
 
 规矩：`distill/zhouyi/STYLE.md`；骨架：`templates/skill-template/SKILL.md`。
 

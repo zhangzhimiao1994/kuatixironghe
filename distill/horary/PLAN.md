@@ -1,7 +1,7 @@
 # 蒸馏计划 · 卜卦占星（horary）
 
 维度：**卜卦占星**（象征层）｜前缀 `horary-*`｜入口 skill `horary-hub`
-来源：`sources/christian-astrology.txt`（只准从这里抄引文）
+来源：`sources/christian-astrology.txt`（只准从这里抄引文）；`sources/tetrabiblos-ashmand.txt`（托勒密《Tetrabiblos》Ashmand 英譯，理論參考來源，未自動新增 skill）
 规矩：`distill/horary/STYLE.md`；骨架：`templates/skill-template/SKILL.md`。
 说明：本 PLAN 的引文清单由源文本按主题关键词筛出 3 条候选并回书核验；行号是 1-based 源行号，供内部核对，不写出处。
 

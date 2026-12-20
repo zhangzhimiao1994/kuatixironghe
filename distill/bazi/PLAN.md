@@ -6,6 +6,10 @@
 - `sources/ditianxu.txt` — 滴天髓闡微（清任鐵樵注，維基文庫本）
 - `sources/qiongtongbaojian.txt` — 窮通寶鑑（欄江網系，維基文庫本）
 - `sources/zipingzhenquan.txt` — 子平真詮（清沈孝瞻，**48 篇全**：前二十九篇 epub ＋ 後二十九至四十八篇 epub／docx 互校；共 34,929 字）
+- `sources/yuanhai-ziping.txt` — 淵海子平（維基文庫早期版本，標註未完成）
+- `sources/yuanhai-ziping-supplemented.txt` — 淵海子平增補本（前版＋詩訣、格局篇；與 `yuanhai-ziping.txt` 同書異版，以本件為主）
+- `sources/shenfeng-tongkao.txt` — 神峰通考（張楠；全書）
+- `sources/mingli-yueyan.txt` — 命理約言（清陳之遴；古文部分99節，非十卷全本）
 
 规矩：`distill/bazi/STYLE.md`；骨架：`templates/skill-template/SKILL.md`。
 

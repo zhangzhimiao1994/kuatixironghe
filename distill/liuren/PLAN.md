@@ -1,7 +1,7 @@
 # 蒸馏计划 · 大六壬（liuren）
 
 维度：**大六壬**（象征层）｜前缀 `liuren-*`｜入口 skill `liuren-hub`
-来源：`sources/liuren-zhinan.txt`（只准从这里抄引文）
+来源：`sources/liuren-zhinan.txt`（只准从这里抄引文）；`sources/liuren-daquan.txt`（六壬大全四庫本）；`sources/liuren-zhinan-guben-juan1-2.txt`（六壬指南純古本卷一至卷二，與 `liuren-zhinan.txt` 同書異版）
 规矩：`distill/liuren/STYLE.md`；骨架：`templates/skill-template/SKILL.md`。
 说明：本 PLAN 的引文清单由源文本按主题关键词筛出 3 条候选并回书核验；行号是 1-based 源行号，供内部核对，不写出处。
 
