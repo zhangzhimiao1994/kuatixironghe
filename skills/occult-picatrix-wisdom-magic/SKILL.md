@@ -110,6 +110,7 @@ output_schema:
 - insight：只引 R1/R2：R1 给魔法与智慧的定位，R2 给理论/实践（知识与操作）的区分，明确不是善恶道德二分；不展开 R10–R32。
 - action：按 Book I 与 Source Library AI 英译 v1.0.0 回查 R1/R2；本 skill 不给现实操作。
 - condition_match：已核 R1/R2 定义；missing_info：若问章号，原书无章号可补。
+自然语言答段：按 R1，魔法是「cause is hidden from most minds」且难以推演者；按 R2，它分为「theoretical」与「practical」两部分，理论部分研究恒星位置、射线与行星关系。这里只给 Picatrix 的文本定义，不把它当作现代科学或舞台魔术，也不推出护符/择时操作。
 （不编造章号/现实效果。）
 
 ## B：边界与失败模式
