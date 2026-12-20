@@ -1,5 +1,5 @@
 skill	d1	d2	d3	d4	d5	d6	d7	d8	d9	raw_99	score_100	notes
-qimen-zongfu-qili	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after E/B/selfcheck specialization for R1-R9 chao-jie/sanyuan/leap conditions; d8 fixed 9.5
+qimen-zongfu-qili	9.5	9.5	9.5	9.5	9.5	9.5	9.0	9.5	9.5	93.45	94.39	static d1/d5/d9 upgraded after description/threshold precision/blacklist; d8 fixed 9.5
 qimen-sishi-ge-ji	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R1-R11 auspicious-geju/旺相/活诀 and dedicated failure modes; d8 fixed 9.5
 qimen-bamen-jiuxing-fu	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R5 label handling, original section labels and dedicated selfcheck; d8 fixed 9.5
 qimen-bingzhan-fangwei	9.0	9.5	9.5	9.5	9.0	9.5	9.0	9.5	9.0	91.95	92.88	static d3/d5/d7 upgraded after R1-R7 original section labels, main-guest E4 order and military failure modes; d8 fixed 9.5
