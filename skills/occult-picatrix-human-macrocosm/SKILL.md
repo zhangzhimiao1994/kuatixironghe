@@ -97,6 +97,14 @@ output_schema:
 
 5. **收口**：文本题给定义、层级、条件与篇名；现实行动题只给文本边界，不做改运/召唤/超自然操作。
 
+**完整输出样例（假设问题：Picatrix 里人的位阶与存在之链怎么读？）**：
+- perspective：这是文本宇宙论题，按 R1–R3 读存在之链、意志连接与小宇宙关系，不当作现代科学事实。
+- insight：R1 的链条从 Principle → Element → Simple Element → Matter Hyle → Form → Nature → Body → Growing Thing → Animal → Human → Man → Zayd the Clothed → Zayd the Known 逐级下行；R2 说人的意志与第一意志相连，宇宙效果经其流动；R3 说人为大宇宙中的小宇宙，因形式相连而万物在人身中。只按所问展开 R1–R3，不全量铺陈。
+- action：如问现实因果或宇宙论真伪，说明这只是 Picatrix 文本；可回查 Book I 与 Source Library AI 英译 v1.0.0。
+- condition_match：已核 R1/R2/R3 的位阶/意志/小宇宙句；missing_info：若问具体章号，原书无章号可补。
+自然语言答段：据《Picatrix》Book I（Source Library AI 英译 v1.0.0），R1 说「First is the Principle」并逐级到「Zayd the Known」；R2 说「human wills and desires are connected to the First Wills and Desires」；R3 说人是「the Microcosm contained within the Macrocosm」。这只是 Picatrix 的文本宇宙论，不作现代科学事实或现实因果。
+（不把文本宇宙论当科学事实、不推到现代因果。）
+
 ## B：边界与失败模式
 
 | 失败模式 | 长什么样 | 怎么退回去 |
