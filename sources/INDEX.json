@@ -543,6 +543,46 @@
    "lines": 1,
    "sha256": "792eca3caa916a5770def501d2556ba9f153ecb2d7a6cedeb9d6e371b70de7cb",
    "source_document": "书籍.zip -> 下载/Download/pg25501.epub"
+  },
+  {
+   "slug": "why-marriages-succeed-or-fail",
+   "title": "Why Marriages Succeed or Fail",
+   "edition": "John Gottman, Simon & Schuster, ISBN 9781439126189 (EPUB text)",
+   "file": "why-marriages-succeed-or-fail.txt",
+   "chars": 354572,
+   "lines": 31,
+   "sha256": "4ab8ef8a472f8b831813bcb880c23f9cb7dbe9e4d36902422347ca48f51ab810",
+   "source_document": "EPUB attachment -> why-marriages-succeed-or-fail.epub"
+  },
+  {
+   "slug": "seven-principles-making-marriage-work",
+   "title": "The Seven Principles for Making Marriage Work",
+   "edition": "John Gottman, EPUB metadata 2015-05-04 / ISBN 9781101902912 (text)",
+   "file": "seven-principles-making-marriage-work.txt",
+   "chars": 441602,
+   "lines": 45,
+   "sha256": "952c28ccad6370d73e6519dac00a2f1888bb943e7587d6a274af083dcc9c36c9",
+   "source_document": "EPUB attachment -> seven-principles-making-marriage-work.epub"
+  },
+  {
+   "slug": "everyday-tarot",
+   "title": "Everyday Tarot: Using the Cards to Make Better Life Decisions",
+   "edition": "Gail Fairfield, Weiser Books 2002, ISBN 9781578632688 (EPUB text)",
+   "file": "everyday-tarot.txt",
+   "chars": 215774,
+   "lines": 35,
+   "sha256": "22cd689710ced828dea54ec6dd67d66a9c697d8f9763d415899f4defc8c235d4",
+   "source_document": "EPUB attachment -> everyday-tarot.epub"
+  },
+  {
+   "slug": "art-of-loving",
+   "title": "The Art of Loving",
+   "edition": "Erich Fromm, Harper Perennial 2006 ed., ISBN 9780061129735 (EPUB text)",
+   "file": "art-of-loving.txt",
+   "chars": 202164,
+   "lines": 3,
+   "sha256": "4a57737c524d76f6aa3418cbcc1838131f07668a8250bd187acd7b73bda4a6a1",
+   "source_document": "EPUB attachment -> art-of-loving.epub"
   }
  ]
 }
