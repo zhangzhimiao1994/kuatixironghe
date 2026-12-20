@@ -1,165 +1,143 @@
 ---
 name: mindset-negative-labels
-description: 当一个人（自己/孩子/学生/下属）被贴上了"笨""没音乐天赋""脾气差""不是这块料"这类负面标签，需要弄清标签如何运作、并把它拆掉时使用——看清标签是固定型读法在起作用（怕"自己活该"、怕被永久定义、失去归属感、太信别人的评价），把"别人对我的判定"还原成"别人的看法"，用成长视角拔掉标签的牙齿，回到具体做法和下一步。若用户要改的是一句表扬/正面标签/安慰，走 mindset-process-praise。
+description: 当自己、孩子、学生或下属被贴上「笨、没天赋、脾气差、女生学不好数学、不靠谱」等负面标签或刻板印象时使用（触发词：负面标签、被说笨、刻板印象、不是这块料、归属感、别人评价我、被定性）。依据《Mindset》第3章与第7章把「别人对我的判定」还原成「别人的看法」，拔掉「永久低人一等」的牙齿，分拣严厉批评并守住归属与下一步；若要改写正面表扬或安慰话术，走 mindset-process-praise。
 input_schema:
   required: [target, label, situation]
   optional: [label_source, reaction, belong_context, desired_message]
 output_schema:
-  primary: {how_the_label_works, reframe_line, why_this_works}
+  primary:
+    how_the_label_works: string
+    reframe_line: string
+    why_this_works: string
   secondary: [belonging_move, alternative_lines, cautions]
 ---
 
-# 负向标签拆解：把"别人对我的判定"还原成"别人的看法"
+# 负向标签拆解：把「别人对我的判定」还原成「别人的看法」
 
-**来源**：《Mindset》第3章 Negative Labels and How They Work（含 Do I Belong Here? / Trusting People's Opinions / When Things Go Right 小节）、第7章 Parents, Teachers, and Coaches | 证据等级：firsthand
+**来源**：《Mindset》第3章 Negative Labels and How They Work（含 Do I Belong Here? / Trusting People's Opinions）、第7章 Parents, Teachers, and Coaches ｜ 证据等级：firsthand ｜ 速查表与实操工作纸：[references/mindset-negative-labels.md](references/mindset-negative-labels.md)
 
 ## 触发条件
 
 **应该触发**：
-- 有人（自己/孩子/学生/下属）被打上负面标签——"你就是笨""你没音乐天赋""你脾气就是差""女孩学不好数学""不是这块料"——想知道这标签为什么会黏住人、怎么拆。
-- 被贴标签的人开始"越来越像那个标签"，怕自己真的"就是那样、活该"，想知道发生了什么。
-- 一个人因为别人一句贬低（"你这个人真没教养""你就是个懒鬼"）而难受、动摇自信。
-- 某人在负向刻板印象的环境里（少数群体、女性学理工）失去归属感、想退出。
-- 某人收到严厉但有价值的批评，却把它全当成攻击而拒绝学习。
-- 用户想给出负向反馈，却怕把它变成对人格的判定（想做到"对事不对人"）。
+- 自己、孩子、学生或下属被打上负面标签（「你就是笨」「你没天赋」「你脾气差」「女孩学不好数学」「不是这块料」），想弄清它为何黏住人并拆掉它
+- 被贴标签者开始越来越像那个标签，害怕自己「真的就是那样、活该」
+- 因别人一句贬低或轻慢称呼而自我怀疑、动摇自信
+- 在负向刻板印象环境里（少数群体、女性学理工）失去归属感、想退出
+- 收到严厉但有价值的批评，却把它全盘当成攻击而拒绝学习
+- 想给负向反馈，又怕变成贴人格标签，想做到「对事不对人」
 
 **不应触发**：
-- 用户要改的是一句"表扬/正面标签/安慰"（你真聪明、你太有天赋了、你天生就是这块料）→ 走 mindset-process-praise。
-- 用户要审查自己作为家长/管理者的整体 mindset 真伪 → 走 mindset-false-growth-check。
-- 用户要处理的是"刚被批评后自己内心那股过不去的劲"的即时情绪 → 走 mindset-trigger-reframe；本 skill 处理的是标签如何运作与拆法，不是情绪急救。
-- 情境涉及必须上报的伤害/虐待/安全事件 → 走机构/专业流程，本 skill 不适用。
+- 要改写的是正面表扬或安慰话术（如「你真聪明」「你太有天赋了」） → 走 `mindset-process-praise`
+- 审计家长/管理者整体成长型思维真伪 → 走 `mindset-false-growth-check`
+- 处理刚被批评后的即时报复/情绪独白 → 走 `mindset-trigger-reframe` 或 `mindset-bullying-revenge`
+- 涉及必须上报的虐待、体罚或人身伤害 → 走 B 节安全兜底与机构/专业流程，本 skill 不适用
 
 ## R：原文锚点
 
-> "When you're given a positive label, you're afraid of losing it, and when you're hit with a negative label, you're afraid of deserving it."（第3章 Negative Labels）（已据原文核）
-
-> "Negative stereotypes say: "You and your group are permanently inferior." Only people in the fixed mindset resonate to this message."（第3章）（已据原文核）
-
-> "The growth mindset takes the teeth out of the stereotype and makes people better able to fight back. They don't believe in permanent inferiority. And if they are behind—well, then they'll work harder and try to catch up."（第3章）（已据原文核）
-
-> "A growth mindset helps people to see prejudice for what it is—someone else's view of them—and to confront it with their confidence and abilities intact."（第3章）（已据原文核）
-
-> "The growth mindset lets people—even those who are targets of negative labels—use and develop their minds fully. Their heads are not filled with limiting thoughts, a fragile sense of belonging, and a belief that other people can define them."（第3章）（已据原文核）
-
-> "Then I got a Mr. Hellman, a teacher who didn't believe girls could do math. My grades declined, and I never took math again."（第3章）（已据原文核）
+1. "When you're given a positive label, you're afraid of losing it, and when you're hit with a negative label, you're afraid of deserving it."（《Mindset》第3章 Negative Labels and How They Work）
+2. "Negative stereotypes say: “You and your group are permanently inferior.” Only people in the fixed mindset resonate to this message."（《Mindset》第3章 Negative Labels and How They Work）
+3. "The growth mindset takes the teeth out of the stereotype and makes people better able to fight back. They don't believe in permanent inferiority. And if they are behind—well, then they'll work harder and try to catch up."（《Mindset》第3章 Negative Labels and How They Work）
+4. "Prejudice is a deeply ingrained societal problem, and I do not want to blame the victims of it."（《Mindset》第3章 Negative Labels and How They Work）
+5. "A growth mindset helps people to see prejudice for what it is—someone else's view of them—and to confront it with their confidence and abilities intact."（《Mindset》第3章 Negative Labels and How They Work）
+6. "The growth mindset lets people—even those who are targets of negative labels—use and develop their minds fully. Their heads are not filled with limiting thoughts, a fragile sense of belonging, and a belief that other people can define them."（《Mindset》第3章 Negative Labels and How They Work）
+7. "Then I got a Mr. Hellman, a teacher who didn't believe girls could do math. My grades declined, and I never took math again."（《Mindset》第3章 Negative Labels and How They Work）
+8. "Girls learn to trust people’s estimates of them. “Gee, everyone’s so nice to me; if they criticize me, it must be true.”"（《Mindset》第3章 Trusting People's Opinions）
+9. "He was intensely critical. . . . His comments were helpful and clear, however. I feel I will learn much from him."（《Mindset》第3章 Edward Caldwell III 实验）
+10. "In a math class, [female] students were told they were wrong when they were not (they were in fact doing things in novel ways). It was absurd, and reflected poorly on the instructor not to ‘see’ the students’ good reasoning."（《Mindset》第3章 Do I Belong Here?）
 
 ## I：核心解释
 
-1. **负向标签的杀伤力，只对固定型读法生效**：书里原话——负向刻板印象说"你和你的群体永久低人一等"，而"Only people in the fixed mindset resonate to this message"（R 第二条）。所以拆标签的第一步不是去反驳内容，而是先松开"特质是固定的"这个前提。
-2. **被打上负标签的人，怕的是"活该"**：不是标签本身，而是"我是不是真的就是这样、活该"（R 第一条）。它和正面标签的"怕失去"是同一枚硬币的两面——两者都在把"我是谁"系在一个特质上。
-3. **刻板印象会偷走脑力和归属**：被唤起刻板印象时，人会生出"别印证它"的隐秘担忧，占走本可用于做事的脑力——书里引用 Steele 与 Aronson 的研究：光是勾选种族/性别栏就能压低分数；久了还会让人"觉得自己不属于这里"而退出（少数群体退学、女性退出数理）。书里强调：**这不是受害者的错**，偏见是深植的社会问题。
-4. **拆法的核心是换读法**：成长型把标签的牙齿拔掉——不信"永久低人一等"，落后就"更努力去追"（R 第三条）；关键是把它看穿成"别人的看法"，而不是"对我的定论"（R 第四条），并守住"别人不能定义我"（R 第五条）。
-5. **别人一句评价的威力，来自"你太信别人的估计"**：书里指出女孩从小被夸，学会"trust people's estimates of them"，所以一句贬低或一声轻慢（"You're a bad-mannered person!"、同事一声"honey"）都能动摇她（第3章 Trusting People's Opinions）。拆法之一是给别人的评价"降权"。
-6. **严厉批评可以当燃料**：面对严厉但有料的反馈，成长型的人能把它"招募"为自己的目标——是不是刻薄不重要，我是来学到东西的（第3章，Edward Caldwell III 的实验）。先分拣：哪些是攻击，哪些是可用的具体意见。
-7. **被贴标签者的自述，往往就是标签在说话**：当人说"我就是笨""我总是搞砸""我天生脾气差"，多半是标签已经内化。处理时不要顺着标签安慰，而是把它拨回"发生了什么、下次怎么做"（另见 mindset-process-praise 的过程句做法）。
+1. **负向标签的杀伤力只对固定型读法生效**：刻板印象传达「你和你的群体永久低人一等」，只有固定型思维会与这条信息共振（R2）；被贴负标签的人怕的不是字面本身，而是「我是不是真的活该这样」（R1）。
+2. **偏见是真实的社会问题，不怪受害者**：书里明言偏见深植于社会、绝不责怪受害者（R4），成长型的作用是把它看穿为「别人的看法」而非「对我的判决」（R5），保住头脑与归属感不被侵占（R6）。
+3. **标签会通过「信别人的估计」与「归属感瓦解」起作用**：从小习惯信任他人评价的人，一句贬低就可能动摇自信（R8）；遇上怀有偏见的老师或氛围，人会觉得自己「不属于这里」而彻底退出（R7、R10）。
+4. **拔掉标签牙齿的两大抓手**：一是不信「永久低人一等」，把定性改为「此刻落后、可以追」（R3）；二是从严厉批评中分拣出可用信息、丢掉人身攻击（R9）。
 
-## A1：来源应用 — 书里给的处理范式
+## A1：来源应用
 
-**把"判定"还原成"看法"：** 先命名"这是谁的看法、站在什么立场"。书里的判据是（见 R 第四条）——把偏见看穿成"someone else's view of them"，再把自信还回去。做法：①标出来源（谁说的、他站在什么立场、有没有刻板印象）②把"他的话"和"事实"分开 ③把注意力从"他给我打了什么分"移回"我下一步做什么"。
-
-**面对严厉批评，把它"招募"为自己的目标（第3章 Edward Caldwell III 的实验）：** 同样一份刻薄但有料的反馈，固定型读成"攻击/侮辱"、全盘拒绝；成长型读成"刺激"：
-> "He was intensely critical. . . . His comments were helpful and clear, however. I feel I will learn much from him."
-> "The evaluation was seemingly honest and specific. In this sense, the evaluation could be a stimulus . . . to produce better work."
-做法：先分拣——哪些是攻击（放下），哪些是具体意见（采纳）。书里那位成长型学生的态度是：他刻薄与否不重要，我是来受教育的。
-
-**守住归属（第3章 Do I Belong Here?）：** 刻板印象的第二种伤害是让人"觉得自己不属于这里"。成长型的学生这样保住归属：
-> "In a math class, [female] students were told they were wrong when they were not (they were in fact doing things in novel ways). It was absurd, and reflected poorly on the instructor not to 'see' the students' good reasoning. It was alright because we were working in groups and we were able to give & receive support among us students. . . . We discussed our interesting ideas among ourselves."
-做法：把不公平"归因给环境/他人"（"是那个氛围有问题"），同时用同伴支持、把注意力放回学习本身——保住"我属于这里"。
-
-**给别人的评价"降权"（第3章 Trusting People's Opinions）：** 书里指出，有些人不自觉地把别人的估计当能力证明——"Girls learn to trust people's estimates of them."。于是别人一句随口的贬低都能刺进来（书里的例子：素不相识的人冲作者喊 "You're a bad-mannered person!"，一位世界级女神经外科医生被同事一声轻慢的称呼弄得自我怀疑）。做法：把"他对我的评价"降权为"他的一个看法"，而不是"关于我的判决"。
+- **「判定 → 看法」归位法（R5、R8）**：① 标出评价来源与立场；② 把「他的看法」与「客观事实」分开；③ 给对方评价降权，把焦点移回自己下一步。
+- **严厉批评分拣法（Edward Caldwell III 实验，R9）**：把刻薄但有料的评价拆成「攻击（放下）」与「具体可用意见（招募为自己的学习燃料）」。
+- **同伴护航守归属（Do I Belong Here?，R10）**：把不公平归因给那个氛围或评判者的局限，同时借助同伴小组讨论与支持，保住「我属于这里」。
 
 ## A2：典型触发场景
 
-- 孩子被老师说"你就是笨/你根本不是学数学的料"，回家闷闷不乐。
-- 女儿想放弃理科，因为班上"女生就是学不好数学"的氛围让她觉得自己是外人。
-- 下属被前上级评价"你这个人就是不靠谱"，从此不敢接重要任务。
-- 自己在心里反复回放别人一句"你真没教养/你真懒"，越想越信。
-- 伴侣被家人定了性"你就是脾气差"，一争执就拿这句话压他。
-- 老师想说"你怎么这么粗心"，其实想让他下次检查——怕这句话变成给孩子贴的标签。
-- 学生把一份严厉但中肯的批评当成攻击，拒绝再交作业。
+- 孩子被老师说「你就是笨 / 不是学数学的料」，回家闷闷不乐
+- 女生想放弃理科，因为周围「女生学不好数学」的氛围让她觉得自己是外人
+- 下属被前上级定性「你这个人就是不靠谱」，从此不敢接关键任务
+- 脑内反复回放别人一句「你真没教养 / 你真懒」，越想越信
+- 收到严厉但中肯的专业批评，却全盘当成攻击而拒绝修改
 
 ## E：执行步骤
 
-### 步骤1：认出标签与它的运作方式
+先打开标签拆解工作纸 [references/mindset-negative-labels.md](references/mindset-negative-labels.md)，按以下 5 步推进：
 
-**输入**：被贴的标签 + 谁贴的 + 对方（或自己）的反应。
-**输出**：判断它属于哪一类——①能力标签（笨/没天赋/女孩学不好数学）②人格标签（脾气差/没教养/懒鬼）③刻板印象（某个群体被说成永久低人一等）；并标出它此刻在怎么运作：是怕"活该"？还是失去归属感？还是太信对方的评价？
+1. **认出标签类型与运作机制**
+   输入：被贴的标签、来源与反应（`target`、`label`、`situation`、`label_source`） → 输出：定性（`how_the_label_works`：归类为①能力标签 ②人格标签 ③群体刻板印象；标出运作机制：怕「活该」R1 / 失去归属 R6、R10 / 过度信任他人评价 R8）。
+   - 🛑 **CHECKPOINT（持续羞辱/虐待拦截）**：若被贴标签者正遭受当众反复羞辱、体罚、霸凌或虐待，立即停止「增强自信」话术——先切开标签与人并明言「这不是你的错（R4）」，转 B 节安全兜底与保护渠道。
 
-🔴 **CHECKPOINT — 触发条件：被贴标签的人正被当成"这就是事实"反复强化（当众羞辱、羞辱式管教、反复说"你就是笨"）**：先不做任何"提升自信"的话术。第一件事是把"标签"和"人"切开（对事不对人），并明确告诉他"这不是你的错"；若涉及当众羞辱、体罚、霸凌等伤害，转 B 节安全分支。这里的判据是书里的原话——"when you're hit with a negative label, you're afraid of deserving it"（第3章）：人正在怕"自己活该"。
+2. **把「对我的判定」还原成「他的看法」**
+   输入：步骤 1 的标签与来源 → 输出：归位句（点明「这是某人站在其立场上的看法，不是关于你的事实」，依据 R5、R8）。
+   - 承认偏见与不公是真实的社会问题（R4），严禁要求当事人「别玻璃心/别在意」。
 
-### 步骤2：把"判定"还原成"看法"
+3. **拔掉「永久」这颗牙**
+   输入：标签中的永久定性词（「你就是…」「你永远…」） → 输出：改写句（`reframe_line` + `why_this_works`：把「永久低人一等」改写为「此刻某项具体技能差在哪、下一步怎么追」，依据 R2、R3）。
+   - 🔴 **CHECKPOINT（防换皮正面标签检验）**：检查改写句是否滑成了「你不笨，你最聪明了」——若用正面特质标签盖负面标签，立即打回（R1 指出正负标签同源，正面表扬改写走 `mindset-process-praise`），必须改回对事与对下一步。
 
-**输入**：步骤1 的标签。
-**输出**：一句把标签归位的话——"这是他对你的看法，不是你的事实"。
+4. **分拣严厉批评中的可用信息（如来源含真实反馈）**
+   输入：原始负向评价全文 → 输出：双栏分拣（左栏「人身定性/刻薄情绪 → 放下」；右栏「可验证的具体行为意见 → 招募为改进项」，依据 R9 与工作纸 §B）。
 
-照 R 第四条："see prejudice for what it is—someone else's view of them"。点出评价的来源、立场，以及它可能夹带的偏见或刻板印象。守住一点：承认偏见是真的社会问题（书里明说"不怪受害者"），不去要求被贴标签的人"别在意"。
+5. **守住归属感 + 落到下一步**
+   输入：步骤 3–4 的结果与所在环境（`belong_context`） → 输出：一句同时含「归属支持（`belonging_move`：如链接同伴小组、把偏见归因给环境，R6、R10）」与「具体下一步动作」的收口方案。
+   - 若当事人已内化标签（「我就是暴脾气/我就是笨」），把「我就是…」特质句拨回「刚才发生了什么、下次怎么处理」的过程句。
 
-### 步骤3：拔掉"永久"这颗牙
-
-**输入**：标签里的"永久/本质"成分（"你就是…""你永远…"）。
-**输出**：一句把"永久低人一等"改写成"此刻落后、可以追"的话。
-
-照 R 第三条：不信"永久低人一等"，把"你是谁"的问句，换成"你现在差在哪、下一步练什么"的问句（书里成长型的做法就是——落后就 "work harder and try to catch up"）。
-
-### 步骤4：把批评变成可用的信息
-
-**输入**：对方收到的严厉或负向反馈。
-**输出**：一条"取有用、弃攻击"的处理。
-
-照 A1 的 Edward Caldwell 版：把"他在攻击我"改成"这些具体意见里，哪几条能让我做得更好"。先分拣，再决定要不要采纳。
-
-### 步骤5：守住归属，回到下一步
-
-**输入**：步骤3-4 的结果。
-**输出**：一句同时给"归属"和"路径"的话。
-
-刻板印象的第二种伤害是让人"觉得不属于这里"——所以回应里要同时含两件东西："你属于这里" + "下一步你可以做什么"。对被贴标签后习惯自我定性的人（"我就是笨/我就是脾气差"），把"我就是…"的特质句拨回"刚才发生了什么、下次怎么做"的过程句（做法可参照 mindset-process-praise）。
+> **输出纪律**：先给 2–3 句结论速览（标签运作机制 + 看法归位与拔牙改写 + 归属与下一步），再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 用正面标签盖负面标签 | 被说「笨」就安慰「你不笨，你最聪明了」 | 引 R1 纠偏：正负标签同属特质打分；改成对事不对人 + 具体下一步，表扬话术转 `mindset-process-praise` |
+| 逼受害者「别在意」 | 对被歧视者说「别玻璃心，你努力就行」 | 🛑 引 R4 叫停：偏见是真实社会问题，绝不责怪受害者；先承认不公，再谈保护自己与选择 |
+| 把标签当成一切的宿命论 | 「我今天一切不顺全是因为小时候被说笨」 | 引 R3、R6：看清标签运作是为了拿回主动权，同时分析当下做法、资源与机会 |
+| 反驳标签时顺带否认真实行为问题 | 对方常迟到被骂「不靠谱」，为了拆标签说「你其实很靠谱」 | 回到步骤 4（R9）：拆掉「不靠谱」的人格定性，保留「近两周迟到 3 次」的具体行为改进 |
+| 涉及虐待、体罚或霸凌 | 持续羞辱式管教、体罚、孤立霸凌 | 🛑 立即停止话术拆解，转向学校心理辅导、儿童保护机构或危机求助资源 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 顺着标签安慰 | 被贴"笨"的人说"我确实笨"，你回"你不笨，你最聪明了" | 这是把一个能力标签换成另一个（正面）标签，仍在给特质打分。改成"对事不对人 + 回到做法/下一步"；表扬/正面标签的改写走 mindset-process-praise。 |
-| 把标签当成一切的原因 | 一切不如意都归给"别人贴的标签" | 书里说刻板印象是真问题、不是受害者的错，但也别把它当唯一解释；同时看具体做法、资源、机会的差异。 |
-| 用"成长型"口号否认现实 | "别理他们，你努力就好了" | 刻板印象是真实的社会问题（书里明说 prejudice is a deeply ingrained societal problem），不能靠一句口号消掉；先接住不公平，再谈"你能为自己做什么"。 |
-| 逼受害者积极 | 要求被歧视者"别玻璃心/别在意" | 🛑 书里明确"不怪受害者"。不要求他无所谓；先承认伤害，再谈选择。 |
-| 涉及虐待/伤害事件 | 用户描述羞辱式管教、霸凌、体罚 | 🛑 这不是话术问题。停止话术工作，指向儿童保护/专业咨询资源，安全优先。 |
+**如果 X 失败 → Y**：
+- 如果对话涉及体罚、虐待、羞辱式管教、霸凌或自伤风险 → 立即停止标签拆解，指向儿童保护机构、学校心理辅导与危机热线。
+- 如果用户实际想改写的是「你真聪明/你真有天赋」等正面表扬或安慰 → 立即分流到 `mindset-process-praise`。
+- 如果用户缺「谁贴的、具体原话、当下场景」 → 退回步骤 1 追问这三项，不空谈抽象刻板印象。
+- 如果用户问的是被排挤后的强烈报复独白 → 分流到 `mindset-bullying-revenge`。
 
-### 边界规则
+**边界规则**：
+1. **不诊断、不做人格判决**：不判定任何人「是不是真笨或真脾气差」，只拆解标签运作与归位。
+2. **不把结构性偏见简化为心态问题**：承认偏见是深植的社会问题（R4），不替歧视开脱。
+3. **不搞努力万能论**：承认能力、资源、机会的客观差异，拆标签是为了不被永久定义（R6）。
+4. **安全兜底**：若出现霸凌、羞辱式管教、虐待或自伤风险，立即停止本流程，指向学校心理辅导、儿童保护机构或专业人员；中国大陆心理援助热线 **12356**，紧急拨 **120 / 110**。
 
-1. **不诊断、不评判**：不判断一个人"是不是真笨/真脾气差"，也不评判用户是好人坏人；本 skill 只拆解标签怎么运作、怎么处理。
-2. **标签之下仍有事实**：书里同时承认能力、资源、机会存在差异——"effort isn't quite everything and that all effort is not created equal"（第2章 Questions and Answers）。别把"你只要努力就行"当万能。
-3. **刻板印象是真实的社会问题**：不把结构性歧视简化成"心态问题"，也不替偏见开脱。
-4. **安全兜底**：若对话中出现霸凌、羞辱式管教、虐待、或有自伤风险的信息，立即停止标签工作，指向专业资源（学校心理辅导/当地儿童保护机构；紧急情况拨 120/110；心理援助热线 12356）。不做诊断。
-
-### 用户自查清单
-
-- [ ] 我能说出这个标签属于哪一类（能力/人格/刻板印象）
-- [ ] 我能说出它此刻在怎么运作（怕活该/失去归属/太信对方评价）
-- [ ] 我能把"他的看法"和"你的事实"分开说清
-- [ ] 我的回应把"永久"改成了"此刻 + 可以追"
-- [ ] 我给了一句同时含"你属于这里"和"下一步做什么"的话
-
-**勾选 4+ 项**：处理到位。**≤2 项**：回到对应步骤重做。
+**自查清单**：
+- [ ] 已识别标签类别（能力/人格/刻板印象）与运作机制（R1、R2、R8）
+- [ ] 已把「判定」还原为「某人的看法」，且未责怪受害者（R4、R5）
+- [ ] 已拔掉「永久」定性，未用正面特质标签去硬盖（R1、R3）
+- [ ] 已分拣出批评里的攻击与可用信息（R9）
+- [ ] 已同时给出「守住归属（R10）」与「具体下一步」
 
 ## 📖 练习手册
 
-**标签溯源练习**：写下一个曾黏住你的负面标签，回答三问——谁在什么场合贴的？它当时让我怕什么（活该？不被接纳？）？如果那时的我把它看成"某个人的看法"，我会怎么做？（源自书里作者讲自己遇上那位"不相信女孩能学好数学"的老师后"never took math again"的复盘。）
+1. **标签溯源三问卡**（对应工作纸 §B）：写下 1 个曾黏住你的负面标签，答三问——谁在什么场合贴的？它当时让我怕什么（活该/不属于这里）？如果当时把它看成「某个人的看法（R5）」，我会怎么做？（对照作者遇 Mr. Hellman 后的复盘，R7）。
+2. **换眼 7 天记录**（对应工作纸 §C）：连续 7 天每次捕捉到 1 个负面标签（别人贴的或自己贴的），写下两行——「这是谁的看法」+「此刻可改进的具体动作是什么」。
+3. **批评分拣练习**：找 1 条近期最刺耳的反馈，照 R9 画两栏：左栏抄刺耳定性句（划掉放下），右栏抄具体可验证事实（转成 1 个修改动作）。
 
-**换眼练习**：连续七天，每次注意到一个负面标签（别人被贴的，或你在心里给自己贴的），记下它，并写出两行——"这是谁的看法" + "此刻真实做法是什么样"。
+## 🚫 反例黑名单（不要做的事）
 
-## 🚫 反例与黑名单
+1. 用正面标签盖住负面标签（如「你不笨，你是最聪明的」，违背 R1）。
+2. 要求被歧视者「别玻璃心、别在意」（违背 R4）。
+3. 把偏见的责任推给受害者（「只要你更努力别人就不会歧视你」）。
+4. 换个好听的包装继续贴特质标签（「你其实是个懒惰的天才」）。
+5. 把童年标签变成新的宿命论，用来放弃当下一切具体改进。
+6. 为反驳人格标签而替真实存在的行为失误洗地。
 
-1. **用一个正面标签去盖住负面标签**（"你不笨，你是最聪明的"）→ 仍是给特质打分，不做；改成对事/对下一步。表扬类改写走 mindset-process-praise。
-2. **要求被歧视者"别玻璃心/别在意"** → 🛑 书里明说"不怪受害者"。先承认伤害，再谈选择。
-3. **把刻板印象的责任推给被贴标签的人**（"你只要更努力，别人就不会那样看你"）→ 书里：偏见是深植的社会问题；成长型是帮人不被定义，不是替偏见开脱。
-4. **把 negative label 换个包装继续贴**（"你其实是个需要更努力的聪明孩子"）→ 仍是对特质打分，不做；拆标签该拆的是"定性"，不是换个好听的定性。
-5. **用标签解释一切、放弃具体分析**（"我这样都是因为小时候被说笨"）→ 标签运作值得看清，但别让它变成新的宿命论。
+## 灰色地带
 
-### 灰色地带（需谨慎判断）
-
-6. **标签里有一部分是真实反馈**（对方确实常迟到，被说"不靠谱"）→ 要把"人格标签"和"具体行为"拆开：留具体、弃定性；别为了反驳标签而否认真实存在的行为问题。
-7. **被贴标签者本人用标签自我认同**（"我就是个暴脾气，改不了"）→ 别硬怼；把"我就是…"拨回"刚才发生了什么、下次怎么做"，同时尊重他改变的节奏。
-8. **文化里标签就是玩笑/亲昵**（小名、绰号）→ 先判断它是否真的伤人；当事人不在意就不必强行拆解；当事人难受，再按运作方式处理。
+- **标签里夹带了一部分真实行为反馈**：如常迟到被说「不靠谱」——照 R9 拆开「人格定性（丢掉）」与「具体行为（留下来改）」，两者不混为一谈。
+- **当事人自己用标签做自我保护**（「我就是暴脾气，改不了」）：不硬怼，温和把「我就是…」拨回「刚才发生了什么、下次怎么做」，尊重其改变节奏。
+- **亲友间的玩笑绰号**：先核实当事人是否真的感到受伤或被限制；若当事人自在且无负面影响，不必强行上纲上线；若已感到不适，按步骤 1–3 处理。
+- **处于持续存在偏见的职场或学科环境**：心态拆解负责保住头脑与归属感（R6、R10），同时并行评估寻找盟友、申诉或更换环境等现实选择。

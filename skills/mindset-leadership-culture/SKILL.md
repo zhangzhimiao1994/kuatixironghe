@@ -1,6 +1,6 @@
 ---
 name: mindset-leadership-culture
-description: 当管理者/团队负责人要诊断"这是不是一个把成长当回事的组织"时使用——识别「人才心态（talent mind-set）」如何逼出固定型行为与 groupthink，判断组织在培养能力还是逼人自证，并给出把团队从「我」改回「我们」的干预动作。
+description: 当管理者或团队负责人想诊断组织是在「培养能力」还是在「逼人自证」、排查人才心态（talent mind-set）引发的隐瞒错误与群体思维（groupthink）时使用（触发词：组织文化、人才心态、团队不敢说真话、groupthink、群体思维、奖励明星还是团队、残酷老板、领导力培养）。依据《Mindset》第5章给组织文化照 X 光、定位 groupthink 机制并落到本周最小干预动作；不替代业务/法务判断，不处理职场骚扰与违法维权。
 input_schema:
   required: [org_context, observed_practice, role]
   optional: [team_size, recent_failure_handling, leader_self_report]
@@ -14,143 +14,128 @@ output_schema:
 
 # 组织心态审计：你的公司是在培养人，还是在逼人自证？
 
-**来源**：《Mindset: The New Psychology of Success》第5章 BUSINESS: MINDSET AND LEADERSHIP（整章） ｜ 证据等级：firsthand（书中的研究与引述均为原书原话）；把整章归纳成审计步骤为 reliable-secondary
+**来源**：《Mindset: The New Psychology of Success》第5章 BUSINESS: MINDSET AND LEADERSHIP ｜ 证据等级：firsthand ｜ 速查表与实操工作纸：[references/mindset-leadership-culture.md](references/mindset-leadership-culture.md)
 
 ## 触发条件
 
 **应该触发**：
-- 管理者说"我们高薪挖了一批聪明人，结果没人愿意承认错误、没人敢说真话"
-- 用户描述团队"开会都不表态，散会才私下抱怨"，想知道是不是文化出了机制问题
-- 用户是负责人，问"到底该奖励明星个人，还是奖励团队"
-- 用户在招人/晋升时纠结"要不要只招有天赋、名校背景的人"
-- 用户观察到自己或上级用贬低下属来确认权力，想弄清这背后的机制
+- 管理者说「我们高薪挖了一批聪明人，结果没人愿意认错、没人敢说真话」
+- 团队「开会一致沉默、散会私下抱怨」，想排查是不是文化机制出了问题
+- 负责人纠结「到底该奖励明星个人，还是奖励团队协作」
+- 招聘或晋升时纠结「要不要只看名校光环和天生聪明」
+- 观察到自己或上级靠公开贬低下属来维持权威，想看清背后机制
 
 **不应触发**：
-- 用户要的是某一句批评/表扬的话术改写（走 mindset-process-praise）
-- 用户要诊断的是"我个人此刻在证明还是在发展"（走 mindset-reaction-diagnosis）
-- 用户问的是具体业务、财务或合规决策，与心态文化无关
-- 出现职场霸凌、骚扰、歧视等需要 HR / 法律 / 专业介入的实况 → 先走 B 节兜底，不做心态说服
+- 改写某一句具体的表扬或批评话术 → 走 `mindset-process-praise`
+- 诊断「我个人此刻在证明自己还是在发展」 → 走 `mindset-reaction-diagnosis`
+- 审计团队是不是在口头「表演成长型」 → 走 `mindset-false-growth-check`
+- 纯业务、财务、税务或合规决策，与组织心态文化无关
+- 出现职场霸凌、性骚扰、歧视或违法实况 → 先走 B 节安全兜底，转向 HR/法务/合规与心理支持，不做心态说服
 
 ## R：原文锚点
 
-1. "This ‘talent mind-set’ is the new orthodoxy of American management."（第5章 ENRON AND THE TALENT MINDSET）（已据原文核）
-2. "It created a culture that worshiped talent, thereby forcing its employees to look and act extraordinarily talented."（第5章 ENRON AND THE TALENT MINDSET）（已据原文核）
-3. "These were not the larger-than-life, charismatic types who oozed ego and self-proclaimed talent."（第5章 ORGANIZATIONS THAT GROW）（已据原文核）
-4. "they use it as an engine of growth—for themselves, the employees, and the company as a whole."（第5章 GROWTH-MINDSET LEADERS IN ACTION）（已据原文核）
-5. "The members of the growth-mindset groups were much more likely to state their honest opinions and openly express their disagreements as they communicated about their management decisions."（第5章 A STUDY OF GROUP PROCESSES）（已据原文核）
-6. "It’s hard for courage and innovation to survive a companywide fixed mindset."（第5章 Brutal Bosses）（已据原文核）
-7. "leaders are made, not born, and made more by themselves than by any external means."（第5章 ARE LEADERS BORN OR MADE?）（已据原文核）
-8. "Create an organization that prizes the development of ability—and watch the leaders emerge."（第5章 ARE LEADERS BORN OR MADE?）（已据原文核）
+1. "This ‘talent mind-set’ is the new orthodoxy of American management."（《Mindset》第5章 ENRON AND THE TALENT MINDSET）
+2. "It created a culture that worshiped talent, thereby forcing its employees to look and act extraordinarily talented."（《Mindset》第5章 ENRON AND THE TALENT MINDSET）
+3. "These were not the larger-than-life, charismatic types who oozed ego and self-proclaimed talent."（《Mindset》第5章 ORGANIZATIONS THAT GROW）
+4. "they use it as an engine of growth—for themselves, the employees, and the company as a whole."（《Mindset》第5章 GROWTH-MINDSET LEADERS IN ACTION）
+5. "The members of the growth-mindset groups were much more likely to state their honest opinions and openly express their disagreements as they communicated about their management decisions."（《Mindset》第5章 A STUDY OF GROUP PROCESSES）
+6. "It’s hard for courage and innovation to survive a companywide fixed mindset."（《Mindset》第5章 Brutal Bosses）
+7. "leaders are made, not born, and made more by themselves than by any external means."（《Mindset》第5章 ARE LEADERS BORN OR MADE?）
+8. "Create an organization that prizes the development of ability—and watch the leaders emerge."（《Mindset》第5章 ARE LEADERS BORN OR MADE?）
 
 ## I：核心解释
 
-1. **"人才心态"是组织级的固定型**：把"公司成功靠天赋"当信条（R1），等于告诉员工"你的价值是一道要被测量的题"。Enron 按这条信条建文化，逼员工"看起来、表现得很天才"（R2），于是没人能承认并修正缺陷——公司也失去了自我纠错的能力。
-2. **成长型组织的第一个标志：领导不靠证明自己**：good-to-great 的领导者不是自带光环的强人（R3），他们把公司当成长引擎，而不是个人纪念碑（R4）。
-3. **心态决定团队怎么开会**：把管理能力看成固定的一组，怕被评判，于是不表态、滑向 groupthink；把它看成可长的一组，敢亮出分歧，越做越好（R5）。
-4. **霸凌会传染成公司级固定型**：老板用羞辱和威慑"让人绷着"，全公司就从"学习"切换到"怕被评判"，勇气与创新很难活下来（R6）。
-5. **领导者是造就的，不是天生的**：Bennis 访谈的领导者一致认为领导力是造出来的（R7）。组织若只信天生，就会筛掉一大批可造之才，还可能把被贴"天赋"的人惯成傲慢不学的人。
-6. **可操作的那句话**：想让领导者冒出来，先把组织改成奖励"能力可以发展"的地方（R8）。
+1. **「人才心态」是组织级的固定型思维**：把公司成败归因于崇拜「天生天才」（R1），会逼迫员工把精力花在「看起来极其聪明」上（R2），最终像 Enron 一样没人敢承认缺陷、公司丧失自我纠错能力。
+2. **成长型组织把公司当成长引擎，而非个人纪念碑**：从优秀到卓越的领导者不是自带光环的强人（R3），他们把组织当成自我、员工与公司共同成长的引擎（R4）。
+3. **组织心态直接决定会议质量**：把管理能力看成可发展的团队，成员更敢表达真实观点与公开分歧（R5）；反之则怕丢面子、滑向 groupthink。
+4. **残酷老板会把恐惧传染成全公司固定型**：靠羞辱威慑管理会让全员切换到「怕被评判」模式，勇气与创新难以存活（R6）。
+5. **领导者是造就的，不是天生的**：领导力更多靠后天自我锻造（R7）；要让领导者涌现，先建一个珍视能力发展的组织（R8）。
 
-## A1：来源应用 — 书里给的三个可操作做法
+## A1：来源应用
 
-（以下都是书上给的做法，不是我的发挥）
-
-- **对照两组 CEO**：Collins 的 good-to-great 领导者 self-effacing、常问问题、直面最残酷的答案；comparison 公司的领导者则是 "gargantuan personal ego"，靠 "genius with a thousand helpers" 运作（第5章 LEADERSHIP AND THE FIXED MINDSET）。
-- **Wood & Bandura 的"心态说明书"实验**：把管理学生分两组，一组被告知"这个任务测量你的底层能力"，另一组被告知"管理技能靠练习养成"。固定型组不利用错误，成长型组直面错误、改用反馈、最后产出更高（第5章 A STUDY OF MINDSET AND MANAGEMENT DECISIONS）。审计时可直接照这两句去问：团队实际收到的是哪一种说明书。
-- **三位成长型领导者的动作清单**（第5章 GROWTH-MINDSET LEADERS IN ACTION）：
-  - 打开对话与反馈通道（Gerstner 上任六天就给每位员工写 memo）；
-  - 关掉精英主义（Welch 当着精英俱乐部的面说"我在你们做的事里找不到价值"；Gerstner 解散管理委员会）；
-  - 干掉"残酷老板"（Welch 让业绩达标但不践行价值观的四位高管离开）；
-  - 把奖励从"个人天才"转向"团队"（Gerstner 让高管奖金更多挂公司整体表现；Welch 让团队分享创意的功劳）；
-  - Mulcahy 式"既硬又暖"：讲清冷酷事实，同时不放弃员工士气与发展。
+- **Wood & Bandura 心态说明书实验（第5章）**：对照组织发出的实际信号——是在告诉员工「任务用于测量你的底层天赋」，还是「管理技能靠练习与反馈养成」。
+- **成长型领导者五项标杆动作（Gerstner / Welch / Mulcahy）**：① 打开全员直达的反馈通道；② 关掉精英小圈子（解散特权委员会）；③ 清理业绩达标但破坏文化的「残酷老板」；④ 奖金从「明星个人」转向「团队整体与创意共享」；⑤ 既讲冷酷事实，又保护员工成长与士气。
+- **Groupthink 四大成因（第5章 GROUPTHINK VERSUS WE THINK）**：把领导神化 / 团队自封特殊天赋 / 压制异议 / 为取悦领导而附和。
 
 ## A2：典型触发场景
 
-1. 高绩效团队开会沉默，真问题都留到会后茶水间。
-2. 公司只表彰"明星个人"，协作没人愿做。
-3. 老板靠公开贬低、挑动下属互相比较来"激励"。
-4. 招聘只看名校与光环，进来的人反而怕犯错、不学习。
-5. 一次失败之后，全员忙着找替罪羊，而不是复盘。
+- 高薪挖来的高绩效团队开会鸦雀无声，真问题全在茶水间发酵
+- 公司只重奖「明星个人」，跨部门协作没人愿意干
+- 上级靠公开贬低、挑动下属互相比较来「保持危机感」
+- 招聘只卡名校与光环，进来的人却怕犯错、互相甩锅
+- 一次项目失利后全员忙着找替罪羊，没人做真实复盘
 
 ## E：执行步骤
 
-### 步骤1：收集"心态说明书"
+先打开组织审计工作纸 [references/mindset-leadership-culture.md](references/mindset-leadership-culture.md)，按以下 5 步推进：
 
-**输入**：组织近期的招募话术、绩效口径、一次真实失败的处理方式。
-**输出**：一句话说明——这个组织实际告诉员工的是"能力是固定的"，还是"能力可发展"。
+1. **收集组织的「实际心态说明书」**
+   输入：近期的招聘口径、绩效晋升标准与最近一次失败的处理原话（`org_context`、`observed_practice`、`recent_failure_handling`） → 输出：一句定性结论（`mindset_audit`：组织实际发出的信号是「崇拜天生天才/自证（R1、R2）」，还是「珍视能力发展（R4、R8）」）。
+   - 🔴 **CHECKPOINT（事实证据检验）**：若用户只给情绪评价（「公司很 toxic / 很官僚」），必须追问最近一次失败里谁被表扬、谁被罚、原话是什么；拿不出具体事件 → 转 B 节「只有情绪没有事件」分支。
 
-🔴 **CHECKPOINT — 触发条件：用户只能给"感觉"，给不出任何具体证据**：先追问一件具体的事——最近一次失败里，谁被表扬、谁被罚、原话是什么。若仍拿不出 → 转 B 节「只有情绪没有事件」分支。
+2. **对照五项标杆给文化照 X 光**
+   输入：步骤 1 的事实证据 → 输出：工作纸 [references/mindset-leadership-culture.md](references/mindset-leadership-culture.md) §B 五栏对照表（对话通道 / 精英主义 / 残酷老板 R6 / 奖励对象 / 失败复盘），标出当前最突出的风险机制（`risk_mechanism`）。
+   - 若用户说「我们就是无可救药的固定型公司」，立即纠偏——Welch 是先在自己身上根除固定型再改组织，审计是起点不是判决书。
 
-### 步骤2：给文化照 X 光
+3. **排查 Groupthink 与真实分歧度**
+   输入：团队最近一次重大决策的讨论经过 → 输出：`groupthink_check`（判定属于 we think 还是 groupthink，对照 R5 并指认命中 A1 四大成因中的哪一项）。
+   - 🔴 **CHECKPOINT（虚假一致警报）**：若用户说「我们开会都很和谐，从没分歧」，标记为高危信号，追问「上一次有人公开反对一号位是什么时候、后来发生了什么」。
 
-**输入**：步骤1 的证据。
-**输出**：对照 A1 的成长型动作清单逐项打勾——对话通道 / 精英主义 / 残酷老板 / 奖励对象（个人 or 团队）/ 失败的学习。
+4. **锁定本周 1 个最小干预动作**
+   输入：步骤 2–3 定位出的核心卡点 → 输出：唯一一个本周可落地的干预动作（`intervention`：如在决策会指定反对派 devil's advocate / 组织正反两方辩论 / 启用匿名提问并公开回应 / 把本次项目奖金从单人改为团队共享）。
+   - 🔴 **CHECKPOINT（单点约束与角色匹配）**：若用户想一口气改造全公司，立即收缩到其职权（`role`）可控的 1 个动作；若为中层或一线员工，只落到自己带的小组或自己可控的会议流程，不让个人背全公司的账。
 
-🔴 **CHECKPOINT — 触发条件：用户开始用"我们就是固定型公司"给自己贴死标签**：纠偏——书里讲的是文化可以反向把固定型 root out（Welch 先在自己身上根除，再动组织），这不是判决书。
+5. **校准人才观与领导力培养口径**
+   输入：现有招聘与晋升标准 → 输出：`leader_development_view`（把「找天生好苗子」改写成「怎么在当前团队里创造发展土壤让领导者冒出来」，依据 R3、R7、R8）。
 
-### 步骤3：定位 groupthink
-
-**输入**：团队最近一次重大决策的过程。
-**输出**：判断是 "we think" 还是 "groupthink"，并指认它是从哪种机制长出来的（把领导当神 / 自封特殊天赋 / 压制异议 / 为取悦领导而附和——第5章 GROUPTHINK VERSUS WE THINK 列出这四种）。
-
-🔴 **CHECKPOINT — 触发条件：用户说"我们一致同意，从没分歧"**：这正是可疑信号，追问"上一次有人公开反对是谁、后来怎样"。
-
-### 步骤4：给一个最小干预
-
-**输入**：步骤3 的定位。
-**输出**：一个本周就能开始的动作（指定 devil's advocate / 就同一议题组织对立辩论 / 匿名建议箱并强制参与决策 / 把一次奖励从个人改成团队）。
-
-🔴 **CHECKPOINT — 触发条件：用户想一步改造全公司**：降到一个点。书里的转变都是从"从自己开始"、从一个动作开始。
-
-### 步骤5：把"人"重新放回视野
-
-**输入**：现有的绩效与晋升标准。
-**输出**：一句话——"我们是在找天生的人，还是在培养能发展的人"。
-
-🔴 **CHECKPOINT — 触发条件：用户抱怨"招不到好苗子"**：回到 R8——先建一个奖励能力发展的组织，再看谁会冒出来。
+> **输出纪律**：先给 2–3 句结论速览（组织实际说明书 + 最大风险机制 + 本周唯一干预动作），再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 只有情绪没有事件 | 「我们公司就是有毒、固定型」，给不出具体案例 | 停在步骤 1，先补齐最近一次失败处理的经过与原话，不套框架 |
+| 把审计当批斗武器 | 拿「你是固定型老板」去公开攻击上级或同事 | 立即叫停：引 R3/R4 说明本工具只审计「奖励什么行为」，只落到自己可控的那一半 |
+| 把成长型变成新 KPI | 团队表面背诵成长型口号，私下仍怕认错 | 点出这是换皮固定型，直接分流到 `mindset-false-growth-check` |
+| 用文化解释一切经营问题 | 拿心态掩盖产品定位失败、现金流断裂或财务造假 | 明确切割：心态只解释「为什么人不学、不说真话（R5、R6）」，不替代业务与法务判断 |
+| 职场霸凌、骚扰或违法 | 存在人身羞辱、打击报复、性别/年龄歧视或违法合规问题 | 🛑 停止心态说服，直接指向 HR、工会、法务与心理援助资源 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 只有情绪没有事件 | 用户只会说"公司很 toxic"，给不出任何具体经过 | 🛑 不套框架，先要一件具体失败的处理经过与当事原话。 |
-| 把审计变成批斗 | 用户想拿"你是固定型领导"去攻击上级或同事 | 🛑 停。本工具是自助诊断，不是给别人的判决书；审计只落到"你自己能改的那一半"。 |
-| 把成长型当新 KPI | 团队开始"证明我们是成长型" | 🛑 这本身就是固定型读法，转 mindset-false-growth-check。 |
-| 用文化解释一切 | 用户拿"心态"掩盖真实的经营、合规问题 | 🛑 分开：心态只解释"为什么人不学、不说真话"，不替代业务与法务判断。 |
-| 职场霸凌/骚扰/违法 | 出现人身攻击、报复、歧视实况 | 🛑 不做心态说服，指向 HR / 法律 / 专业渠道与心理支持资源。 |
+**如果 X 失败 → Y**：
+- 如果出现职场霸凌、性骚扰、歧视、打击报复或违法行为 → 立即停止心态审计，转向人身安全、取证与 HR/法务/心理支持渠道。
+- 如果用户给不出任何具体招聘、会议或失败处理事实 → 退回步骤 1 补事实，不凭空下结论。
+- 如果用户要求用本框架预测营收、融资或股价 → 明确声明边界，不作商业结果承诺。
+- 如果用户问的是单句表扬/批评话术 → 分流到 `mindset-process-praise`；问个人受挫读法 → 分流到 `mindset-reaction-diagnosis`。
 
-### 边界规则
+**边界规则**：
+1. **只审机制与奖励，不判人格**：不给任何高管或员工贴「固定型人格」标签。
+2. **一次只动一个点**：所有真实文化转变都从管理者自身和 1 个具体机制开始，不许诺一次性重塑全公司。
+3. **不替代业务与法务决策**：不保证业绩增长、融资成功或组织零流失。
+4. **安全兜底**：若用户正遭受职场霸凌、骚扰或高压报复导致严重心理困扰，停止心态说服，优先安全与现实资源（HR、法律援助），并指向当地心理援助资源（中国大陆可拨 **12356** 或 **010-82951332**，紧急拨 **110 / 120**）。
 
-1. **不做人格判决**：只审计"文化此刻在奖励什么行为"，不判定某人是"固定型人格"。书里的 CEO 是行为模式，不是诊断标签。
-2. **一次只动一个点**：Welch 也是先在自己身上 root out，再动组织；不要许诺一次性文化改造。
-3. **不夸大数据**：本工具不预测业绩，不保证融资、涨薪或股价。
-4. **安全兜底**：若用户正遭受职场霸凌、骚扰、歧视，或身处被报复的高压中，先谈人身安全与现实资源（HR、法律援助、心理咨询），不做"你换个心态就好"的说服。涉及严重心理困扰时，只做提醒与陪伴，不做诊断，并指向当地心理援助资源（中国大陆可拨 12356 或 010-82951332，紧急时拨 110/120）。
-
-### 用户自查清单
-
-- [ ] 我能用一件具体的事说明"这个组织实际奖励的是自证还是成长"
-- [ ] 我能说出团队上一次失败后，大家做的是复盘还是找替罪羊
-- [ ] 我能指认 groupthink 是被哪一种机制引出来的
-- [ ] 我挑出的干预是本周能开始的一个动作，而不是一句口号
-- [ ] 我的审计只指向"我自己能改的那一半"，没有变成给人贴标签
+**自查清单**：
+- [ ] 已用至少 1 件具体事件说明组织实际在奖励自证还是成长（R1、R2、R8）
+- [ ] 已完成五项文化 X 光对照，并定位了 groupthink 成因（R5、R6）
+- [ ] 本周干预动作唯一、具体且落在自身职权范围内
+- [ ] 审计聚焦于「机制与我可控的一半」，未变成人身攻击或贴标签
+- [ ] 已确认无职场霸凌、骚扰、违法或重度心理危机需要优先分流
 
 ## 📖 练习手册
 
-**四格文化卡**：把一张纸分成"对话通道 / 精英主义 / 残酷老板 / 奖励对象"四格，每格写下你所在组织的一个真实证据，再写下"成长型组织在这里会怎么做"。
+1. **五格文化 X 光卡**（对应工作纸 §B）：列出「对话通道 / 精英主义 / 残酷老板 / 奖励对象 / 失败复盘」五格，每格填 1 条本周真实证据与 1 条成长型替代做法。
+2. **从自己开始（Welch 练习）**：写下自己最近一次在会议中「下意识护面子/压掉异议」的瞬间，重写一句如果把能力看成可发展（R5、R7）当时会问的话。
+3. **一次会议的反对派实验**：在下一次关键决策会中提前指定 1 位 devil's advocate 专找风险，会后公开感谢其提出的最尖锐问题。
 
-**从自己开始**：模仿 Welch，先写下你自己最近一次"捍卫面子"的时刻，再写下——如果把能力当成可发展的，那一步你会怎么走。
+## 🚫 反例黑名单（不要做的事）
 
-## 🚫 反例与黑名单（不要做的事）
+1. 把「你是固定型领导」当攻击武器去贴上级或同事标签。
+2. 把 Enron、Iacocca 等案例讲成八卦嘲讽，而不是提取「崇拜天赋 → 掩盖缺陷（R2）」的组织机制。
+3. 把「成长型文化」做成新绩效口号，逼员工表演热爱犯错。
+4. 用「文化心态」为经营造假、职场霸凌或违法违规洗白。
+5. 要求一线员工或中层独自背负全公司文化改造的责任。
 
-1. 把"你是固定型领导"当武器去攻击上级或同事 → 🛑 停止，本工具只用于自助。
-2. 把 Enron、Iacocca 的故事讲成八卦式的道德审判 → 🛑 提取机制（自证需要 → 不认错 → 失去纠错），不是嘲笑个人。
-3. 让团队开始"表演成长型" → 🛑 这恰是固定型读法。
-4. 用"心态"给真实的经营失败、财务造假、违法洗白 → 🛑 分开处理。
+## 灰色地带
 
-### 灰色地带（需谨慎判断）
-
-- **用户真心欣赏强人文化**（"我们就是要明星，看着爽"）→ 不强行推销成长型，只帮他把代价看清，把选择权留给他。
-- **短期业绩很好但靠恐惧驱动** → 不急于推翻：先说清"恐惧驱动的代价会以创新与留人的形式延迟出现"（书里明说公司级固定型下勇气与创新难活），再谈要不要动。
-- **用户改变不了组织，只能改自己那一半** → 把审计落到他可控的动作上，不要让他背全公司的账。
+- **创始人真心偏好强人明星文化**：不强行说教，把「崇拜天才导致无人说真话、创新枯竭（R2、R6）」的延迟代价摆清，选择权留给决策者。
+- **短期业绩靠恐惧驱动且暂时亮眼**：先指出恐惧驱动的代价常以核心人才流失与创新萎缩的形式延迟爆发（R6），再按其风险承受度讨论是否试点 1 个小团队。
+- **用户只是普通员工、改不了公司大盘**：把动作严格收口在自己可控的一半（如在个人周报主动写复盘与求教、在小组内建立安全讨论氛围），不制造无力感。
+- **需要同时做硬性绩效淘汰**：参照 Mulcahy 与 Welch 案例，成长型文化不等于烂好人——清晰标准与淘汰破坏价值观者，与「不羞辱人、重视培养」并行不悖。

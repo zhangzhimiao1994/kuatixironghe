@@ -1,166 +1,142 @@
 ---
 name: mindset-trigger-reframe
-description: 当某个具体情境一出现就把你带走——一句评价、一次被拒、一个熟悉的场景——你脑子里自动放起"这意味着我很差"的独白时使用。把这条评判式内心独白改写成学习式，再落成"何时、何地、第一步"的具体计划，让你不是想通一次，而是下次真的换掉。
+description: 当某个具体触发情境一出现（拒信、批评、汇报卡壳、看到别人成果），脑内自动播放「这意味着我很差/我完蛋了」的评判式独白，想在下次真的换掉行动时使用（触发词：触发点改写、内心独白、自动反应、道理懂了做不到、评判式独白、when where how、下次怎么做）。依据《Mindset》第8章将旧独白成对改写为学习式独白，并落到具体可见的 when/where/how 计划与遇挫重排 if-then；不替代临床心理治疗。
 input_schema:
   required: [trigger_situation, judge_self_talk, desired_change]
   optional: [emotional_signal, past_attempts, support]
 output_schema:
-  primary: {reframed_self_talk, plan_when, plan_where_how}
+  primary:
+    reframed_self_talk: string
+    plan_when: string
+    plan_where_how: string
   secondary: [if_then_obstacle, morning_question, cautions]
 ---
 
 # 触发点转化：从评判式独白到「何时何地怎么做」
 
-**来源**：《Mindset》第8章 Changing Mindsets: A Workshop（Beliefs Are the Key to Happiness、Mindsets Go Further、Plans That You'll Carry Out、Learn and Help Learn） | 证据等级：firsthand
+**来源**：《Mindset》第8章 Changing Mindsets: A Workshop（Beliefs Are the Key to Happiness、Mindsets Go Further、Plans That You'll Carry Out、Learn and Help Learn）｜ 证据等级：firsthand ｜ 速查表与实操工作纸：[references/mindset-trigger-reframe.md](references/mindset-trigger-reframe.md)
 
 ## 触发条件
 
 **应该触发**：
-- 用户说"每次一遇到___，我脑子里就自动响起'我不行/我完蛋了'"
-- 用户刚经历一次被拒/被批评，被同一句独白困住，想翻过去
-- 用户承认"我知道该往好处想，但道理懂了做不到"
-- 用户想要的不只是开解，而是"下次真的能不一样"
-- 用户有一个明确触发情境，但拿不出具体行动方案
+- 用户说「每次一遇到 ___，我脑子里就自动响起『我不行/我完蛋了』」
+- 刚经历被拒或被批评，被同一句评判独白困住，想翻过去并改掉下次反应
+- 用户承认「道理我都懂，但真到那一刻还是做不到」
+- 用户想要的不只是情绪安慰，而是下次触发时能直接照做的具体计划
 
 **不应触发**：
-- 用户要判断的是"我用的是哪套读法"（走 mindset-reaction-diagnosis）
-- 用户要改的是给别人说的话（走 mindset-process-praise）
-- 用户要审自己是不是假成长型（走 mindset-false-growth-check）
-- 用户处于急性危机/自伤状态 → 先安全转介（见 B 节），不做独白改写
+- 只想先判断自己此刻用的是固定型还是成长型读法 → 走 `mindset-reaction-diagnosis`
+- 要改写对别人的表扬或安慰话术 → 走 `mindset-process-praise`
+- 要审计自己是不是口头「假成长型」 → 走 `mindset-false-growth-check`
+- 处于急性心理危机、重度抑郁或出现自伤/自杀念头 → 立即走 B 节安全兜底，不做独白改写
 
 ## R：原文锚点
 
-> "The fixed mindset creates an internal monologue that is focused on judging: 'This means I'm a loser.' 'This means I'm a better person than they are.' 'This means I'm a bad husband.' 'This means my partner is selfish.'"（第8章 Mindsets Go Further）（已据原文核）
-
-> "Just before they felt a wave of anxiety or depression, something quickly flashed through their minds. ... These kinds of beliefs caused their negative feelings not only in the therapy session, but in their lives, too. ... yet Beck found he could teach people to pay attention and hear them. And then he discovered he could teach them how to work with and change these beliefs."（第8章 Beliefs Are the Key to Happiness，关于 Aaron Beck）（已据原文核）
-
-> "Maggie's internal monologue used to say: Don't do it. Don't take a writing class. Don't share your writing with others. It's not worth the risk. Your dream could be destroyed. Protect it. Now it says: Go for it. Make it happen. Develop your skills. Pursue your dream."（第8章 The Mindset Lectures）（已据原文核）
-
-> "What are the opportunities for learning and growth today? For myself? For the people around me?"（第8章 Learn and Help Learn）（已据原文核）
+1. "The fixed mindset creates an internal monologue that is focused on judging: 'This means I'm a loser.' 'This means I'm a better person than they are.' 'This means I'm a bad husband.' 'This means my partner is selfish.'"（《Mindset》第8章 Mindsets Go Further）
+2. "something quickly flashed through their minds. It could be: “Dr. Beck thinks I’m incompetent.” Or “This therapy will never work. I’ll never feel better.”"（《Mindset》第8章 Beliefs Are the Key to Happiness，关于 Aaron Beck）
+3. "Maggie's internal monologue used to say: Don't do it. Don't take a writing class. Don't share your writing with others. It's not worth the risk. Your dream could be destroyed. Protect it. Now it says: Go for it. Make it happen. Develop your skills. Pursue your dream."（《Mindset》第8章 The Mindset Lectures）
+4. "vowing, even intense vowing, is often useless. The next day comes and the next day goes. What works is making a vivid, concrete plan"（《Mindset》第8章 Plans That You'll Carry Out，关于 Peter Gollwitzer）
+5. "Tomorrow during my break, I’ll get a cup of tea, close the door to my office, and call the graduate school."（《Mindset》第8章 Plans That You'll Carry Out）
+6. "Tonight, right after the dinner dishes are done, I’ll sit down with my wife in the living room and have that discussion."（《Mindset》第8章 Plans That You'll Carry Out）
+7. "As you encounter the inevitable obstacles and setbacks, form a new plan and ask yourself the question again: When, where, and how will I act on my new plan?"（《Mindset》第8章 Learn and Help Learn）
+8. "Regardless of how bad you may feel, do it! (Put that on your mirror, too.)"（《Mindset》第8章 Learn and Help Learn）
+9. "What are the opportunities for learning and growth today? For myself? For the people around me?"（《Mindset》第8章 Learn and Help Learn）
 
 ## I：核心解释
 
-1. **独白是触发器与情绪之间的那一层**：Beck 发现焦虑/抑郁来袭前，脑内先闪过一句判断（"Beck 觉得我没用"）。把这些念头调出来、听见、再改写，是认知疗法的起点（R 第二条）。mindset 更进一步——它决定这层独白默认往哪边写：判分，还是学习。
-2. **固定型的默认独白是评判式的**：它几乎总在回答"这说明我是什么人"（R 第一条）。所以改写不是"往好处想"，是把问题从"这说明我是谁"换成"这里能学到什么、下一步做什么"。
-3. **改写要成对出现**：书里给的都是"过去说 X，现在说 Y"的成对样本（Maggie、Jason、Tony）。只删掉旧句不补新句，独白会自己长回来。
-4. **光有决心没用，要有具体计划**：书里引 Gollwitzer——"vowing, even intense vowing, is often useless. ... What works is making a vivid, concrete plan"（第8章 Plans That You'll Carry Out）。所以本 skill 的落点不是"想通了"，而是 when/where/how。
-5. **计划要能看见**：书上要求"think about it in vivid detail"，并给范例："Tomorrow during my break, I'll get a cup of tea, close the door to my office, and call the graduate school."（第8章）
-6. **遇挫就重排计划，不是推翻**：书上说遇到"inevitable obstacles and setbacks"，就"form a new plan"并重问 when/where/how（第8章）。改写是循环，不是一锤子。
-7. **不管多难受，先做**：书里一句直接的行动口令——"Regardless of how bad you may feel, do it!"（第8章）
+1. **独白卡在触发器与情绪之间**：Aaron Beck 发现焦虑或抑郁涌来前，脑内总会先闪过一句快速评判（R2）；固定型思维默认把这句独白写成「这说明我是什么人」（R1）。
+2. **改写必须成对出现，不能只删不补**：书里 Maggie 等学生的样本都是「过去说 X，现在说 Y」成对呈现（R3），只压制旧句不补诚实的新句，旧独白会立刻反弹。
+3. **发誓无用，具体到画面的计划才管用**：Gollwitzer 的研究证明强烈发誓往往无效，真正管用的是有画面感的 when / where / how 具体计划（R4、R5、R6）。
+4. **遇挫即重排计划，不管多难受先启动**：障碍与挫折不可避免，关键是立刻重排新计划并再问 when/where/how（R7），且带着不舒服也先做最小第一步（R8），配合每日镜子开场问（R9）固化循环。
 
-## A1：来源应用 — 书里给的"改写+计划"完整套路
+## A1：来源应用
 
-**改写样本（第8章，作者的三位学生）：**
-- 写作梦："Don't do it... Protect it." → "Go for it. Make it happen. Develop your skills. Pursue your dream."
-- 运动员："Win. Win. You have to win. Prove yourself." → "Observe. Learn. Improve. Become a better athlete."
-- 前"天才"："I'm naturally gifted... I'm superior." → "Don't worry so much about being smart. Don't worry so much about avoiding failures. That becomes self-destructive. Let's start to study and sleep and get on with life."
-
-**计划模板（第8章，研究生申请被拒的案例）：** 与其在家纠结，她做了具体动作——打电话向学校问反馈。书上把她的计划写成：
-> "Tomorrow during my break, I'll get a cup of tea, close the door to my office, and call the graduate school."
-
-**每天的开场问题（第8章，贴在镜子上）：**
-> "What are the opportunities for learning and growth today? For myself? For the people around me?"
-> 想到机会就定计划，并问："When, where, and how will I embark on my plan?"
-> 遇挫："When, where, and how will I act on my new plan?"
-
-**另一条计划范本（第8章，夫妻沟通）：**
-> "Tonight, right after the dinner dishes are done, I'll sit down with my wife in the living room and have that discussion."
+- **成对独白改写样本（第8章）**：
+  - 写作梦（Maggie，R3）：「别试、保护梦想别被毁」 → 「去行动、练技能、追梦」。
+  - 运动员（Jason）：「必须赢、证明自己」 → 「观察、学习、改进、成为更好的运动员」。
+  - 前「天才」（Tony）：「我天生高人一等」 → 「别纠结显得聪明或躲失败，开始学习、好好睡觉、过好日子」。
+- **画面感计划范本（R5、R6）**：时间 + 地点 + 手边第一个动作（如「明天休息时倒杯茶、关上办公室门、打电话向研究生院要反馈」）。
+- **镜子三问循环（R7、R9）**：每天早晨问「今天有哪些学习与成长机会？」→ 问「When / where / how 启动？」→ 遇挫重问「When / where / how 执行新计划？」。
 
 ## A2：典型触发场景
 
-- 打开邮箱看到那封"感谢投递"，心一沉 → "我不够好"
-- 汇报时被问到一个答不上来的问题 → "大家都在看我出丑"
-- 伴侣说"我们能谈谈吗" → "他要离开我了"
-- 看到别人晒成果 → "我永远追不上"
-- 打算开始一件事（写作、健身、约谈），念头一起就想找理由
+- 打开邮箱看到「感谢投递」拒信，心一沉 → 「我不够好」
+- 汇报时被问住答不上来 → 「大家都在看我出丑」
+- 伴侣说「我们能谈谈吗」 → 「他要离开我了」
+- 刷到同行或朋友晒成果 → 「我永远追不上」
+- 想开始写作、健身或困难谈话，念头刚起就找借口退缩
 
 ## E：执行步骤
 
-### 步骤1：钉住触发情境与它引发的独白
+先打开触发点改写工作纸 [references/mindset-trigger-reframe.md](references/mindset-trigger-reframe.md)，按以下 5 步推进：
 
-**输入**：用户的描述。
-**输出**：一个具体触发情境 + 一句逐字复述的评判式独白（"这意味着我是___"）。
+1. **钉住具体触发情境与逐字评判独白**
+   输入：用户的场景与脑内反应（`trigger_situation`、`judge_self_talk`） → 输出：1 个具体触发画面 + 1 句逐字抄录的评判独白（照 R1、R2 句式「这意味着我是 ___」，由用户本人说出，不代编）。
+   - 🛑 **CHECKPOINT（危机信号拦截）**：若独白出现自伤、绝望或轻生内容（「我不该存在」「结束算了」），立即停止改写，直转 B 节安全兜底并给出专业求助资源。
 
-照 R 第一条的句式引导用户补完，让独白现身。别替他编。
+2. **给旧独白配对一句诚实的学习式新句**
+   输入：步骤 1 的旧独白 → 输出：成对改写（`reframed_self_talk`：「以前我对自己说 ___；现在换成：这说明我看重 ___，下一步我可以学/问 ___」，保留旧句不硬删，照 R3 样本）。
+   - 严禁写成「我没事/我很棒」式强行正能量；新句必须承认痛感且指向学习。
 
-🔴 **CHECKPOINT — 触发条件：独白里出现自伤/绝望内容（"我不该存在""结束算了"）**：这不是改写能处理的范围 → 立即转 B 节安全分支，给专业资源，停止认知层工作。
+3. **把新句落成 1 个指向「获取信息或学习」的具体动作**
+   输入：步骤 2 的新句 + 目标变化（`desired_change`） → 输出：1 个下次触发时可做的学习/沟通动作（如收到拒信 → 写邮件或打电话礼貌询问 1 条改进反馈，对照 R5 研究生案例）。
 
-### 步骤2：给独白配对一句学习式改写
+4. **装上画面感十足的 when / where / how**
+   输入：步骤 3 的动作 → 输出：`plan_when` + `plan_where_how`（照 R4、R5、R6 颗粒度写清精确时间、地点与手边第一个动作，让用户复述确认能看见画面）。
+   - 🔴 **CHECKPOINT（反空誓言拦截）**：若用户写的是「我以后会多注意/我要更勇敢」，立即判为 R4 所说的无效誓言并打回——追问「明天几点、在哪个房间、你手边拿起的第一个东西是什么？」，直到写出画面为止。
 
-**输入**：步骤1 的独白。
-**输出**：一句成对的改写句（"这说明我看重___，我可以学___"）。
+5. **预演障碍（if-then）+ 设每日镜子开场问**
+   输入：步骤 4 的计划 → 输出：1 条遇挫重排预案（`if_then_obstacle`：「如果遇到 ___ 障碍，我就把计划缩一档重排为 ___」，依据 R7、R8）+ 抄下每日镜子开场问（`morning_question`，依据 R9，填入工作纸 §B）。
+   - 🔴 **CHECKPOINT（未执行纠偏）**：若用户反馈「计划写了但那天没做到」，严禁指责——引 R7、R8 立刻把动作缩到当天 5 分钟内可启动，并检查是否缺了外部支持。
 
-照 Maggie/Jason/Tony 的成对样本做：先保留原句（"以前我对自己说……"），再给出新句（"现在换成……"），两句都要在，不删旧句。
-
-### 步骤3：把改写落到一个具体行动
-
-**输入**：步骤2 的改写句 + 用户想要的变化。
-**输出**：一个用户下次触发时可以做的动作（如：那封拒信 → 打电话问反馈）。
-
-对照书里研究生案例：动作要**指向获取信息/学习**，不是"下定决心"。
-
-### 步骤4：装 when / where / how
-
-**输入**：步骤3 的行动。
-**输出**：一句能看见画面的计划（时间 + 地点 + 第一步）。
-
-照书里 "Tomorrow during my break, I'll get a cup of tea, close the door to my office, and call the graduate school." 的颗粒度写。要求用户复述一遍，确保具体到能直接执行。
-
-🔴 **CHECKPOINT — 触发条件：用户给出的计划仍是"我以后会多注意/我要努力一点"**：这是 Gollwitzer 说的无效誓言 → 打回重写，逼出 when/where/how。若用户反复给不出，追问"明天哪个时间点、在哪个地方、你手边会拿起的第一个东西是什么？"
-
-### 步骤5：预演障碍 + 设每日开场问
-
-**输入**：步骤4 的计划。
-**输出**：一句 if-then（遇到什么就重排计划）+ 每天早晨的自问句。
-
-按 R 第六条：写一句"如果___（预计的坎），我就___（重排后的 when/where/how）"。再抄下每日开场问（R 第四条）。
-
-🔴 **CHECKPOINT — 触发条件：用户说"计划做了但那天就是没做"**：不指责 → 照第8章"Regardless of how bad you may feel, do it!"，把计划再缩小一档（书里原则：动作必须在当天就能完成），并确认是不是缺了支持/协作。
+> **输出纪律**：先给 2–3 句结论速览（旧句→新句配对 + when/where/how 核心画面 + 遇挫 if-then），再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 把改写变成强行正能量 | 「我应该振作，不该有这些负面念头」 | 纠偏：允许痛感存在，新句只把痛从「人格判决（R1）」转向「可学问题（R3）」 |
+| 只有誓言没有画面计划 | 「我下周一定积极面对、多加注意」 | 引 R4（Gollwitzer）打回：删掉誓言，逼出精确到时间/地点/手边动作的 when/where/how |
+| 计划过大无法启动 | 「从明天起每天复盘 2 小时、读完一本书」 | 缩到当天 5 分钟内可开始的最小第一步（R5/R8） |
+| 做一次没见效就放弃 | 「试了一次旧念头又冒出来了，这方法没用」 | 引 R7 正常化：旧独白必然反复，遇挫即重排新计划，改写是循环不是一锤子 |
+| 独白触及自伤或急性危机 | 持续重度抑郁、自伤、自杀意念 | 🛑 立即停止独白改写，转安全兜底与专业医疗/心理援助 |
 
-| 情况 | 表现 | 怎么处理 |
-|------|------|---------|
-| 把改写变成强行正能量 | 用户说"我该振作，不该想这些" | 🛑 纠偏：书里承认成长型的人失败也会痛，改写是把痛放到"可学习的问题"上，不是取消痛（第2章 Defining Moments）。 |
-| 只有誓言没有计划 | "我以后一定注意" | 🛑 引 Gollwitzer：强烈发誓常常无用，逼出 when/where/how。 |
-| 计划太大 | "从明天起每天学习 4 小时" | 🛑 缩到能在 5 分钟内开始、当天能完成。 |
-| 一次性期待 | 做一次没生效就说"没用" | 🛑 正常化反复：改读法是循环，遇挫就"form a new plan"（第8章）。 |
-| 危机信号 | 持续抑郁、自伤、自杀意念 | 🛑 停止改写工作，转介专业资源，做陪伴。 |
+**如果 X 失败 → Y**：
+- 如果独白涉及自伤、自杀意念或明显精神科急症 → 立即停止改写流程，给出危机热线并指向精神/心理科门诊。
+- 如果用户给不出具体触发情境，只说「我总是很焦虑」 → 退回步骤 1 追问最近 48 小时内 1 次具体画面，若属持续低落则分流到 `mindset-low-mood-coping`。
+- 如果旧独白里有一部分是真实犯错事实 → 不用改写抹掉事实，先诚实承担与修补后果，再把学习项写成 when/where/how 计划。
+- 如果用户实际想改的是对他人的夸奖/批评话术 → 分流到 `mindset-process-praise`；想帮别人改变 → 分流到 `mindset-help-others-change`。
 
-### 边界规则
+**边界规则**：
+1. **不替代专业认知治疗**：这里只借用 Beck「听见并改写独白」的自助层（R2），不替代临床心理治疗。
+2. **改写必须诚实**：新句不是自我欺骗，而是「承认在乎 + 指向下一步学习」。
+3. **允许旧独白回来**：复发不是失败，是重走 R7 重排计划的触发信号。
+4. **安全兜底**：若触及自伤、自杀意念或精神科急症，立即停止本流程并联系专业人员（精神/心理科门诊、心理咨询师）与身边信任的人；中国大陆可拨 **12356** 或 **010-82951332**，紧急拨 **120 / 110**。
 
-1. **本 skill 不是治疗**：Beck 的认知疗法是专业治疗；这里只借"听见并改写独白"这一层做自助，不替代治疗。
-2. **改写不是自我欺骗**：新句必须**诚实**——它不是"我没关系"，而是"这说明我在乎什么、我下一步能学什么"。
-3. **允许它回来**：旧独白会复发，书里明说固定型不会体面退场（第8章）。复发不是失败，是信号。
-4. **安全兜底**：若独白内容触及自伤、自杀意念、或明显的精神科急症，**立即停止**本流程，明确这需要专业人员，指向当地心理援助资源（中国大陆可拨 12356 或 010-82951332；紧急拨 120/110；应挂精神/心理科门诊）。不做诊断、不保证疗效。
-
-### 用户自查清单
-
-- [ ] 我能说清**哪个情境**触发我、触发时脑内**逐字**是什么
-- [ ] 我为旧独白配了一句**诚实的新句**（两句都在）
-- [ ] 我有一个指向**获取信息/学习**的具体动作
-- [ ] 我的计划具体到 **when / where / how**，能看见画面
-- [ ] 我写了一句 **if-then**，并知道"旧独白回来"时先做什么
-
-**勾选 4+ 项**：可执行。**≤2 项**：多半停在"想通"没落到计划，回步骤4。
+**自查清单**：
+- [ ] 已钉住具体触发情境与逐字评判独白（R1、R2）
+- [ ] 已配对一句诚实的学习式新句，旧句新句都在（R3）
+- [ ] 行动指向「获取信息或学习」，而非逃避或发誓（R4）
+- [ ] 计划具体到 when / where / how，闭眼能看见画面（R5、R6）
+- [ ] 已写好遇挫重排 if-then 与每日镜子问（R7、R9），且无危机信号
 
 ## 📖 练习手册
 
-**独白抓取周**：连续七天，每次情绪骤降就记下那句闪过的独白（"这意味着我是___"），周末给每条配一句学习式改写。
+1. **独白抓取 7 天表**（对应工作纸 §C）：连续 7 天每次情绪骤降就逐字记下闪过的独白（R1/R2），每晚配 1 句诚实学习式新句。
+2. **镜子三问贴纸**（对应工作纸 §B）：把 R9 每日开场问与「When / where / how？」抄在镜子或桌面便签上，连做 7 天早晨默读 1 遍再出门。
+3. **5 分钟最小启动练习**：针对最拖延的 1 个触发点，照 R8「不管多难受先做」把计划缩到 5 分钟第一步，完成后立刻打勾。
 
-**镜子三问**：把 R 第四条的问句和 when/where/how 抄在看得见的地方，连续七天早晨默读一遍再出门（书里那句"put that on your mirror"）。
+## 🚫 反例黑名单（不要做的事）
 
-## 🚫 反例与黑名单
+1. 在急性危机或自伤念头中强行继续做独白改写。
+2. 把改写做成「你不该难过、必须正能量」的情感规训。
+3. 用 when/where/how 包装逃避行动（如计划全是「怎么躲开沟通」）。
+4. 越界替别人改独白（本流程只改自己的；对外沟通走 `mindset-process-praise`）。
+5. 接受「我以后会多注意」这类无时间地点动作的空誓言（违背 R4）。
 
-1. **急性危机中用本流程** → 先安全转介，改独白会变成回避危险信号。
-2. **把改写当"必须积极"的规训**（"你不该难过"）→ 与书里"失败也痛"的立场冲突。
-3. **用 when/where/how 掩饰逃避**（计划全是"回避沟通"）→ 计划要指向学习/接触，不是回避。
-4. **替别人改独白** → 只改自己的；别人那层走 mindset-process-praise 的沟通面。
+## 灰色地带
 
-### 灰色地带（需谨慎判断）
-
-5. **旧独白这次真的说对了**（用户确实犯了大错）→ 不要用改写抹掉事实。照第2章：诚实看自己在其中的角色，但不让它定义你的智力/人格，然后问"我能从中学到什么"。必要时先修补关系/承担后果，再谈学习。
-6. **改写后毫无情绪松动** → 可能触及更深的东西，或情绪过载。允许暂停，必要时应寻求专业支持。
-7. **用户想用计划去控制他人**（"让他看到我改变了就会回心转意"）→ 提醒：计划的受益人是"你自己的学习"，不要把改读法的成功押在别人的反应上。
+- **旧独白这次确实戳中了真实失误**：不靠改写粉饰错误；先诚实承担责任并修补现实后果，再把「不定义人格 + 下次怎么改」落成新计划。
+- **改写后毫无情绪松动、依然沉重或麻木**：说明可能超出自助改写范围或情绪过载，暂停硬推，转向专业心理支持。
+- **试图用计划控制他人的反应**（「我按计划变好，他就会回心转意」）：明确提醒计划的直接受益人是自己的学习与成长，不把成败押在对方反应上。
+- **连续多次在同一障碍处卡住**：照 R7 把阻碍本身当数据，拆小动作颗粒度或引入同伴支持，不自我攻击。
