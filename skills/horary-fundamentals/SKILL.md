@@ -66,8 +66,7 @@ output_schema:
 34. A s the Afeendant reprefents the perfon of the Querent, and the lecond his Eftate, the third his Kinred, the fourth his Father, the fifth his Children, the fixth his Servant or Si ck- neffe, the feventh his Wife, the eight the manner of his Death, the ninth his Religion or journeys, the tenth his Eftimation or hnour, the eleventh his Friends, the twelfth his iecret E-（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 35. cepted : for let us fuppofe a Letter is fent or delivered unto me, wherein I am defired to refolve fome doubts j perhaps I receive the Letter into my hands at three of clock in any day of the week, but in regard of fome occafions, doe not read it untill four or five hours after; that very hour and minute of hour when I,break it open, and perceive the intention oftht Querent* is the time to which I ought to erect my Figure, and-from thence to draw mine Attrologicall Judgment: This way and man¬ ner have I pradifed, and found fucceffe aniwerable: And（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 36. and after it a Table of Houfes for the latitude of 52. degrees, which will ferve in a manner, all the Kingdome of England on this fide Newark^ upon 7>e«f, without fenfible errour ; and this（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
-
-**R 范围说明**：R1–R23 为黄道/七政/宫位/相位基础定义；R24–R34 为十二宫主题索引（各宫详读对应宫位 skill，不把索引当完整宫位判断）；R23 与 R8 是合相的两种表述，引用时择一并注明编号。
+37. They are againe divided in divifion of the Elements* for fome Signes in nature are Fiery, Hot and Dry, viz. T SI atid thefe three Signes conftitute the Fiery Triflicity. Others are Dry, Cold and Earthly, viz* ^ > and make the Earthly Triflicity* Others are Airy, Hot and Moyft, viz. U ^ which make theAiery‘Friflicity* ' J : . Others are Watry, Cold and Moyft,:vi&% y ana are dflled the Wary triflnity, Againc3（《Christian Astrology》·基础：黄道十二宫、七政、宫位与相位）
 
 ## I：核心解释
 
@@ -105,7 +104,7 @@ output_schema:
 2. **分词题与盘题**：只问十二宫、七政、相位等术语/句义 → 直接走第 4 步；要起盘 → 收齐所问之事、提问时刻（公历/农历+时区）、地点、已有星盘（上升、宫位、行星位置），缺项只列缺，不硬起盘。按 R35 的受问时例（信函以拆信见来意之刻）核对问时；按 R36 的纬度宫位表（北纬52度）理解宫位随地点不同；需要报具体盘面时，先用用户时区填 --tz TZ，再运行 `python tools/horary.py --date YYYY-MM-DD --time HH:MM --tz TZ --lat LAT --lon LON --json`，读取返回的 `result`（整宫制：上升/中天、七政、十二宫、相位）；命令失败、缺经纬度或工具未接入时，只做文本读法，不报配置。
    🔴 **CHECKPOINT**：缺时刻或地点时不给上升与宫位结论。
 
-3. **读盘字段**：按 R 节列出上升星座与宫头、十二宫位置、七政落宫/落座、五类相位（合相、六合、三合、刑相、对分）。R9–R21 对七政性质/象征有原句；星座性质与同日异地上升完整机制仍缺，遇到超出 R 的项目明说缺该义项。
+3. **读盘字段**：按 R 节列出上升星座与宫头、十二宫位置、七政落宫/落座、五类相位（合相、六合、三合、刑相、对分）。R9–R21 对七政性质/象征有原句；R37 对星座四元素性质有原句；细星座性质与同日异地上升完整机制仍缺，超出 R 时明说缺该义项。
 
 4. **解释层级**：先分辨「星座/宫位/行星/相位」四个层级，不互相替代；相位先给几何定义（R8 合相、R 的六合/三合/刑相/对分），再谈它在卜卦中的判断用途。
 
@@ -114,15 +113,15 @@ output_schema:
 **完整输出样例（假设材料，仅示范）**：
 - perspective：这是问「相位是什么」的文本题；R 只支持把合相当作几何结构条件，不能直接断成事。
 - insight：先列层级——宫位 R1、星座 R2、太阳 R3、五类相位 R4–R8（合相 R8）、七政性质 R9–R14；月亮合相土星属合相结构，具体成事仍需 horary-judgement-method 的考量。
-- action：文本题不索盘；若后续要落到个人盘面，再补提问时刻、地点与盘面；R9–R21 的行星性质/象征按原文读；星座性质与同日异地上升机制仍缺时直说缺依据。
+- action：文本题不索盘；若后续要落到个人盘面，再补提问时刻、地点与盘面；R9–R21 的行星性质/象征与 R37 的星座四元素性质按原文读；细星座性质与同日异地上升机制仍缺时直说缺依据。
 - condition_match：已核 R1–R8 层级与相位定义；missing_info：无（文本题）。
 （不把星座/宫位/行星混层；相位仅作结构，不作现实保证。）
 
 **盘题完整输出样例（假设盘，仅示范）**：
 - perspective：这是盘题，R 给黄道/宫位/七政/相位的字段与定义，不直接断成事。
-- insight：假设上升白羊、月亮与土星合相；按 R1 宫位、R2 星座、R3 太阳、R4–R8 五类相位、R9–R14 七政性质列字段；月亮/土星性质只引 R9/R10 已有段落，星座性质缺就标缺。
+- insight：假设上升白羊、月亮与土星合相；按 R1 宫位、R2 星座、R3 太阳、R4–R8 五类相位、R9–R14 七政性质、R37 星座四元素性质列字段；月亮/土星性质只引 R9/R10 已有段落。
 - action：用用户时区跑 tools/horary.py（--date/--time/--tz/--lat/--lon/--json），缺经纬度则只做文本读法；成事判断交 horary-judgement-method。
-- condition_match：已核上升白羊、月亮合土星两项；其余宫位/七政/相位字段待完整盘；missing_info：完整盘面字段、星座性质原句与 R35/R36 线索按需补。
+- condition_match：已核上升白羊、月亮合土星两项；其余宫位/七政/相位字段待完整盘；missing_info：完整盘面字段、细星座性质与 R35/R36 线索按需补。
 （相位仅结构，不保证现实结果。）
 
 ## B：边界与失败模式
@@ -140,11 +139,11 @@ output_schema:
 **边界规则**：
 1. 只给原书条件与倾向，不写「一定/必然/注定」，不给具体应期、终身断语或现实保证。
 2. 不替用户做医疗、法律、投资、婚育或职业决定；不做改运/化解/超自然效果承诺。
-3. R 节缺所问的行星象征义项、星座性质或城市时角差异原句时，明说缺依据，不补造。
+3. R 节缺所问的行星象征义项、细星座性质或城市时角差异原句时，明说缺依据，不补造。
 **自查清单**：
 - [ ] 是否显式点名卜卦占星/卜卦盘？
 - [ ] 是否区分术语/句义题与起盘题，按 R35 核对受问时、按 R36 核对纬度宫位表，并列出四层字段？
-- [ ] 是否只引 R 节已有的星座、行星性质、相位定义，缺失就标缺？
+- [ ] 是否只引 R 节已有的星座四元素性质（R37）、行星性质与相位定义，缺失就标缺？
 - [ ] 是否不补造行星象征意义、不给现实承诺？
 
 **安全兜底**：涉及就医、用药、危机、法律或重大财产决定时，只做提醒与陪伴，不做诊断或代替专业意见。
