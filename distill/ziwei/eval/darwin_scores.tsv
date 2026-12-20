@@ -14,7 +14,7 @@ PENDING	ziwei-nvming-gusui-fu	8.5	7.8	7.5	8.2	7.8	7.4	7.6	8.4	8.2	78.81	79.61	fu
 PENDING	ziwei-shaxing-wendalun	8.5	7.8	7.7	8.2	7.7	7.4	7.5	8.2	8.2	78.30	79.09	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z34 improvement: shaxing full sample; d5 raised
 PENDING	ziwei-tanxing-daxian-liunian	8.5	7.8	7.7	8.2	7.8	7.3	7.7	8.3	8.2	78.90	79.70	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z48 improvement: tanxing full sample corrected; d5/d7 raised
 2fefb62	ziwei-tawei-fu	8.5	7.8	7.0	8.2	7.7	7.5	7.6	8.5	8.2	78.31	79.10	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	full Ziwei baseline re-eval; d8 independent 2 prompts; low coverage/anchors noted
-PENDING	ziwei-tianzhai-fude-fumu	8.5	7.8	7.7	8.2	8.0	7.4	7.8	8.4	8.2	79.63	80.43	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z47 improvement: tianzhai full sample; d5/d7/d8 raised
+PENDING	ziwei-tianzhai-fude-fumu	8.5	7.8	7.7	8.2	8.1	7.6	7.9	8.4	8.2	80.00	80.81	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z59 improvement: tianzhai R 12->23; d5/d6/d7 raised
 PENDING	ziwei-xingxing-fu	8.5	7.8	7.7	8.2	8.1	7.5	8.0	8.5	8.2	80.31	81.12	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z58 improvement: xingxing extra 形性赋 R; d5/d7 raised
 PENDING	ziwei-xingyuan-xinfa	8.5	7.8	7.6	8.2	8.0	7.9	7.9	8.5	8.2	80.06	80.87	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z57 improvement: xingyuan add 10 Taiwei-fu R; d5/d7 raised
 PENDING	ziwei-xiongdi-caibo	8.5	7.8	7.7	8.2	7.8	7.7	7.7	8.3	8.2	79.06	79.86	full 20-skill baseline; static d1-d7,d9 + dim8 2 prompts per skill	Z44 improvement: xiongdi full sample; d5/d7/d8 raised
