@@ -1,17 +1,20 @@
 ---
 name: eft-attachment-love-theory
-description: 用依恋视角回答"浪漫之爱到底是什么"——爱不是交易，也不只是激情余温，它是与母婴同源的依恋纽带：我们需要一个可以依赖的人，害怕时能转向他（safe haven），去闯世界时知道他在（secure base）。这根纽带一旦受威胁，人就陷入 primal panic（原初恐慌）与情感饥饿，于是追、吵或退、冻。当用户说"激情为什么总会淡""他说成年人的爱就是搭伙过日子""我一吵架就慌、怕被丢下""我是不是太依赖他、太黏了"时使用。
+description: 用依恋视角回答"浪漫之爱到底是什么"——爱不是交易，也不只是激情余温，它是与母婴同源的依恋纽带：我们需要一个可以依赖的人，害怕时能转向他（safe haven），去闯世界时知道他在（secure base）。纽带受威胁时会触发 primal panic（原初恐慌），表现为追逼或退避。当用户说"激情为什么总会淡""成年人的爱就是搭伙过日子""一吵架就慌怕被丢下""我是不是太依赖太黏了"时使用。不贴人格标签，也不适用于暴力、严重成瘾或长期婚外情关系。
 input_schema:
   required: [current_belief_about_love, presenting_reaction, relationship_context]
   optional: [early_attachment_history, recent_loss_or_threat, partner_reaction]
 output_schema:
-  primary: {attachment_reframe: string, panic_and_protest_read: string, next_step: string}
+  primary:
+    attachment_reframe: string
+    panic_and_protest_read: string
+    next_step: string
   secondary: [safe_haven_need, secure_base_image, primal_panic_cue]
 ---
 
 # 浪漫之爱就是依恋：把"要不要靠太近"换成"我在不在、你在不在"
 
-**来源**：Hold Me Tight · PART ONE（Love — A Revolutionary New View；Where Did Our Love Go? Losing Connection）｜证据等级：firsthand
+**来源**：`sources/hold-me-tight.txt`（《Hold Me Tight》Introduction；PART ONE · Love — A Revolutionary New View & Where Did Our Love Go?）｜证据等级：firsthand｜速查与工作纸：[references/eft-attachment-love-theory.md](references/eft-attachment-love-theory.md)
 
 ## 触发条件
 
@@ -23,147 +26,115 @@ output_schema:
 - 用户想搞懂"为什么为一件小事能吵到像要分手"
 
 **不应触发**：
-- 用户要处理已经反复发生的具体争吵循环 → eft-demon-dialogues
-- 用户要准备一次把心里话讲透的对话 → eft-hold-me-tight-talk
-- 用户想给这段关系逐条做"安不安全"的体检 → eft-are-emotional-responsiveness
-- 用户在问性、触碰在关系里的位置 → eft-bonding-sex-touch
-- 用户问的是依恋风格（焦虑／回避）怎么识别、怎么约会 → attach-* 家族
+- 用户要处理已经反复发生的具体争吵循环 → `eft-demon-dialogues`
+- 用户要准备一次把心里话讲透的对话 → `eft-hold-me-tight-talk`
+- 用户想给这段关系逐条做"安不安全"的体检 → `eft-are-emotional-responsiveness`
+- 用户在问性、触碰在关系里的位置 → `eft-bonding-sex-touch`
+- 用户问的是依恋风格（焦虑／回避）怎么识别、怎么约会 → `attach-*` 家族
 
 ## R：原文锚点
 
-> "Romantic love was all about attachment and emotional bonding. It was all about our wired-in need to have someone to depend on, a loved one who can offer reliable emotional connection and comfort."（Introduction）（已据原文核）
-
-> "We now know that love is, in actuality, the pinnacle of evolution, the most compelling survival mechanism of the human species."（PART ONE · Love — A Revolutionary New View）（已据原文核）
-
-> "This drive to emotionally attach — to find someone to whom we can turn and say “Hold me tight” — is wired into our genes and our bodies."（PART ONE · Love — A Revolutionary New View）（已据原文核）
-
-> "We need emotional attachments with a few irreplaceable others to be physically and mentally healthy — to survive."（PART ONE · Love — A Revolutionary New View）（已据原文核）
-
-> "We are swamped by what neuroscientist Jaak Panksepp of Washington State University calls “primal panic.”"（PART ONE · Where Did Our Love Go? Losing Connection）（已据原文核）
-
-> "most fights are really protests over emotional disconnection."（PART ONE · Where Did Our Love Go? Losing Connection）（已据原文核）
+1. "Romantic love was all about attachment and emotional bonding. It was all about our wired-in need to have someone to depend on, a loved one who can offer reliable emotional connection and comfort."（《Hold Me Tight》· Introduction）
+2. "We now know that love is, in actuality, the pinnacle of evolution, the most compelling survival mechanism of the human species."（《Hold Me Tight》· PART ONE · Love — A Revolutionary New View）
+3. "This drive to emotionally attach — to find someone to whom we can turn and say “Hold me tight” — is wired into our genes and our bodies."（《Hold Me Tight》· PART ONE · Love — A Revolutionary New View）
+4. "We need emotional attachments with a few irreplaceable others to be physically and mentally healthy — to survive."（《Hold Me Tight》· PART ONE · Love — A Revolutionary New View）
+5. "In contrast, Bowlby talked about “effective dependency” and how being able, from “the cradle to the grave,” to turn to others for emotional support is a sign and source of strength."（《Hold Me Tight》· PART ONE · Love — A Revolutionary New View）
+6. "Simply holding the hand of a loving partner can affect us profoundly, literally calming jittery neurons in the brain."（《Hold Me Tight》· PART ONE · Love — A Revolutionary New View）
+7. "Her brain imaging studies show that rejection and exclusion trigger the same circuits in the same part of the brain, the anterior cingulate, as physical pain."（《Hold Me Tight》· PART ONE · Love — A Revolutionary New View）
+8. "What couples and therapists too often do not see is that most fights are really protests over emotional disconnection."（《Hold Me Tight》· PART ONE · Where Did Our Love Go? Losing Connection）
+9. "We are swamped by what neuroscientist Jaak Panksepp of Washington State University calls “primal panic.” Then we generally do one of two things: we either become demanding and clinging in an effort to draw comfort and reassurance from our partner, or we withdraw and detach in an attempt to soothe and protect ourselves."（《Hold Me Tight》· PART ONE · Where Did Our Love Go? Losing Connection）
 
 ## I：核心解释
 
-1. **爱是依恋纽带，不是交易，也不只是激情余温**：书里说浪漫之爱"就是依恋与情感连结"，底下是"被进化写进去的、需要依赖某个人的需求"。它不是谈判出来的好处交换，是情感回应。（对应 R1）
-2. **依恋是生存机制**：爱是"进化的顶点、人类最有说服力的生存机制"，因为它让我们和少数几个人结情感纽带，在生活的风浪里有个避风港；所以它和食物、水同级，不是锦上添花。（对应 R2、R4）
-   - 这也是为什么"找个人依赖"不等于软弱：书里借 Bowlby 的 effective dependency——从摇篮到坟墓都能转向别人求情感支持，本身就是力量。
-3. **safe haven / secure base 是一枚硬币两面**：受惊、不确定时转向对方求安慰（safe haven）；因为确信对方在，才敢出去闯、去探索（secure base）。能靠得住，反而更独立。（对应 R3）
-4. **威胁来时拉响的是"原初恐慌"**：爱人是我们"挡风的屋檐"，一旦对方情感上不可得、不回应，大脑的恐惧中枢就拉响警报，人被 "primal panic" 淹没。应对只有两条路——**追**（变得苛刻、要求、抓紧）或**退**（抽离、变冷、保护自己）。（对应 R5）
-5. **争吵多半是"抗议"**：表面的争执、要求、指责，往往是"抗议断联"，底下反复问的是同一句——Can I count on you, depend on you? Are you there for me?——书里说"大多数争吵其实是抗议情感断联"。（对应 R6）
-6. **长期断联 = 情感饥饿**：卡在追—退循环里的伴侣不是"坏习惯"，而是"在情感上正挨饿、正在失去情感养分的来源"。所以只学沟通技巧是治标：要动的是"那支乐曲"，不是"舞步"。
+1. **爱是依恋纽带，不是交易或激情余温**：浪漫之爱本质是写入基因的情感连结需求——需要一个能提供可靠情感连接与安慰的人（R1、R3）。
+2. **依恋是生存机制，依赖是力量来源**：爱是人类进化的生存机制，与食物、水同级（R2、R4）。Bowlby 称能从摇篮到坟墓向爱人求助为"有效依赖"（effective dependency），这是力量的标志而非软弱（R5）。
+3. **safe haven 与 secure base 是一体两面**：受惊不安时转向对方求安慰（safe haven，避风港）；确信对方在背后托底才敢探索世界（secure base，安全基地）。神经科学研究也证实，握住爱人的手能直接安抚大脑应激反应（R6），而被拒绝排斥会激活与躯体疼痛相同的脑区（R7）。
+4. **断联触发原初恐慌（primal panic）**：爱人是挡风的屋檐，一旦感到对方不可得或不回应，大脑恐惧中枢立刻拉响警报，人被原初恐慌淹没，本能分岔为两路：**追**（要求、抓紧）或**退**（抽离、冷掉）（R9）。
+5. **大多数争吵是抗议断联**：表面在吵家务、金钱或小事，底下是在抗议情感断联，反复追问"我能不能指望你、你在不在我身边"（R8）。
 
-（补充）书里并列了一串研究支持这一点：安全连接的人更会寻求、也更会给支持；更不易把伴侣的过失记成恶意；有人握手时对疼痛与压力的反应更小；孤独会推高血压。这些不必逐条背，用途是让用户相信"需要依恋"不丢人。
+## A1：来源应用
 
-## A1：来源应用 — 书上给的具体做法
-
-- **用依恋语言重述一场冲突**：把"谁对谁错、谁该改"翻译成"我在问你在不在"。书里先让人看见循环（那是 Conversation 1 的活），这里先给的是**那副眼镜**——把攻击与沉默都读成依恋信号。
-- **两种功能分开说**：问用户"这个时刻你要的是 safe haven（安慰），还是 secure base（底气）？"——很多人混着要，对方也混着给。
-- **盯住触发点**：Bowlby 给了警报何时响的一般规律——对外在世界突然不确定、或感到与所爱之人的连结出现负向变化时；威胁可真可假，**"是我们的感知在起作用，不是现实"**。书里用 Peter 和 Linda 的派对情景演示：一个动作（看到妻子和别的男人热聊）如何分岔成追或退。
-- **留意"重连窗口"**：书里写第二个关键时刻在"眼前的威胁过去之后"——伴侣有机会重连，除非负面的应对策略抢先接管。教用户认这个窗口。
-- **照顾差异、不贴标签**：书里说男女"共享同样的敏感"，只是表达不同——关系垮时，男人更多说被拒、不够格、失败，女人更多说被抛下、没连结；女人还多一个 "tend and befriend"。用法是照见，不是拿来定性别对错。
+- **依恋语言重述**：把"谁对谁错"改写成"我在问你在不在"，把攻击与沉默都读作依恋警报（详见 [references/eft-attachment-love-theory.md](references/eft-attachment-love-theory.md) 翻译对照表）。
+- **区分 safe haven 与 secure base**：明确此刻想要的是安慰（抱抱、被听见）还是底气（知道你站在我这边），避免混着要、对方也混着给。
+- **定位警报触发瞬间**：按 Bowlby 规律检查警报来自外部不确定还是关系连结的负向变化；触发的关键是"当事人的感知"。
+- **抓住重连窗口**：威胁退去后存在短暂的重连窗口，在负面防御接管前先认出自己的追或退。
 
 ## A2：典型触发场景
 
-- 一方为"他总是看手机、不看我"大动干戈，自己都觉得小题大做
-- 热恋期一过，用户问"是不是我们不合、没感觉了"
-- 用户说"我知道该成熟点、别那么需要他，可我就是做不到"
-- 两人一吵就从"垃圾谁倒"滑到"你根本不在乎这个家"
-- 一方越追、一方越冷，双方都觉得自己才是被抛下的那个
-- 用户想弄明白：为什么被冷落时的疼，和身体受伤一样真
+- 一方为"他总看手机不看我"大发雷霆，事后觉得自己小题大做
+- 热恋期过去后，用户怀疑"没激情了是不是就不爱了"
+- 用户自责"我知道该独立、不该那么需要他，可我做不到"
+- 两人从"谁倒垃圾"瞬间滑到"你根本不在乎这个家"
+- 一方越追、一方越冷，双方都觉得自己才是被抛下的人
+- 用户困惑：为什么被冷落时的痛像身体受伤一样真切
 
 ## E：执行步骤
 
-### 步骤 1：先换镜头——把"爱是什么"翻成依恋问题
+1. **切换依恋镜头，重述当前困惑**　输入：用户对爱的既有信念与困扰 → 输出：一句依恋视角的重述（对应 R1、R5、R8）。
+   - 把"他不爱我了／我太黏人了"改写为"我在确认：需要你的时候，你在不在"，并借 R2、R5、R7 正常化依恋需求与被冷落时的痛感。
+   - 🔴 **CHECKPOINT**：若用户强烈抗拒"依赖"二字（"我才不要靠任何人"）→ 不硬灌，改用 secure base 视角切入（"有人兜底才更敢自己闯"，R5）；仍抗拒则跳过术语，直接进入第 2 步。
+2. **定位"警报拉响"的具体瞬间（Key Moment）**　输入：最近一次不舒服或起冲突的经过 → 输出：触发时刻、外部/关系线索与身体反应记录（对照 [references/eft-attachment-love-theory.md](references/eft-attachment-love-theory.md) 警报记录表）。
+   - 区分警报源于外部世界不确定还是感到与伴侣连结出现负向变化，确认"感知即触发点"。
+   - 🔴 **CHECKPOINT**：若用户只能说出愤怒、说不出害怕 → 允许停在愤怒层，说明愤怒常用来保护底层恐慌（R9），只记录当时身体反应，不逼其承认"我害怕"。
+3. **翻译默认动作：追还是退，想要 safe haven 还是 secure base**　输入：步骤 2 的关键瞬间 → 输出：追/退动作判定 + 一句底层依恋台词 + 所需功能（safe haven / secure base）。
+   - 按 R9 把追逼翻译为"看见我、陪着我、我需要你"，把抽离翻译为"别再伤到我、我先关掉感受保安全"。
+   - 🔴 **CHECKPOINT**：若用户拿着这套翻译去给对方贴标签定罪（"你看他就是回避型"）→ 立即收回，将焦点拉回"那一刻你在保护什么、你想确认什么"。
+4. **安全核查并定向分流下一步**　输入：步骤 3 的依恋翻译 → 输出：安全核查结论 + 明确可执行的下一步路由。
+   - 🛑 **CHECKPOINT（安全闸）**：若关系存在暴力、威胁、害怕对方、严重成瘾、长期婚外情或自伤念头 → 立即停止依恋功课，转 B 节安全出口。
+   - 安全前提成立时定向分流：想知道关系此刻安不安全 → `eft-are-emotional-responsiveness`；总在追退里打转 → `eft-demon-dialogues`；一碰小事就炸 → `eft-raw-spot-deescalation`；准备直接说出需要 → `eft-hold-me-tight-talk`。
 
-**输入**：用户对爱的既有说法（交易／激情／合不合适）。
-**输出**：一句依恋版的重述。
-
-把"他不爱我了"改写成"我在问：我需要他的时候，他在不在"。告诉用户这不是美化，是书里给的底层机制。
-
-🔴 **CHECKPOINT — 触发条件：用户抗拒"依赖"这个词（"我才不要靠任何人"）**：**不硬灌**。改用 secure base 的角度："能靠得住的人才更敢自己闯——你要的不是不靠，是知道有人兜底。"仍抗拒就先只做步骤 2，不碰"依赖"二字。
-
-### 步骤 2：找到"警报被拉响"的那一个瞬间
-
-**输入**：最近一次不舒服的经过。
-**输出**：一个具体的 key moment（何时、发生什么、你感到什么）。
-
-按书里的规律定位：是外面的世界突然变得不确定，还是你感到与对方的连结出现了负向变化？记住"是你的感知在起作用"。
-
-🔴 **CHECKPOINT — 触发条件：用户只能说出愤怒、说不出害怕**：**允许先停在愤怒**，说明愤怒常在保护下面的怕；不逼他承认"我怕"，可以说"我们先只记下：那一刻你的身体是什么反应"。
-
-### 步骤 3：把反应翻译成"追"或"退"
-
-**输入**：步骤 2 的瞬间。
-**输出**：一句"我其实是在说……"。
-
-追的一方多半在喊 "Notice me. Be with me. I need you."；退的一方多半在说 "I won't let you hurt me. I will chill out, try to stay in control."（书里给的两句内心台词）。两边都是被吓到，只是处理不同。
-
-🔴 **CHECKPOINT — 触发条件：用户拿这套去给对方定罪（"看吧，你就是回避型"）**：**立即收回**。工具是用来看自己的，不是发鉴定书；把焦点拉回"那一刻你在护着什么"。
-
-### 步骤 4：给一个下一步，而不是一个结论
-
-**输入**：步骤 3 的翻译。
-**输出**：一个具体、可执行的下一步。
-
-如果安全底线在，就指向"把抗议说清楚、去要一句回应"（转 eft-hold-me-tight-talk，或先 eft-raw-spot-deescalation）；如果总先炸，先学认循环（转 eft-demon-dialogues）；如果用户想知道"这段关系安不安全"，转 eft-are-emotional-responsiveness。
-
-🔴 **CHECKPOINT — 触发条件：出现暴力、害怕对方、严重成瘾或长期出轨**：**停在这里，转 B 节安全出口**，不继续做依恋功课。
+> **输出纪律**：先给 2–3 句结论速览，再给「依据/条件对照 → 原书依据（R 编号）→ 边界 → 可打勾行动」。
 
 ## B：边界与失败模式
 
-### 失败模式分支表
+| 失败模式 | 长什么样 | 怎么退回去 |
+|---|---|---|
+| 把依恋听成"有病／太黏人" | "所以我就是过度依赖，必须戒掉" | 🛑 用 R4、R5 纠偏：依恋是生存需求，有效依赖是力量；要调的是表达方式，不是需求本身 |
+| 拿理论给伴侣发鉴定书 | "你就是典型回避型／焦虑型" | 🛑 收回标签，改写为"那一刻我们之间发生了什么" |
+| 只点头懂道理、不落瞬间 | "讲得真对"却说不出具体哪一刻触发 | 🛑 退回步骤 2，必须落到最近一次具体事件与身体感觉 |
+| 用进化论合理化不行动 | "基因决定的，我也改不了" | 🛑 明确机制用于看懂而非躺平，立刻落到步骤 4 的下一步练习 |
+| 伴侣长期持续不回应仍单方掏心 | 反复伸手长期落空导致持续消耗 | 🛑 保护用户免于反复受伤，提醒单方持续付出并非健康终点 |
+| 暴力／成瘾／长期出轨仍做功课 | 存在推搡、恐吓、控制或长期隐瞒 | 🛑 走安全出口：《Hold Me Tight》Introduction 写明不适用，转专业治疗师或安全支援 |
 
-| 失败场景 | 表现信号 | 立即执行替代动作 |
-|---------|---------|----------------|
-| 把"依恋"听成"你有病／你黏人" | "所以我就是太依赖，得改" | 🛑 纠偏：书里说这是**生存需求**，effective dependency 是力量；要改的是表达方式，不是需求本身。 |
-| 拿依恋当给对方定性的工具 | "你就是焦虑型""回避型都这样" | 🛑 收回鉴定书，改用"我们之间发生了什么"。 |
-| 只懂道理、不碰情绪 | 用户点头说"有道理"就没下文 | 🛑 回到 key moment，落到一个具体瞬间与身体反应。 |
-| 用理论替代求助 | 反复用概念自我解释、情况更糟 | 🛑 说明概念只负责"看懂"，不负责"修好"；需要持续练习或专业陪伴。 |
-| 伴侣持续不回应 | 一方反复伸手、长期落空 | 🛑 保护自己不被反复伤害；反复单方掏心是消耗，不是功课。 |
-| 有暴力／威胁／害怕对方 | 推搡、恐吓、控制 | 🛑 **安全出口**：书里（Introduction）写明，本书"不适合处在虐待或暴力关系中的人……这种情况，治疗师才是最好的资源"。 |
-| 严重成瘾 / 长期婚外情 | 成瘾或长期隐瞒主导关系 | 🛑 **安全出口**：同上，书里把这两种情形列为不适用，"治疗师才是最好的资源"。 |
-| 自伤／危机念头 | 绝望到底、提到不想活 | 🛑 停止技术性工作，先做危机支持与转介；本 skill 不做诊断。 |
+**如果 X 失败 → Y**：
+- 如果用户只给抽象抱怨而缺具体冲突经过 → 停在步骤 2，追问最近一次让你突然心慌或冷掉的具体时间、一句话或动作。
+- 如果用户想直接学习"让他别走的操控话术" → 拒给操控脚本，说明依恋视角重在看清机制与真实表达，转 `eft-hold-me-tight-talk` 并守住不操控边界。
+- 如果出现暴力、害怕对方、严重成瘾、长期婚外情或自伤危机 → 立即中止练习，转安全出口与专业求助，不做心理诊断。
+- 如果需要引用书内未列在 R1–R9 的观点 → 回查 `sources/hold-me-tight.txt` 核对；查无依据则明说，不编造出处。
 
-### 边界规则
+**边界规则**：
+1. **先换镜头再动手**：本 skill 负责用依恋视角看懂机制，具体拆循环与对话交给后续对应 skill。
+2. **依恋不是宿命**：安全连结可以通过互动重建，不用依恋概念给关系判死刑。
+3. **感知即真实**：不争论威胁"客观上大不大"，直接处理当事人感受到的断联警报。
+4. **不越界诊断**：不贴临床标签；涉及就医、用药、危机时只做提醒与陪伴。
 
-1. **先看懂，再动手**：本 skill 只负责换镜头、认机制；具体怎么开口是后面几个 skill 的事。
-2. **不把"依恋"讲成宿命**：它是可修的——书里整本就建立在"能重新建立安全连结"之上。
-3. **感知即真实**：判断"威胁大不大"没用，用户感到的威胁才是要处理的对象。
-4. **不越界诊断**：不给用户或伴侣贴临床标签，不评估精神状况。
-
-### 用户自查清单
-
-- [ ] 我能不能把这次不舒服，说得像"我在问你在不在"，而不是"他哪里做错了"
-- [ ] 我能不能指出警报是**哪一刻**被拉响的
-- [ ] 我能不能说出那一刻我的身体／情绪反应（而不只是道理）
-- [ ] 我认得出我的默认动作是**追**还是**退**
-- [ ] 我清楚：有暴力、成瘾、长期出轨时，这套不适用，要找专业帮助
-
-**勾选 4+ 项**：镜头换过来了，可以往下走。
-**≤ 2 项**：多半还停在"谁对谁错"，回到步骤 1 或步骤 2。
-
-**安全兜底**：涉及就医、用药、危机时，只做提醒与陪伴，不做诊断。
+**自查清单**：
+- [ ] 我能把这次不舒服改写成"我在问你在不在"，而非"他哪里做错了"
+- [ ] 我指出了警报是在哪一个具体瞬间被拉响的
+- [ ] 我分清了此刻需要的是 safe haven（安慰）还是 secure base（底气）
+- [ ] 我认出了自己在恐慌时的默认动作是追还是退
+- [ ] 我已核对关系中不存在暴力、成瘾、长期出轨等安全红线
 
 ## 📖 练习手册
 
-1. **一句话重写**：挑最近一次冲突，用一句"我其实是在问：______在不在"重写它。
-2. **两副功能**：写下你最近想从伴侣那里得到的是 safe haven（安慰）还是 secure base（底气），各举一例。
-3. **警报日志**：连续三天记下"什么时候我忽然觉得不安"，并标注是外面的事还是关系里的事。
-4. **追 vs 退**：给自己这两周的反应各打一个勾，看默认是哪一边。
-5. **（补充）证据一页纸**：把三条你愿意相信的"依恋不是软弱"的理由写下来，下次自责时拿出来读。
+1. **一句话重写**：挑最近一次争执，用"我其实是在问：______在不在"重写事件。
+2. **两副功能对照**：写出你最近一次需要 safe haven（安慰）和一次需要 secure base（底气）的具体场景。
+3. **三天警报日志**：连续 3 天记录"哪一刻我忽然不安"，标出是外部压力还是关系连结信号。
+4. **追退自查**：用 [references/eft-attachment-love-theory.md](references/eft-attachment-love-theory.md) 勾选近两周你在慌乱时的默认动作。
+5. **反自责卡片**：抄下 R4、R5、R7 三条依据，在自责"我是不是太黏人"时拿出来核对。
 
-## 🚫 反例与黑名单
+## 🚫 反例黑名单（不要做的事）
 
-1. **拿"你只是依恋焦虑"当挡箭牌**去否定对方合理的需要 → 你在用理论关掉对话。
-2. **把性、做事、沉默当成"不需要依恋"的证明** → 书里说这些都是伪装、扭曲过的信号，只会让伴侣更难回应。
-3. **逼对方承认"你其实怕被抛弃"** → 逼供本身又是一次攻击。
-4. **用"进化决定的"来解释一切、什么也不改** → 机制解释不了具体该做的下一步。
-5. **在暴力／成瘾／长期出轨的关系里继续做这套功课** → 🛑 走安全出口。
+1. **拿"你只是依恋焦虑"当挡箭牌**去否定伴侣合理的需求，用理论关掉对话。
+2. **把沉默、忙碌或只谈事务当成"不需要依恋"的证明**——这些常是恐慌下的退避伪装（R9）。
+3. **逼迫对方承认"你其实怕被抛弃"**——审问与逼供本身会再次拉响对方的断联警报。
+4. **用"进化和基因决定的"替伤害行为开脱**——机制解释反应，不为伤人行为免责。
+5. **把本 skill 当成测依恋类型（焦虑/回避/安全）的分类工具**——此类需求应转 `attach-*` 家族。
+6. **在暴力、恐吓、严重成瘾或长期出轨关系里继续做依恋练习**——立即走安全出口。
 
-### 灰色地带（需谨慎判断）
+## 灰色地带
 
-6. **一方想用、一方觉得"小题大做"** → 一个人也能先做：先把自己的警报与默认动作看清楚。但要提醒：长期单方努力 ≠ 有效。
-7. **"我确实就是很依赖"** → 分清"需要被回应"（正常、要争取）与"把全部安全感押在一个人身上、不许他有边界"（要一起谈）。书里没教自我牺牲式的黏附。
-8. **用户只想学一套"让他别走"的话术** → 说明这不是话术，是看清机制；硬要话术就退到 eft-hold-me-tight-talk，并守住"不操控"的边界。
-9. **正在接受治疗的伴侣** → 优先遵循治疗师安排；本 skill 是理解与练习的补充，不替代治疗方案。
+- **一方想学依恋视角、另一方觉得小题大做**：允许单人先做步骤 1–3 看清自己的警报与动作，但明确长期单方努力不等于关系修复。
+- **用户确实极度黏附、不允许伴侣有任何个人边界**：区分"需要可靠回应"（健康依恋）与"取消对方全部空间"（失衡控制），两者都要摊开谈清。
+- **用户同时处于外部重大压力（失业、亲人重病）**：外部不确定本身就会拉响依恋警报，先安顿安全感，不急于把所有压力都归咎于感情变质。
+- **正在接受伴侣治疗的用户**：优先遵循治疗师安排，本 skill 仅作理解补充，不替代治疗方案。
