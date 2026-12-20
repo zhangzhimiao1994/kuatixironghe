@@ -403,6 +403,146 @@
    "lines": 5542,
    "sha256": "242b9da9a551081a284538568e91a2aa1937a33d4a4b0eb3c601d4a6b53f4fac",
    "source_document": "kuatixironghe-part2-texts.zip -> yuanhai-ziping-supplemented.txt"
+  },
+  {
+   "slug": "freud-complete-works",
+   "title": "Freud - Complete Works",
+   "edition": "英文电子全集（Ivan Smith 编；PDF 5109 页文本层抽取；非 OCR）",
+   "file": "freud-complete-works.txt",
+   "chars": 10043877,
+   "lines": 10217,
+   "sha256": "bd81091ae2e266545154c914b59e38093b45b24cd2a1b032365c1bc790c9048a",
+   "source_document": "书籍.zip -> 下载/Document/Freud_Complete_Works.pdf"
+  },
+  {
+   "slug": "jung-collected-works",
+   "title": "The Collected Works of C. G. Jung",
+   "edition": "Princeton Collected Works（PDF 15207 页文本层抽取；英文）",
+   "file": "jung-collected-works.txt",
+   "chars": 18796053,
+   "lines": 30405,
+   "sha256": "5c2884cd4564780a2c2ee6d22dd778ed517326cefd47bdd79681b4ec44514ac6",
+   "source_document": "书籍.zip -> Download/BaiduNetdisk/安全课程/The Collected Works of C. G. Ju - C. G. Jung;Gerhard Adler;Michae.pdf"
+  },
+  {
+   "slug": "smart-choices",
+   "title": "Smart Choices: A Practical Guide to Making Better Decisions",
+   "edition": "Hammond, Keeney & Raiffa, 1999（PDF 236 页文本层）",
+   "file": "smart-choices.txt",
+   "chars": 298152,
+   "lines": 463,
+   "sha256": "19614a0dd378d8863bc34e754199306a0352c722445868f2be0dc8e1189fe964",
+   "source_document": "书籍.zip -> Download/BaiduNetdisk/安全课程/Smart Choices - Howard Raiffa.pdf"
+  },
+  {
+   "slug": "founders-dilemmas",
+   "title": "The Founder's Dilemmas",
+   "edition": "Wasserman, 2012?（PDF 491 页文本层；英文）",
+   "file": "founders-dilemmas.txt",
+   "chars": 816600,
+   "lines": 979,
+   "sha256": "543152aa2d33644ce73317ad55d1c5dc60bedf32ec3fd8a85e0366a6977cba09",
+   "source_document": "书籍.zip -> Download/BaiduNetdisk/安全课程/The Founder's Dilemmas_ Anticipating and Avoiding the .pdf"
+  },
+  {
+   "slug": "lean-startup",
+   "title": "The Lean Startup",
+   "edition": "Eric Ries（PDF 279 页文本层；英文）",
+   "file": "lean-startup.txt",
+   "chars": 425447,
+   "lines": 549,
+   "sha256": "93acc6e2c13c5b5c5604e8e01f58badccbcb441d13da23e12cd95a060df52a77",
+   "source_document": "书籍.zip -> Download/BaiduNetdisk/安全课程/The Lean Startup_ How Today's E - Eric Ries.pdf"
+  },
+  {
+   "slug": "attached",
+   "title": "Attached: Are You Anxious, Avoidant or Secure?",
+   "edition": "Levine & Heller（PDF 268 页文本层；英文）",
+   "file": "attached.txt",
+   "chars": 310660,
+   "lines": 495,
+   "sha256": "c146e0b578f9e5eaf4864bafba4f2f760b915cd515a42aa1d59d71beb7f2319b",
+   "source_document": "书籍.zip -> Download/WeiXin/Attached Are you Anxious, Avoidant or Secure How the science of adult at.pdf"
+  },
+  {
+   "slug": "mindset",
+   "title": "Mindset: The New Psychology of Success",
+   "edition": "Carol Dweck（PDF 147 页文本层；英文）",
+   "file": "mindset.txt",
+   "chars": 429217,
+   "lines": 285,
+   "sha256": "e0acbd7773eafd835f15735ca7a9f148eb4a360682db31d350409e0830689cd3",
+   "source_document": "书籍.zip -> Download/WeiXin/Mindset _ The New Psychology of Success -- Caro.pdf"
+  },
+  {
+   "slug": "hold-me-tight",
+   "title": "Hold Me Tight",
+   "edition": "Sue Johnson（PDF 209 页文本层；英文）",
+   "file": "hold-me-tight.txt",
+   "chars": 387967,
+   "lines": 415,
+   "sha256": "af0af5116f8132591aa5bdf8f94e3f9e3060ab647ca0956917c53e5042e3919c",
+   "source_document": "书籍.zip -> Download/WeiXin/Hold Me Tigh.pdf"
+  },
+  {
+   "slug": "atomic-habits",
+   "title": "Atomic Habits",
+   "edition": "James Clear（PDF 289 页文本层；英文）",
+   "file": "atomic-habits.txt",
+   "chars": 389037,
+   "lines": 573,
+   "sha256": "2fe6e1c4ad97eb3b272b675c893e9cdd47a0a93827befa612ca7f0f1b460d164",
+   "source_document": "书籍.zip -> Download/WeiXin/Atomic Habits (Clear, James).pdf"
+  },
+  {
+   "slug": "deep-work",
+   "title": "Deep Work: Rules for Focused Success in a Distracted World",
+   "edition": "Cal Newport（PDF 190 页文本层；英文）",
+   "file": "deep-work.txt",
+   "chars": 373849,
+   "lines": 371,
+   "sha256": "05efdd0e9c1b719f972ed55b2b1198187c60ea44d4e544145400f26a04317067",
+   "source_document": "书籍.zip -> Download/WeiXin/Deep Work_ Rules for Focused Success in a Distra.pdf"
+  },
+  {
+   "slug": "superforecasting",
+   "title": "Superforecasting: The Art and Science of Prediction",
+   "edition": "Philip Tetlock & Dan Gardner（PDF 360 页文本层；英文）",
+   "file": "superforecasting.txt",
+   "chars": 551793,
+   "lines": 715,
+   "sha256": "4f29cbb3877bffa81dd0662fda61c12bc3acb7bfc122f872f352a07ebad77a9a",
+   "source_document": "书籍.zip -> Download/WeiXin/Superforecasting  the art and science of pre.pdf"
+  },
+  {
+   "slug": "bphs-rsanthanam",
+   "title": "Brihat Parasara Hora Sastra (BPHS), Vol. 1",
+   "edition": "Parasara; R. Santhanam English translation/commentary（PDF 482 页文本层，OCR 质量差，需以页图核）",
+   "file": "bphs-rsanthanam.txt",
+   "chars": 629647,
+   "lines": 963,
+   "sha256": "7652b2bb52932eba094e18eef2dc70f6c521b9ff40d4b1b340514b42d2390ae2",
+   "source_document": "书籍.zip -> Download/BPHS - 1 RSanthanam.pdf"
+  },
+  {
+   "slug": "pictorial-key-to-the-tarot",
+   "title": "The Pictorial Key to the Tarot",
+   "edition": "Arthur Edward Waite, 1910（Global Grey EPUB 文本）",
+   "file": "pictorial-key-to-the-tarot.txt",
+   "chars": 173577,
+   "lines": 49,
+   "sha256": "193bf09f64c80abdb6ffd3cad3b7a88dc9661d20665fb601d79034c34abf1bd9",
+   "source_document": "书籍.zip -> 下载/Download/arthur-edward-waite_pictorial-key-to-the-tarot.epub"
+  },
+  {
+   "slug": "yijing-gutenberg-25501",
+   "title": "易經",
+   "edition": "Project Gutenberg eBook #25501（Anonymous；中文；Gutenberg 文本）",
+   "file": "yijing-gutenberg-25501.txt",
+   "chars": 13376,
+   "lines": 1,
+   "sha256": "792eca3caa916a5770def501d2556ba9f153ecb2d7a6cedeb9d6e371b70de7cb",
+   "source_document": "书籍.zip -> 下载/Download/pg25501.epub"
   }
  ]
 }

@@ -7,6 +7,7 @@
 - `sources/zhouyi-zhengyi.txt` — 周易正義（唐孔穎達等，十三經注疏本，30.0 万字）
 - `sources/zhouyi-jijie-siku.txt` — 周易集解（四庫全書本，李鼎祚；17卷）
 - `sources/yichuan-yizhuan-siku.txt` — 伊川易傳（四庫全書本，程頤；4卷）
+- `sources/yijing-gutenberg-25501.txt` — 易經（Project Gutenberg #25501；追加版本）
 
 规矩：`distill/zhouyi/STYLE.md`；骨架：`templates/skill-template/SKILL.md`。
 
