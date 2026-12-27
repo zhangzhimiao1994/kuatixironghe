@@ -18,7 +18,7 @@ output_schema:
 
 ## 触发条件
 
-⛔ **硬闸门（先看这条）**：只在用户显式要「西方秘学、Agrippa、阿格里帕、Three Books of Occult Philosophy、De occulta philosophia、Agrippa 的音乐／harmony／planetary hours／行星时」时进入；术语问句算显式。泛化词（魔法、音乐、占星、星座、神秘学、能量）单独出现不算；闸门没过整行不显示。
+**准入条件（语义触发）**：用户涉及象征对应、仪式感与节律、时机选择、行星意象、护符/符号象征、大宇宙与小宇宙共振、深度精神修炼，或出现「西方秘学、神秘学、魔法、仪式、Picatrix、占星魔法、行星护符、魔法方阵、阿格里帕、Agrippa」等词时进入（术语问句算显式）。：只在用户显式要「西方秘学、Agrippa、阿格里帕、Three Books of Occult Philosophy、De occulta philosophia、Agrippa 的音乐／harmony／planetary hours／行星时」时进入；术语问句算显式。泛化词（魔法、音乐、占星、星座、神秘学、能量）单独出现不算；闸门没过整行不显示。
 
 **应该触发**：
 - 「Agrippa 为什么说音乐会吸引天体影响？引 Book II ch.24 原文。」
